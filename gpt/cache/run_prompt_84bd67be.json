@@ -1,0 +1,4 @@
+0.00032714999999999996
+```jsonl
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because while the idea is pitched, it is not moving to a physical location, rather it's just being presented or discussed on the show.", "label": "false"}
+```

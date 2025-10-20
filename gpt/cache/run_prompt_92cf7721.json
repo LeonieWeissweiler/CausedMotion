@@ -1,0 +1,5 @@
+0.00360525
+0.0072105
+```json
+{"id": 389, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro.", "reason": "This sentence uses 'drooling' in a metaphorical sense, where 'praise' is an abstract concept being expressed rather than a physical object that is being moved in space. The prepositional phrase 'over Fidel Castro' indicates the subject of the praise, not a destination in a literal motion.", "label": "false"}
+```

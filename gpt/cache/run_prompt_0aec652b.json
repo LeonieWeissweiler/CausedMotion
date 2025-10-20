@@ -1,0 +1,4 @@
+0.00032572499999999996
+```jsonl
+{"id": 136, "sentence": "I would nod my head at you", "reason": "This is a negative example because while the head is moving, it is not caused to move towards a physical destination, as 'at you' does not denote a location of movement.", "label": "false"}
+```

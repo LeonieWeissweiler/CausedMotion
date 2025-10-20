@@ -1,0 +1,5 @@
+0.0030382000000000004
+0.006076400000000001
+```
+{"id": 118, "sentence": "She is twirling it , piece by piece , around with her fingers and dangling it into her mouth", "reason": "This sentence is a positive instance because while 'twirling' describes an initial motion, the key action is 'dangling it into her mouth', where the subject (she) causes the object (it) to move in a literal physical way into her mouth.", "label": "true"}
+```

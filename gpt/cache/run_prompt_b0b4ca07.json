@@ -1,0 +1,4 @@
+0.000329325
+```jsonl
+{"id": 460, "sentence": "Chewing tobacco will literally rot your entire mouth out of your head .", "reason": "This is a negative example because 'out of your head' describes a state of separation rather than a physical movement to a location or direction. The mouth is not actually moving out of the head.", "label": "false"}
+```

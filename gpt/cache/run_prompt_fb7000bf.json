@@ -1,0 +1,10 @@
+0.0034782000000000003
+0.006956400000000001
+```json
+{
+  "id": 43,
+  "sentence": "Why would you bubble it in the first place ?",
+  "reason": "The prepositional phrase 'in the first place' is idiomatic and does not denote a literal physical location where the object moves. The verb 'bubble' here does not clearly cause a physical movement of the direct object 'it' in a spatial sense, so it does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

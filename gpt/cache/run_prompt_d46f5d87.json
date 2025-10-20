@@ -1,0 +1,5 @@
+0.00032692499999999994
+0.0006538499999999999
+```jsonl
+{"id": 347, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because the oil is not moving from the cover; it is described as seeping or coming out, which does not indicate literal movement to a different location.", "label": false}
+```

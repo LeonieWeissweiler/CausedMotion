@@ -1,0 +1,54 @@
+0.00072015
+0.0014403
+```jsonl
+{"id": 36, "sentence": "bewitched me into bed", "reason": "No clear literal motion of an object caused by the subject; it's metaphorical.", "label": "false"}
+{"id": 331, "sentence": "progressing you on path", "reason": "Does not indicate a literal motion of a direct object; 'progressing' is more abstract.", "label": "false"}
+{"id": 349, "sentence": "center ball towards net", "reason": "Literal motion is indicated; the ball is caused to move in a direction (towards net).", "label": "true"}
+{"id": 470, "sentence": "stomping dude outside of bar", "reason": "Indicates a literal action of moving a person (dude) to a location (outside of bar).", "label": "true"}
+{"id": 136, "sentence": "nod head at you", "reason": "Nodding does not cause a motion of an object in a specified direction; it's just a gesture.", "label": "false"}
+{"id": 343, "sentence": "divorced yourself from reality", "reason": "Metaphorical construction; no physical object is moved.", "label": "false"}
+{"id": 107, "sentence": "hobble myself to bathroom", "reason": "While it describes movement, it refers to the subject's own action rather than causing an object to move.", "label": "false"}
+{"id": 181, "sentence": "externalize costs to taxpayer", "reason": "This is a metaphorical expression and not physical movement of an object.", "label": "false"}
+{"id": 189, "sentence": "crumble it to dust", "reason": "Indicates the action of causing a direct object (it) to move (from solid to dust), which is a literal motion.", "label": "true"}
+{"id": 83, "sentence": "squat something outside gym", "reason": "No clear motion of a direct object being caused; 'squat' refers to the action itself and not an object moving.", "label": "false"}
+{"id": 186, "sentence": "crumble it in hands", "reason": "Indicates causing a direct object to disintegrate; not a movement towards a location.", "label": "false"}
+{"id": 325, "sentence": "vibrating bones inside ear", "reason": "No clear agent causing the bones to move; it's more of an observation than an action of moving an object.", "label": "false"}
+{"id": 232, "sentence": "party yourself to death", "reason": "Metaphorical; doesn't describe the literal motion of an object.", "label": "false"}
+{"id": 454, "sentence": "stay hell out of it", "reason": "Metaphorical expression rather than indicating any motion of an object.", "label": "false"}
+{"id": 447, "sentence": "trickle information to you", "reason": "No physical object is being moved; it's more about the transfer of information.", "label": "false"}
+{"id": 51, "sentence": "bubbling soda onto counter", "reason": "Indicates literal motion of an object (soda) spilling onto a specific location (counter).", "label": "true"}
+{"id": 478, "sentence": "hassle you out of bed", "reason": "While it implies movement, it is more figurative and less about physically moving a body.", "label": "false"}
+{"id": 444, "sentence": "wire plug onto it", "reason": "Indicates a literal action of moving the plug onto a surface/area.", "label": "true"}
+{"id": 148, "sentence": "stomping snow off boots", "reason": "Describes the motion of snow being removed (caused to move) from boots.", "label": "true"}
+{"id": 395, "sentence": "dribbling ball at speed", "reason": "Indicates the literal motion of the ball being caused to move; 'at speed' adds detail to the action.", "label": "true"}
+{"id": 116, "sentence": "primes people towards thought", "reason": "Metaphorical expression about influencing thought, not literal motion.", "label": "false"}
+{"id": 338, "sentence": "persecute Christians in America", "reason": "This is more about an action (persecuting) than causing an object to move.", "label": "false"}
+{"id": 23, "sentence": "disappear people to Guantanamo", "reason": "Metaphorical; doesn't indicate a physical movement of people.", "label": "false"}
+{"id": 35, "sentence": "trembled CDs on floor", "reason": "No clear agent causing a motion; it does not describe an object moving in a specific direction.", "label": "false"}
+{"id": 360, "sentence": "wept tear into beard", "reason": "Describes a process rather than directing an object to move.", "label": "false"}
+{"id": 98, "sentence": "march us into war", "reason": "Indicates an agent causing movement (us) towards a location (war).", "label": "true"}
+{"id": 295, "sentence": "tanned them into leather", "reason": "Describes a process that results in a transformation but does not involve literal motion to a location.", "label": "false"}
+{"id": 185, "sentence": "crumble them into bowl", "reason": "Indicates causing a direct object to move (crumbled pieces) into a specified location (bowl).", "label": "true"}
+{"id": 316, "sentence": "pioneered advances in medicine", "reason": "Abstract and metaphorical, without a direct object being literally moved.", "label": "false"}
+{"id": 321, "sentence": "vibrating it into place", "reason": "Suggests causing the object (it) to move to a specific position (place); literal action.", "label": "true"}
+{"id": 424, "sentence": "inventory everything in car", "reason": "This is more about listing items rather than moving them anywhere.", "label": "false"}
+{"id": 150, "sentence": "peer head down stairs", "reason": "Refers to looking, not an actual motion of an object in a specified direction.", "label": "false"}
+{"id": 282, "sentence": "rust car to bone", "reason": "Does not describe movement; rather it implies deterioration.", "label": "false"}
+{"id": 40, "sentence": "Coupling this to fact", "reason": "Metaphorical; does not describe physical movement of an object.", "label": "false"}
+{"id": 193, "sentence": "crumble it through fingers", "reason": "Describes an action but not a motion of an object towards a specific location.", "label": "false"}
+{"id": 63, "sentence": "politicize it at opportunity", "reason": "Metaphorical expression; does not involve the motion of an object.", "label": "false"}
+{"id": 274, "sentence": "hopped wall into alley", "reason": "Indicates an action resulting in a literal motion of crossing a wall into a specified location (alley).", "label": "true"}
+{"id": 235, "sentence": "redline it in gear", "reason": "Indicates a literal action that would cause the object (it) to move while in gear.", "label": "true"}
+{"id": 373, "sentence": "blast it from orbit", "reason": "Describes a literal action causing the object to be propelled away from a location (orbit).", "label": "true"}
+{"id": 22, "sentence": "disappears people in middle", "reason": "More abstract; does not describe a physical motion of an object.", "label": "false"}
+{"id": 413, "sentence": "spiral this in direction", "reason": "Suggests a motion but does not indicate a literal causing of movement to a specific object/location.", "label": "false"}
+{"id": 135, "sentence": "nodded me towards door", "reason": "Indicates a direction (towards door) but does not imply causing a literal movement of an object.", "label": "false"}
+{"id": 309, "sentence": "thins deck to cards", "reason": "Descriptive action but does not indicate literal movement of an object.", "label": "false"}
+{"id": 176, "sentence": "chug itself up hill", "reason": "Indicates action of movement but described in a reflexive sense; not clear agent causing motion.", "label": "false"}
+{"id": 433, "sentence": "adjudicate cases in courts", "reason": "Abstract expression; does not involve the movement of a literal object.", "label": "false"}
+{"id": 183, "sentence": "conform us to image", "reason": "Metaphorical; does not involve literal motion of an object.", "label": "false"}
+{"id": 49, "sentence": "bubble it under liquid", "reason": "Indicates an action that causes the object to be submerged, which is a form of motion.", "label": "true"}
+{"id": 194, "sentence": "dot foundation on face", "reason": "Indicates an action described but does not specify movement of the object to a new location.", "label": "false"}
+{"id": 480, "sentence": "thinned it out to consistency", "reason": "Describes a transformation rather than indicating physical motion of an object.", "label": "false"}
+{"id": 490, "sentence": "chip ice out of freezer", "reason": "Indicates a direct action of causing ice to move out from a specific location (freezer).", "label": "true"}
+```

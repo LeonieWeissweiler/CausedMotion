@@ -1,0 +1,5 @@
+0.003978700000000001
+0.007957400000000002
+```json
+{"id": 184, "sentence": "I usually crumble it through my fingers to pick out any large stems , but nothing otherwise .", "reason": "This is a positive example because the agent causes the object to move literally through the fingers by crumbling it, fulfilling the caused-motion construction.", "label": "true"}
+```

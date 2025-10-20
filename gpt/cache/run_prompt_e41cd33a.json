@@ -1,0 +1,5 @@
+0.000330225
+0.00066045
+```jsonl
+{"id": 149, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because the sentence describes the act of gossiping, which does not involve the direct object 'it' moving to 'others'; rather, it suggests that the information is being spread, but not in a literal physical moving sense.", "label": "false"}
+```

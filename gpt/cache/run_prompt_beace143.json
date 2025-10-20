@@ -1,0 +1,54 @@
+0.0174875
+0.034975
+```jsonl
+{"id": 104, "reason": "The verb 'march' involves the men being moved towards the enemy, which is a literal motion explicitly caused by the marching.", "label": true}
+{"id": 206, "reason": "The verb 'jettison' indicates that 'it' is being moved near the bad guys, which is a physical caused motion.", "label": true}
+{"id": 354, "reason": "The prepositional object 'death' is a state, not a location, so 'struggled' does not describe a literal motion here.", "label": false}
+{"id": 200, "reason": "'Jettison' describes moving 'everything' out of the hangar, which is a caused motion.", "label": true}
+{"id": 62, "reason": "'Politicize' does not describe any literal movement of the object; it is metaphorical.", "label": false}
+{"id": 242, "reason": "'Apologizing to death' uses 'to death' as a state, not a location, hence no literal movement occurs.", "label": false}
+{"id": 67, "reason": "'Rot' does not involve literal movement; the brain is not physically moving on the internet.", "label": false}
+{"id": 109, "reason": "'Prioritised' describes arranging importance, not a literal movement of 'it' over other things.", "label": false}
+{"id": 296, "reason": "'Intersperse' English into a conversation implies a metaphorical inclusion, not a physical motion.", "label": false}
+{"id": 415, "reason": "'Chip' here refers to breaking 'tooth' into parts, not physically moving the tooth in space.", "label": false}
+{"id": 121, "reason": "'Grinning themselves to death' involves 'death' as a state, implying no physical motion.", "label": false}
+{"id": 267, "reason": "'Poops' describes literal motion of the balls onto the bed, caused by the act of pooping.", "label": true}
+{"id": 169, "reason": "'Hemmed' describes altering the length of something; there is no literal motion of 'them' involved.", "label": false}
+{"id": 383, "reason": "'Burp smoke' does not involve a literal motion of the smoke within the prepositional space 'in class'.", "label": false}
+{"id": 34, "reason": "'Grounds' in reality is metaphorical, meaning to root in an idea, not a physical motion.", "label": false}
+{"id": 364, "reason": "'Retreating troops from Ukraine' involves literal motion of the troops out of Ukraine.", "label": true}
+{"id": 30, "reason": "'Budge me from that position' describes a literal attempt to physically move me from a position.", "label": true}
+{"id": 402, "reason": "'Drool into his mouth' involves the literal movement of saliva into a physical location.", "label": true}
+{"id": 463, "reason": "'Flushes water out of your body and into your colon' mentions literal caused motion of water.", "label": true}
+{"id": 356, "reason": "'Struggled my way through middle school' describes an effort or persistence, which is metaphorical, not literal motion.", "label": false}
+{"id": 384, "reason": "'Burp' in this context indicates helping someone release air, but 'on my shoulder' is not a causally moved physical location.", "label": false}
+{"id": 10, "reason": "'Pitch them over the walls' involves the literal physical movement of 'them' over the walls.", "label": true}
+{"id": 173, "reason": "'Chugged it through a straw' describes the liquid moving through the straw, caused by chugging.", "label": true}
+{"id": 344, "reason": "'Center it on the page' is about arranging text visually, not literal physical motion.", "label": false}
+{"id": 115, "reason": "'Prime the coils through the side-holes' refers to liquid being caused to pass through literal holes.", "label": true}
+{"id": 365, "reason": "'Loan money to people' describes a metaphorical transfer, not literal motion of the object.", "label": false}
+{"id": 61, "reason": "'React metal onto the wafer' refers to a deposition process rather than a literal caused motion.", "label": false}
+{"id": 231, "reason": "'Speculated this in another thread' involves no physical movement of the object.", "label": false}
+{"id": 264, "reason": "'Convert it to virtually any format' is about changing types, not moving something physically.", "label": false}
+{"id": 224, "reason": "'Rained arrows from the sky' describes a literal motion of arrows falling from the sky.", "label": true}
+{"id": 314, "reason": "'Shocking him onto the ground' involves a literal movement of 'him' caused by the shock.", "label": true}
+{"id": 358, "reason": "'Weeped oil' does not involve a literal motion of transferring oil to another location.", "label": false}
+{"id": 159, "reason": "'Gossip love into existence' is a metaphorical creation and not a literal motion.", "label": false}
+{"id": 102, "reason": "'March an army on Rome' involves a literal motion of the army towards Rome.", "label": true}
+{"id": 312, "reason": "'Inferred that from your comment' refers to an abstract deduction, not physical movement.", "label": false}
+{"id": 374, "reason": "'Blast them from a distance' suggests the subjects are being moved due to the blast, but 'from a distance' does not specify concrete movement into a particular place.", "label": false}
+{"id": 491, "reason": "'Chip a piece off of the rock' describes a literal motion of the piece detaching from the rock.", "label": true}
+{"id": 339, "reason": "'Debut it to the crowd' means presenting something, which is metaphorical, not literal motion.", "label": false}
+{"id": 376, "reason": "'Blasting a hole through my wall' describes the created hole, not a moved object.", "label": false}
+{"id": 84, "reason": "'Startled me off my bike' indicates literal movement of 'me' off the bike.", "label": true}
+{"id": 281, "reason": "'Rust itself into place' describes a state change of something becoming fixed, not moving.", "label": false}
+{"id": 243, "reason": "'Unsubscribe their channel into the ground' is purely metaphorical with no actual motion.", "label": false}
+{"id": 65, "reason": "'Wrong someone from Afghanistan' involves abstract interactions, not physical movement of the person.", "label": false}
+{"id": 64, "reason": "'Tormented me in middle school' refers to emotional actions, not literal movement.", "label": false}
+{"id": 272, "reason": "'Hop the fence in my back yard' involves literal movement over the fence.", "label": true}
+{"id": 425, "reason": "'Cataloging it in their minds' is storing information, not a literal motion of 'it'.", "label": false}
+{"id": 248, "reason": "'Club it down the wall' implies literal motion of 'it' being moved down the wall.", "label": true}
+{"id": 43, "reason": "'Chat you through it' describes a communicative process, not literal motion.", "label": false}
+{"id": 419, "reason": "'Chip it into tiny pieces' refers to breaking it into parts, not moving it to a new location.", "label": false}
+{"id": 493, "reason": "'Trickle them out to the public' describes a metaphorical, not literal, transfer of objects.", "label": false}
+```

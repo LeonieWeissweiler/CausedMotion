@@ -1,0 +1,5 @@
+0.00032535
+```jsonl
+{"id": 436, "sentence": "Did you tether it to the ground ?", "reason": "This is a negative example because tethering something implies securing it in place rather than causing it to move to a location. The action does not indicate any physical motion to the ground, just that it is attached to it.", "label": "false"}
+{"id": 469, "sentence": "" Just so , " he nods his agreement over the spirit of the quote , yet remains contentious of its usage , " But this- what 're the chances ?", "reason": "This is a negative example because nodding his agreement does not involve causing any movement of the direct object 'agreement' towards the 'spirit'. It describes a gesture of agreement rather than a caused motion.", "label": "false"}
+```

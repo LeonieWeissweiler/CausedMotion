@@ -1,0 +1,4 @@
+0.00029347499999999996
+```jsonl
+{"id": 50, "sentence": "now how do we bubble this up the corp ladders ?", "reason": "This is a negative example because 'bubble this up' suggests a figurative meaning where 'this' is being elevated in status or importance, but it does not indicate a literal physical motion towards a location (the ladder).", "label": "false"}
+```

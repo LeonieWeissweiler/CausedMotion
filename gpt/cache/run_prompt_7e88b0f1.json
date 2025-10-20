@@ -1,0 +1,4 @@
+0.00032707499999999997
+```jsonl
+{"id": 150, "sentence": "I peer my head down the stairs and see the man .", "reason": "This is a negative example because while peering involves looking, it does not involve the head moving down the stairs; it is a fixed position and not a physical motion.", "label": "false"}
+```

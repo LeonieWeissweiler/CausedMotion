@@ -1,0 +1,5 @@
+0.003861
+0.007722
+```json
+{"id": "449", "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them .", "reason": "This is a positive example because the verb 'trickled' causes the water (direct object) to move over the cats, which is a literal movement in the specified direction.", "label": "true"}
+```

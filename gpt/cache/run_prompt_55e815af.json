@@ -1,0 +1,5 @@
+0.00032595
+0.0006519
+```jsonl
+{"id": 260, "sentence": "Maybe they could recycle it into something useful .", "reason": "This is a negative example because recycling it does not involve physical movement into something useful; it refers to a process of transforming or repurposing, not a literal movement.", "label": "false"}
+```

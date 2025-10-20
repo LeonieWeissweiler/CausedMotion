@@ -1,0 +1,5 @@
+0.00428175
+0.0085635
+```
+{"id": 78, "sentence": "Do not squat the bar off the ground.", "reason": "This sentence is a caused-motion construction because the verb 'squat' is used transitively to command that the bar be moved from its resting position (the ground) by squatting. The movement of the bar, as indicated by 'off the ground,' matches the construction criteria.", "label": "true"}
+```

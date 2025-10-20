@@ -1,0 +1,5 @@
+0.00344355
+0.0068871
+```
+{"id": "482", "sentence": "My old school nokia once vibrated itself off of a table ( and was undamaged from the fall . )", "reason": "This sentence is a positive example because the nokia causes itself to move (vibrate off) the table through its vibration, indicating a literal caused-motion where the object (itself) is moved.", "label": "true"}
+```

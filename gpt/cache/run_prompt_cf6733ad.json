@@ -1,0 +1,5 @@
+0.000330375
+0.00066075
+```jsonl
+{"id": 189, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a negative example because the action of 'dotting' does not involve the direct object moving in a literal sense; rather, it refers to placing or applying it on the face, which does not imply physical motion.", "label": "false"}
+```

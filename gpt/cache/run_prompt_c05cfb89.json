@@ -1,0 +1,5 @@
+0.000329625
+0.00065925
+```jsonl
+{"id": 498, "sentence": "Funny idea , but they overdid the hell out of it .", "reason": "This is a negative example because 'overdoing the hell out of it' describes an intense action but does not involve literal movement to or from a specific physical location, thus not fulfilling the caused-motion construction criteria.", "label": false}
+```

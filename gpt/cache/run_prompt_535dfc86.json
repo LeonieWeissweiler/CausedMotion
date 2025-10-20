@@ -1,0 +1,5 @@
+0.0035684000000000007
+0.007136800000000001
+```
+{"id": 378, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "Although 'hospitalized' typically suggests causing someone to move to a hospital, the prepositional phrase 'in the past' is temporal rather than spatial, so the sentence does not describe a literal directional movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003339
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a negative example because although 'blast' may imply movement, in this context, it refers to an action performed from a distance (orbit) and does not indicate that the direct object 'it' is moving toward a destination.", "label": "false"}
+```

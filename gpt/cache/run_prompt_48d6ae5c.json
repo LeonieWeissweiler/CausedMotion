@@ -1,0 +1,5 @@
+0.003586
+0.007172
+```
+{"id": 111, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "The sentence describes an object glowing orange in the dark, which is a state or quality rather than causing the physical movement of the direct object. The verb 'glow' does not cause motion, and thus the construction does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

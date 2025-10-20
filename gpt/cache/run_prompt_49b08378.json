@@ -1,0 +1,5 @@
+0.0032967
+0.0065934
+```
+{"id": "254", "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is not a caused-motion instance because 'contaminated' refers to changing the state of the food rather than causing it to move physically toward a location. The prepositional phrase 'at the Halloween party' indicates where the contamination occurred, not a destination of movement.", "label": "false"}
+```

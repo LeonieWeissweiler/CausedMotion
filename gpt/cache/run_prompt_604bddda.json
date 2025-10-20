@@ -1,0 +1,4 @@
+0.00034125
+```jsonl
+{"id": 165, "sentence": "I also forgot to mention that when the zombies did start attacking their main strategy was to huddle everyone into one giant room that is easy to get into but impossible to get out of .", "reason": "This is a negative example because while 'huddle' implies a gathering, it does not denote a literal movement of 'everyone' into the room; rather, it suggests a close grouping within a space, which is not a clear caused-motion construction.", "label": "false"}
+```

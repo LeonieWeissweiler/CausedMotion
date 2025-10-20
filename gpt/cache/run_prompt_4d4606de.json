@@ -1,0 +1,5 @@
+0.0003324
+0.0006648
+```jsonl
+{"id": 50, "sentence": "Accepting that the races have genetic differences that incline them to different behavior .", "reason": "This is a negative example because the verb 'incline' does not describe a physical movement of the direct object to a specified location; rather, it refers to a tendency or predisposition, which is a state and not a literal movement.", "label": "false"}
+```

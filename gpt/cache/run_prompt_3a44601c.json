@@ -1,0 +1,5 @@
+0.005246450000000001
+0.010492900000000001
+```json
+{"id": 425, "sentence": "Did you tether it to the ground ?", "reason": "Tethering involves fastening an object so that it is fixed to a location (the ground). This means the agent causes the direct object to move or be positioned at the ground, fulfilling the criteria of a literal, caused motion.", "label": "true"}
+```

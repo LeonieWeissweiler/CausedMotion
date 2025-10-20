@@ -1,0 +1,54 @@
+0.017418500000000003
+0.03483700000000001
+```
+{"id": 78, "label": "false", "justification": "The verb 'locate' here means to find or identify a position rather than to cause the object to move in a physical direction."}
+{"id": 212, "label": "false", "justification": "Attaching energy from a hand is not a literal, physical movement of the direct object; it is more an association than a physical relocation."}
+{"id": 674, "label": "false", "justification": "Although 'rocked me to my core' involves a motion verb, it is used metaphorically to describe an emotional effect rather than literal physical movement."}
+{"id": 383, "label": "false", "justification": "The phrase 'shop it' refers to purchasing or shopping and does not involve causing the object to physically move into a new location."}
+{"id": 736, "label": "false", "justification": "Disconnecting someone in the middle is not interpreted as physically moving an object from one place to another."}
+{"id": 391, "label": "false", "justification": "Feeling anything from 'it' is a sensory action, not an action that causes the object to be moved in space."}
+{"id": 656, "label": "false", "justification": "Pronouncing something on the menu does not involve causing the object (anything) to move along a spatial path."}
+{"id": 750, "label": "false", "justification": "Incuring thousands in debt does not involve the movement of a physical object to a new location; the prepositional phrase indicates a state rather than a spatial motion."}
+{"id": 301, "label": "false", "justification": "Settling a matter 'over a game' is metaphorical and does not cause the direct object to move physically in space."}
+{"id": 150, "label": "false", "justification": "Betting dollars to donuts is an idiom for wagering and does not involve causing literal physical motion of the objects mentioned."}
+{"id": 538, "label": "false", "justification": "While 'compel' implies forcing someone, here it is used in a figurative, non-physical sense toward an action, not actual spatial movement."}
+{"id": 36, "label": "false", "justification": "The phrase 'smile your way out of it' is idiomatic and uses 'smile' metaphorically rather than indicating a physical movement of an object."}
+{"id": 602, "label": "false", "justification": "Diminishing gains of heart or mind is a metaphorical expression and does not involve any literal physical movement."}
+{"id": 185, "label": "false", "justification": "Volunteering part‐time in exchange for housing does not involve causing the direct object ('time') to physically move."}
+{"id": 172, "label": "false", "justification": "Sponsoring someone to Canada is a figurative transfer (of opportunity or status) rather than a literal, physically-caused movement."}
+{"id": 180, "label": "false", "justification": "Breeding them into existence describes creation rather than a caused physical motion of an existing object."}
+{"id": 92, "label": "false", "justification": "Hiking 7 miles refers to self-motion (the subject moving through space) rather than causing an external object to move."}
+{"id": 9, "label": "false", "justification": "Alleging illegal acts to people is a statement about accusations, not about causing the object ('act') to physically move toward 'people'."}
+{"id": 357, "label": "true", "justification": "Depositing 'it' at a bank involves moving the object from one state to another – it is a literal caused-motion that places the object at the bank."}
+{"id": 50, "label": "false", "justification": "Licensing 'it out' to another company is a transfer of rights rather than a literal physical relocation of an object."}
+{"id": 463, "label": "false", "justification": "Sighing does not involve causing the direct object ('chrono') to be moved in space; it appears to be a loosely assembled expression without literal motion."}
+{"id": 74, "label": "true", "justification": "Stepping one's foot into a store directly implies that the subject causes their foot (the direct object) to move into a new spatial location."}
+{"id": 666, "label": "false", "justification": "Sweating buckets is an idiomatic expression and doesn’t denote that the buckets are physically moved by the act of sweating."}
+{"id": 13, "label": "false", "justification": "Relaxing muscles does not involve causing them to move spatially; rather, it means reducing tension."}
+{"id": 738, "label": "false", "justification": "Disconnecting the internet on purpose is not about causing a physical, literal movement of an object to a new location."}
+{"id": 174, "label": "false", "justification": "Migrating 'it' to a new server refers to data or service relocation in a non-physical, abstract sense, not literal physical movement."}
+{"id": 769, "label": "false", "justification": "Racing 'them' down hills describes a competitive movement wherein the subjects move under their own power rather than being caused to move by an external agent."}
+{"id": 539, "label": "true", "justification": "Shipping 'it' to you describes an action where the agent causes the object to move physically toward the destination specified by the prepositional phrase."}
+{"id": 402, "label": "false", "justification": "Boiling water at a temperature does not involve a spatial relocation of the water by the agent’s action."}
+{"id": 451, "label": "false", "justification": "Conceiving a child, despite its biological meaning, does not represent a physical movement of the child as an object directed by the subject."}
+{"id": 277, "label": "false", "justification": "Varying 'it on the fly' is about changing settings dynamically, not about causing a literal spatial movement of the object."}
+{"id": 265, "label": "false", "justification": "Continuing work on something does not imply any physical movement of the direct object; it is an abstract continuation."}
+{"id": 359, "label": "false", "justification": "Schooling someone on a topic is an educational act and does not cause the object (the person) to move in space."}
+{"id": 575, "label": "true", "justification": "Bowing one's head to someone involves a physical movement of the head (the direct object) toward the addressee’s location."}
+{"id": 320, "label": "false", "justification": "Admitting 'it' in public refers to confessing or acknowledging, not physically relocating the object."}
+{"id": 628, "label": "false", "justification": "Originating an idea to someone is a transfer of information rather than causing a literal, physical motion of the idea."}
+{"id": 232, "label": "false", "justification": "Wounding him 'to the point' is a description of severity and does not indicate causing physical movement of 'him' toward a location."}
+{"id": 782, "label": "false", "justification": "Omitting something on purpose is about leaving something out and does not involve physically moving the object."}
+{"id": 434, "label": "false", "justification": "Aging something in a barrel refers to a process of maturation rather than moving the object physically into the barrel."}
+{"id": 356, "label": "false", "justification": "Depositing something on GTS refers to listing an item on an online system, an abstract transfer, rather than a literal, physically-caused motion."}
+{"id": 703, "label": "false", "justification": "Rendering games at a resolution is a computational process and doesn’t involve causing a physical object (the game) to move to a new spatial location."}
+{"id": 507, "label": "false", "justification": "Assuming authority over someone is a metaphorical expression of control, not a literal movement of an object."}
+{"id": 213, "label": "false", "justification": "Attaching auras in the context of a card game is metaphorical and does not involve the physical movement of the aura onto the object."}
+{"id": 640, "label": "false", "justification": "Gasping air is a reflex action involving inhalation but does not clearly represent causing the object ('air') to move in a directed, controlled manner as required."}
+{"id": 689, "label": "false", "justification": "Subjecting blacks into slavery is a metaphorical and socio-political usage, not a literal caused motion of moving a physical object."}
+{"id": 247, "label": "false", "justification": "Climbing and descending hills on a bike involves the rider moving, not causing the hill (the direct object) to move."}
+{"id": 8, "label": "false", "justification": "Alleging negligence is a legal or declarative action and does not involve the physical movement of an object to a new location."}
+{"id": 354, "label": "false", "justification": "Depositing 'it' in an account is an abstract, financial action rather than a literal caused-motion involving physical relocation."}
+{"id": 28, "label": "false", "justification": "Voting someone into office is metaphorical, referring to bestowing a position rather than causing a physical movement of the person."}
+{"id": 747, "label": "false", "justification": "Decorating cakes involves modifying the appearance of the object but does not cause it to move from one location to another."}
+```

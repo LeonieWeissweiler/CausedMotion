@@ -1,0 +1,4 @@
+0.000297375
+```jsonl
+{"id": 116, "sentence": "If you 're constantly looking tired , bored or lazy , it primes people towards that thought .", "reason": "This is a negative example because the verb 'prime' does not express a literal motion but rather a psychological influence or readiness towards a thought. There is no physical movement of the direct object 'people' towards 'thought' in a literal sense.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.0038808000000000002
+0.0077616000000000004
+```
+{"id": 271, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "The verb 'rust' here describes a chemical decay process rather than causing the object 'it' to physically move from one location to another. Although it includes a prepositional phrase 'from the inside', this phrase describes the progression of corrosion rather than a literal motion.", "label": "false"}
+```

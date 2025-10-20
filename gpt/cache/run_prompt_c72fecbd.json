@@ -1,0 +1,4 @@
+0.000348525
+```jsonl
+{"id": 293, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because the verb 'hassle' refers to causing annoyance or disturbance but does not indicate a literal movement of the direct object 'I' down the boardwalk; instead, it is a state of interaction without actual physical movement.", "label": false}
+```

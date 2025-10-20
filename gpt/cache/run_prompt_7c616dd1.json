@@ -1,0 +1,4 @@
+0.000338325
+```jsonl
+{"id": 253, "sentence": "As a hypothetical , should we shut down operations of a hospital if they contaminate a known carcinogen into water supplies at levels a millions times below the level required to cause a health defect ?", "reason": "This is a negative example because the carcinogen is being introduced into the water supplies, but it does not imply a literal movement of the carcinogen into a location; rather, it represents the process of contamination.", "label": false}
+```

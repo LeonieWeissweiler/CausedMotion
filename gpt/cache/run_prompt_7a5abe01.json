@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 496, "sentence": "They staggered it over 3 years .", "reason": "This is a negative example because 'over 3 years' does not represent a physical destination; rather, it describes a timeframe for the action of staggering. The direct object 'it' is not moving to a location, but rather the action is about spreading something across time.", "label": "false"}
+```

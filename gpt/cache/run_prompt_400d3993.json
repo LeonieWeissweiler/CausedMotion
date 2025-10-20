@@ -1,0 +1,5 @@
+0.0034320000000000006
+0.006864000000000001
+```
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because 'chat the ears off' is an idiomatic expression meaning to talk excessively rather than physically causing the ears to move, so the construction is metaphorical and does not indicate literal caused motion.", "label": "false"}
+```

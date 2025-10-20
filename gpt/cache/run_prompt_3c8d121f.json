@@ -1,0 +1,5 @@
+0.00032625
+0.0006525
+```jsonl
+{"id": 469, "sentence": "My old school nokia once vibrated itself off of a table ( and was undamaged from the fall . )", "reason": "This is a positive example because the phone is moving off the table due to its vibration.", "label": true}
+```

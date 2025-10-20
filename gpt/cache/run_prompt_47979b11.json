@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 435, "sentence": "Federal law does not supersede state law in most cases .", "reason": "This is a negative example because 'supersede' refers to taking precedence or priority over something, which does not involve any physical movement of the direct object 'law' to or from a specific location. Therefore, it does not fit the caused-motion construction.", "label": "false"}
+```

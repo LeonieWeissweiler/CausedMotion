@@ -1,0 +1,5 @@
+0.00370755
+0.0074151
+```
+{"id": 442, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This sentence is a positive example of the caused-motion construction because the agent actively causes the wire (the direct object) to move through the holes, a literal directional movement.", "label": "true"}
+```

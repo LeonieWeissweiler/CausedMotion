@@ -1,0 +1,4 @@
+0.0003363
+```jsonl
+{"id": 71, "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .", "reason": "This is a negative example because 'rot my brain' refers to a change of state rather than a physical movement to a location. The phrase 'through my eyeballs' does not denote a direction where the brain is being moved; instead, it suggests a metaphorical exposure to rays.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0031658000000000003
+0.006331600000000001
+```
+{"id": 32, "sentence": "That title belongs to Data Squad , and it 'll be hard to budge me on that .", "reason": "The sentence uses 'budge' in an idiomatic sense, meaning to change someone's opinion or position rather than causing literal physical movement. The direct object 'me' is not actually moved through space but rather represents a stubborn stance.", "label": "false"}
+```

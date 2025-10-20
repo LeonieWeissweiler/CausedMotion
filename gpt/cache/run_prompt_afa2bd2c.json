@@ -1,0 +1,5 @@
+0.00032647499999999995
+0.0006529499999999999
+```jsonl
+{"id": 96, "sentence": "suddenly have to puke , and projectile vomit half way down our hallway , then stumble myself into bed .", "reason": "This is a positive example because the speaker is causing themselves to move into bed by stumbling.", "label": "true"}
+```

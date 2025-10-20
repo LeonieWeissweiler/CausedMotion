@@ -1,0 +1,9 @@
+0.000456
+0.000912
+```jsonl
+{"id": 47, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because bubbling refers to the formation of bubbles in a liquid, which does not involve the direct object 'it' moving under the liquid; rather, it is a change in state or property of the liquid itself.", "label": "false"}
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard .", "reason": "This is a negative example because while people are wandering, the direct object 'street' is not moving; the action describes the movement of the people, not the streets.", "label": "false"}
+{"id": 16, "sentence": "As an engineer , just wait until you wander your butt into a land evidence vault to look up deeds and have to convert from chains and links to decimal feet .", "reason": "This is a positive example because 'you' are moving 'your butt' into the vault, indicating a literal motion of the direct object in the direction specified.", "label": "true"}
+{"id": 216, "sentence": "It 's a shame no one let the Vietnamese guerrillas know how useless their rifles were even when they should have already known from all the helicopters raining bullets at them or the jets making explosive and napalm runs .", "reason": "This is a negative example because 'raining bullets' describes an action but does not involve the bullets moving towards a specified target in a literal sense; it's metaphorical.", "label": "false"}
+{"id": 302, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room .", "reason": "This is a negative example because while 'shocking' refers to causing someone to be shocked, it does not involve the direct object 'everyone' being physically moved within the 'room'; it's about the reaction of the people, not motion.", "label": "false"}
+```

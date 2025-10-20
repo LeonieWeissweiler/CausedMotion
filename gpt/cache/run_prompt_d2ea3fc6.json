@@ -1,0 +1,5 @@
+0.00033
+0.00066
+```jsonl
+{"id": 89, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because the act of marching implies that the subjects (Repubs) are causing us to move into the wars, which can be interpreted as physical movement in a literal sense towards a location (the war).", "label": "true"}
+```

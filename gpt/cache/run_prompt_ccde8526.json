@@ -1,0 +1,5 @@
+0.0003225
+0.000645
+```jsonl
+{"id": 90, "sentence": "Let 's march it down the field", "reason": "This is a positive example because the verb 'march' indicates that 'it' is being caused to move down the field.", "label": true}
+```

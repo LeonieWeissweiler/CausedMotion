@@ -1,0 +1,4 @@
+0.00033157499999999997
+```jsonl
+{"id": 390, "sentence": "She could witch us off the island .", "reason": "This is a negative example because while the verb 'witch' suggests a form of causing movement, it is not a literal motion as it implies a magical effect rather than a physical movement to or from a specific location. Therefore, it does not fit the caused-motion construction.", "label": "false"}
+```

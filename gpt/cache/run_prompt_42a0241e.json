@@ -1,0 +1,5 @@
+0.00480425
+0.0096085
+```
+{"id": 448, "sentence": "At the top of the wall was a thin pipe , which trickled water down the wall .", "reason": "This is a positive instance because the pipe is causing the water to move down the wall in a literal, physical direction.", "label": "true"}
+```

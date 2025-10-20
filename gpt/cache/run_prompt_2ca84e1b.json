@@ -1,0 +1,5 @@
+0.0003324
+0.0006648
+```jsonl
+{"id": 408, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because chipping refers to breaking or fragmenting something into smaller parts, which does not involve physical movement to a destination, but rather a state of being broken. Therefore, it does not fit the caused-motion construction.", "label": false}
+```

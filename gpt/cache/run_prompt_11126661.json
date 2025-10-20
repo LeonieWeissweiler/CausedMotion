@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 297, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because while the crops are being tended, they are not actually moving; the verb 'tend' describes an action that is about caring for or managing crops, not causing them to move to a physical location.", "label": "false"}
+```

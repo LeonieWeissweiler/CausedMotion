@@ -1,0 +1,5 @@
+0.0003342
+0.0006684
+```jsonl
+{"id": 59, "sentence": "My tools sputter the metal onto the wafer whereas there are other metal tools that use organometallic precursors to react metal onto the wafer .", "reason": "This is a negative example because 'react metal onto the wafer' describes a chemical process rather than a physical movement of the metal to the wafer, so there is no literal motion involved.", "label": "false"}
+```

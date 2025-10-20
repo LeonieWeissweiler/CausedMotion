@@ -1,0 +1,54 @@
+0.02377815
+0.0475563
+```
+{"id": 46, "label": "false", "reason": "The verb 'bubble' does not clearly cause her to move along a spatial path; 'from a distance' does not describe a literal destination, so it is not a literal caused-motion construction."}
+{"id": 252, "label": "false", "reason": "Although 'boxing him in the face' involves physical action, it does not indicate that the agent is causing the direct object to move along a spatial trajectory in the specified direction."}
+{"id": 260, "label": "false", "reason": "Recycling 'it into something useful' refers to a transformation rather than a literal physical movement of the object from one location to another."}
+{"id": 70, "label": "false", "reason": "The phrase 'squat them into oblivion' uses 'oblivion' as a metaphorical state, not a literal spatial destination, so it does not meet the criteria for caused-motion."}
+{"id": 386, "label": "false", "reason": "Dribbling the basketball 'near a location' does not impart a directional motion of the ball toward a spatial destination—it describes proximity, not a movement to a different location."}
+{"id": 427, "label": "false", "reason": "‘Deadbolt the doors from the inside’ is about securing or locking the door, not moving it along a path, so it is not a caused-motion construction."}
+{"id": 204, "label": "true", "reason": "Abducting her from her home clearly causes her to move away from the home, which fits the criteria for a caused-motion construction."}
+{"id": 298, "label": "false", "reason": "Thinning your deck to 56 cards refers to a change in composition or quantity, not causing the deck to physically move from one location to another."}
+{"id": 219, "label": "true", "reason": "‘Rain hot acid down your throat’ indicates that the acid is being caused to move in a specific direction (down) into the throat."}
+{"id": 299, "label": "false", "reason": "‘Thin the weak from the herd’ is a metaphorical removal, not a literal physical movement of an object along a spatial trajectory."}
+{"id": 134, "label": "false", "reason": "‘Stomp it to death’ uses the prepositional phrase 'to death' to indicate a state rather than a literal physical destination, so it is not a valid caused-motion instance."}
+{"id": 275, "label": "false", "reason": "The prepositional phrase 'within 30 minutes' indicates a temporal limit rather than a spatial destination, so this construction does not fit the caused-motion criteria."}
+{"id": 474, "label": "true", "reason": "Dribbling the air 'out of the ball' clearly causes the air to move from inside to outside the ball, fulfilling the literal movement requirement."}
+{"id": 126, "label": "false", "reason": "A nod directed 'towards the door' is a gestural signal and does not physically move the listener; the object isn’t being shifted to the door by the agent."}
+{"id": 492, "label": "false", "reason": "The usage of 'captain' here is metaphorical for leadership and does not literally cause 'we' to move to the title as a spatial destination."}
+{"id": 441, "label": "true", "reason": "‘Trickling blood onto the stone floor’ describes the blood moving from the body onto the floor, satisfying the literal movement requirement."}
+{"id": 73, "label": "false", "reason": "Although the phrase 'up the hill' is spatial, using 'squat your bike' is nonstandard and does not clearly indicate causing the bike to move along that direction."}
+{"id": 234, "label": "false", "reason": "‘Unsubscribe their channel into the fucking ground’ is a metaphorical expression and does not involve literal spatial movement of the channel."}
+{"id": 329, "label": "false", "reason": "Baptizing people 'into their church' is a ceremonial or symbolic act rather than a literal movement of people from one location to another."}
+{"id": 202, "label": "false", "reason": "‘Clash heads on certain issues’ is a figurative expression; the prepositional object 'issues' represents an abstract concept rather than a physical location."}
+{"id": 255, "label": "false", "reason": "Converting 'it to virtually any format' is a transformation of form rather than a literal physical movement from one spatial location to another."}
+{"id": 335, "label": "false", "reason": "To 'center yourself in the moment' is metaphorical and does not involve moving the object into a new physical location."}
+{"id": 376, "label": "false", "reason": "‘Burping me to death’ uses 'to death' metaphorically as an outcome rather than as a literal spatial destination."}
+{"id": 380, "label": "false", "reason": "Dribbling himself 'into trouble' employs a metaphorical destination (trouble) rather than causing physical movement along a spatial path."}
+{"id": 367, "label": "false", "reason": "Hospitalizing 'her in the past' mixes a physical action with a temporal location, and 'past' is not a literal spatial destination."}
+{"id": 290, "label": "false", "reason": "Confining oneself to a particular genre is an abstract, metaphorical constraint and does not involve a literal movement into a physical space."}
+{"id": 108, "label": "true", "reason": "Dangling 'it in front of me' indicates a physical placement of the object in a specific spatial location, fulfilling the criteria."}
+{"id": 33, "label": "false", "reason": "The expression 'hasn't budged a fucking inch in 30 years' is idiomatic and the prepositional phrase relates to measurement of movement over time rather than a physical destination."}
+{"id": 137, "label": "true", "reason": "‘Stomped his foot through the guy’s face’ describes his foot being forced along a spatial path (through the face), which meets the caused-motion criteria."}
+{"id": 205, "label": "true", "reason": "Abducting a child in a van clearly involves causing the child to be moved spatially (from one location to another), fulfilling the caused-motion requirement."}
+{"id": 161, "label": "false", "reason": "Chugging a beer 'in seconds' uses a time-based metric rather than describing a spatial movement of the beer from one location to another."}
+{"id": 482, "label": "true", "reason": "Nipping the burning ash 'off the tip' clearly describes the ash being removed from a specific location on the cigarette, fulfilling the literal motion requirement."}
+{"id": 117, "label": "false", "reason": "The verb 'wail' is used in an unusual manner here; it does not clearly indicate causing the baton to move into someone's shin as a literal motion—it appears to be a misuse or typo."}
+{"id": 28, "label": "false", "reason": "Disappearing someone 'over borders' does not describe a literal physical movement along a spatial path, but rather an abstract process."}
+{"id": 166, "label": "true", "reason": "Chugging 'it down our throats' implies moving the object in a downward spatial direction, which fits the caused-motion construction."}
+{"id": 350, "label": "false", "reason": "Weeping blood in Gethsemane is a description of a bodily reaction and does not involve intentionally causing the blood to move toward a literal spatial destination."}
+{"id": 467, "label": "false", "reason": "Thinning something out to a particular consistency is about altering its properties rather than causing physical movement into a spatial destination."}
+{"id": 285, "label": "false", "reason": "Intersperse English 'into their conversation' refers to inserting elements into an abstract sequence, not moving a physical object to a new location."}
+{"id": 352, "label": "false", "reason": "Pleading the fifth 'to both questions' is a legal idiom and does not involve the movement of the direct object along a spatial path."}
+{"id": 499, "label": "true", "reason": "Spiriting 'him out of the country' clearly describes causing him to move from one spatial location (the country) to another, fulfilling the criteria."}
+{"id": 138, "label": "false", "reason": "Stomping teams 'within 15 minutes' uses a temporal phrase for measurement rather than indicating a spatial destination, and it is used metaphorically."}
+{"id": 463, "label": "false", "reason": "Praying the demon 'out of me' is a metaphorical exorcism rather than a literal physical removal of an object along a spatial path."}
+{"id": 236, "label": "false", "reason": "Clubbing 'them into submission' employs 'into submission' metaphorically as a state rather than describing a physical destination."}
+{"id": 409, "label": "false", "reason": "Chipping a tooth at a party describes breakage rather than causing the tooth to move along a spatial path."}
+{"id": 494, "label": "false", "reason": "Injuring someone 'on purpose' uses the prepositional phrase to indicate intent, not a physical movement of the direct object to a spatial destination."}
+{"id": 438, "label": "true", "reason": "Trickling water 'over them' clearly involves causing the water to move along a path over the cats, satisfying the literal movement requirement."}
+{"id": 273, "label": "false", "reason": "Rusting a car 'to the bone' is a metaphor for degradation rather than describing the car being physically moved to a new location."}
+{"id": 87, "label": "true", "reason": "Marching someone 'to the principals office' clearly indicates that the agent is causing the person to move to that specific location."}
+{"id": 411, "label": "true", "reason": "Chipping 'it onto the green' describes a physical movement of the object (a golf ball) into a designated spatial area."}
+{"id": 311, "label": "false", "reason": "Vibrating 'them into submission' uses 'submission' metaphorically as a state rather than describing a literal spatial destination for the movement."}
+```

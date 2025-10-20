@@ -1,0 +1,4 @@
+0.0002973
+```jsonl
+{"id": 218, "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "This is a positive example because the act of abducting implies that the kids are being forcibly taken and moved into the army, which confirms the caused-motion construction where an agent (you) causes an object (kids) to move in the specified direction (into your army).", "label": true}
+```

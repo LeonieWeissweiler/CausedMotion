@@ -1,0 +1,4 @@
+0.000331125
+```jsonl
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "This is a negative example because while the act of embroidering suggests a movement, the pillows are not being caused to move in a specific direction; they are only being worked on or created in place.", "label": "false"}
+```

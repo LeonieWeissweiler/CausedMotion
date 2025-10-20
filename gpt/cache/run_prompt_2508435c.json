@@ -1,0 +1,14 @@
+0.000535425
+0.00107085
+```jsonl
+{"id": 36, "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This is a negative example because being bewitched into bed implies a change in state or an influence rather than actual movement into a location.", "label": "false"}
+{"id": 331, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because to immortalize someone in song does not imply any physical movement of the direct object, 'him'.", "label": "false"}
+{"id": 349, "sentence": "I just wept a single tear into my beard .", "reason": "This is a negative example because weeping a tear does not imply the tear physically moved into the beard; it is more about the emotion expressed rather than literal motion.", "label": "false"}
+{"id": 470, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This is a positive example because the phrase 'out of bed' indicates physical movement from one location (the bed) to another (the shower).", "label": "true"}
+{"id": 136, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because 'stomped us' does not indicate physical movement towards a specific location, but rather refers to a competitive context.", "label": "false"}
+{"id": 343, "sentence": "It will struggle itself to death .", "reason": "This is a negative example because 'to death' indicates a state rather than a physical destination, and no literal movement is described.", "label": "false"}
+{"id": 107, "sentence": "If you 're constantly looking tired , bored or lazy , it primes people towards that thought .", "reason": "This is a negative example because 'priming people towards that thought' does not involve actual physical movement; it is more about a mental effect.", "label": "false"}
+{"id": 181, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "This is a positive example because 'crumble it onto the tobacco' indicates that the hash (the direct object) is physically moving onto the tobacco.", "label": "true"}
+{"id": 189, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a negative example because 'dot it across my face' describes applying something onto a surface, but does not imply literal movement of the direct object.", "label": "false"}
+{"id": 83, "sentence": "Also flushing the toilet on an airplane .", "reason": "This is a negative example because flushing the toilet does not involve the toilet itself moving to a location, it describes an action affecting the toilet which does not include motion.", "label": "false"}
+```

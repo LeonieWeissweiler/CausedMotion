@@ -1,0 +1,4 @@
+0.00029625
+```jsonl
+{"id": 28, "sentence": "I think it would be easier than disappearing someone over borders by land or plane .", "reason": "This is a negative example because the sentence is discussing the concept of disappearing someone, which is metaphorical and does not describe a physical motion that can occur literally over borders. Instead, it suggests an abstract action without any indication of physical movement.", "label": "false"}
+```

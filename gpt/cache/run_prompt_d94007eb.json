@@ -1,0 +1,5 @@
+0.00033659999999999994
+0.0006731999999999999
+```jsonl
+{"id": 280, "sentence": "If you 're stronger , try to stay close to him and hassle him off the ball .", "reason": "This is a negative example because the verb 'hassle' does not indicate a physical movement of the direct object 'he'. Instead, it refers to an action that may involve bothering or pressuring him, but does not imply that he is moving off the ball in a literal sense.", "label": "false"}
+```

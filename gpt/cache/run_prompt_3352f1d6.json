@@ -1,0 +1,5 @@
+0.0037367
+0.0074734
+```json
+{"id": 145, "sentence": "He gasps and blushes a small smile on his face.", "reason": "This sentence does not depict a literal physical movement of the direct object. The verb 'blush' here describes an expression rather than causing the 'smile' to move onto his face as in a spatial relocation. Thus, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

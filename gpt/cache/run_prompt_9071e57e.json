@@ -1,0 +1,5 @@
+0.0003315
+0.000663
+```jsonl
+{"id": 47, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because bubbling is not causing 'it' to move to or under the liquid; rather, it is describing a state of being within the liquid without literal motion involved.", "label": "false"}
+```

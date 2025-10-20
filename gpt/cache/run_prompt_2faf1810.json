@@ -1,0 +1,5 @@
+0.0034309
+0.0068618
+```
+{"id": 164, "sentence": "He chugged it through a straw in 5 seconds .", "reason": "This is a positive instance because the verb 'chugged' causes the direct object 'it' (a liquid) to move through the straw, which is a literal movement in the direction specified by the prepositional phrase.", "label": "true"}
+```

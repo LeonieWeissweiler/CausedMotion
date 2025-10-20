@@ -1,0 +1,4 @@
+0.00033607499999999997
+```jsonl
+{"id": 491, "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .", "reason": "This is a negative example because the action of chipping is not causing a literal motion towards a destination; instead, it implies a removal of a piece from the rock, which does not constitute motion in a spatial sense.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0033187
+0.0066374
+```
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "The verb 'contaminate' here does not imply that the direct object 'everything' is being physically moved; instead, it indicates that everything is being made impure within its existing location. The prepositional phrase 'in sight' describes a spatial property of the objects rather than a movement trajectory.", "label": "false"}
+```

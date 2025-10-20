@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 301, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because the verb 'constrain' does not indicate physical movement; it refers to limiting or restricting oneself to a certain genre, which is not a literal motion.", "label": "false"}
+```

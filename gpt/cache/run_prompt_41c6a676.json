@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 428, "sentence": "I square my shoulders to my target on the lane but walk straight without drifting .", "reason": "This is a negative example because squaring shoulders implies a positional adjustment, but does not entail literal movement of the shoulders to a destination. The shoulders are not being caused to move in a literal sense to the target; rather, it conveys alignment or orientation.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033787499999999996
+0.0006757499999999999
+```jsonl
+{"id": 159, "sentence": "I thought maybe if I sat down for a few minutes I 'd feel better , but I eventually ended up huddling myself into a ball on the ground until my friend told me I should go home .", "reason": "This is a positive example because the action of huddling involves the subject moving themselves into a ball, which indicates a literal motion into a specific position on the ground.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00034552499999999996
+0.0006910499999999999
+```jsonl
+{"id": 63, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because the verb 'wrong' refers to causing distress or harm, but it does not involve a literal physical motion of the direct object 'someone' in the direction specified by the preposition 'from Afghanistan'. Instead, it relates to an action that affects the person emotionally or socially, not physically moving them to a location.", "label": false}
+```

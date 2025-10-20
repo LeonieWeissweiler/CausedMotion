@@ -1,0 +1,10 @@
+0.004077150000000001
+0.008154300000000001
+```
+{
+  "id": 211,
+  "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity .",
+  "reason": "Although the verb 'abduct' implies taking children, the prepositional phrase 'under false pretenses' does not function as a literal spatial destination but rather describes the manner of the abduction. Thus, it does not meet the criteria for a caused-motion construction where a direct object is moved in the direction specified by the prepositional phrase.",
+  "label": "false"
+}
+```

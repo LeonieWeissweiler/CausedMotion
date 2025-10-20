@@ -1,0 +1,5 @@
+0.00032197499999999995
+0.0006439499999999999
+```jsonl
+{"id": 357, "sentence": "He then predestines some to salvation .", "reason": "This is a negative example because salvation is a state or condition, not a physical location to which something moves.", "label": "false"}
+```

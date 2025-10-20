@@ -1,0 +1,5 @@
+0.00034185
+0.0006837
+```jsonl
+{"id": 395, "sentence": "I tapped my dentist on the arm until I had his full attention , then very seriously whispered \" you 're so gorgeous \" to him as I drooled blood down my chin .", "reason": "This is a negative example because 'drooled blood down my chin' refers to the action of blood falling, which describes a change of state (blood leaving the mouth) rather than a literal motion of the direct object (blood) moving to a specific location (chin).", "label": "false"}
+```

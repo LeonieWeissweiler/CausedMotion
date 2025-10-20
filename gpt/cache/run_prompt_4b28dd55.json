@@ -1,0 +1,54 @@
+0.0174675
+0.034935
+```jsonl
+{"id": 408, "reason": "Marketing 'it' to people does not involve literal movement of 'it' towards a location, but rather addressing people as an audience.", "label": false}
+{"id": 164, "reason": "The process of huddling people into the living room involves literal motion of 'everyone' into the room.", "label": true}
+{"id": 317, "reason": "Emigrating Jews to Palestine involves literal motion of people towards a specific location.", "label": true}
+{"id": 375, "reason": "Blasting air through something involves literal movement of air through a space.", "label": true}
+{"id": 177, "reason": "Chugging beer under 3 seconds does not involve literal motion of the beer to a location; it is about consumption.", "label": false}
+{"id": 286, "reason": "Embroidering pillows at a store does not involve motion of the pillows towards the store; the action takes place there.", "label": false}
+{"id": 145, "reason": "Stomping someone at home does not indicate literal movement of 'us' or a direct object towards a destination.", "label": false}
+{"id": 266, "reason": "Pooping yourself to death involves a change of state (death) rather than literal movement to a location.", "label": false}
+{"id": 326, "reason": "Disbanding people in cities indicates a state or presence in cities, not a literal motion towards them.", "label": false}
+{"id": 468, "reason": "Nodding one's head out of respect symbolizes motion, but it does not indicate caused-motion towards a location.", "label": false}
+{"id": 162, "reason": "Huddling everyone in a corner does involve literal movement of 'everyone' into a specific location.", "label": true}
+{"id": 319, "reason": "Vibrating one's eyes at will involves motion but not towards a specific direction or destination.", "label": false}
+{"id": 17, "reason": "Wandering the streets on a winter night indicates motion but no caused-motion towards a specific prepositional object.", "label": false}
+{"id": 450, "reason": "Trickling water from the main tank to the flask involves literal motion of water between the specified locations.", "label": true}
+{"id": 20, "reason": "Embarking on a journey does not imply causing an object to move literally to a destination.", "label": false}
+{"id": 130, "reason": "Wailing 'it' off tree branches involves the motion of 'it' away from the branches as a result of the action.", "label": true}
+{"id": 294, "reason": "Botching calls in games describes an abstract action rather than literal movement of a physical object.", "label": false}
+{"id": 405, "reason": "Drooling buckets in sleep is metaphorical and does not involve literal motion of buckets to a location.", "label": false}
+{"id": 288, "reason": "Sizing an image to the size of a screenshot involves an abstract change in dimensions, not literal movement.", "label": false}
+{"id": 423, "reason": "Magnifying 'it' to the size of a galaxy is an abstract change, not caused-motion towards a destination.", "label": false}
+{"id": 486, "reason": "Burping beer out of one's nose involves literal motion of beer out of the nose.", "label": true}
+{"id": 149, "reason": "Stomping a cleat onto someone's face involves literal motion of the cleat onto the face caused by the action.", "label": true}
+{"id": 210, "reason": "Standardizing 'it' across the board describes an abstract standardization process and not literal motion.", "label": false}
+{"id": 188, "reason": "Crumbling cookies over ice cream indicates movement of crumbs falling onto the cream as a result of the action.", "label": true}
+{"id": 391, "reason": "Dribbling oneself into trouble is metaphorical, as 'trouble' is not a physical destination.", "label": false}
+{"id": 407, "reason": "Drooling hate at a conference is metaphorical and does not involve physical movement.", "label": false}
+{"id": 208, "reason": "Invigorating interest in a game is abstract and does not involve physical caused-motion.", "label": false}
+{"id": 420, "reason": "Chipping a tooth at a party is describing an event, not caused motion of the tooth to a location.", "label": false}
+{"id": 14, "reason": "Pitching 'it' onto a cake involves literal caused-motion of 'it' onto the cake.", "label": true}
+{"id": 55, "reason": "Foraging 'it' into extinction is metaphorical, as extinction is a state rather than a destination.", "label": false}
+{"id": 75, "reason": "Squatting 100 kg in the gym is an action describing lifting weights without motion of the object to a specific location.", "label": false}
+{"id": 471, "reason": "Blushing oneself out of the room is metaphorical and does not involve literal caused-motion.", "label": false}
+{"id": 39, "reason": "Accustoming oneself to something describes an adaptation process, not physical motion to a location.", "label": false}
+{"id": 201, "reason": "Jettisoning 'her' in the air involves literal motion of 'her' into the air.", "label": true}
+{"id": 447, "reason": "Trickling information to someone describes gradual transfer, which is abstract, not literal motion.", "label": false}
+{"id": 262, "reason": "Boxing 'it' inside another box involves literal motion of 'it' into a box.", "label": true}
+{"id": 318, "reason": "Vibrating a vehicle to pieces describes a process of disintegration, not caused-motion towards a location.", "label": false}
+{"id": 187, "reason": "Crumbling bacon on top involves the motion of crumbled bacon onto a specified location.", "label": true}
+{"id": 178, "reason": "Progress occurring 'one funeral at a time' is metaphorical and involves no physical motion.", "label": false}
+{"id": 228, "reason": "Raining acid down a throat involves literal caused-motion of acid moving towards the throat.", "label": true}
+{"id": 368, "reason": "Predestining some to salvation describes an abstract designation rather than literal movement.", "label": false}
+{"id": 422, "reason": "Chipping 'it' onto the green involves literal motion of 'it' to a specified area.", "label": true}
+{"id": 323, "reason": "Vibrating the E string on a guitar refers to vibrating an object but does not imply caused-motion to a destination.", "label": false}
+{"id": 99, "reason": "Marching 'it' down the field involves literal caused-motion of 'it' towards a specific location.", "label": true}
+{"id": 310, "reason": "Thinning the weak from the herd describes separation and not caused-motion towards a physical destination.", "label": false}
+{"id": 97, "reason": "Marching troops into the country involves caused-motion of 'troops' towards a specified destination.", "label": true}
+{"id": 203, "reason": "Jettisoning 'them' from my life is metaphorical and does not involve literal motion.", "label": false}
+{"id": 233, "reason": "Remarking something to a friend involves spoken communication, not caused-motion of an object.", "label": false}
+{"id": 337, "reason": "Erecting statues in someone's honor is an abstract action not involving literal motion.", "label": false}
+{"id": 320, "reason": "Vibrating air through a nasal cavity involves literal motion of air through a space.", "label": true}
+```

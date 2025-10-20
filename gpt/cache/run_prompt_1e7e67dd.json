@@ -1,0 +1,5 @@
+0.00033345
+0.0006669
+```jsonl
+{"id": 49, "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This is a negative example because the action of bubbling refers to the soda becoming carbonated, but it does not describe the soda physically moving onto the counter; instead, it is a state of being rather than a motion.", "label": "false"}
+```

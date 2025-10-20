@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 226, "sentence": "You should redline it in every gear .", "reason": "This is a negative example because the sentence describes a process or action (redlining) without indicating any physical movement of the direct object 'it' in the direction of the prepositional object 'gear', which is a condition of operation rather than a location.", "label": "false"}
+```

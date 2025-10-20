@@ -1,0 +1,5 @@
+0.00033255000000000003
+0.0006651000000000001
+```jsonl
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself, there is no actual motion involved in the sense of moving to a location specified by the prepositional phrase 'in front'. He is simply placing himself in that position without traveling there.", "label": "false"}
+```

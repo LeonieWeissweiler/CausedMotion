@@ -1,0 +1,5 @@
+0.00033202499999999995
+0.0006640499999999999
+```jsonl
+{"id": 188, "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "This is a negative example because 'dot' in this context refers to the presence of monoliths in the countryside rather than causing movement of the countryside itself. There is no literal motion occurring towards or within the march.", "label": "false"}
+```

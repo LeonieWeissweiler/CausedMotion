@@ -1,0 +1,4 @@
+0.00029655
+```jsonl
+{"id": 378, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because the sentence describes a past action of being hospitalized, which is a state and does not describe a physical motion towards a location. The focus is on the resultant state of being hospitalized rather than the movement of the subject.", "label": "false"}
+```

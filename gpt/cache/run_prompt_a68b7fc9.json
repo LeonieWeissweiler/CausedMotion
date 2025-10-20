@@ -1,0 +1,5 @@
+0.0041866
+0.0083732
+```json
+{"id": 16, "sentence": "As an engineer , just wait until you wander your butt into a land evidence vault to look up deeds and have to convert from chains and links to decimal feet .", "reason": "This sentence qualifies as a positive example because the verb 'wander' is causing the direct object 'butt' to move into a specific location (the vault) in a literal, physical sense, fulfilling the caused-motion construction criteria.", "label": "true"}
+```

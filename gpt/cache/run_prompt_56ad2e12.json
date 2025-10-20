@@ -1,0 +1,4 @@
+0.00032767500000000004
+```jsonl
+{"id": 238, "sentence": "I will defer that to someone else .", "reason": "This is a negative example because 'defer' does not involve a physical motion of 'that' moving to 'someone'; it describes an action of delaying or postponing, not transferring or causing movement.", "label": "false"}
+```

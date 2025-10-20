@@ -1,0 +1,5 @@
+0.0034166000000000005
+0.006833200000000001
+```json
+{"id": "388", "sentence": "The other week I burped coke through my nose ...", "reason": "This sentence describes an agent (I) causing the direct object (coke) to move through a specified physical path (through my nose), which fits the definition of the caused-motion construction in a literal sense.", "label": "true"}
+```

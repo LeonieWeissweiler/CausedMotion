@@ -1,0 +1,5 @@
+0.005364150000000001
+0.010728300000000001
+```
+{"id": 56, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "This sentence directs one to 'forage it off the ground', which implies an action where an agent causes the object 'it' to move from its resting place (the ground) to another location (where it is eventually dumped). This satisfies the conditions for a caused-motion construction with literal motion.", "label": "true"}
+```

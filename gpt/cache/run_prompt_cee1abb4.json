@@ -1,0 +1,5 @@
+0.00032722499999999994
+0.0006544499999999999
+```jsonl
+{"id": 449, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because 'sleep' is a state, not a physical location, and the action of being startled does not involve a physical movement of the direct object towards a destination.", "label": "false"}
+```

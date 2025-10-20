@@ -1,0 +1,5 @@
+0.00033644999999999997
+0.0006728999999999999
+```jsonl
+{"id": 206, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a negative example because 'at gunpoint' indicates the manner of the abduction, but does not denote a literal direction or destination of movement for the direct object 'she', who is being forced against her will. Therefore, there is no caused-motion construction present.", "label": "false"}
+```

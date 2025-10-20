@@ -1,0 +1,4 @@
+0.00029482499999999997
+```jsonl
+{"id": 366, "sentence": "I taught myself to meditate myself into a trance , and go strait into a lucid dream .", "reason": "This is a negative example because the phrase 'into a trance' refers to a state of mind rather than a physical location, thus the subject is not causing themselves to move to a specific location.", "label": "false"}
+```

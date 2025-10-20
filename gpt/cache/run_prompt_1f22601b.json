@@ -1,0 +1,4 @@
+0.00032609999999999996
+```jsonl
+{"id": 212, "sentence": "They fine you on the spot .", "reason": "This is a negative example because 'fine' here does not involve movement; it is about imposing a penalty, not causing the direct object 'you' to move to or from a specific location.", "label": "false"}
+```

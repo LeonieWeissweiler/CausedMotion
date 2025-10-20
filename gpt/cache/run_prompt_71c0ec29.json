@@ -1,0 +1,9 @@
+0.00042817499999999993
+0.0008563499999999999
+```jsonl
+{"id": 255, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because 'to virtually any format' does not specify a physical location where 'it' would be moving, it's rather implying a change of form or type.", "label": "false"}
+{"id": 335, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because 'in the moment' indicates a state rather than a direction or physical movement; one is not moving physically into the moment.", "label": "false"}
+{"id": 376, "sentence": "i m going to need someone watching with me at all times or christine 's going to corner me and start burping me to death .", "reason": "This is a negative example because 'to death' is a state, not a physical location, and burping does not cause movement towards death.", "label": "false"}
+{"id": 380, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a positive example because 'into trouble' implies that he is causing himself to move into a situation defined as trouble, which indicates an actual directional movement.", "label": "true"}
+{"id": 367, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because 'in the past' refers to a time, not a physical location, and 'hospitalized' indicates a change of state rather than movement to a location.", "label": "false"}
+```

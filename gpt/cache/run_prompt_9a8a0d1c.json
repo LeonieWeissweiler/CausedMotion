@@ -1,0 +1,4 @@
+0.000331425
+```jsonl
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a negative example because while the verb 'nodded' implies a motion of the head, it does not cause the direct object 'me' to move towards the door; rather, it indicates direction without literal movement.", "label": "false"}
+```

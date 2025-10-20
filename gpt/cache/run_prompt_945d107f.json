@@ -1,0 +1,9 @@
+0.00041654999999999996
+0.0008330999999999999
+```jsonl
+{"id": 169, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because 'occurs' does not imply any physical movement of the direct object 'funeral'; it's describing an event happening over time, not a movement.", "label": "false"}
+{"id": 381, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because 'dribbled' indicates that the object 'it' is being caused to move into the 'net'.", "label": "true"}
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'grounded' means establishing a connection or base, not causing the direct object 'it' to move to 'reality'.", "label": "false"}
+{"id": 268, "sentence": "They usually bloom it in water before adding .", "reason": "This is a negative example because 'bloom' refers to a process of growth, not a physical movement of the direct object 'it' into the 'water'.", "label": "false"}
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example because 'budge' implies an action directed towards moving the subject 'me', but in this case, it emphasizes the inability to move rather than actual motion.", "label": "false"}
+```

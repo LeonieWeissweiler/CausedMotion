@@ -1,0 +1,5 @@
+0.000323475
+0.00064695
+```jsonl
+{"id": 488, "sentence": "Others forked it into another project .", "reason": "This is a negative example because the direct object 'it' is being changed into something else (another project) rather than physically moving into it.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.017987750000000004
+0.03597550000000001
+```
+{"id": 310, "label": "false", "justification": "The verb 'rather' expresses a preference rather than an action that causes the object 'Sanders' to physically move over 'hillary'."}
+{"id": 899, "label": "false", "justification": "The sentence describes a property of seats (reclining) rather than an agent causing the seat to move onto an airplane."}
+{"id": 160, "label": "false", "justification": "Although 'pointe' appears to be a variant of 'point', it does not indicate that the agent is causing 'I' to move toward 'direction-'; it only gives a directional indication."}
+{"id": 402, "label": "false", "justification": "Ingram 'plods his way' which indicates self-motion rather than causing a distinct object to move, so it is not a caused-motion construction."}
+{"id": 832, "label": "true", "justification": "The verb 'stow' involves an agent deliberately moving the object 'it' to a specified location ('on their back'), fulfilling the criteria for caused-motion."}
+{"id": 176, "label": "false", "justification": "The verb 'curdle' describes a transformation of milk into cheese, not a movement initiated by an agent."}
+{"id": 594, "label": "true", "justification": "The phrase 'spring him from Canadian dog jail' indicates an agent causing 'him' to move out of jail, fitting the caused-motion construction."}
+{"id": 729, "label": "false", "justification": "The verb 'transact' in this context refers to performing a transaction on pennies, not physically moving them."}
+{"id": 446, "label": "false", "justification": "The verb 'embellish' means to decorate or add details; it does not involve causing the direct object 'it' to physically move."}
+{"id": 444, "label": "false", "justification": "'Sidetrack' here is used metaphorically to mean distract; it does not indicate causing physical motion of 'you' away from a location."}
+{"id": 631, "label": "false", "justification": "The act of patronizing does not involve causing the object 'you' to move to a new place."}
+{"id": 297, "label": "false", "justification": "Clogging the toilet involves blocking flow rather than causing the toilet (or anything within it) to move toward a direction."}
+{"id": 461, "label": "true", "justification": "To 'moor' a boat is to cause it to be secured in place, moving the boat to a designated location ('in the same place')."}
+{"id": 516, "label": "true", "justification": "The command to 'kidnap him and shackle him in your basement' directly involves causing 'him' to be moved and restrained in a new location."}
+{"id": 593, "label": "false", "justification": "The idiomatic phrase 'spring it on you' means to present something unexpectedly and does not involve causing literal motion of the object."}
+{"id": 14, "label": "false", "justification": "The verb 'fathom' relates to understanding rather than causing the 'situation' to move."}
+{"id": 697, "label": "false", "justification": "The verb 'exhaust' here means to tire oneself, not to move an object into a different location."}
+{"id": 798, "label": "false", "justification": "To 'exterminate' means to destroy rather than to cause the object to move away from a place."}
+{"id": 636, "label": "false", "justification": "The verb 'contrast' is used in a comparative sense here and does not involve physically moving 'they' in any direction."}
+{"id": 428, "label": "false", "justification": "Although 'pissing' involves bodily fluids moving, it is an involuntary physiological reaction rather than an agent causing motion deliberately."}
+{"id": 260, "label": "false", "justification": "The sentence 'did you left the stock grip on it?' implies location rather than causing the grip to move from one place to another."}
+{"id": 328, "label": "false", "justification": "The verb 'intertwine' in this context is used metaphorically for becoming involved, not causing a literal physical movement into another's life."}
+{"id": 734, "label": "false", "justification": "The use of 'vintaged' in relation to a sportsjacket on eBay is about listing or selling an item, without causing it to move in a spatial sense."}
+{"id": 426, "label": "false", "justification": "Wrestling in a match is a contest and does not involve one agent deliberately causing another object to move to a specific destination."}
+{"id": 395, "label": "false", "justification": "The verb 'array' refers to dressing or arranging oneself, but it does not denote causing motion in the literal spatial sense."}
+{"id": 35, "label": "false", "justification": "The verb 'acquiesce' means to agree or yield and does not involve the act of causing the 'point' to move toward 'you'."}
+{"id": 784, "label": "false", "justification": "Officiating a sport is a role or duty, lacking the element of causing an object to move."}
+{"id": 607, "label": "false", "justification": "The verb 'succumb' means to yield or give in; it does not indicate causing the object 'everyone' to move toward 'will'."}
+{"id": 204, "label": "false", "justification": "To 'smudge' means to make a dirty mark and does not involve the agent causing the object to move into any specific physical location."}
+{"id": 98, "label": "false", "justification": "Steeping involves soaking an object (like tea) but does not imply that an agent is causing it to move from one place to another."}
+{"id": 337, "label": "false", "justification": "The verb 'prosper' in this context pertains to flourishing or thriving and does not concern movement."}
+{"id": 769, "label": "true", "justification": "To 'submerge' is to cause an object to move below the surface of water, fulfilling the criteria of a caused-motion construction."}
+{"id": 878, "label": "false", "justification": "Overexposing the background refers to an effect in photography and does not involve causing an object to physically move."}
+{"id": 116, "label": "false", "justification": "The use of 'picnic' here as a verb in relation to photos on Facebook is not about moving the photo to a new location."}
+{"id": 489, "label": "false", "justification": "To 'misplace' generally means to put something in the wrong location accidentally, not as a deliberate act of causing motion toward a destination."}
+{"id": 778, "label": "false", "justification": "The verb 'ideate' refers to generating ideas and does not involve any literal physical movement of the object 'switch' toward 'Ubuntu'."}
+{"id": 724, "label": "false", "justification": "Memorializing someone through children is a figurative process and does not involve causing the object to move."}
+{"id": 179, "label": "false", "justification": "The phrase 'frost them' means to apply frosting and is about decoration rather than moving the objects to a new location."}
+{"id": 673, "label": "false", "justification": "Programming 'it' in a certain way refers to coding or configuring, with no element of causing physical movement."}
+{"id": 418, "label": "false", "justification": "The verb 'ravage' in this context implies a violent attack but does not indicate that the agent is causing her to move to a different location."}
+{"id": 592, "label": "false", "justification": "To 'stylize' means to arrange aesthetically and does not involve causing the object to move along a spatial path."}
+{"id": 113, "label": "false", "justification": "Although 'motorized' might sound like it involves movement, here it refers to technological development rather than causing a physical motion to occur."}
+{"id": 577, "label": "false", "justification": "The verb 'attest' is used in the sense of affirming or giving evidence, without implying any movement of the object."}
+{"id": 439, "label": "false", "justification": "The process of industrializing is transformational and economic, not a literal caused-motion where an object is moved."}
+{"id": 715, "label": "false", "justification": "Misstating something refers to expressing it incorrectly; it does not involve causing the direct object to move to a specified location."}
+{"id": 195, "label": "false", "justification": "While 'gushes' involves liquid movement, it is a bodily function rather than a deliberate act by an agent causing an object to move."}
+{"id": 730, "label": "false", "justification": "Using 'calendar' in this context is about scheduling information rather than causing any physical movement of 'everything' into iCal."}
+{"id": 359, "label": "false", "justification": "Demolishing in one's path implies destruction rather than causing an object to move along a particular spatial direction."}
+{"id": 403, "label": "false", "justification": "Cropping an image is an editing operation rather than an agent causing the object to move from one location to another."}
+{"id": 839, "label": "false", "justification": "Although 'wreathed himself in flames' describes an enveloping process, it is not an instance of an agent causing an object to move in a directed, spatial sense."}
+```

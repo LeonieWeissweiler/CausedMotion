@@ -1,0 +1,5 @@
+4.4775e-05
+8.955e-05
+```jsonl
+{"id": 377, "sentence": "The other week I burped coke through my nose ...", "reason": "In this sentence, 'burped' does not indicate that an agent is causing an object to move in a literal sense. Instead, it describes an action related to expelling air and liquid from the nose, which does not match the definition of a caused-motion construction.", "label": "false"}
+```

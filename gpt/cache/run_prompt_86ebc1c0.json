@@ -1,0 +1,9 @@
+0.00045029999999999994
+0.0009005999999999999
+```jsonl
+{"id": 183, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because the crumbling of the wall does not denote a physical movement of the brick to a new location, but rather indicates a breakdown of the brick itself.", "label": "false"}
+{"id": 49, "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This is a negative example because while the soda may bubble up, it does not move from its location; it simply creates effervescence, and 'onto the counter' is not about the soda moving towards the counter itself.", "label": "false"}
+{"id": 194, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a negative example because 'from my life' is more metaphorical; it does not involve a physical movement of the direct object 'they' to a location.", "label": "false"}
+{"id": 480, "sentence": "The prices are propped up by huge cartels ( DeBeers is the largest company ) that buy up every rock that sees the light of day and they trickle them out to the public to keep supply down .", "reason": "This is a positive example because the sentence states that the prices are being 'trickled out to the public', indicating that the items (they) are indeed moving in a physical sense towards the public.", "label": "true"}
+{"id": 490, "sentence": "Have you thought about using your enormous wealth and your status as an international man of letters to mediate the conflict in Ukraine ?", "reason": "This is a negative example because 'mediate the conflict' describes a process or action that doesn't convey a physical movement of the conflict itself to a location.", "label": "false"}
+```

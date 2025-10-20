@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 383, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This is a negative example because the smoke is not moving into or out of the class; rather, it is an action of expelling smoke, which does not denote motion in a specific direction.", "label": "false"}
+```

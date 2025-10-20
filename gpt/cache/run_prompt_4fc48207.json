@@ -1,0 +1,5 @@
+0.000333075
+0.00066615
+```jsonl
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself in front of me, he is not moving to or from a specific physical location, but rather adopting a stance. 'In front of me' describes a spatial arrangement rather than a physical movement.", "label": false}
+```

@@ -1,0 +1,9 @@
+0.000432
+0.000864
+```jsonl
+{"id": 458, "sentence": "Asriel blushes himself out of the room .", "reason": "This is a negative example because blushing is a change of state, and although 'himself' is mentioned, he is not actually moving from one location to another, but rather reacting emotionally.", "label": "false"}
+{"id": 429, "sentence": "I wired them in parallel .", "reason": "This is a negative example because 'wired' does not imply a physical movement of the direct object; instead, it denotes a method of connection without specifying movement to a location.", "label": "false"}
+{"id": 78, "sentence": "One guy literally said if we did n't take his red tail shark he was gon na flush it down the , now he 's my red tail shark .", "reason": "This is a positive example because 'flush' in this context implies the action of causing the red tail shark to move down the toilet.", "label": "true"}
+{"id": 56, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because 'reacted' does not imply physical movement; rather, it suggests a response without indicating that the face is moving into a specific location.", "label": "false"}
+{"id": 24, "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "This is a positive example because 'disappearing' suggests causing people to move or be taken to secret torture camps, indicating a literal motion implied by the construction.", "label": "true"}
+```

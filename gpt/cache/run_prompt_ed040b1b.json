@@ -1,0 +1,5 @@
+0.000332625
+0.00066525
+```jsonl
+{"id": 468, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because the phrase 'vibrate itself out of place' does not indicate a physical movement to a specific location; instead, it suggests a change in position that does not fulfill the requirement of a caused-motion construction.", "label": "false"}
+```

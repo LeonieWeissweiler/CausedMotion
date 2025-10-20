@@ -1,0 +1,4 @@
+0.000301425
+```jsonl
+{"id": 347, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a negative example because 'center itself into position' implies a state of being rather than a literal movement caused by the action. The direct object 'itself' does not refer to a physical object being moved; instead, it suggests a positioning that does not involve motion towards a location.", "label": "false"}
+```

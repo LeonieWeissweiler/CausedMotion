@@ -1,0 +1,5 @@
+0.0030233499999999997
+0.0060466999999999995
+```
+{"id": 374, "sentence": "Does she burp him at night after nursing ?", "reason": "This sentence does not describe an instance of caused-motion because the action of burping does not cause the direct object to physically move towards a new spatial location. Instead, 'at night' is a temporal reference rather than indicating motion, so it does not meet the criteria for a literal movement.", "label": "false"}
+```

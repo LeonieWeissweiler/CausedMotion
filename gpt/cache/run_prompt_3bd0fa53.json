@@ -1,0 +1,5 @@
+0.00033607499999999997
+0.0006721499999999999
+```jsonl
+{"id": 369, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This is a negative example because 'hospitalized' refers to being admitted to a hospital, which is a state rather than a physical movement to a destination. The use of 'through' suggests a means rather than a direction of movement.", "label": false}
+```

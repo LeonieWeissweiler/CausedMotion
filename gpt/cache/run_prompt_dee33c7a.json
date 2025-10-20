@@ -1,0 +1,54 @@
+0.018483850000000003
+0.036967700000000006
+```
+{"id": 282, "label": "false", "reason": "The verb 'task' means to assign a duty, not to cause literal movement of an object along a spatial path."}
+{"id": 345, "label": "false", "reason": "Although 'commuting suicide' is an idiomatic expression, it is metaphorical and does not describe a literal cause of physical motion."}
+{"id": 326, "label": "false", "reason": "The phrase 'milling me' here is used in a game context and does not involve causing the direct object to physically move in space."}
+{"id": 189, "label": "false", "reason": "The construction 'cooperate myself out of coop range' is nonstandard and does not clearly describe a literal movement caused by the agent."}
+{"id": 230, "label": "true", "reason": "The verb 'sprawl' explicitly describes causing someone to be thrown or dropped onto the ground, a literal physical movement."}
+{"id": 198, "label": "true", "reason": "The verb 'rout' here is used to indicate driving the group (the Jews) out of the country, which is a literal spatial displacement."}
+{"id": 540, "label": "false", "reason": "The verb 'marginalize' used here is metaphorical, indicating social exclusion rather than causing literal physical motion."}
+{"id": 553, "label": "false", "reason": "The use of 'yearn' expresses a desire or longing rather than causing a literal movement of an object in space."}
+{"id": 428, "label": "false", "reason": "Although 'gamble oneself out of position' might sound like a movement, it is used figuratively and does not denote a literal caused-motion."}
+{"id": 217, "label": "false", "reason": "The verb 'black' is used in a slang or metaphorical sense and does not result in literal physical displacement."}
+{"id": 200, "label": "true", "reason": "The verb 'rout' clearly implies driving the direct object out of a location, which qualifies as a literal caused-motion construction."}
+{"id": 416, "label": "false", "reason": "The phrase 'socialize the hell out of them' is figurative and does not result in the physical movement of the object."}
+{"id": 523, "label": "false", "reason": "The verb 'stray' is used metaphorically to suggest deviation rather than physically moving the object off the path."}
+{"id": 4, "label": "false", "reason": "The verb 'overshadow' is metaphorical and does not entail any literal movement of its object."}
+{"id": 372, "label": "false", "reason": "The phrase 'pad yourself on the back' is an idiom meaning to congratulate oneself, not to cause literal movement."}
+{"id": 322, "label": "false", "reason": "While 'mill it into flour' involves transforming a substance, it does not describe causing a literal physical movement along a spatial path."}
+{"id": 406, "label": "false", "reason": "The verb 'coincide' refers to simultaneous occurrence and does not involve causing the direct object to move."}
+{"id": 317, "label": "true", "reason": "The verb 'flock' is used here to indicate gathering or herding people into an area, which qualifies as a literal caused-motion construction."}
+{"id": 100, "label": "false", "reason": "The verb 'digress' is used metaphorically to mean deviating from a topic, not causing literal spatial movement."}
+{"id": 358, "label": "false", "reason": "The verb 'dwindle' indicates a reduction in number or size rather than causing a physical movement of the object."}
+{"id": 360, "label": "false", "reason": "Similar to the previous case, 'dwindled use' refers to a decrease in usage, without any literal movement involved."}
+{"id": 268, "label": "false", "reason": "The verb 'surge' here is used metaphorically to describe economic growth, not a literal motion of a physical object."}
+{"id": 254, "label": "false", "reason": "The verb 'theorize' involves abstract thought and does not cause a direct object to move physically."}
+{"id": 399, "label": "false", "reason": "The verb 'decentralize' is used in a figurative or organizational sense and does not involve literal movement in space."}
+{"id": 147, "label": "false", "reason": "The verb 'bitch' here is slang for complaining rather than an action that causes physical displacement."}
+{"id": 437, "label": "false", "reason": "The verb 'shade' in this context is metaphorical, referring to altering appearance rather than causing literal motion."}
+{"id": 366, "label": "false", "reason": "The verb 'equalise' pertains to balancing pressures and does not instruct a physical movement of the object."}
+{"id": 131, "label": "false", "reason": "The verb 'tempt' is used in a figurative manner and does not involve physically moving the object."}
+{"id": 502, "label": "false", "reason": "The verb 'cherish' expresses care and affection without any indication of a literal physical movement."}
+{"id": 132, "label": "false", "reason": "The verb 'tempt' again is figurative here; it does not cause the object to move from one physical location to another."}
+{"id": 555, "label": "false", "reason": "The verb 'yearn' denotes an emotional desire rather than inducing literal motion of its object."}
+{"id": 105, "label": "false", "reason": "The verb 'digress' is used in the context of deviating from the topic, not causing a physical displacement of an object."}
+{"id": 45, "label": "false", "reason": "Although the sentence contains multiple verbs, 'brainstorm it on top' does not result in a literal spatial movement."}
+{"id": 574, "label": "false", "reason": "The verb 'heighten' is used to indicate an increase of tension, which is metaphorical rather than a literal motion."}
+{"id": 60, "label": "false", "reason": "The verb 'overdo' is figurative, indicating an excessive action rather than causing literal movement into a spatial territory."}
+{"id": 186, "label": "false", "reason": "Despite the structure 'cooperate them into Austria', the verb 'cooperate' does not imply physically moving someone into a location."}
+{"id": 547, "label": "false", "reason": "The description 'time lapsed video' with the verb 'lapse' is about a visual effect over time rather than literal movement."}
+{"id": 90, "label": "false", "reason": "The phrase 'cheat people out of money' is metaphorical and does not describe causing a physical motion of the object."}
+{"id": 565, "label": "false", "reason": "The verb 'persist' in the context of data persisting into a database refers to storage, not physical movement."}
+{"id": 396, "label": "false", "reason": "The verb 'decentralize' is used in an abstract sense of distributing power, not moving an object spatially."}
+{"id": 182, "label": "false", "reason": "While 'handcuff' is a physical action, it restrains rather than causing the object to move along a specified path."}
+{"id": 413, "label": "false", "reason": "The verb 'socialize' in the phrase 'socialize them into different roles' is used metaphorically to assign roles, not to cause spatial movement."}
+{"id": 394, "label": "false", "reason": "Here 'decentralize' is again used in an abstract, organizational sense rather than to physically move an object."}
+{"id": 302, "label": "false", "reason": "Although 'crowd' might imply gathering, in this sentence it simply describes proximity and does not denote a literal caused-motion of the direct object."}
+{"id": 404, "label": "false", "reason": "The verb 'coincide' is about events occurring together in time and does not involve moving the direct object."}
+{"id": 286, "label": "false", "reason": "The use of 'task' in this sentence means to assign work, not to physically cause the group to move."}
+{"id": 484, "label": "false", "reason": "The verb 'awake' refers to waking someone up and does not involve a locational movement as required by the caused-motion construction."}
+{"id": 110, "label": "false", "reason": "The verb 'interfere' causes a disturbance but does not physically move its direct object along any spatial path."}
+{"id": 37, "label": "false", "reason": "The verb 'stagger' here is used in a temporal sense (spreading over days) rather than describing literal spatial movement."}
+{"id": 267, "label": "false", "reason": "The usage of 'surge' in this sentence is metaphorical, indicating a timing or intensity increase, not a literal movement of an object."}
+```

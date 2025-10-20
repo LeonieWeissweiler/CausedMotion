@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'from that angle' indicates a manner of pitching rather than a movement towards a location; the object 'it' is not literally moving in a physical sense.", "label": false}
+```

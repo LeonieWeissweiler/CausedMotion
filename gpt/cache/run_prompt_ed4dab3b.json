@@ -1,0 +1,54 @@
+0.016515400000000003
+0.033030800000000006
+```
+{"id": 2760, "label": "false", "reason": "The verb 'contrast' here is used for comparing qualities, not causing the object 'it' to move in a literal direction."}
+{"id": 1424, "label": "false", "reason": "Although a spatial phrase is present, 'neighbour' simply situates Russia relative to Europe rather than causing any physical motion."}
+{"id": 2624, "label": "false", "reason": "Looting in this sentence does not involve an agent forcing the object to move along a literal spatial path; it refers to theft."}
+{"id": 1402, "label": "false", "reason": "The action involves seating a cartridge and a consequent decrease in volume, but no literal movement of the direct object is caused."}
+{"id": 3206, "label": "false", "reason": "Rewording changes phrasing and has a locative phrase ('through the edit function') that does not indicate the object is moving in space."}
+{"id": 1700, "label": "false", "reason": "The phrase 'perfume me to death' is metaphorical and does not involve causing literal physical motion."}
+{"id": 358, "label": "false", "reason": "The verb 'chock' here is used in a categorization sense rather than causing an object to physically move into a location."}
+{"id": 2186, "label": "false", "reason": "Despite the explicit prepositional phrase, the language used is crude and metaphorical, not a literal caused-motion of an object."}
+{"id": 1666, "label": "false", "reason": "The verb 'fatigue' describes an effect on the immune system; it does not involve an agent causing a literal movement of an object."}
+{"id": 693, "label": "true", "reason": "The sentence describes causing the hydrogen atmosphere to 'evaporate' and move 'to space' in a literal, physical direction."}
+{"id": 2302, "label": "false", "reason": "The construction 'borns garbage' is unusual and does not denote an agent causing the object to move in a literal spatial sense."}
+{"id": 3190, "label": "false", "reason": "While 'stink us to death' uses a directional phrase, it is metaphorical and does not involve physical motion of an object."}
+{"id": 90, "label": "false", "reason": "The verb 'quash' means to suppress rather than to cause literal physical motion of the object."}
+{"id": 273, "label": "true", "reason": "Here, 'grapple him to the ground' is a classic example where the agent forces the object to move physically into a new location."}
+{"id": 680, "label": "false", "reason": "The phrase 'space it out' refers to temporal distribution rather than causing literal physical movement over space."}
+{"id": 1549, "label": "false", "reason": "The use of 'fortify ourselves into a surplus' is metaphorical and refers to becoming secure or strong, not moving into a location."}
+{"id": 2348, "label": "false", "reason": "Though a location is mentioned ('near Diefenbaker'), 'resurfacing' here does not clearly imply an agent causing a physical object's movement."}
+{"id": 1191, "label": "false", "reason": "The verb 'lecture' involves verbal communication and does not indicate a literal physical movement of an object."}
+{"id": 1580, "label": "false", "reason": "The term 'reemerged' is used non-causatively to describe a reappearance, not an agent moving an object along a literal path."}
+{"id": 212, "label": "false", "reason": "Flourishing a hand to 'its contents' is simply a gestural action and does not cause a literal spatial movement."}
+{"id": 3578, "label": "true", "reason": "The sentence describes an action where the mother causes the contents (it) to move intentionally into the speaker's mouth."}
+{"id": 2143, "label": "false", "reason": "The verb 'unsettle' refers to emotional disturbance rather than causing literal physical motion."}
+{"id": 1501, "label": "false", "reason": "Although 'in its path' is a spatial phrase, 'disintegrate' implies destruction, not the causing of literal movement."}
+{"id": 493, "label": "false", "reason": "In 'inscribed it to him', the action refers to writing or dedicating rather than moving an object through space."}
+{"id": 2176, "label": "false", "reason": "Outmaneuvering does not involve physically moving the GOP; it is a figurative use denoting strategic superiority."}
+{"id": 2665, "label": "false", "reason": "Stuttering on a podcast is about speaking and does not involve causing the direct object to physically move."}
+{"id": 1614, "label": "false", "reason": "Although 'trouncing' has a directional phrase ('to the point'), it is used metaphorically to indicate defeat rather than physical motion."}
+{"id": 3405, "label": "false", "reason": "The use of 'repent' here is about feeling remorse and does not involve an agent causing literal movement."}
+{"id": 2018, "label": "false", "reason": "The verb 'oblige' here forces compliance but does not physically move the direct object; the spatial phrase is relational."}
+{"id": 1530, "label": "false", "reason": "The verb 'inquire' is used here in a communicative context and does not result in the direct object being physically moved."}
+{"id": 2439, "label": "false", "reason": "Although the phrase 'into 5 or 6 different faiths' suggests transformation, the verb 'baptise' in this context is ritualistic rather than a literal movement."}
+{"id": 764, "label": "false", "reason": "Using 'frost' in relation to keyboards is a metaphorical expression and does not indicate a caused movement of an object through space."}
+{"id": 792, "label": "false", "reason": "The verb 'panic' expresses an emotional reaction, and the prepositional phrase refers to time/event, not a literal spatial movement."}
+{"id": 1301, "label": "true", "reason": "In this sports context, 'sacked him to death' indicates that the agent caused him to be physically brought down, reflecting a literal caused-motion."}
+{"id": 2593, "label": "false", "reason": "The verb 'bate' here likely means to lessen or reduce and does not involve moving the direct object along a spatial path."}
+{"id": 3666, "label": "false", "reason": "Upholstering chairs is an act of covering them and does not involve causing physical movement of the chairs to a new location."}
+{"id": 2248, "label": "false", "reason": "The verb 'languish' describes a state of decline, not an act of causing literal movement of the direct object."}
+{"id": 799, "label": "false", "reason": "Although there is a directional phrase ('to the top'), 'flirt' in this context is figurative and does not involve moving an object through space."}
+{"id": 3022, "label": "false", "reason": "The phrase 'bragging rights over their friends' does not depict an agent causing an object to physically move."}
+{"id": 1134, "label": "false", "reason": "Here 'regresses' is used figuratively to describe societal decline rather than to indicate any literal movement of the object."}
+{"id": 1992, "label": "false", "reason": "While 'moor' can refer to anchoring, in this context it is used in a nonstandard way that does not clearly indicate the causation of a literal movement."}
+{"id": 1610, "label": "false", "reason": "The verb 'trounce' is used in the context of a debate to indicate defeat rather than to cause any literal physical movement."}
+{"id": 1039, "label": "false", "reason": "Dupe means to deceive and does not involve causing the direct object to move in a literal, spatial sense."}
+{"id": 2308, "label": "false", "reason": "Furnishing in this sentence means supplying and does not involve any literal caused motion of the direct object."}
+{"id": 1077, "label": "false", "reason": "The term 'refrained' here indicates holding back an action rather than causing a movement of an object."}
+{"id": 3613, "label": "false", "reason": "Although 'jumbled the words' implies a mixing, it is used metaphorically for mental confusion rather than as a literal physical relocation."}
+{"id": 138, "label": "false", "reason": "The verb 'cope' in this sentence does not denote any physical movement of the direct object; the phrase is used figuratively."}
+{"id": 2134, "label": "true", "reason": "The sentence describes 'banking it off of a wall and the ground', which involves an agent causing the object to move via a deflection, a clear literal motion."}
+{"id": 1996, "label": "false", "reason": "Although water moves through leaves, this is a natural process (transpiration) and not an intentional cause-motion by an agent."}
+{"id": 3499, "label": "false", "reason": "The verb 'fuss' here is used metaphorically to describe the transformation of elements during stellar evolution, not causing literal physical motion of the helium."}
+```

@@ -1,0 +1,4 @@
+0.00032707499999999997
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because the sentence describes a reaction, not a physical movement of the direct object (way) into a specific location (game).", "label": "false"}
+```

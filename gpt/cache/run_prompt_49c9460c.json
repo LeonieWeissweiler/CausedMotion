@@ -1,0 +1,4 @@
+0.00032684999999999995
+```jsonl
+{"id": 66, "sentence": "Corruption rots a country from the inside", "reason": "This is a negative example because 'rotting' refers to a decay process, which does not indicate physical motion. The country is not moving, but rather deteriorating in a metaphorical sense.", "label": "false"}
+```

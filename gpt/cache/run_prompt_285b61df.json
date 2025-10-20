@@ -1,0 +1,4 @@
+0.00033165
+```jsonl
+{"id": 85, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because 'on multiple occasions' refers to times, not a physical destination to which 'myself' is being moved. The action of startling is about shocking oneself rather than causing a physical movement.", "label": "false"}
+```

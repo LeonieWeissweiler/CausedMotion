@@ -1,0 +1,8 @@
+0.00039479999999999995
+```jsonl
+{"id": 119, "sentence": "Try dangling it on a string inside the PC case .", "reason": "This is a negative example because dangling implies a suspended state and does not indicate motion to a location; the object is simply hanging without moving towards a destination.", "label": false}
+{"id": 111, "sentence": "I assume they just crane it into place .", "reason": "This is a positive example because the verb 'crane' indicates that 'it' is being moved into a specific location, 'into place', which qualifies as a caused-motion construction.", "label": true}
+{"id": 47, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "This is a negative example because 'bubble' does not imply a physical movement of 'they'; it refers more to a defensive action rather than causing an object to move to a location.", "label": false}
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard .", "reason": "This is a positive example because 'wander' indicates that the old people are moving through the city streets, which is a literal motion.", "label": true}
+{"id": 16, "sentence": "As an engineer , just wait until you wander your butt into a land evidence vault to look up deeds and have to convert from chains and links to decimal feet .", "reason": "This is a positive example because 'wander' indicates movement towards a specific destination, which is the 'land evidence vault'.", "label": true}
+```

@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 41, "sentence": "And one PM chatted themselves into the operations area and cut me off on way from the bathroom to the datacenter .", "reason": "This is a negative example because chatting does not cause a physical movement or change of location; rather, it is an action that occurs in place.", "label": "false"}
+```

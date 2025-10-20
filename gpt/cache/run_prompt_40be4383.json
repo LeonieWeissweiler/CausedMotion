@@ -1,0 +1,5 @@
+0.0034375000000000005
+0.006875000000000001
+```
+{"id": 223, "sentence": "Obama would rain hell on them .", "reason": "This is a negative example because 'raining hell on them' is an idiomatic expression implying severe criticism or punishment rather than a literal caused-motion event. The direct object 'hell' is not a physically movable object, and 'them' is not being moved in a literal spatial direction.", "label": "false"}
+```

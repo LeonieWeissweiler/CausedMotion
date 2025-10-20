@@ -1,0 +1,54 @@
+0.021243750000000002
+0.042487500000000004
+```
+{"id": 208, "label": "true", "justification": "Abduction implies moving the children to another country, which fits the caused-motion construction."}
+{"id": 145, "label": "false", "justification": "Blushing a smile on one's face is an expression and does not involve moving the smile physically."}
+{"id": 432, "label": "false", "justification": "Wiring money refers to transferring funds, which is a metaphorical process rather than a literal physical movement."}
+{"id": 277, "label": "false", "justification": "Sizing the image refers to adjusting dimensions; it does not involve physically moving the image into a direction."}
+{"id": 341, "label": "false", "justification": "Elaborating more on 'this' is describing further explanation, not causing an object to move."}
+{"id": 465, "label": "true", "justification": "Hassling you out of bed implies causing you to be moved from the bed, fulfilling the caused-motion criteria."}
+{"id": 317, "label": "true", "justification": "Progressing the ball down the field involves causing the ball to move in a specific direction."}
+{"id": 17, "label": "false", "justification": "Wandering the streets describes one's own movement within a location, not causing an object to move toward a destination."}
+{"id": 448, "label": "false", "justification": "Politicizing themselves out of homes is a metaphor for social change rather than a literal physical movement."}
+{"id": 20, "label": "false", "justification": "Embarking someone on a journey here is used figuratively rather than referring to literal physical movement."}
+{"id": 130, "label": "false", "justification": "Nodding Pate down the stairs does not clearly indicate that the action is causing a movement of Pate; the use of 'nod' is atypical for a caused-motion construction."}
+{"id": 238, "label": "false", "justification": "Clubbing her across the face describes a violent action but it does not clearly indicate moving her from one location to another in the required sense."}
+{"id": 296, "label": "false", "justification": "Replicating something from scratch does not involve causing any physical motion of the direct object."}
+{"id": 286, "label": "false", "justification": "Tending crops refers to care and maintenance rather than causing the crops to move in space."}
+{"id": 336, "label": "false", "justification": "The contact lens 'centering itself' suggests an automatic adjustment rather than the agent causing the lens to move deliberately into a position."}
+{"id": 300, "label": "false", "justification": "Polarizing people into camps is a figurative division and does not involve literal physical movement."}
+{"id": 149, "label": "false", "justification": "Gossiping it to others is about spreading information rather than physically moving an object in space."}
+{"id": 203, "label": "false", "justification": "Fining you on the spot is an imposition of a penalty and does not involve moving you to a different location."}
+{"id": 387, "label": "true", "justification": "Dribbling the ball towards the basket involves causing the ball to travel in a given direction."}
+{"id": 398, "label": "false", "justification": "Spiraling us into debt uses 'debt' as an abstract state rather than a physical destination."}
+{"id": 190, "label": "true", "justification": "Jettisoning the tree into space clearly involves causing the tree to be propelled into a new location."}
+{"id": 201, "label": "false", "justification": "Standardizing across the board is an idiomatic expression without any literal physical movement."}
+{"id": 418, "label": "true", "justification": "Squaring the ball across the field suggests directing the ball to move across the field, satisfying the caused-motion construction."}
+{"id": 14, "label": "true", "justification": "Pitching it onto the cake involves throwing something so that it moves onto the cake, which is a literal movement."}
+{"id": 55, "label": "false", "justification": "Revolving it in thy mind is a metaphorical, mental action rather than a physical movement of an object."}
+{"id": 75, "label": "true", "justification": "Startling someone off their bike implies causing the person to move away from the bike, matching the caused-motion construction."}
+{"id": 284, "label": "false", "justification": "Tanning them into leather refers to a chemical or physical transformation, not to moving them into a new spatial location."}
+{"id": 39, "label": "false", "justification": "Accustoming yourself to something involves adaptation rather than causing a physical movement of an object."}
+{"id": 391, "label": "true", "justification": "Drooling 'it' into his mouth suggests intentionally directing a substance into a specific location, which fits the cause-and-motion pattern."}
+{"id": 460, "label": "false", "justification": "Chugging it within a minute refers to the speed of consumption over time, with 'within a minute' indicating time rather than spatial direction."}
+{"id": 257, "label": "false", "justification": "Pooping yourself to death uses 'death' as a state and exaggeration rather than depicting a literal spatial movement."}
+{"id": 178, "label": "false", "justification": "Crumbling bacon on top does not indicate that the bacon is being moved from one location to another in the required sense."}
+{"id": 212, "label": "true", "justification": "Abducting humans through their bedroom windows describes causing movement of the humans via a specific physical route."}
+{"id": 472, "label": "true", "justification": "Blasting them out of the sky clearly involves forcibly moving them from the sky to elsewhere."}
+{"id": 420, "label": "false", "justification": "Snoozing it in one's sleep is a figurative phrasing that does not involve physically moving 'it' to a new location."}
+{"id": 67, "label": "false", "justification": "Squatting you over someone's head describes an overpowering stance rather than causing the object to move through space."}
+{"id": 99, "label": "false", "justification": "Fragmenting it into bite sized pieces is about breaking up an object rather than moving it from one place to another."}
+{"id": 476, "label": "false", "justification": "Spiraling it out of control is metaphorical, with 'control' being a state rather than a literal spatial destination."}
+{"id": 97, "label": "false", "justification": "Stumbling yourself into interaction is used figuratively to describe an accidental encounter, not a literal spatial movement."}
+{"id": 196, "label": "false", "justification": "Jettisoning them on command uses 'on command' as a time or condition specification rather than a spatial destination."}
+{"id": 339, "label": "true", "justification": "Centering it inside the outer barrel implies moving the object to a central position within the barrel."}
+{"id": 288, "label": "false", "justification": "Presuming guilt in cases is a conceptual action and does not involve any physical displacement."}
+{"id": 318, "label": "false", "justification": "Progressing you towards your goals is metaphorical; the goals are not physical locations that the object moves to."}
+{"id": 457, "label": "false", "justification": "Curb stomping a dude outside of a bar describes a violent act occurring at a location, but does not emphasize moving the object from one place to another as required."}
+{"id": 124, "label": "true", "justification": "Shuddering oneself off the toilet implies being moved off the toilet, matching the literal movement required by the construction."}
+{"id": 242, "label": "false", "justification": "Specializing yourself in an area is metaphorical and describes focusing attention rather than causing physical motion."}
+{"id": 42, "label": "true", "justification": "Bubbling air through a solution involves air moving through a medium in a literal, physical way."}
+{"id": 60, "label": "false", "justification": "Politicizing it in a certain way is figurative, not involving any literal physical movement."}
+{"id": 192, "label": "true", "justification": "Flying her up and jettisoning her in the air clearly indicates causing her to be moved into the air."}
+{"id": 422, "label": "false", "justification": "Adjudicating cases in courts refers to making judgments and does not involve any physical relocation of the case."}
+```

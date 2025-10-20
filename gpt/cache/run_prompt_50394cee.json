@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air .", "reason": "This is a negative example because while Jordan is leaping, the '4 feet' is not an object being moved; rather, it describes the distance jumped, and 'into the air' describes direction without a definitive destination for the feet. Therefore, there is no caused motion of a direct object towards a physical location.", "label": "false"}
+```

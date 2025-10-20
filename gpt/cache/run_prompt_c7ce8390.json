@@ -1,0 +1,5 @@
+0.00385495
+0.0077099
+```
+{"id": 197, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a caused-motion construction because 'jettison' implies forcefully discarding the object 'it' in a specified spatial direction (near the bad guys), indicating that the agent is causing the object to move.", "label": "true"}
+```

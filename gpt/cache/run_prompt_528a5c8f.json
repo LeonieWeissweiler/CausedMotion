@@ -1,0 +1,4 @@
+0.000291
+```jsonl
+{"id": 201, "sentence": "If all else fails they can fly her up and jettison her in the air just in case .", "reason": "This is a positive example because the act of jettisoning is causing her to move, specifically into the air.", "label": "true"}
+```

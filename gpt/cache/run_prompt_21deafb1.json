@@ -1,0 +1,5 @@
+0.00032940000000000004
+0.0006588000000000001
+```jsonl
+{"id": 498, "sentence": "Funny idea , but they overdid the hell out of it .", "reason": "This is a negative example because the phrase 'overdid the hell out of it' describes an intensification of an action rather than a physical movement of the direct object 'hell' out of 'it'.", "label": "false"}
+```

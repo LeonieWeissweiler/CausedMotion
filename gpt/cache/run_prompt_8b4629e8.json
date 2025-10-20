@@ -1,0 +1,8 @@
+0.00038287499999999997
+```jsonl
+{"id": 215, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a positive example because the verb 'abduct' indicates that they are causing her to move against her will, which validates the caused-motion construction.", "label": true}
+{"id": 372, "sentence": "  he blasted his horn at me !", "reason": "This is a negative example because 'blast' in this context refers to making a sound with the horn, not causing the horn to move physically.", "label": false}
+{"id": 95, "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This is a negative example because 'sleep' indicates a state rather than a motion towards a destination, so there is no movement involved.", "label": false}
+{"id": 198, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a negative example because while 'dot' suggests a motion, it refers to applying something on the surface of the face rather than moving the object to a different location.", "label": false}
+{"id": 209, "sentence": "It captivated me from the start .", "reason": "This is a negative example because 'captivate' implies a state of being enchanted or caught attention, not a physical motion of the subject, thereby disqualifying it from being a caused-motion construction.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.00033375
+0.0006675
+```jsonl
+{"id": 91, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This is a negative example because while 'marching the streets' implies movement, the prepositional phrase 'in protest' does not indicate a physical destination related to the motion – it's describing the reason for the action rather than where the streets are in relation to the march.", "label": "false"}
+```

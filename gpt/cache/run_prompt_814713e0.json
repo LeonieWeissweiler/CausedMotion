@@ -1,0 +1,4 @@
+0.0003237
+```jsonl
+{"id": 43, "sentence": "I 'll chat you through it .", "reason": "This is a negative example because 'through it' does not signify a physical movement or destination; it implies a process rather than a literal movement.", "label": false}
+```

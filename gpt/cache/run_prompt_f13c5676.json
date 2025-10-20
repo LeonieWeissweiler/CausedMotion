@@ -1,0 +1,4 @@
+0.000325275
+```jsonl
+{"id": 178, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because 'occur' does not involve movement of the direct object 'funeral', and 'at time' does not indicate a physical location or direction of movement.", "label": false}
+```

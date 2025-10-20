@@ -1,0 +1,5 @@
+0.0033264
+0.0066528
+```
+{"id": 96, "sentence": "suddenly have to puke , and projectile vomit half way down our hallway , then stumble myself into bed .", "reason": "This is a caused-motion instance because the verb 'stumble' is used to indicate that the subject causes themselves to move into bed, following the direct object 'myself' and the prepositional phrase 'into bed', which specifies the destination.", "label": "true"}
+```

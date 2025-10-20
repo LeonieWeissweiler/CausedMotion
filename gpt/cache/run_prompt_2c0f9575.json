@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 348, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because 'at the end' signifies a time rather than a physical location for movement. The tears are not moving to a destination; they represent an emotional state rather than literal motion.", "label": false}
+```

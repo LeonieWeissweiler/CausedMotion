@@ -1,0 +1,58 @@
+0.016129300000000003
+0.032258600000000005
+Below is our reasoning summary followed by the JSONL output. In our review we looked for a sentence in which the verb literally makes its direct object change location following the spatial/directional guide of the prepositional phrase. In almost all cases the predicate describes a non‐motion (e.g. metaphorical, abstract, or descriptive) event. Only when the verb is used in a physical “move‐something from one place to another” sense do we label it as true. For example, “stash it under your bed” and “submerge it to the depths of the ocean” and “encase them in ice” clearly describe causing the object to move into a location and are therefore marked true. All others are false.
+
+Below is the JSONL output:
+
+```
+{"id": 831, "label": "false"}
+{"id": 2062, "label": "false"}
+{"id": 1374, "label": "false"}
+{"id": 153, "label": "false"}
+{"id": 3497, "label": "false"}
+{"id": 3709, "label": "false"}
+{"id": 3227, "label": "false"}
+{"id": 3269, "label": "false"}
+{"id": 890, "label": "false"}
+{"id": 2416, "label": "false"}
+{"id": 3070, "label": "false"}
+{"id": 1781, "label": "false"}
+{"id": 1488, "label": "false"}
+{"id": 3739, "label": "false"}
+{"id": 915, "label": "false"}
+{"id": 2275, "label": "false"}
+{"id": 3362, "label": "false"}
+{"id": 1412, "label": "false"}
+{"id": 341, "label": "false"}
+{"id": 872, "label": "true"}
+{"id": 3333, "label": "true"}
+{"id": 2916, "label": "false"}
+{"id": 3425, "label": "false"}
+{"id": 627, "label": "false"}
+{"id": 605, "label": "false"}
+{"id": 3723, "label": "false"}
+{"id": 671, "label": "false"}
+{"id": 2837, "label": "false"}
+{"id": 3389, "label": "false"}
+{"id": 657, "label": "false"}
+{"id": 601, "label": "false"}
+{"id": 2139, "label": "false"}
+{"id": 2193, "label": "false"}
+{"id": 1684, "label": "false"}
+{"id": 1233, "label": "false"}
+{"id": 3781, "label": "true"}
+{"id": 2576, "label": "false"}
+{"id": 869, "label": "true"}
+{"id": 2042, "label": "false"}
+{"id": 169, "label": "false"}
+{"id": 3252, "label": "false"}
+{"id": 3265, "label": "false"}
+{"id": 1063, "label": "false"}
+{"id": 3421, "label": "false"}
+{"id": 2782, "label": "false"}
+{"id": 752, "label": "false"}
+{"id": 3680, "label": "false"}
+{"id": 1417, "label": "false"}
+{"id": 2918, "label": "false"}
+{"id": 2170, "label": "false"}
+```

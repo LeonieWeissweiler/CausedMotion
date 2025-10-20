@@ -1,0 +1,54 @@
+0.02648965
+0.0529793
+```
+{"id": 88, "label": "true", "reason": "Germany actively marched troops into the country, causing their physical movement to a specified destination."}
+{"id": 96, "label": "true", "reason": "The sentence describes stumbling oneself into bed, clearly causing a physical movement from one location to another."}
+{"id": 439, "label": "true", "reason": "The pump is used to trickle water from the tank into the flask, transferring the water from one container to another."}
+{"id": 303, "label": "true", "reason": "The bullet 'shocked him onto the ground', causing a literal movement of the person to the ground."}
+{"id": 50, "label": "false", "reason": "The verb 'incline' here refers to a tendency or disposition rather than causing any physical movement."}
+{"id": 199, "label": "false", "reason": "Invigorating interest in a game is an abstract change, not a literal physical motion of an object."}
+{"id": 297, "label": "false", "reason": "Coding something 'into the game' is a metaphorical or programming transformation rather than causing literal physical movement."}
+{"id": 131, "label": "false", "reason": "Nodding one's head within a time period does not describe moving the head to a new physical location."}
+{"id": 120, "label": "false", "reason": "Using 'wail' with a direct object 'you' across the face is stylistically odd; the verb does not conventionally denote causing physical motion."}
+{"id": 358, "label": "false", "reason": "Blasting music in your ear refers to sound being played, not a physical movement of a tangible object to a location."}
+{"id": 180, "label": "false", "reason": "Crumbling something to dust describes a transformation rather than moving an object into a new location."}
+{"id": 370, "label": "false", "reason": "Overheating something in the microwave involves a process of heating without causing any spatial movement."}
+{"id": 37, "label": "false", "reason": "Bewitching audiences 'in the era' refers to an effect within a time period rather than moving the audience to a new location."}
+{"id": 160, "label": "false", "reason": "Hemming something to the right length involves adjusting size or shape rather than physically moving it from one place to another."}
+{"id": 4, "label": "false", "reason": "Staring something into the eye is idiomatic and does not imply moving the object toward a spatial destination."}
+{"id": 93, "label": "true", "reason": "Marching an army on Rome implies causing the army to move toward a specific destination (Rome)." }
+{"id": 304, "label": "false", "reason": "Here, 'shocked me towards the end' is used metaphorically to denote an emotional impact rather than literal physical movement."}
+{"id": 188, "label": "false", "reason": "The verb 'dot' in this context does not indicate causing an object to move; it just describes a spatial distribution."}
+{"id": 374, "label": "false", "reason": "Burping someone in this construction does not describe causing a physical relocation of that person."}
+{"id": 453, "label": "false", "reason": "Legislating someone 'out of existence' is metaphorical and does not involve any literal physical movement."}
+{"id": 94, "label": "false", "reason": "Marching them 'at gunpoint' here uses 'at gunpoint' as a manner rather than specifying a spatial destination."}
+{"id": 468, "label": "false", "reason": "Vibrating itself 'out of place' is describing internal shaking rather than causing a directional movement to a new location."}
+{"id": 292, "label": "false", "reason": "Hypothesizing an increase in bicycles is an abstract prediction and does not involve literal caused-motion."}
+{"id": 340, "label": "false", "reason": "Ordaining women to the priesthood is about conferring a status, not causing them to move in space."}
+{"id": 407, "label": "true", "reason": "Chipping the ball into the hole clearly involves causing the ball to move into a designated location."}
+{"id": 408, "label": "false", "reason": "Chipping a tooth into tiny pieces describes breaking or fragmenting rather than moving the object from one place to another."}
+{"id": 187, "label": "false", "reason": "Dotting makeup under the eyes is about application, not causing physical movement from one location to another."}
+{"id": 334, "label": "false", "reason": "Centering something 'to the middle' refers to aligning or positioning, which is not the same as a caused-motion event."}
+{"id": 213, "label": "false", "reason": "Abducting people 'near the border' only specifies location and does not indicate moving them into a new destination."}
+{"id": 127, "label": "false", "reason": "Nodding one's head 'at you' is a gesture and does not involve moving the head to a new spatial destination."}
+{"id": 11, "label": "false", "reason": "Pitching someone 'into this depression' is metaphorical; depression is an emotional state, not a physical location."}
+{"id": 6, "label": "true", "reason": "Pitching them 'in the trash' describes a direct physical action of throwing objects into the trash."}
+{"id": 442, "label": "true", "reason": "Letting him 'wander his happy ass out of the trench' explicitly describes causing a physical movement from inside to outside the trench."}
+{"id": 246, "label": "false", "reason": "Escalating something to extreme levels is metaphorical and does not involve a physical displacement."}
+{"id": 396, "label": "false", "reason": "Drooling hate is an abstract expression; 'hate' is not a tangible object being moved to a new location."}
+{"id": 425, "label": "false", "reason": "Tethering something to the ground attaches it in place rather than moving it into a new location along a path."}
+{"id": 345, "label": "false", "reason": "Struggling 'through middle school' is metaphorical for enduring a period, not causing a physical motion of an object."}
+{"id": 89, "label": "false", "reason": "Marching 'us into every war' is a metaphorical expression rather than describing literal physical movement into a destination."}
+{"id": 426, "label": "true", "reason": "Sliding something into her own pocket clearly denotes causing the object to move into a specific (and tangible) location."}
+{"id": 26, "label": "false", "reason": "Disappearing people 'at will' is not a literal transportation or movement into a destination."}
+{"id": 77, "label": "false", "reason": "Glancing oneself in the mirror describes a visual action and does not involve physically moving an object to a new location."}
+{"id": 184, "label": "false", "reason": "Crumbling something 'through my fingers' describes a process of breaking apart rather than moving the object into a new place."}
+{"id": 262, "label": "false", "reason": "Mating an engine to a transmission is about connecting parts; it doesn’t denote moving the engine from one location to another."}
+{"id": 207, "label": "true", "reason": "Abducting someone 'into their van' clearly describes an act of moving a person into a vehicle."}
+{"id": 182, "label": "false", "reason": "Crumbling them 'under the tap' is a process description and does not depict the object being moved toward a new destination."}
+{"id": 95, "label": "true", "reason": "Marching them 'towards the enemy' clearly involves causing a physical movement in a specified direction."}
+{"id": 100, "label": "false", "reason": "Prioritizing something 'over other things' pertains to ordering importance, not causing a physical movement."}
+{"id": 419, "label": "false", "reason": "Squaring the thing 'inside the brackets' is a mathematical or formatting operation, not a physical relocation."}
+{"id": 394, "label": "false", "reason": "Drooling buckets in one's sleep is a description of an involuntary bodily function, not an act of moving an object to a new location."}
+{"id": 155, "label": "true", "reason": "Huddling everyone 'into the living room' clearly indicates causing people to move into a particular space."}
+```

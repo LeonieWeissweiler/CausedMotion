@@ -1,0 +1,54 @@
+0.0152493
+0.0304986
+```
+{"id": 355, "label": "false", "justification": "Deposit here refers to transferring money in an account, not a literal spatial movement of an object."}
+{"id": 716, "label": "false", "justification": "Obeying an order does not involve causing an object to move in a literal spatial sense."}
+{"id": 710, "label": "false", "justification": "Contracting HIV is not a physical motion of a direct object but a process of infection."}
+{"id": 764, "label": "true", "justification": "Sweeping 'it' to the side shows an agent causing an object to move in the specified direction."}
+{"id": 449, "label": "false", "justification": "Conceiving something here is abstract and does not involve a literal physical motion."}
+{"id": 101, "label": "true", "justification": "Hiking himself off the side indicates that the agent causes his body (the direct object) to move away."}
+{"id": 115, "label": "false", "justification": "Striving, in this context, is used metaphorically (or abstractly) and does not denote literal physical displacement."}
+{"id": 456, "label": "true", "justification": "Rattling your tail at someone implies causing your tail to move toward the indicated direction."}
+{"id": 488, "label": "false", "justification": "Debating to death is an idiomatic expression and does not involve literal physical motion."}
+{"id": 400, "label": "false", "justification": "Boiling water on a stove is a cooking process and does not result in the physical motion of water as a caused-motion."}
+{"id": 171, "label": "false", "justification": "Sponsoring religions does not imply causing a physical object to move; it’s an abstract relationship."}
+{"id": 439, "label": "true", "justification": "Rotating 'it' in a direction is a clear case of causing an object to move in a specified spatial direction."}
+{"id": 43, "label": "false", "justification": "Projecting in this sentence is used metaphorically (projecting feelings) rather than causing literal movement."}
+{"id": 86, "label": "false", "justification": "Warning someone 'off it' does not involve physically moving an object."}
+{"id": 533, "label": "false", "justification": "Lining items from top to bottom here refers to arranging in order, not literally causing a physical movement of an object."}
+{"id": 307, "label": "false", "justification": "Shrinking something into the size of a pin is a change of state/scale rather than causing a concrete object to move spatially."}
+{"id": 447, "label": "false", "justification": "Reassurance is an abstract action and does not involve the literal movement of an object."}
+{"id": 268, "label": "false", "justification": "Continuing a form from last year does not indicate a literal spatial movement of an object."}
+{"id": 524, "label": "true", "justification": "Crashing a plane into a building clearly involves causing the plane (direct object) to move into the building."}
+{"id": 727, "label": "false", "justification": "Merging an account is an abstract, non-physical action; no literal motion of an object is involved."}
+{"id": 164, "label": "false", "justification": "Starving themselves to death does not involve a literal spatial movement of an object."}
+{"id": 294, "label": "false", "justification": "Electing them to office is a political or administrative action, not a literal movement."}
+{"id": 365, "label": "false", "justification": "Deeming something a certain way involves judgment rather than causing an object to physically move."}
+{"id": 682, "label": "false", "justification": "Soaring her in NH is ambiguous and does not clearly indicate an agent causing physical motion in a literal spatial sense."}
+{"id": 155, "label": "false", "justification": "Worrying oneself to death is metaphorical and does not involve any literal spatial movement."}
+{"id": 506, "label": "false", "justification": "Assuming malice does not involve causing a physical motion of an object."}
+{"id": 207, "label": "false", "justification": "Contributing on offense is an abstract action with no literal physical movement."}
+{"id": 518, "label": "false", "justification": "Dedicating time into something is an abstract notion, not a physical movement of an object."}
+{"id": 786, "label": "false", "justification": "Commencing an action in court is an abstract legal process rather than causing literal physical motion."}
+{"id": 515, "label": "false", "justification": "Dedicating something in someone's honor is an abstract act, not involving physical motion."}
+{"id": 215, "label": "false", "justification": "Claiming something in someone's name is abstract and does not involve causing an object to move."}
+{"id": 632, "label": "false", "justification": "Imprisoning people is not about causing spatial motion but rather restricting freedom in a non-literal motion sense."}
+{"id": 619, "label": "false", "justification": "Hatching in this context refers to a biological process rather than a caused motion where an agent makes an object move."}
+{"id": 151, "label": "false", "justification": "Betting in a sports game is a wagering action and does not involve literal spatial movement."}
+{"id": 487, "label": "false", "justification": "Debating people over the internet is an abstract discussion with no literal spatial movement of an object."}
+{"id": 706, "label": "false", "justification": "Reconsidering priorities is a mental process and does not involve causing literal motion."}
+{"id": 209, "label": "false", "justification": "Attaching a name to something is an abstract association, not the physical motion of a concrete object."}
+{"id": 516, "label": "false", "justification": "Dedicating time on something is an abstract concept and does not involve a literal spatial movement."}
+{"id": 446, "label": "false", "justification": "Reassuring someone does not involve causing a physical object to move."}
+{"id": 424, "label": "false", "justification": "Binding something to a key is about attachment rather than causing a literal, directional movement."}
+{"id": 63, "label": "false", "justification": "Orienting yourself is more about aligning one’s perspective rather than causing a physical motion in the spatial sense."}
+{"id": 569, "label": "false", "justification": "Informing oneself on issues is a mental process and does not involve the literal movement of an object."}
+{"id": 321, "label": "false", "justification": "Admitting something on the Internet is an abstract act with no reference to causing physical motion."}
+{"id": 327, "label": "false", "justification": "Harmonizing laws is an abstract process and does not involve moving a physical object."}
+{"id": 372, "label": "false", "justification": "Saying something at a time is an act of speaking, not causing literal physical motion."}
+{"id": 368, "label": "false", "justification": "Deeming something at a time is a judgment rather than a physical movement of an object."}
+{"id": 537, "label": "false", "justification": "Compelling testimony is an abstract legal action, not a literal caused-motion construction."}
+{"id": 594, "label": "false", "justification": "Freaking someone out is an expression describing an emotional reaction, not causing a literal physical movement of an object."}
+{"id": 266, "label": "false", "justification": "Continuing something into the next season does not involve the literal spatial movement of an object."}
+{"id": 625, "label": "false", "justification": "Originating something in the first place is an abstract creation process, not a physical movement caused by an agent."}
+```

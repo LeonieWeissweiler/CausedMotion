@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly.", "reason": "This is a negative example because while staring can indicate attention or focus, it does not involve a literal movement of the direct object (they) into the eye or any physical action that causes movement in a location sense.", "label": "false"}
+```

@@ -1,0 +1,86 @@
+0.0242528
+0.0485056
+```
+{"id": 744, "sentence": "Lobby the government on behalf of corporate interests", "reason": "The verb 'lobby' means to attempt to influence and does not cause any literal physical movement of the direct object along a spatial path.", "label": "false"}
+{"id": 168, "sentence": "They just kept bolting more shit onto it .", "reason": "Though 'bolt' can denote rapid movement, in this context it means attaching additional items rather than causing a literal object to move along a path.", "label": "false"}
+{"id": 611, "sentence": "It totally defangs them in every meaningful way .", "reason": "The verb 'defang' describes a change in state (removing danger) rather than causing any literal, physical motion of an object.", "label": "false"}
+{"id": 732, "sentence": "they fedex it to you .", "reason": "The verb 'fedex' is used to denote delivering an item, which involves physically transporting the direct object from one location to another.", "label": "true"}
+{"id": 218, "sentence": "You would nt be able to tell what pub you 're in if someone blindfolded you on the way there .", "reason": "The verb 'blindfold' involves covering the eyes and does not imply causing the object (you) to move, despite the prepositional phrase.", "label": "false"}
+{"id": 492, "sentence": "I 'll forego it in favor of memes next time .", "reason": "The verb 'forego' means to abstain from or give up, and does not involve causing a physical movement of the direct object.", "label": "false"}
+{"id": 615, "sentence": "African immigrants rampage city in Spain .", "reason": "Although 'rampage' involves movement, the action refers to the subjects moving through the city rather than causing the city (the direct object) itself to move.", "label": "false"}
+{"id": 593, "sentence": "I 'll spring it on you", "reason": "The phrase 'spring it on you' is idiomatic for surprising someone and does not imply a literal physical movement of the object.", "label": "false"}
+{"id": 170, "sentence": "I just went and pruned over 100 people from my friends list from college that I was only friends with for homework or hall council purposes .", "reason": "Here 'prune' is used metaphorically for removing items from a list, not causing any literal physical motion.", "label": "false"}
+{"id": 242, "sentence": "To lie or dupe them into it - yes , I would consider that unethical .", "reason": "The verb 'dupe' means to deceive and the phrase 'into it' is used metaphorically rather than to indicate causing physical movement.", "label": "false"}
+{"id": 826, "sentence": "I brimmed it in disgust before coming into this thread .", "reason": "The verb 'brim' in this context means to fill up (with emotion) and does not involve moving the direct object along a spatial path.", "label": "false"}
+{"id": 15, "sentence": "Manhattan could no longer fathom anything on a smaller scale .", "reason": "The verb 'fathom' here is used in a figurative sense of understanding, not to physically move the object.",
+"label": "false"}
+{"id": 553, "sentence": "ENFP somehow wrangles her own way out of it", "reason": "While 'wrangle' suggests maneuvering, the phrase is used idiomatically; the direct object ('way') is abstract and not physically moved.",
+"label": "false"}
+{"id": 51, "sentence": "For You formed my inward parts ; You wove me in my mother 's womb .", "reason": "Although 'wove' describes an interlacing process, it is used in a creative or formative context rather than causing literal spatial motion of the object.",
+"label": "false"}
+{"id": 583, "sentence": "The mob uses it to send back investors who can then garble gibberish in an attempt to upset future markets .", "reason": "The verb 'garble' refers to distorting or confusing, not to causing actual physical movement of gibberish along a path.",
+"label": "false"}
+{"id": 563, "sentence": "I sided it in every game .", "reason": "The verb 'side' in this context means to take a position or support, not to cause the direct object to physically move.",
+"label": "false"}
+{"id": 453, "sentence": "State Judges can use federal laws to help them sentence people in a state court .", "reason": "The verb 'sentence' refers to passing a judicial decision and does not involve a literal physical movement of people.",
+"label": "false"}
+{"id": 77, "sentence": "Sizzle it on a pan with just a tad of oil , eat with a fried egg on top !", "reason": "The verb 'sizzle' refers to the sound or cooking process and does not cause the direct object to move from one location to another.",
+"label": "false"}
+{"id": 255, "sentence": "Gun it in reverse .", "reason": "The phrase 'gun it' means to accelerate (typically a vehicle) forcefully, causing the direct object to move in the specified direction (reverse).",
+"label": "true"}
+{"id": 745, "sentence": "And spike the ball in that fucker 's face", "reason": "The verb 'spike' here is used in a sports context where the ball is forcefully driven towards someone's face, a clear instance of causing physical movement along a path.",
+"label": "true"}
+{"id": 811, "sentence": "Decompose it into parts .", "reason": "The verb 'decompose' means to break something down into components; it is a transformation rather than causing an object to move spatially.",
+"label": "false"}
+{"id": 187, "sentence": "I actually can panic myself into asthma attacks if I know I do n't have it .", "reason": "While the prepositional phrase 'into asthma attacks' might suggest a change, 'panic' here causes a change in state rather than moving an object along a physical path.",
+"label": "false"}
+{"id": 697, "sentence": "Without exhausting yourself in the process .", "reason": "The verb 'exhaust' describes causing fatigue and does not involve literal physical movement along a spatial trajectory.",
+"label": "false"}
+{"id": 143, "sentence": "We will reciprocate it in the same way you do .", "reason": "The verb 'reciprocate' refers to returning an action or gesture, not to causing the object to move in space.",
+"label": "false"}
+{"id": 812, "sentence": "It improved my ability to decompose problems in a more recursive way immensely .", "reason": "The verb 'decompose' here is used in an abstract, cognitive sense (analyzing problems), not about physical movement.",
+"label": "false"}
+{"id": 685, "sentence": "Sure he probably sanctioned them in one way or another", "reason": "The verb 'sanction' means to approve or impose, and does not indicate causing literal movement of the direct object.",
+"label": "false"}
+{"id": 592, "sentence": "Same deal dragon>snake , just want to stylize it to my liking .", "reason": "The verb 'stylize' pertains to design or presentation and does not involve causing the direct object to move.",
+"label": "false"}
+{"id": 808, "sentence": "I was flowering 2 bagseed plants at the time .", "reason": "The verb 'flower' here refers to the process of blooming, which is a growth process rather than a movement along a trajectory.",
+"label": "false"}
+{"id": 254, "sentence": "However USERS that tend to predominate usage on both facebook , reddit and 4chan are from the right wing .", "reason": "The verb 'predominate' means to be the most common or frequent; it does not involve causing the direct object to move.",
+"label": "false"}
+{"id": 111, "sentence": "And you cluster them into groups .", "reason": "The verb 'cluster' means to group together; although it involves organization, it does not require causing literal spatial motion of the direct object.",
+"label": "false"}
+{"id": 347, "sentence": "If you want you can yell \" BEGONE YOU HAIRY BEAST \" and throw a lightning bolt towards it to disintegrate it into dust .", "reason": "Even though 'throw' suggests motion, the analyzed verb is 'disintegrate', which refers to breaking down an object rather than causing it to move along a spatial path.",
+"label": "false"}
+{"id": 412, "sentence": "Dissipating heat in space is hard .", "reason": "The verb 'dissipate' describes a process of dispersion rather than causing a concrete object to move from one place to another.",
+"label": "false"}
+{"id": 62, "sentence": "Trump 's federal tax avoidance period will elapse this in five days .", "reason": "The verb 'elapse' refers to time passing, not to an agent causing an object to move.",
+"label": "false"}
+{"id": 100, "sentence": "Season over for us now , we should try and blood some more young players in the last few games .", "reason": "The verb 'blood' in this slang usage does not denote causing literal motion along a spatial path, but is a metaphorical usage.",
+"label": "false"}
+{"id": 55, "sentence": "Their mission is n't colonizing Mars at this point .", "reason": "Although colonization involves moving people, in this sentence 'colonize' refers to settling, not the direct physical movement of Mars itself.",
+"label": "false"}
+{"id": 478, "sentence": "They are silly to affiliate themselves to any party or group that thinks genocide is ok .", "reason": "The verb 'affiliate' indicates aligning oneself with a group and does not involve causing an object to move along a spatial trajectory.",
+"label": "false"}
+{"id": 420, "sentence": "People do n't ritualise murder out of selfish intent , unless they are using the ritual to cover up their real motives .", "reason": "The verb 'ritualise' does not denote causing the object (murder) to move; the prepositional phrase simply describes a reason, not a physical direction.",
+"label": "false"}
+{"id": 634, "sentence": "OP probably misnamed it on purpose for karma .", "reason": "The verb 'misname' is about giving an incorrect name and does not involve any literal movement of the direct object.",
+"label": "false"}
+{"id": 362, "sentence": "Uruguay is the first country to legalise it on a national level .", "reason": "The verb 'legalise' indicates making something lawful and does not involve causing the direct object to move from one location to another.",
+"label": "false"}
+{"id": 441, "sentence": "The Elves did n't disappear , the humans enacted a great genocidal crusade against them , then destroyed whatever of their architecture they did n't simply incorporate into new buildings as they urbanized the hell out of everything .", "reason": "The verb 'urbanize' here is used idiomatically for building up an area and does not describe a literal motion of an object along a spatial path.",
+"label": "false"}
+{"id": 795, "sentence": "It used to scroll you to the top of the page .", "reason": "While 'scroll' typically implies movement, in this context it refers to a digital interface action rather than a literal, physical movement of the direct object.",
+"label": "false"}
+{"id": 96, "sentence": "You can jog it in 30 minutes .", "reason": "Although 'jog' can denote movement, the sentence offers no clear indication that an agent is causing the object’s physical movement along a specific spatial path, making it ambiguous and not clearly a caused-motion construction.",
+"label": "false"}
+{"id": 194, "sentence": "More than likely he woos her into bed .", "reason": "The phrase 'woo her into bed' is a figurative expression for seduction rather than an instance of literal physical movement caused by an agent.",
+"label": "false"}
+{"id": 416, "sentence": "dn ʞɔnɟ ǝɥʇ ʇnɥs ob uɐɔ sǝıssnɐ ʎssnd noʎ sısɐq ʎןɹɐǝʎ ɐ uo ( sǝɹnʇɐɹǝdɯǝʇ ʎqɐq - ǝıssnɐ ʎuıɥʍ ) 98 - 29 ʎןuo sı ɐıןɐɹʇsnɐ ɟo ʇsoɯ uı ǝɹnʇɐɹǝdɯǝʇ ǝbɐɹǝʌɐ ǝɥʇ uǝɥʍ osןɐ ˙˙˙pǝpǝǝu ɹǝʌǝu sı ʇı sɐ ɔɐ uʍo ʇou op ǝןdoǝd ɟo ʇoן ɐ ǝɹǝɥʍ sǝɔɐןd uı puɐ ' ɐɔıɹǝɯɐ ɟo ʇsoɯ ssoɹɔɐ ɟןǝsʇı buıɹǝʇןǝʍs ǝʌɐʍʇɐǝɥ ɟ001 + ɐ sı ǝɹǝɥʇ ' ɥɔʇıq for non australians : bitch , there is a +100f heatwave sweltering itself across most of america , and in places where a lot of people do not own AC as it is never needed ...", "reason": "Despite the directional phrase 'across most of america', the verb 'swelter' describes a state of being extremely hot rather than an agent causing the direct object to move in a literal, physical manner.", "label": "false"}
+{"id": 596, "sentence": "Forget about declaiming poetry at him , just use your abilities .", "reason": "The verb 'declaim' does not imply causing an object to move, but rather refers to reciting or delivering speech.", "label": "false"}
+{"id": 248, "sentence": "So is it possible to sin yourself out of salvation ?", "reason": "The verb 'sin' denotes committing an act and does not involve causing a physical movement of the direct object.", "label": "false"}
+{"id": 484, "sentence": "I called you out and now you 're sputtering curses at me .", "reason": "The verb 'sputter' in this context describes the act of speaking or uttering rather than literally moving the direct object along a spatial path.", "label": "false"}
+{"id": 590, "sentence": "This conflicted me on so many levels", "reason": "The verb 'conflict' here is used to describe a mental or emotional state rather than an agent causing a physical motion of the direct object.", "label": "false"}
+{"id": 584, "sentence": "No , the purpose of telephone is for the teacher to figure out which of the kids are the little shits that intentionally garble the message into something profane .", "reason": "The verb 'garble' refers to distorting information; the transformation is metaphorical and does not involve the literal movement of the direct object.", "label": "false"}
+{"id": 135, "sentence": "Not sure if I want to plough money into it yet .", "reason": "Even though 'plough' typically connotes moving soil, in this context it is used metaphorically to refer to spending money rather than causing literal physical movement.", "label": "false"}
+```

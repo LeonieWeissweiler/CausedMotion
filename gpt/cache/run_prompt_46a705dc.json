@@ -1,0 +1,5 @@
+0.0052811
+0.0105622
+```json
+{"id": 239, "sentence": "It stalls you in mid air.", "reason": "Although the sentence includes a subject, verb, direct object, and prepositional phrase indicating a location, the verb 'stall' does not cause the object to move toward that location. Instead, it implies halting or delaying motion rather than initiating or directing movement, so it fails the criteria for a caused-motion construction.", "label": "false"}
+```

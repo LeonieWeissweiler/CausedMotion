@@ -1,0 +1,5 @@
+0.00032849999999999996
+0.0006569999999999999
+```jsonl
+{"id": 0, "sentence": "It would depend a great deal on the type of building .", "reason": "This is a negative example because 'depend on' does not indicate any physical movement or change of location for the direct object 'deal'. It describes a conditional relationship rather than a caused-motion construction.", "label": "false"}
+```

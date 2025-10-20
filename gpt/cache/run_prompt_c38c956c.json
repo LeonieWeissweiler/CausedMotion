@@ -1,0 +1,14 @@
+0.0005493
+0.0010986
+```jsonl
+{"id": 52, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This is a negative example because 'foraging food in Alabama' does not describe a movement of the food; it refers to the act of searching for food rather than causing food to move to a location.", "label": "false"}
+{"id": 377, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a positive example because the act of burping causes the coke to move out through the nose.", "label": "true"}
+{"id": 71, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a positive example because squatting the bar results in the bar being lowered onto the hooks, indicating a motion towards a location.", "label": "true"}
+{"id": 114, "sentence": "This time I just march at him and wail him in the face .", "reason": "This is a positive example because 'wail him in the face' implies causing him to move towards receiving the action of being hit in the face.", "label": "true"}
+{"id": 125, "sentence": "Nod your head in agreement", "reason": "This is a negative example because nodding is an action of movement but does not involve moving the head to a specific location; it is more of a signaling action.", "label": "false"}
+{"id": 140, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a positive example because 'stomp his cleat onto someone's face' implies causing the cleat to move onto the face, indicating a literal movement.", "label": "true"}
+{"id": 379, "sentence": "She could witch us off the island .", "reason": "This is a positive example because 'witch us off the island' suggests causing 'us' to move away from the island, indicating a clear direction of motion.", "label": "true"}
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'pitch it from that angle' does not indicate actual movement; it refers to the perspective or approach rather than a physical relocation.", "label": "false"}
+{"id": 57, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because 'reacting in the game' does not involve moving anything to a physical location; it describes a response or behavior rather than a literal motion.", "label": "false"}
+{"id": 327, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example because 'persecute Christians' does not imply a physical movement of Christians; it refers to an action taken against them rather than causing physical movement to a location.", "label": "false"}
+```

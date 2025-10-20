@@ -1,0 +1,4 @@
+0.0003018
+```jsonl
+{"id": 106, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers .", "reason": "This is a negative example because 'stumble' is used here in a metaphorical sense, as it refers to encountering or coming across something rather than causing physical movement of 'yourself' into a physical space. Interaction is also not a physical location but rather an abstract concept.", "label": false}
+```

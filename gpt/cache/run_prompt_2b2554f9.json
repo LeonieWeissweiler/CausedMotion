@@ -1,0 +1,10 @@
+0.005632550000000001
+0.011265100000000002
+```
+{
+  "id": 54,
+  "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .",
+  "reason": "This is a positive example because the verb 'forage' is used to describe the action of moving the object 'it' from the ground, aligning with the caused-motion construction where an agent causes an object to change its position.",
+  "label": "true"
+}
+```

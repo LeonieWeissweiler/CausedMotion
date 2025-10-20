@@ -1,0 +1,4 @@
+0.00032917499999999996
+```jsonl
+{"id": 427, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself in front of me, he is not moving to or arriving at any physical destination, but is rather just changing his orientation.", "label": "false"}
+```

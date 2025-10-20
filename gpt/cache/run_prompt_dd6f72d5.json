@@ -1,0 +1,5 @@
+0.0041541500000000006
+0.008308300000000001
+```json
+{"id": 348, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "The sentence does not indicate that an agent is causing physical movement of the tears to a literal destination. The prepositional phrase 'at the end' denotes a time or a figurative point rather than a spatial destination, making it a non-caused-motion construction.", "label": "false"}
+```

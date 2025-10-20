@@ -1,0 +1,4 @@
+0.000328575
+```jsonl
+{"id": 400, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example because the praise is not moving physically; it is just being described as being attributed to Fidel Castro, and 'over' does not indicate a physical movement towards a destination.", "label": "false"}
+```

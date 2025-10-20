@@ -1,0 +1,54 @@
+0.0170775
+0.034155
+```
+{"id": 878, "label": "false", "reason": "The verb 'malfunction' does not cause an object to move; it describes a failure rather than a movement induced by an agent."}
+{"id": 3919, "label": "false", "reason": "Although the verb 'saddle' is used, the usage is metaphorical (burdening with debt) rather than causing physical motion of an object."}
+{"id": 1524, "label": "false", "reason": "The verb 'inquire' does not cause any physical movement; it involves asking for information."}
+{"id": 1668, "label": "false", "reason": "The verb 'munch' relates to eating and does not involve causing movement in the literal, physical sense."}
+{"id": 1302, "label": "false", "reason": "The verb 'sack' here refers to firing someone or a metaphorical action, not a literal act of moving an object along a direction."}
+{"id": 3923, "label": "false", "reason": "Despite the use of 'saddle', the construction is idiomatic and humorous rather than demonstrating a literal caused-motion construction where an object is moved along a spatial direction."}
+{"id": 2887, "label": "false", "reason": "The verb 'hiss' is used to mimic a sound and does not involve causing physical movement of an object."}
+{"id": 1651, "label": "false", "reason": "The verb 'scavenge' describes searching for or collecting food rather than causing the food to move from one location to another."}
+{"id": 3851, "label": "true", "reason": "The verb 'ventilate' is used to cause the movement of air (the direct object) from inside to 'the outside' (specified by the prepositional phrase), fitting the caused-motion construction."}
+{"id": 1405, "label": "false", "reason": "The verb 'decease' (likely meaning to reduce or diminish) does not involve causing a physical movement, even though a spatial prepositional phrase is present."}
+{"id": 578, "label": "false", "reason": "The verb 'restock' does not denote causing an object to physically move in a directed manner; it refers to replenishing supplies."}
+{"id": 1169, "label": "false", "reason": "The verb 'twinkle' refers to a change in light quality and does not involve physically moving the direct object along a spatial path."}
+{"id": 415, "label": "false", "reason": "The verb 'steep' means to soak, and although it uses the preposition 'into', it does not denote causing the object to move into a different location."}
+{"id": 3128, "label": "false", "reason": "The verb 'misstate' is used in the context of incorrectly presenting information, not in causing a physical motion."}
+{"id": 1654, "label": "false", "reason": "The verb 'scavenge' in this context means to search for food, not to cause its movement in a spatially directed way."}
+{"id": 2398, "label": "false", "reason": "The verb 'serialize' refers to organizing or encoding data rather than inducing a physical movement of an object."}
+{"id": 3806, "label": "false", "reason": "The verb 'excerpt' here is used in a figurative or technical sense, and does not indicate causing an object to move along a direction."}
+{"id": 1264, "label": "false", "reason": "The verb 'scent' is used to denote applying a fragrance rather than causing the object to move to a new location."}
+{"id": 362, "label": "false", "reason": "The verb 'chock' (likely a clipped form of 'choke' or 'chock up') does not create a motion-causing scenario where an object is moved in a spatial direction."}
+{"id": 834, "label": "false", "reason": "The verb 'bathe' in this sentence refers to the act of washing and does not involve causing an object to move along a directional path."}
+{"id": 3007, "label": "false", "reason": "The verb 'resort' in this context means to arrange or display rather than to cause physical movement of the direct object."}
+{"id": 2838, "label": "false", "reason": "The phrase 'grumble criminals into submission' uses 'grumble' metaphorically; it does not describe an agent causing physical motion of the criminals."}
+{"id": 2127, "label": "false", "reason": "The verb 'forego' (or 'foregoing' in context) does not pertain to causing motion but refers to abstaining from something."}
+{"id": 196, "label": "false", "reason": "The verb 'domesticate' is about taming or adapting animals, not explicitly about causing movement in a literal direction."}
+{"id": 2956, "label": "false", "reason": "The verb 'dismember' refers to tearing apart a body and does not involve directing an object’s motion along a specified spatial path."}
+{"id": 2269, "label": "false", "reason": "The verb 'mass' is used colloquially and does not involve causing a literal, directional motion of an object."}
+{"id": 3273, "label": "false", "reason": "The verb 'sour' relates to a change in state or flavor and does not describe an agent causing the object to move in space."}
+{"id": 98, "label": "false", "reason": "The verb 'renege' refers to going back on a promise or offer and does not involve any physical movement of the object."}
+{"id": 940, "label": "false", "reason": "The verb 'hydrate' is about adding moisture; it does not indicate that the direct object is being moved along a spatial path."}
+{"id": 2074, "label": "false", "reason": "The verb 'button' in this context means to fasten and does not involve causing an object to move in a particular direction."}
+{"id": 2631, "label": "false", "reason": "The verb 'defile' here is used in a metaphorical sense rather than to cause the object to physically move."}
+{"id": 1261, "label": "false", "reason": "The verb 'scent' or 're-scent' refers to altering smell, not causing the direct object to move through space."}
+{"id": 3600, "label": "false", "reason": "The verb 'brim' means to fill to the top and does not involve moving the object (the tank) along a directional path."}
+{"id": 2909, "label": "false", "reason": "The verb 'author' means to create or write and does not involve causing the belief (direct object) to move to a new location."}
+{"id": 1578, "label": "false", "reason": "The verb 'overcompensate' denotes an imbalance in design and does not involve inducing a physical movement."}
+{"id": 1711, "label": "false", "reason": "The verb 'array' here means to arrange items and does not involve causing the object to move along a spatial trajectory."}
+{"id": 3915, "label": "false", "reason": "Although 'saddle' is used, the phrase is metaphorical about incurring debt rather than physically causing oneself to move."}
+{"id": 832, "label": "false", "reason": "The verb 'bathe' used in this context is metaphorical (related to aging) rather than involving literal movement of the direct object."}
+{"id": 514, "label": "false", "reason": "The verb 'renovate' refers to repairing or updating and does not involve causing the direct object to move from one place to another."}
+{"id": 3726, "label": "false", "reason": "The verb 'seethe' describes an intense emotion and does not involve a literal movement of the direct object."}
+{"id": 2457, "label": "false", "reason": "The verb 'preface' means to introduce; it does not entail causing physical motion of the object 'it'."}
+{"id": 548, "label": "false", "reason": "The verb 'barbeque' here refers to cooking and does not indicate that the meat is physically moved into a new location by the agent."}
+{"id": 3863, "label": "false", "reason": "The verb 'linger' refers to delaying or remaining, and despite a spatial phrase, it does not involve causing a literal movement of the object."}
+{"id": 3253, "label": "false", "reason": "The verb 'procreate' refers to reproduction and does not involve causing a physical movement of the direct object."}
+{"id": 1658, "label": "false", "reason": "The verb 'fatigue' means to exhaust, and even though it uses a directional prepositional phrase ('to death'), it does not describe a literal movement."}
+{"id": 17, "label": "false", "reason": "The verb 'temper' here describes moderating or softening and does not involve causing a physical motion of the object."}
+{"id": 12, "label": "false", "reason": "The verb 'temper' is used in the sense of adjusting or moderating, not causing the object to physically move along a spatial path."}
+{"id": 2710, "label": "false", "reason": "The verb 'stalemate' refers to preventing progress rather than causing an object to move in a particular direction."}
+{"id": 2941, "label": "false", "reason": "The verb 'hum' is used in a musical or vocal context and does not involve causing an object to move."}
+{"id": 544, "label": "false", "reason": "Although the verb 'barbeque' is used with 'into', the phrase indicates a transformation (making a burger) rather than the agent causing the meat to move spatially."}
+```

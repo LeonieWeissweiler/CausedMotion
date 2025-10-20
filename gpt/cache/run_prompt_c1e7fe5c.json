@@ -1,0 +1,4 @@
+0.0002967
+```
+{"id": 69, "sentence": "water finds its way into tiny cracks and will soak into the wood and rot it over time .", "reason": "This is a negative example because 'rot' describes a process of decay or transformation rather than a physical movement of the direct object 'it'. The wood does not move to a new location; instead, it undergoes a change in state.", "label": "false"}
+```

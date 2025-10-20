@@ -1,0 +1,5 @@
+0.000330675
+0.00066135
+```jsonl
+{"id": 259, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because while the act of pooping suggests a movement, 'over' does not indicate a literal motion towards a destination but rather refers to the action in a figurative manner. The pants are not actually moving in a physical sense.", "label": "false"}
+```

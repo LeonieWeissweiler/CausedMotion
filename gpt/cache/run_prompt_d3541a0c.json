@@ -1,0 +1,9 @@
+0.000430575
+0.00086115
+```jsonl
+{"id": 93, "sentence": "Sulla was the first man to march an army on Rome , to get his way .", "reason": "This is a positive example because the act of marching implies that the army is physically moving onto Rome.", "label": true}
+{"id": 304, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "This is a negative example because the verb 'shock' does not indicate a physical movement of the direct object 'I' towards a location, but rather a state of surprise.", "label": false}
+{"id": 188, "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "This is a negative example because the verb 'dot' in this context does not imply movement of the direct object 'countryside'; rather, it describes the position of the monoliths.", "label": false}
+{"id": 374, "sentence": "Does she burp him at night after nursing ?", "reason": "This is a negative example because 'burp' does not indicate a location towards which 'he' is moved; it refers to a sound made, not a physical motion.", "label": false}
+{"id": 453, "sentence": "The NFL has legislated them out of existence .", "reason": "This is a negative example because 'legislate' does not imply physical movement of the direct object 'they', but rather a legal or abstract action, meaning they are not moving in a literal sense.", "label": false}
+```

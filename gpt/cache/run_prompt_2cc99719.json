@@ -1,0 +1,5 @@
+0.000332325
+0.00066465
+```jsonl
+{"id": 65, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds .", "reason": "This is a negative example because 'from your current job' does not represent a literal movement to or from a physical location. Instead, it describes a source of income rather than indicating that the wages are moving in a physical sense.", "label": "false"}
+```

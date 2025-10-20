@@ -1,0 +1,4 @@
+0.00032617499999999995
+```jsonl
+{"id": 209, "sentence": "It captivated me from the start .", "reason": "This is a negative example because 'captivate' does not involve a physical movement of the direct object (I) in any direction; it refers to holding attention or interest, not causing motion.", "label": "false"}
+```

@@ -1,0 +1,14 @@
+0.000547275
+0.00109455
+```jsonl
+{"id": 122, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because death is a state, not a physical location, so the subject did not cause the direct object to move.", "label": "false"}
+{"id": 157, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This is a positive example because the action of huddling is causing the subject to move into the position of a ball.", "label": "true"}
+{"id": 355, "sentence": "I taught myself to meditate myself into a trance , and go strait into a lucid dream .", "reason": "This is a negative example because the action does not involve a physical movement directed at a location; it describes a mental process rather than a physical motion.", "label": "false"}
+{"id": 330, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because while the direct object is 'you', the preposition 'in' does not indicate movement towards a location; it's more about involvement rather than physical motion.", "label": "false"}
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because the sentence describes an action of pitching an idea rather than causing movement of the idea itself; no physical motion is occurring.", "label": "false"}
+{"id": 250, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "This is a negative example because the action of boxing people does not result in a physical movement to a new location; categories are abstract and not physical spaces.", "label": "false"}
+{"id": 165, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because while the sentence involves drinking beers, it does not imply that the beers are being actively moved in any specific direction; it describes an action at a location.", "label": "false"}
+{"id": 306, "sentence": "Zionists even partnered with National Socialist Germany to emigrate Jews to Palestine .", "reason": "This is a positive example because emigration implies the act of moving Jews to a different location, which fits the caused-motion construction.", "label": "true"}
+{"id": 0, "sentence": "It would depend a great deal on the type of building .", "reason": "This is a negative example because the verb 'depend' does not involve movement at all; it describes a conditional relationship that lacks any physical motion.", "label": "false"}
+{"id": 271, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "This is a negative example because rusting denotes a process of change rather than a movement of the direct object to a different location; it is a change of state.", "label": "false"}
+```

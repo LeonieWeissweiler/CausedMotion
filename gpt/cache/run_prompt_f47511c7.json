@@ -1,0 +1,5 @@
+0.0003393
+0.0006786
+```jsonl
+{"id": 309, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the \" b \" part of the sound .", "reason": "This is a negative example because 'vibrate air' describes the act of producing sound, not a literal movement of air through the nasal cavity; it does not specify a physical destination for the air to move towards.", "label": false}
+```

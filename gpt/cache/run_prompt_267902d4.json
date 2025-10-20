@@ -1,0 +1,54 @@
+0.01706705
+0.0341341
+```
+{"id": "935", "label": "false", "reason": "The verb 'bulge' here describes a bodily reaction rather than an intentional act of causing an object to move along a specified path."}
+{"id": "679", "label": "false", "reason": "The sentence expresses a state (aching feet) rather than an action where an agent causes a physical object to move."}
+{"id": "719", "label": "false", "reason": "Although a motion verb is present, 'squinted' does not indicate the agent causing the eyes to move; it describes a physical action with an outcome (hurting) rather than directed motion."}
+{"id": "237", "label": "false", "reason": "The verb 'reelect' in this context does not involve causing the direct object to physically move in a spatial direction."}
+{"id": "265", "label": "false", "reason": "Disabling something from settings does not involve moving a physical object along a spatial trajectory."}
+{"id": "90", "label": "false", "reason": "Recode is a programming or reconstructing action and does not cause a physical object to move."}
+{"id": "835", "label": "false", "reason": "Etching circuit boards describes marking or carving rather than causing a physical motion along a spatial path."}
+{"id": "862", "label": "false", "reason": "Feting someone is an act of celebration and does not involve causing the object to travel or move in space."}
+{"id": "54", "label": "false", "reason": "Despite the creative phrasing, 'rave' here is used in a non-standard, metaphorical sense rather than to denote an agent causing an object to move in a literal direction."}
+{"id": "657", "label": "false", "reason": "The use of 'drooped' (a variant of droop) refers to a state change rather than causing a direct object to move along a specified path."}
+{"id": "943", "label": "false", "reason": "Misguidance here is metaphorical and does not involve literal motion of an object from one location to another."}
+{"id": "406", "label": "false", "reason": "The verb 'recoil' is used in reference to attention and is metaphorical rather than a literal cause of motion of a tangible object."}
+{"id": "380", "label": "false", "reason": "The action 'goggled it on the Bing' refers to an act of searching rather than causing a physical object to move."}
+{"id": "124", "label": "false", "reason": "While 'remands him to custody' might imply a change of status or location legally, it is not a literal physical movement in the intended spatial sense."}
+{"id": "491", "label": "false", "reason": "The phrase 'fringe me to death' is idiomatic and does not describe an agent deliberately moving a physical object in a specified direction."}
+{"id": "802", "label": "false", "reason": "Slimming in this context means reducing size or weight, and does not involve moving an object from one location to another."}
+{"id": "900", "label": "true", "reason": "The sentence describes people who 'tramp shit into your house and onto the carpet'—an agent deliberately moving an object (the shit) into a specific location."}
+{"id": "430", "label": "false", "reason": "Honking a horn is an auditory action and does not cause the horn (or any object) to physically move along a path."}
+{"id": "945", "label": "false", "reason": "Misguidance to a path is used metaphorically regarding ideas or beliefs rather than literal physical movement."}
+{"id": "703", "label": "false", "reason": "The verb 'cower' indicates a recoil due to fear and does not describe a deliberate action of causing an object to move in space."}
+{"id": "294", "label": "false", "reason": "Relearning is a cognitive process and does not involve physical translation of an object in space."}
+{"id": "878", "label": "false", "reason": "The use of 'quoth' is archaic speech and does not involve causing a tangible object to move from one location to another."}
+{"id": "212", "label": "false", "reason": "Prepping oneself is not a construction in which an agent moves a physical object along a particular spatial trajectory."}
+{"id": "918", "label": "false", "reason": "While 'recede' suggests moving back, in this context it is used abstractly to indicate reverting to an old form rather than a literal physical movement."}
+{"id": "37", "label": "true", "reason": "In this sentence, 'paraded it to the whole world' clearly involves the agent causing the object (it) to move, or be displayed, in a directed and literal way."}
+{"id": "860", "label": "false", "reason": "The use of 'wine' here appears to be a typographical error for 'win' and does not denote a literal motion of an object."}
+{"id": "898", "label": "false", "reason": "Eliciting an answer does not involve a literal physical motion of an object; it is a communicative action."}
+{"id": "125", "label": "false", "reason": "Even though 'remanding him in custody' involves sending someone somewhere, it is a legal process and not a literal spatial movement in the sense required."}
+{"id": "23", "label": "false", "reason": "Mislabeling outrage is a cognitive and communicative action, not one that causes a physical object to move."}
+{"id": "839", "label": "true", "reason": "Chiseling 'it off the wall' involves deliberately causing the object to detach and move away from its fixed position, meeting the criteria of a caused-motion construction."}
+{"id": "976", "label": "true", "reason": "The phrase 'swoop her off her feet' explicitly indicates the agent causing her (the object) to be moved from her position (her feet) to another state."}
+{"id": "101", "label": "false", "reason": "Cohabiting does not involve an action that causes an object to move from one location to another."}
+{"id": "115", "label": "false", "reason": "Snapping something in half refers to breaking it rather than moving it along a spatial path."}
+{"id": "435", "label": "false", "reason": "Grudging someone is an emotional state and does not describe causing an object to move."}
+{"id": "950", "label": "false", "reason": "The term 'pigeon-holed himself' is metaphorical, describing being categorised, not a literal movement of an object."}
+{"id": "120", "label": "false", "reason": "Flare in this context refers to a bodily expression (nostrils flaring) rather than moving the nostrils from one location to another."}
+{"id": "384", "label": "false", "reason": "Dodge refers to avoiding something rather than causing the object to move along a specific spatial trajectory."}
+{"id": "47", "label": "false", "reason": "Drenching refers to saturating with liquid and does not involve causing an object to move from one place to another."}
+{"id": "171", "label": "false", "reason": "Colouring something changes its appearance rather than moving it; there is no literal motion involved."}
+{"id": "317", "label": "false", "reason": "Shearing something in half involves cutting it, not moving it from one location to another."}
+{"id": "324", "label": "false", "reason": "Remerging to Macintosh HD, likely a computer operation, does not constitute a literal physical movement of an object along a spatial path."}
+{"id": "880", "label": "false", "reason": "Sickening is an emotional or physical reaction and does not involve transferring a physical object from one location to another."}
+{"id": "263", "label": "false", "reason": "Disabling in settings is a configuration change rather than an action that causes physical motion."}
+{"id": "145", "label": "false", "reason": "The phrase 'reverse robin-hooded' is a non-standard slang expression and does not describe a literal spatial motion of the system."}
+{"id": "43", "label": "false", "reason": "Muster in this instance means to gather or summon rather than causing an object to move along a specified direction."}
+{"id": "504", "label": "false", "reason": "Wallowing inside your head is a figurative expression and does not involve any physical movement of an object."}
+{"id": "86", "label": "false", "reason": "Shredding on a guitar refers to playing and does not involve causing the object to move physically."}
+{"id": "376", "label": "false", "reason": "Gesticulation during a speech involves hand movements by the agent, but it is not about moving a separate direct object along a spatial path."}
+{"id": "530", "label": "false", "reason": "Blundering a queen in a chess game is about making a mistake with a piece rather than causing that piece to move along a directed spatial path."}
+{"id": "984", "label": "false", "reason": "Slouching the back cushions describes them sagging over time, not being deliberately moved by an agent in a specific direction."}
+```

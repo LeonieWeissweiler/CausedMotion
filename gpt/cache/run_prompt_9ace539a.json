@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 318, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "This is a negative example because while the vehicle is described as vibrating, it is not moving to a physical location, but rather changing state to pieces, which implies destruction rather than movement to or through a destination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029422499999999996
+```jsonl
+{"id": 151, "sentence": "Peers his head from the bush and tilts his head Mira ....", "reason": "This is a negative example because while the subject's head is peering from the bush, it does not describe any motion of the head itself towards a destination. Instead, it describes the head's position relative to the bush.", "label": "false"}
+```

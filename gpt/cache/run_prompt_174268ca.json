@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 361, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "This is a negative example because while blood is produced as a result of weeping, it is not moving to a location; 'in Gethsemane' describes a location but does not indicate any literal motion of the blood.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000325575
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because the act of pitching does not cause the idea to move towards them; rather, it describes the act of presenting or suggesting the idea.", "label": "false"}
+```

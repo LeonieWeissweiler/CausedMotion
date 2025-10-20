@@ -1,0 +1,4 @@
+0.000345
+```jsonl
+{"id": 35, "sentence": "You know , If an actual earthquake happened and trembled all those CDs on the floor , I would spend the week reorganizing the entire collection .", "reason": "This is a negative example because while the CDs may shake or move slightly due to the tremble of the earthquake, the verb \"tremble\" does not imply that the CDs are caused to move in a direction specified by the prepositional phrase \"on the floor\". Instead, it describes a state of shaking that does not correspond to a caused-motion construction.", "label": "false"}
+```

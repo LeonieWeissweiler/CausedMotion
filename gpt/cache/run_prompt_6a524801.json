@@ -1,0 +1,5 @@
+0.0031971500000000006
+0.006394300000000001
+```json
+{"id": 303, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "The verb 'hypothesize' does not imply causing physical motion of an object. Here, 'increase' is an abstract concept and not moving in a literal spatial sense; thus, this is not a caused-motion construction.", "label": "false"}
+```

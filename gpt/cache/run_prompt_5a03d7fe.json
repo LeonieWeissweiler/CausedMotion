@@ -1,0 +1,9 @@
+0.000442725
+0.00088545
+```jsonl
+{"id": 242, "sentence": "In the master year you specialize yourself in a certain area of law .", "reason": "This is a negative example because 'specialize' does not imply any physical movement of the direct object 'yourself'; it refers to focusing expertise on a specific area instead.", "label": "false"}
+{"id": 42, "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "This is a negative example because while air might be moving through a liquid, it is not being caused to move in a directed way that involves a distinct prepositional destination; 'through it' does not indicate a movement in a specific direction related to a physical object.", "label": "false"}
+{"id": 60, "sentence": "Now you 're politicizing it in much the same way .", "reason": "This is a negative example because 'politicizing' does not involve any physical movement of 'it'; it is about changing the context or framing of the subject rather than causing it to move physically.", "label": "false"}
+{"id": 192, "sentence": "If all else fails they can fly her up and jettison her in the air just in case .", "reason": "This is a positive example because 'jettison' indicates that 'her' is being caused to move to a new location 'in the air', qualifying as caused-motion construction.", "label": "true"}
+{"id": 422, "sentence": "This is why we adjudicate cases in independent courts , not in the court of public opinion , or god forbid Reddit .", "reason": "This is a negative example because 'adjudicate' refers to the process of making a judgment in a legal context and does not involve any physical movement of the direct object 'cases'.", "label": "false"}
+```

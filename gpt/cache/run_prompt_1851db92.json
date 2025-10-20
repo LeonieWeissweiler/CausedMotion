@@ -1,0 +1,4 @@
+0.00032669999999999997
+```jsonl
+{"id": 400, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example because the praise is not physically moving; it is described in a metaphorical sense of admiration rather than an actual movement towards Castro.", "label": "false"}
+```

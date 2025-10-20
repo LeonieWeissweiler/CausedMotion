@@ -1,0 +1,5 @@
+0.00032775
+0.0006555
+```jsonl
+{"id": 453, "sentence": "The NFL has legislated them out of existence .", "reason": "This is a negative example because legislating them out of existence implies changing their state or status rather than causing them to move to a specific physical location. Existence is not a physical destination.", "label": "false"}
+```

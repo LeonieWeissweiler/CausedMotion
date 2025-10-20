@@ -1,0 +1,5 @@
+0.000334425
+0.00066885
+```jsonl
+{"id": 265, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This is a positive example because the action of hopping the wall is causing the wall to move into the alley, indicating a literal motion from one location to another.", "label": true}
+```

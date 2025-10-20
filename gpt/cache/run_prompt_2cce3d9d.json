@@ -1,0 +1,4 @@
+0.000295575
+```jsonl
+{"id": 19, "sentence": "Supposedly \" Fixed units getting stuck if you embark them on ships . \"", "reason": "This is a negative example because while the sentence mentions embarking units on ships, it does not indicate that the units are caused to physically move. The statement is more about the action of embarking rather than a literal movement of the units.", "label": "false"}
+```

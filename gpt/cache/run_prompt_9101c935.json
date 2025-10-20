@@ -1,0 +1,4 @@
+0.0003357
+```jsonl
+{"id": 216, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "This is a positive example because the characters are causing me to move into their van.", "label": "true"}
+```

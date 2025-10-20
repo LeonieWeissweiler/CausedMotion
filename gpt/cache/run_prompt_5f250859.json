@@ -1,0 +1,5 @@
+0.00033435
+0.0006687
+```jsonl
+{"id": 438, "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them .", "reason": "This is a negative example because while the water is trickling, it is not moving 'them' – the cats are already in place and the water is just being applied over them without causing any actual movement of the cats.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000339075
+0.00067815
+```jsonl
+{"id": 262, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up.", "reason": "This is a negative example because while the verb 'mate' suggests a connection between the engine and transmission, it does not describe a physical movement of the engine or the transmission to a destination. Instead, it indicates a process of joining two components, which does not fit the definition of caused-motion construction.", "label": "false"}
+```

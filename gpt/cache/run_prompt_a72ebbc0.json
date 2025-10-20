@@ -1,0 +1,5 @@
+0.00328625
+0.0065725
+```
+{"id": 237, "sentence": "they reverted it to the original state", "reason": "This sentence describes a change in state rather than a literal physical movement. The verb 'revert' indicates returning something to a former condition, and the 'original state' is not a physical location, so the construction does not qualify as a caused-motion instance.", "label": "false"}
+```

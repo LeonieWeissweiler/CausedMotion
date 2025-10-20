@@ -1,0 +1,5 @@
+0.0003357
+0.0006714
+```jsonl
+{"id": 97, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers .", "reason": "This is a negative example because while 'stumble' can imply physical movement, in this context it refers to unexpectedly entering into an interaction, which does not involve the physical movement of the direct object 'yourself' into a physical location.", "label": "false"}
+```

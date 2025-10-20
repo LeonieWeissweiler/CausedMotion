@@ -1,0 +1,5 @@
+0.00032707499999999997
+0.0006541499999999999
+```jsonl
+{"id": 352, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because pleading is an act that does not involve physical movement of the direct object 'fifth' to a location indicated by the prepositional phrase 'to both questions'.", "label": "false"}
+```

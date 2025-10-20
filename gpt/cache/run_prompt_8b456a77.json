@@ -1,0 +1,9 @@
+0.000435375
+0.00087075
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because pitching an inning does not involve moving the inning to a different location; rather, it refers to the act of participating in the game.", "label": "false"}
+{"id": 267, "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day .", "reason": "This is a positive example because hopping the fence involves moving over it and into the property, indicating a literal motion.", "label": "true"}
+{"id": 485, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a negative example because while nipping involves an action, it does not specify a literal movement of the direct object 'face' to a new location; rather it describes an interaction without motion.", "label": "false"}
+{"id": 233, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'to death' describes a state rather than a physical location, so the direct object doesn't actually move anywhere.", "label": "false"}
+{"id": 261, "sentence": "Great shot , and also , if I may venture an opinion on such matters , one of the nicest backsides I have seen .", "reason": "This is a negative example because venturing an opinion does not involve physically moving the opinion anywhere; it is an abstract action without literal motion.", "label": "false"}
+```

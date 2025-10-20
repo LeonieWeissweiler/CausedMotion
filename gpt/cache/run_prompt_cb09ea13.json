@@ -1,0 +1,4 @@
+0.000305625
+```jsonl
+{"id": 281, "sentence": "If left unchecked , your brake can permanently rust itself into place and the only way to fix it if it gets too far gone is by replacing the entire FSB and getting another brake .", "reason": "This is a negative example because the phrase 'rust itself into place' describes a state of being rather than a motion towards a physical location. Rusting is a process of deterioration rather than an active movement to a different location, indicating that there is no literal motion involved.", "label": false}
+```

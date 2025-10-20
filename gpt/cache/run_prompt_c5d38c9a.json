@@ -1,0 +1,54 @@
+0.028923400000000002
+0.057846800000000004
+```
+{"id": 442, "reason": "The speaker is actively routing the wire (it) through the holes, causing it to move along a literal physical path.", "label": "true"}
+{"id": 311, "reason": "Polarizing people into camps is a figurative use; it does not involve moving a physical object along a spatial path.", "label": "false"}
+{"id": 36, "reason": "Although set in a dream, the construction 'bewitched me into bed' treats the bed as a physical destination the speaker is moved to, fulfilling the literal movement requirement.", "label": "true"}
+{"id": 331, "reason": "The use of 'progress' here is metaphorical about advancement rather than causing literal physical motion along a path.", "label": "false"}
+{"id": 349, "reason": "Centering the ball towards the net involves directing a physical object (the ball) to move in a specified direction.", "label": "true"}
+{"id": 472, "reason": "Gossiping someone 'out of town' is used idiomatically and does not actually involve moving a physical object along a spatial trajectory.", "label": "false"}
+{"id": 136, "reason": "Nodding one's head involves a physical movement of the head in a specific direction, matching the caused-motion construction.", "label": "true"}
+{"id": 343, "reason": "Divorcing oneself from reality is a metaphorical expression and does not involve physical motion.", "label": "false"}
+{"id": 107, "reason": "Hobbling oneself to the bathroom clearly involves moving one’s body (the direct object) toward a physical destination.", "label": "true"}
+{"id": 181, "reason": "Externalizing costs is an abstract, metaphorical concept rather than causing literal physical movement.", "label": "false"}
+{"id": 189, "reason": "Crumbling something to dust represents a transformation into a different state rather than physically moving it from one location to another.", "label": "false"}
+{"id": 83, "reason": "In this context, 'squat' refers to performing an exercise rather than causing an object to move in space; the direct object isn’t being displaced.", "label": "false"}
+{"id": 186, "reason": "Crumbling it in your hands describes breaking it down rather than moving it from one location to another.", "label": "false"}
+{"id": 325, "reason": "The description of vibrating small bones inside your ear is a depiction of internal movement without an external, directional relocation, and lacks an intentional, spatially-directed cause.", "label": "false"}
+{"id": 232, "reason": "Partying oneself 'to death' is a hyperbolic, metaphorical expression and does not involve any literal physical movement toward a destination.", "label": "false"}
+{"id": 489, "reason": "Spiraling 'out of control' here is figurative and describes a state rather than a deliberate, directional physical movement.", "label": "false"}
+{"id": 449, "reason": "Trickling water over the cats causes water to physically flow over them in a literal directional manner.", "label": "true"}
+{"id": 51, "reason": "Bubbling soda onto the counter involves the soda moving from its container onto the counter in a literal, physical way.", "label": "true"}
+{"id": 480, "reason": "Thinning something out 'to the same consistency' refers to changing its properties rather than causing it to move to a specific location.", "label": "false"}
+{"id": 435, "reason": "Superseding state law is a legal or hierarchical notion and does not involve physically moving an object from one location to another.", "label": "false"}
+{"id": 148, "reason": "Stomping the snow off her boots causes the snow to be physically dislodged and moved off the boots, a clear instance of literal movement.", "label": "true"}
+{"id": 395, "reason": "Dribbling the ball 'at stupid speed' indicates a manner of movement rather than directing the ball to a new location; 'at speed' specifies velocity, not a spatial destination.", "label": "false"}
+{"id": 116, "reason": "Priming people 'towards that thought' is metaphorical and does not involve any literal physical movement of an object.", "label": "false"}
+{"id": 338, "reason": "Persecuting Christians in America is a figurative or socio-political action and does not directly cause physical movement to a specified location.", "label": "false"}
+{"id": 23, "reason": "Using 'disappear' in this context is a metaphor for vanishing rather than indicating a physical movement of people from one place to another.", "label": "false"}
+{"id": 35, "reason": "Trembling CDs on the floor due to an earthquake describes shaking in place rather than causing the CDs to move from one location to another.", "label": "false"}
+{"id": 360, "reason": "Weeping a tear 'into my beard' involves the tear moving from its point of origin into contact with the beard in a literal, physical sense.", "label": "true"}
+{"id": 98, "reason": "Marching 'us into every war' is a figurative political expression; 'war' here is a state or condition rather than a literal physical destination.", "label": "false"}
+{"id": 295, "reason": "Tanning someone 'into leather' is a process of transformation rather than a process in which the direct object is physically moved along a spatial path.", "label": "false"}
+{"id": 185, "reason": "Crumbling them 'into the bowl' describes breaking something down and changing its form rather than physically moving it from one place to another.", "label": "false"}
+{"id": 316, "reason": "Pioneering advances in medicine is about initiating developments, not causing a physical object to travel to a location.", "label": "false"}
+{"id": 321, "reason": "Vibrating something 'into place' implies that the vibration causes the object to move and settle into a designated position, fulfilling the literal caused-motion criteria.", "label": "true"}
+{"id": 424, "reason": "Inventorying everything in a car involves taking stock of items rather than causing any of them to move to a new location.", "label": "false"}
+{"id": 150, "reason": "Peering one's head down the stairs is primarily an act of looking rather than moving the head along a spatial trajectory in the way the caused-motion construction requires.", "label": "false"}
+{"id": 282, "reason": "Rusting a car 'to the bone' refers to a chemical transformation rather than a physical relocation of the car.", "label": "false"}
+{"id": 40, "reason": "Coupling 'this' to a 'fact' is abstract and involves joining ideas rather than causing physical motion.", "label": "false"}
+{"id": 193, "reason": "Crumbling something 'through my fingers' describes a transformative, disintegrative process rather than moving it from one location to another.", "label": "false"}
+{"id": 63, "reason": "Politicizing something 'at every opportunity' is an abstract, metaphorical notion and does not involve literal physical movement.", "label": "false"}
+{"id": 274, "reason": "Hopping the back wall into an alley refers to the speaker’s own movement; the wall (the direct object) is static and not actually being moved by the agent.", "label": "false"}
+{"id": 235, "reason": "Redlining it 'in every gear' refers to operating or driving conditions rather than causing the direct object to move to a new spatial location.", "label": "false"}
+{"id": 373, "reason": "Blasting it 'from orbit' describes an attack launched from a position rather than moving the object along a spatial path as a result of the agent’s action.", "label": "false"}
+{"id": 22, "reason": "The phrase 'disappears people' is used figuratively to indicate making people vanish and does not involve physically moving them to a destination.", "label": "false"}
+{"id": 413, "reason": "Spiraling 'in the wrong direction' here is used metaphorically to describe deterioration in quality, not an actual, literal movement to a physical location.", "label": "false"}
+{"id": 135, "reason": "Although nodding the head is a physical movement, in 'nodded me towards the door' the subject is not causing the direct object (a person) to move; it is merely giving a directional signal.", "label": "false"}
+{"id": 309, "reason": "Thinning a deck to 56 cards is a process of reducing quantity rather than moving the deck to a different physical location.", "label": "false"}
+{"id": 176, "reason": "A trans Ranger 'chugging itself up a hill' clearly involves the vehicle moving upward along a hill in a literal, physical manner.", "label": "true"}
+{"id": 433, "reason": "Adjudicating cases in courts refers to a legal process and does not involve causing any physical object to move along a spatial path.", "label": "false"}
+{"id": 183, "reason": "Conforming 'us to His image' is a metaphorical use implying shaping character, not physically moving someone from one location to another.", "label": "false"}
+{"id": 49, "reason": "Bubbling something 'under the liquid' in this context is ambiguous, but it appears to refer to a process (creating bubbles) rather than causing a physical object to travel from one place to another.", "label": "false"}
+{"id": 194, "reason": "Dotting foundation on the face involves applying the makeup so that it spreads over the skin, a process analogous to the positive example of 'caking makeup' on the face, thereby involving physical movement onto a surface.", "label": "true"}
+```

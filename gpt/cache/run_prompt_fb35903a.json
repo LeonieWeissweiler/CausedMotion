@@ -1,0 +1,4 @@
+0.00029909999999999995
+```jsonl
+{"id": 404, "sentence": "The gearhead friend who was installing my engine damn near drooled himself to death when he found it .", "reason": "This is a negative example because 'to death' refers to a state rather than a physical location. The drooling does not cause the direct object to move to a specific location; instead, it suggests a consequence (a state) rather than an actual motion.", "label": false}
+```

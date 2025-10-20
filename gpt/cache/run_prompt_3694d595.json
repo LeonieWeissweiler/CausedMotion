@@ -1,0 +1,5 @@
+0.0033055
+0.006611
+```
+{"id": 341, "sentence": "I shall indulge you in this fantasy .", "reason": "This sentence does not depict a literal motion of an object. Although it contains a subject, verb, direct object, and prepositional phrase, 'indulge you in this fantasy' is metaphorical and does not indicate that 'you' is being physically moved into a 'fantasy'.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 53, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack .", "reason": "This is a negative example because the apples are not moving from the orchard; foraging does not imply that the apples themselves are being caused to move in the described direction, rather it suggests gathering without a clear direction of motion.", "label": false}
+```

@@ -1,0 +1,56 @@
+0.01868125
+0.0373625
+Here is the classification of the sentences based on the caused-motion construction definition:
+
+```jsonl
+{"id": 442, "label": true, "reason": "This is a positive example because the 'wire' is moving 'through the holes,' which satisfies the caused-motion construction."}
+{"id": 311, "label": false, "reason": "This is a negative example because 'polarizing people into camps' is metaphorical and does not involve physical movement."}
+{"id": 36, "label": false, "reason": "This is a negative example because being 'bewitched into bed' is metaphorical and does not involve literal physical movement."}
+{"id": 331, "label": false, "reason": "This is a negative example because 'progressing you on the path' is metaphorical rather than literal physical movement."}
+{"id": 349, "label": true, "reason": "This is a positive example because 'center the ball towards the net' involves causing the ball to move in a specific direction."}
+{"id": 472, "label": false, "reason": "This is a negative example because 'gossiping you out of town' is metaphorical and not literal movement."}
+{"id": 136, "label": false, "reason": "This is a negative example because 'nodding my head at you' describes a gesture and not motion in a specific direction."}
+{"id": 343, "label": false, "reason": "This is a negative example because 'divorce yourself from reality' is metaphorical and does not involve physical movement."}
+{"id": 107, "label": true, "reason": "This is a positive example because 'hobbling myself to the bathroom' involves physical motion caused by the subject."}
+{"id": 181, "label": false, "reason": "This is a negative example because 'externalizing costs to the taxpayer' is metaphorical and does not involve physical motion."}
+{"id": 189, "label": false, "reason": "This is a negative example because 'crumble it to dust' describes a change of state rather than motion."}
+{"id": 83, "label": false, "reason": "This is a negative example because 'squat something outside the gym' involves a location but does not involve caused motion."}
+{"id": 186, "label": false, "reason": "This is a negative example because 'crumble it in your hands' describes a change of state rather than motion of the object."}
+{"id": 325, "label": false, "reason": "This is a negative example because 'vibrating small bones inside your ear' does not involve motion across space."}
+{"id": 232, "label": false, "reason": "This is a negative example because 'party yourself to death' is metaphorical and does not involve actual motion."}
+{"id": 489, "label": false, "reason": "This is a negative example because 'spiral it out of control' is metaphorical and does not involve physical movement."}
+{"id": 449, "label": true, "reason": "This is a positive example because 'trickling water over them' involves causing motion of the water onto the subjects."}
+{"id": 51, "label": true, "reason": "This is a positive example because the sentence describes soda physically moving onto the counter."}
+{"id": 480, "label": false, "reason": "This is a negative example because 'thin it out to the same consistency' describes a change of state rather than caused motion."}
+{"id": 435, "label": false, "reason": "This is a negative example because 'superseding state law in cases' is metaphorical and does not involve motion."}
+{"id": 148, "label": true, "reason": "This is a positive example because 'stomping the snow off her boots' describes snow being physically dislodged and moved."}
+{"id": 395, "label": false, "reason": "This is a negative example because 'dribbling the ball at speed' describes ongoing action rather than caused motion in a specific direction."}
+{"id": 116, "label": false, "reason": "This is a negative example because 'priming people towards a thought' is metaphorical and involves no physical motion."}
+{"id": 338, "label": false, "reason": "This is a negative example because 'persecute Christians in America' involves no motion but rather a state or action occurring in a location."}
+{"id": 23, "label": true, "reason": "This is a positive example because 'disappear people to Guantanamo' involves causing their physical relocation."}
+{"id": 35, "label": true, "reason": "This is a positive example because the sentence describes physical movement of CDs onto the floor."}
+{"id": 360, "label": true, "reason": "This is a positive example because 'wept a tear into my beard' involves the literal motion of the tear."}
+{"id": 98, "label": true, "reason": "This is a positive example because 'march us into every war' involves literal physical movement described."}
+{"id": 295, "label": false, "reason": "This is a negative example because 'tanned them into leather' describes a transformation rather than motion towards a location."}
+{"id": 185, "label": true, "reason": "This is a positive example because 'crumble them into the bowl' involves causing physical fragments to move into the bowl."}
+{"id": 316, "label": false, "reason": "This is a negative example because 'pioneering advances in medicine' is metaphorical, not indicating motion."}
+{"id": 321, "label": true, "reason": "This is a positive example because 'vibrating it into place' involves causing something to move into position through vibrations."}
+{"id": 424, "label": false, "reason": "This is a negative example because 'inventory everything in the car' involves no movement, only possession or placement."}
+{"id": 150, "label": false, "reason": "This is a negative example because 'peering my head down the stairs' describes a position or direction rather than caused motion."}
+{"id": 282, "label": false, "reason": "This is a negative example because 'rust a car to the bone' is metaphorical and involves no physical motion."}
+{"id": 40, "label": false, "reason": "This is a negative example because 'couple this to the fact' is metaphorical and does not involve movement."}
+{"id": 193, "label": true, "reason": "This is a positive example because 'crumble it through my fingers' involves causing fragments to move through something."}
+{"id": 63, "label": false, "reason": "This is a negative example because 'politicize it at every opportunity' is metaphorical and involves no movement."}
+{"id": 274, "label": true, "reason": "This is a positive example because 'hopped the back wall into an alley' describes a physical jump into another space."}
+{"id": 235, "label": false, "reason": "This is a negative example because 'redline it in every gear' involves no physical movement or caused motion."}
+{"id": 373, "label": true, "reason": "This is a positive example because 'blast it from orbit' involves causing something to move from a high position downwards."}
+{"id": 22, "label": false, "reason": "This is a negative example because 'disappear people in the middle of the night' does not describe a caused motion with a defined direction."}
+{"id": 413, "label": false, "reason": "This is a negative example because 'spiral this in the wrong direction' is metaphorical and does not involve actual motion."}
+{"id": 135, "label": true, "reason": "This is a positive example because 'nodded me towards the door' describes caused motion (at least hypothetical) in a specific direction."}
+{"id": 309, "label": false, "reason": "This is a negative example because 'thin the deck to 56 cards' describes a reduction, not caused motion."}
+{"id": 176, "label": true, "reason": "This is a positive example because 'chug itself up a hill' describes the vehicle physically moving upwards."}
+{"id": 433, "label": false, "reason": "This is a negative example because 'adjudicate cases in court' describes a legal process and not physical motion."}
+{"id": 183, "label": false, "reason": "This is a negative example because 'conform us to His image' is metaphorical and does not involve motion."}
+{"id": 49, "label": false, "reason": "This is a negative example because 'bubble it under the liquid' involves movement but the prepositional phrase 'under' lacks directionality."}
+{"id": 194, "label": true, "reason": "This is a positive example because 'dot foundation on my face' describes physically placing something onto another surface."}
+```

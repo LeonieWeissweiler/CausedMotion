@@ -1,0 +1,5 @@
+0.00033015
+0.0006603
+```jsonl
+{"id": 348, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because while tears may flow as a result of weeping, the tears are not moving toward a specific physical destination, but rather the 'at' is indicating a state rather than a motion.", "label": false}
+```

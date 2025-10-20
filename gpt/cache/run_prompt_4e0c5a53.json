@@ -1,0 +1,5 @@
+0.003994650000000001
+0.007989300000000001
+```
+{"id": 251, "sentence": "Then I box them in cardboard boxes .", "reason": "The sentence describes the speaker causing the objects ('them') to be moved into a destination (cardboard boxes). The prepositional phrase 'in cardboard boxes' indicates the target location, meaning the objects are moved into the boxes, which fits the caused-motion construction.", "label": "true"}
+```

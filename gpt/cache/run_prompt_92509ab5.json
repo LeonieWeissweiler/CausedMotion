@@ -1,0 +1,4 @@
+0.00033037499999999994
+```jsonl
+{"id": 378, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because 'hospitalized' describes a state of being (being in the hospital) rather than a literal motion to a location; thus, the direct object is not actually moving.", "label": "false"}
+```

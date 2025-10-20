@@ -1,0 +1,5 @@
+0.0033055000000000003
+0.0066110000000000006
+```
+{"id": 167, "sentence": "My standard trans Ranger could chug itself up a hill on its own with no throttle applied if you gently released the clutch.", "reason": "This sentence describes the trans Ranger causing its own movement up a hill, fulfilling the caused-motion construction where the object (itself) moves in the direction specified by the preposition 'up'.", "label": "true"}
+```

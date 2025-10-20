@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 41, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because while 'chat' may imply extensive talking, the ears themselves are not moving; it's a figurative expression and does not describe any physical motion of the direct object.", "label": "false"}
+```

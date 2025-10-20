@@ -1,0 +1,54 @@
+0.013222550000000001
+0.026445100000000003
+```
+{"id": 151, "label": "false", "reason": "The verb 'hope' does not cause the movement of the object; it's simply expressing a wish."}
+{"id": 276, "label": "false", "reason": "The sentence describes traveling, but the agent is moving themselves, not causing an object to move in the direction specified."}
+{"id": 48, "label": "false", "reason": "The verb 'nap' does not involve causing an object to move; it describes an action performed on a person rather than moving them to a different location."}
+{"id": 104, "label": "false", "reason": "The verb 'underrepresent' is used in an abstract sense and does not involve literal movement of an object."}
+{"id": 156, "label": "false", "reason": "The phrase 'Go Rambo on that ass' is metaphorical and does not describe an agent causing an object to physically move."}
+{"id": 62, "label": "false", "reason": "The verb 'cushion' is used to denote protection rather than causing motion of the direct object."}
+{"id": 207, "label": "true", "reason": "The verb 'sit' in this context functions like 'seat', meaning to position or move someone to a specific location (the front), thus causing a change in location."}
+{"id": 147, "label": "false", "reason": "Although the structure appears similar, 'came stock on my bike' does not clearly indicate that an agent caused the stock to move onto the bike."}
+{"id": 146, "label": "false", "reason": "The expression 'over came' is metaphorical and does not involve an agent causing literal motion of the object."}
+{"id": 299, "label": "false", "reason": "The verb 'matter' is abstract and does not indicate any caused movement."}
+{"id": 238, "label": "false", "reason": "The sentence discusses preventing a status change (becoming the Avatar) rather than causing physical motion."}
+{"id": 200, "label": "false", "reason": "The verb 'lie' here refers to deception and does not entail moving an object out of a location."}
+{"id": 272, "label": "false", "reason": "The verb 'respond' does not involve physically causing an object to move."}
+{"id": 289, "label": "false", "reason": "The verb 'sound' in this context means to produce an alarm, not to cause the movement of an object."}
+{"id": 60, "label": "false", "reason": "The verb 'sculpture' is used in the sense of carving and does not pertain to causing motion."}
+{"id": 131, "label": "false", "reason": "The verb 'die' refers to ceasing to live and does not involve causing an object to move."}
+{"id": 173, "label": "false", "reason": "The phrase 'funeral at a time' is figurative and does not demonstrate caused-motion of an object."}
+{"id": 84, "label": "false", "reason": "The use of 'flit' here is metaphorical, discussing shifting between alternatives rather than literal spatial movement caused by an agent."}
+{"id": 8, "label": "false", "reason": "The verb 'undifferentiate' is abstract and does not imply causing literal motion."}
+{"id": 368, "label": "false", "reason": "The verb 'think' does not cause any physical movement."}
+{"id": 177, "label": "false", "reason": "The verb 'argue' is abstract; it does not involve causing the direct object to move along a physical path."}
+{"id": 381, "label": "false", "reason": "The verb 'reply' in this context does not involve causing motion of the direct object."}
+{"id": 296, "label": "true", "reason": "The verb 'put' (implied in the phrase 'the order in which you put them') indicates that the agent is causing the objects to be placed in a specific order/location."}
+{"id": 18, "label": "false", "reason": "The verb 'rhyme' describes a relation between words and a beat, not an agent-caused physical movement."}
+{"id": 257, "label": "false", "reason": "The verb 'aim' means to direct or point, but it does not cause the object to move physically along the specified direction."}
+{"id": 286, "label": "false", "reason": "The instruction 'Sound it in your head' does not involve an agent causing an object to physically relocate."}
+{"id": 179, "label": "false", "reason": "The phrase 'arguing one over the other' is abstract and does not involve literal physical movement."}
+{"id": 265, "label": "false", "reason": "The verb 'laugh' does not cause the object ('you') to move; it is used idiomatically."}
+{"id": 141, "label": "false", "reason": "The verb 'accord' is employed in an abstract sense (granting liberty) and does not cause literal motion."}
+{"id": 261, "label": "false", "reason": "Although 'laugh you out of the room' is idiomatic for causing someone to leave, it is metaphorical rather than a literal caused-motion construction."}
+{"id": 266, "label": "false", "reason": "The verb 'deal' here relates to inflicting damage, not causing a physical relocation."}
+{"id": 86, "label": "false", "reason": "The use of 'flit' in 'flit that on its head' is metaphorical and does not indicate the physical movement of an object."}
+{"id": 303, "label": "false", "reason": "The verb 'breathe' as used here involves emitting fire but does not suggest causing the fire to move in a literal spatial manner."}
+{"id": 262, "label": "false", "reason": "The expression 'laugh myself to death' is figurative and does not depict an agent causing spatial movement."}
+{"id": 343, "label": "false", "reason": "The verb 'intend' describes a mental state, not the action of moving an object."}
+{"id": 30, "label": "false", "reason": "The verb 'angle' in this context is used metaphorically to mean 'approach' or 'present' rather than to physically alter position."}
+{"id": 115, "label": "false", "reason": "The verb 'actioning change' relates to implementing adjustments, not causing the direct object to move to a new location."}
+{"id": 132, "label": "false", "reason": "The instruction 'Die a horrible painful death' is about an event happening to a subject, not an agent causing an object to move."}
+{"id": 281, "label": "false", "reason": "The verb 'retire' in this context means to stop using something and does not involve causing motion."}
+{"id": 242, "label": "false", "reason": "The verb 'suspect' is a cognitive action and does not involve any physical relocation."}
+{"id": 306, "label": "false", "reason": "The description 'leans her head on his shoulder' denotes a static positioning rather than the agent causing the head to move to a new location."}
+{"id": 171, "label": "false", "reason": "The phrase 'happened 2 games in a row' is temporal and does not tie to an agent causing movement."}
+{"id": 102, "label": "false", "reason": "The verb 'debug' is entirely technical and abstract; no object is being moved in a literal, physical sense."}
+{"id": 361, "label": "false", "reason": "Although 'jump ship' might evoke a physical image, it is used idiomatically here and does not describe an agent causing the movement of the ship."}
+{"id": 182, "label": "false", "reason": "The phrase 'fell me in love' is a metaphorical usage of 'fall' and does not involve literal motion."}
+{"id": 398, "label": "false", "reason": "The verb 'account' is used in a technical context rather than describing an agent-caused movement."}
+{"id": 349, "label": "false", "reason": "The verb 'stand' in this context is stative and does not indicate an action moving an object."}
+{"id": 323, "label": "false", "reason": "The phrase 'wait tables' means to serve and does not involve causing physical movement in the sense of the caused-motion construction."}
+{"id": 342, "label": "false", "reason": "The verb 'intend' here refers to a mental state and does not involve causing movement."}
+{"id": 268, "label": "false", "reason": "The verb 'deal' in this context refers to damage and does not involve an agent causing an object to relocate."}
+```

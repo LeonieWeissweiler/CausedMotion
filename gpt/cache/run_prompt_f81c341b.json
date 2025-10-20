@@ -1,0 +1,53 @@
+0.0008060249999999999
+```jsonl
+{"id": 104, "sentence": "marched them towards enemy", "reason": "The subject 'marched' indicates that an agent is causing 'them' to move in the direction specified by 'towards enemy'.", "label": "true"}
+{"id": 206, "sentence": "jettison it near guys", "reason": "The verb 'jettison' implies the action of throwing an object ('it') which includes a movement toward 'near guys'.", "label": "true"}
+{"id": 354, "sentence": "struggle itself to death", "reason": "This sentence does not describe an agent causing an object to move; the action is metaphorical rather than literal.", "label": "false"}
+{"id": 200, "sentence": "jettison everything in hangar", "reason": "The verb 'jettison' indicates that the subject causes 'everything' to move out of the 'hangar', making it an instance of caused-motion.", "label": "true"}
+{"id": 62, "sentence": "politicizing it in way", "reason": "This verb does not indicate any physical movement of the object; it is more about influencing or changing perspective, thus metaphorical.", "label": "false"}
+{"id": 242, "sentence": "apologizes them to death", "reason": "This is a metaphorical usage; there's no physical motion caused by an agent.", "label": "false"}
+{"id": 67, "sentence": "rot brain on internet", "reason": "This sentence does not denote motion in a literal sense; rather, it speaks to a gradual deterioration, which is metaphorical.", "label": "false"}
+{"id": 109, "sentence": "prioritised it over things", "reason": "There is no physical movement of an object; this refers to a preference, making it metaphorical.", "label": "false"}
+{"id": 296, "sentence": "intersperse English into conversation", "reason": "The verb 'intersperse' indicates the action of inserting or mixing, which implies movement into a location but in a non-physical sense.", "label": "false"}
+{"id": 415, "sentence": "chipped tooth in half", "reason": "This implies breaking but does not indicate causing the tooth to move to a different location; it's an action on the object rather than a caused motion.", "label": "false"}
+{"id": 121, "sentence": "Grinned Themselves to Death", "reason": "This is a metaphorical expression, and there is no agent causing a literal object to move.", "label": "false"}
+{"id": 267, "sentence": "poops balls onto bed", "reason": "The verb 'poops' clearly shows the creature causing the balls to move and land on the bed, indicating caused-motion.", "label": "true"}
+{"id": 169, "sentence": "hemmed them to length", "reason": "While 'hemmed' indicates an action taken on them, it does not imply causing them to move in a literal physical direction, thus not a caused-motion instance.", "label": "false"}
+{"id": 383, "sentence": "burp smoke in class", "reason": "This sentence implies an expulsion (burp) of smoke, which could suggest movement in a non-literal sense, not qualifying as caused motion.", "label": "false"}
+{"id": 34, "sentence": "grounds it in reality", "reason": "This is metaphorical, indicating a figurative grounding rather than actual movement of an object.", "label": "false"}
+{"id": 364, "sentence": "retreating troops from Ukraine", "reason": "This describes the action of troops moving away from a place, but here 'retreating' is passive rather than caused-motion.", "label": "false"}
+{"id": 30, "sentence": "budge me from position", "reason": "While 'budge' indicates a small movement, it does not imply a literal action on an object causing it to move elsewhere.", "label": "false"}
+{"id": 402, "sentence": "drool it into mouth", "reason": "This indicates a verb 'drool' that does imply the action leads to movement into the mouth, indicating caused motion.", "label": "true"}
+{"id": 463, "sentence": "flushes water out of body", "reason": "The action of 'flushes' indicates causing 'water' to move out from within the body, making it a caused motion.", "label": "true"}
+{"id": 356, "sentence": "struggled way through school", "reason": "This does not indicate a physical movement of an entity caused by an agent; it refers to an experience.", "label": "false"}
+{"id": 384, "sentence": "burping him on shoulder", "reason": "The verb 'burping' does not indicate a physical action causing someone or something to move; it's more descriptive than literal here.", "label": "false"}
+{"id": 10, "sentence": "pitch them over walls", "reason": "The verb 'pitch' suggests causing 'them' to move in a direction specified ('over walls'), making it a clear instance of caused-motion.", "label": "true"}
+{"id": 173, "sentence": "chugged it through straw", "reason": "The verb 'chugged' implies a clear action of movement of 'it' through the straw, indicating caused motion.", "label": "true"}
+{"id": 344, "sentence": "center it on page", "reason": "This indicates arranging or moving 'it' into a position on a page, qualifying as caused-motion.", "label": "true"}
+{"id": 115, "sentence": "prime coils through holes", "reason": "This indicates an action that causes 'coils' to move through 'holes', qualifying as caused-motion.", "label": "true"}
+{"id": 365, "sentence": "loan money to people", "reason": "While 'loan' describes a transfer of something, it does not imply physical movement of an object in the direction specified.", "label": "false"}
+{"id": 61, "sentence": "react metal onto wafer", "reason": "This phrase involves a physical chemistry action rather than a clear caused motion involving an object moving in a literal direction.", "label": "false"}
+{"id": 231, "sentence": "speculated this in thread", "reason": "The verb 'speculated' does not denote any physical movement of an object.", "label": "false"}
+{"id": 264, "sentence": "covert it to format", "reason": "This indicates a change of state or format rather than a movement in a physical sense.", "label": "false"}
+{"id": 224, "sentence": "rained arrows from sky", "reason": "The verb 'rained' describes a natural occurrence but indicates arrows falling down rather than a causal action by a subject moving an object.", "label": "false"}
+{"id": 314, "sentence": "shocking him onto ground", "reason": "This implies causing 'him' to fall down onto the ground, indicating caused motion.", "label": "true"}
+{"id": 358, "sentence": "weeped oil from cover", "reason": "This describes an oil seeping out but doesn't illustrate an agent causing an object to move to a different physical location.", "label": "false"}
+{"id": 159, "sentence": "gossip love into existence", "reason": "This is metaphorical, indicating creation rather than a literal motion of an object.", "label": "false"}
+{"id": 102, "sentence": "march army on Rome", "reason": "The verb 'march' implies causing an entire 'army' to move in the direction of 'Rome', indicating caused motion.", "label": "true"}
+{"id": 312, "sentence": "inferred that from comment", "reason": "This sentence does not indicate any physical movement or an agent causing an object to move.", "label": "false"}
+{"id": 374, "sentence": "blast them from distance", "reason": "The verb 'blast' suggests causing 'them' to move or react from a distance, indicating caused motion.", "label": "true"}
+{"id": 491, "sentence": "chip piece off of rock", "reason": "This indicates an action on the rock that doesn't involve moving the chip in a specific direction, but an act of removing things instead.", "label": "false"}
+{"id": 339, "sentence": "debut it to crowd", "reason": "This doesn't imply physical movement; it refers to introducing something rather than moving it physically.", "label": "false"}
+{"id": 376, "sentence": "blasted hole through wall", "reason": "This indicates an action causing damage resulting in a hole but does not illustrate an object being moved in a literal sense.", "label": "false"}
+{"id": 84, "sentence": "startled me off bike", "reason": "This indicates a change in state (being startled) but does not describe a literal motion that an agent caused.", "label": "false"}
+{"id": 281, "sentence": "rust itself into place", "reason": "This does not imply a moving action caused by an external agent; it refers more to the gradual process of rusting.", "label": "false"}
+{"id": 243, "sentence": "unsubscribe channel into ground", "reason": "This expression does not imply physical motion but rather refers to canceling a subscription metaphorically.", "label": "false"}
+{"id": 65, "sentence": "wrong someone from Afghanistan", "reason": "This does not denote any physical movement of an object; instead, it refers more to a figurative action of being mistaken.", "label": "false"}
+{"id": 64, "sentence": "tormented me in school", "reason": "This refers to mental torment rather than significant physical motion caused by an agent.", "label": "false"}
+{"id": 272, "sentence": "hop fence in yard", "reason": "The verb 'hop' indicates an action that causes oneself to move over the fence, qualifying as caused motion.", "label": "true"}
+{"id": 425, "sentence": "cataloging it in minds", "reason": "This indicates a mental action that does not imply physical motion of 'it'; instead, it discusses organizing information.", "label": "false"}
+{"id": 248, "sentence": "club it down wall", "reason": "The verb 'club' implies an action that causes 'it' to move down the wall, indicating caused motion.", "label": "true"}
+{"id": 43, "sentence": "chat you through it", "reason": "This does not involve physical action causing an object to move; it describes a form of communication without literal motion.", "label": "false"}
+{"id": 419, "sentence": "chipping it into pieces", "reason": "This indicates breaking without moving pieces physically elsewhere, thus it does not count as caused motion.", "label": "false"}
+{"id": 493, "sentence": "trickle them out to public", "reason": "The verb 'trickle' implies causing 'them' to move towards the public, indicating caused motion.", "label": "true"}
+```

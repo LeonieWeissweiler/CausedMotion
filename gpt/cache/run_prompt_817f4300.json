@@ -1,0 +1,5 @@
+0.000324675
+0.00064935
+```jsonl
+{"id": 92, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because the Americans are causing the blacks to move through the Sierra desert.", "label": "true"}
+```

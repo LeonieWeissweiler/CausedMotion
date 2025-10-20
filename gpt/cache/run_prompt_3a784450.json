@@ -1,0 +1,53 @@
+0.0007871999999999999
+```jsonl
+{"id": 56, "sentence": "forage it off the ground", "reason": "The verb 'forage' suggests searching or gathering, but it does not explicitly indicate causing motion of the direct object towards a destination.", "label": "false"}
+{"id": 24, "sentence": "disappearing people into secret torture camps", "reason": "The verb 'disappearing' suggests a metaphorical motion rather than a literal causing of motion.", "label": "false"}
+{"id": 46, "sentence": "bubbling H2S gas into Sulfuric acid", "reason": "The verb 'bubbling' indicates a process rather than a caused-motion, as there is no direct motion of an object mentioned.", "label": "false"}
+{"id": 252, "sentence": "contaminate everything in sight", "reason": "Contamination is not a literal motion of an object; it suggests a state change rather than physical movement.", "label": "false"}
+{"id": 260, "sentence": "box them in cardboard boxes", "reason": "The verb 'box' indicates that the subject causes the direct object to move into the cardboard boxes, fulfilling the definition of caused-motion.", "label": "true"}
+{"id": 70, "sentence": "rotted a hole through the bottom", "reason": "Rotting does not represent a concrete motion of an object towards a direction; it indicates decay or change.", "label": "false"}
+{"id": 462, "sentence": "startles me out of sleep", "reason": "The verb 'startles' indicates a reaction, not a literal motion involving an object being moved.", "label": "false"}
+{"id": 429, "sentence": "square it across the field", "reason": "The verb 'square' suggests an action of positioning rather than causing a motion.", "label": "false"}
+{"id": 204, "sentence": "jettison it at the most inopportune time", "reason": "The verb 'jettison' explicitly indicates causing an object to move away, fitting the definition of caused-motion.", "label": "true"}
+{"id": 298, "sentence": "recollect memories from your past", "reason": "The verb 'recollect' refers to a mental process and does not involve the physical movement of an object.", "label": "false"}
+{"id": 219, "sentence": "abduct people off the street", "reason": "The verb 'abduct' indicates causing people to move from one place to another, which fits the caused-motion definition.", "label": "true"}
+{"id": 299, "sentence": "presume guilt in all cases", "reason": "The verb 'presume' is about making a judgment and does not involve motion of a direct object.", "label": "false"}
+{"id": 134, "sentence": "Nod your head in agreement", "reason": "Nodding is a movement but does not indicate causing an object to move in a specified direction.", "label": "false"}
+{"id": 275, "sentence": "hopped my bike across some rocks", "reason": "The verb 'hopped' indicates a literal movement, fulfilling the caused-motion scenario by causing the bike to move.", "label": "true"}
+{"id": 476, "sentence": "pray the demon out of me", "reason": "The verb 'pray' does not denote a physical motion of an object; it is more metaphorical.", "label": "false"}
+{"id": 126, "sentence": "wailed that baton into said large dude's shin", "reason": "The verb 'wailed' suggests a physical action that causes the baton to move towards a specific target, thus it is caused-motion.", "label": "true"}
+{"id": 494, "sentence": "nipped it in the bud", "reason": "Nipping suggests a metaphorical action rather than speaking to the physical motion of an object.", "label": "false"}
+{"id": 443, "sentence": "wire money through your bank", "reason": "Wiring suggests a process rather than the physical motion of moving an object towards a location.", "label": "false"}
+{"id": 73, "sentence": "sprout them in paper towels", "reason": "Sprouting does not indicate moving an object; it describes growth rather than motion.", "label": "false"}
+{"id": 234, "sentence": "Designate a spot in your house", "reason": "Designating a spot does not involve causing motion; it describes a decision, not a physical act.", "label": "false"}
+{"id": 329, "sentence": "progresses you towards your goals", "reason": "Progressing does not imply a literal movement of an object; it's a more metaphorical sense.", "label": "false"}
+{"id": 202, "sentence": "jettison it from his ship", "reason": "The verb 'jettison' indicates that something is being caused to move away from a location, thus it is caused-motion.", "label": "true"}
+{"id": 255, "sentence": "escalates that to extreme levels", "reason": "Escalating involves a change of state rather than a literal motion of an object.", "label": "false"}
+{"id": 335, "sentence": "hinted it to me", "reason": "Hinting does not involve a physical movement of an object; it's an abstract process.", "label": "false"}
+{"id": 378, "sentence": "hospitalized her in the past", "reason": "While hospitalization involves a transfer of location, it does not fit the caused-motion construction as defined here.", "label": "false"}
+{"id": 382, "sentence": "burped smoke in my face", "reason": "The verb 'burped' indicates ejection of smoke but does not specify movement of a direct object.", "label": "false"}
+{"id": 367, "sentence": "dispute an item on your credit report", "reason": "Disputing is a process involving disagreement, not a physical movement of an object.", "label": "false"}
+{"id": 290, "sentence": "hassle people in the street", "reason": "Hassling indicates causing trouble, not a physical motion of an object towards another location.", "label": "false"}
+{"id": 108, "sentence": "fragment it into bite sized pieces", "reason": "Fragmenting indicates breaking into parts rather than a physical motion of an object.", "label": "false"}
+{"id": 33, "sentence": "budged a fucking inch in 30 years", "reason": "Budging implies a slight movement but does not clarify an object being caused to move towards a specified location.", "label": "false"}
+{"id": 137, "sentence": "nod it into the net", "reason": "The verb 'nod' implies physical movement of the object into a target area, fitting the caused-motion definition.", "label": "true"}
+{"id": 205, "sentence": "jettison them on command", "reason": "The verb 'jettison' indicates causing something to move away, which matches the caused-motion criteria.", "label": "true"}
+{"id": 161, "sentence": "lounged herself across his unwilling lap", "reason": "Lounging indicates an action of posture rather than causing motion of an object in a specified direction.", "label": "false"}
+{"id": 484, "sentence": "opt your children out of state tests", "reason": "Opting out does not represent a physical motion of an object; it's a decision rather than a movement.", "label": "false"}
+{"id": 117, "sentence": "dangled it in front", "reason": "'Dangling' suggests a positioning rather than causing the object to move from one place to another.", "label": "false"}
+{"id": 28, "sentence": "disappearing someone over borders", "reason": "Disappearing suggests a metaphorical disappearance rather than a literal motion causing movement across borders.", "label": "false"}
+{"id": 166, "sentence": "huddled myself into the tiniest ball", "reason": "Huddling does not indicate causal motion involving another object; it's more about personal positioning.", "label": "false"}
+{"id": 350, "sentence": "center it inside the outer barrel", "reason": "'Center' involves positioning rather than a clear motion of an object.", "label": "false"}
+{"id": 469, "sentence": "nods his agreement over the spirit", "reason": "Nodding agreement refers to a gesture and does not indicate causing an object to move.", "label": "false"}
+{"id": 285, "sentence": "embroider logos onto a shirt", "reason": "Embroidering involves creating an image rather than causing literal motion of an object.", "label": "false"}
+{"id": 352, "sentence": "elaborating more on this", "reason": "Elaborating is a process of explaining and does not involve the movement of an object.", "label": "false"}
+{"id": 501, "sentence": "serrate the bowl on the edges", "reason": "Serrating refers to shaping an object rather than causing it to move in a specified direction.", "label": "false"}
+{"id": 138, "sentence": "nodded my face onto my keyboard", "reason": "Nodding in this context does not indicate a movement of an object; it's more about a reaction.", "label": "false"}
+{"id": 416, "sentence": "chipping ice off my windshield", "reason": "Chipping indicates removal but not a direct caused motion of an object to a new location.", "label": "false"}
+{"id": 236, "sentence": "profile Muslims in airports", "reason": "Profiling involves assessing people and does not involve causing the motion of an object.", "label": "false"}
+{"id": 411, "sentence": "spirals the team towards dysfunction", "reason": "Spiraling indicates a direction not associated with a physical movement of a direct object.", "label": "false"}
+{"id": 496, "sentence": "nip them to death", "reason": "The verb 'nip' implies small bites or injuries rather than causing an object to move.", "label": "false"}
+{"id": 440, "sentence": "wired them in parallel", "reason": "'Wired' suggests connection rather than causing motion in a specific direction.", "label": "false"}
+{"id": 273, "sentence": "hop my bike tire over a curb", "reason": "Hopping indicates causing the bike tire to move upwards and over a curb, fitting the caused-motion construction.", "label": "true"}
+{"id": 87, "sentence": "flush it down the", "reason": "Flushing indicates causing an object to move down a certain path, fulfilling the definition of caused-motion.", "label": "true"}
+```

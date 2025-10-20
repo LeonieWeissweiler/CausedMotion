@@ -1,0 +1,5 @@
+0.000334275
+0.00066855
+```jsonl
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a negative example because while the verb 'captain' implies leadership, it does not involve physical or literal movement of the direct object 'we' to the prepositional object 'title'. The title is a concept or achievement, not a physical destination.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.000431625
+0.00086325
+```jsonl
+{"id": 403, "sentence": "Perfect , I want to spiral my tongue over your nipples until they 're nice and hard ....", "reason": "This is a negative example because while the act of spiraling implies movement, it does not suggest that the tongue is moving over a destination; it implies a circular motion instead without a clear destination.", "label": "false"}
+{"id": 415, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This is a positive example because the act of squaring the ball indicates that the ball is being moved into the box, which is a clear destination.", "label": "true"}
+{"id": 92, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because 'march' indicates that they are moving through the desert, which shows the direct motion of the group being moved.", "label": "true"}
+{"id": 215, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because 'rained' implies a falling action and does not indicate a movement of the arrows towards a specific destination; rather, they are falling down.", "label": "false"}
+{"id": 479, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "This is a positive example because 'wired' suggests that the money moved from one account to another, which clearly shows the movement in the direction specified by 'out of'.", "label": "true"}
+```

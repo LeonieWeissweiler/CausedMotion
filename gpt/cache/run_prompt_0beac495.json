@@ -1,0 +1,5 @@
+0.000329775
+0.00065955
+```jsonl
+{"id": 499, "sentence": "US condemns act - and then spirits him out of the country where he committed the crimes !", "reason": "This is a positive example because the act of 'spiriting' is causing 'him' to move 'out of' the country, which is a literal physical motion.", "label": "true"}
+```

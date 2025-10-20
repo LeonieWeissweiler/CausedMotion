@@ -1,0 +1,54 @@
+0.02138015
+0.0427603
+```
+{"id": 136, "sentence": "Or strain it in any way ?", "reason": "The verb 'strain' here does not indicate causing the object to move from one location to another; it refers more to exerting or stretching rather than literal motion.", "label": "false"}
+{"id": 129, "sentence": "Sneak it into food .", "reason": "The sentence describes covertly moving 'it' into food, which fits the caused-motion construction where an agent causes the object to move into a location.", "label": "true"}
+{"id": 313, "sentence": "They can only delay it to a certain point .", "reason": "The verb 'delay' does not involve moving the object physically; it refers to postponing an event, making it a non-motion action.", "label": "false"}
+{"id": 523, "sentence": "Just shift it to the right", "reason": "The verb 'shift' explicitly indicates moving the object 'it' in a specific direction ('to the right'), satisfying the caused-motion construction.", "label": "true"}
+{"id": 403, "sentence": "He intercepted it in the end zone", "reason": "Interception does not imply causing the object to move; rather, it is about stopping or redirecting something already in motion.", "label": "false"}
+{"id": 616, "sentence": "Opposing it on moral grounds .", "reason": "The phrase 'oppose it' with a moral qualifier is abstract and does not involve causing physical movement.", "label": "false"}
+{"id": 1, "sentence": "Remember this in a year .", "reason": "The action of remembering is mental and abstract, not involving any literal physical movement of an object.", "label": "false"}
+{"id": 163, "sentence": "Hone it to R2 .", "reason": "Although 'hone' involves refining, it does not cause the object to move in a physical, directional manner; it is a transformation.", "label": "false"}
+{"id": 431, "sentence": "Text it to me .", "reason": "Texting is a communication act and does not physically move the object 'it' from one spatial location to another.", "label": "false"}
+{"id": 588, "sentence": "Paint it on walls .", "reason": "While painting involves applying paint onto a surface, it does not involve causing the object ('it') to move in a literal, directional way.", "label": "false"}
+{"id": 596, "sentence": "It melts me into a puddle !", "reason": "The transformation described is a change of state rather than a physical relocation or directional movement of the object.", "label": "false"}
+{"id": 449, "sentence": "and busts a cap in yo ass", "reason": "This slang expression does not clearly indicate a literal movement of an object; it is a colloquial phrase related to aggression rather than caused-motion.", "label": "false"}
+{"id": 44, "sentence": "How to torture them in new ways ?", "reason": "Torture here is used in the context of inflicting pain and not to cause a literal physical movement of 'them' from one place to another.", "label": "false"}
+{"id": 155, "sentence": "ended up tabling him in 4 turns .", "reason": "The verb 'table' in this context is idiomatic (possibly from a game or a non-literal use) and does not denote causing physical motion.", "label": "false"}
+{"id": 295, "sentence": "Do nt kid yourself on that one .", "reason": "The expression 'kid yourself' is idiomatic and does not involve causing an object to move spatially.", "label": "false"}
+{"id": 522, "sentence": "Then boast it on the Internet", "reason": "Boasting is a verbal or expressive act and does not entail physically moving the object 'it' in a specified direction.", "label": "false"}
+{"id": 18, "sentence": "break it to you", "reason": "The phrase 'break it to you' means to deliver news and is idiomatic, not indicating any literal motion of the object.", "label": "false"}
+{"id": 294, "sentence": "... and a lab to process it into something usable .", "reason": "Processing here refers to transformation rather than causing an object to physically move from one location to another.", "label": "false"}
+{"id": 329, "sentence": "Tap me on the shoulder ?", "reason": "While tapping involves physical contact, the construction does not focus on moving the object (the person) in a directional path.", "label": "false"}
+{"id": 157, "sentence": "It emphasised it in ways I did n't expect .", "reason": "Emphasis here is used in an abstract sense and does not involve causing a literal, directional movement.", "label": "false"}
+{"id": 216, "sentence": "I think they broke RGB and black into separate layers and offset them from each other .", "reason": "The breaking and offsetting refer to attributing or separating elements rather than causing an object to physically move along a spatial direction.", "label": "false"}
+{"id": 92, "sentence": "No , Joeseph Heller coined the term in his book .", "reason": "Coining a term is a creative act, not involving any literal movement of the term in space.", "label": "false"}
+{"id": 144, "sentence": "I just wanted to caution you in case he wanted to stay .", "reason": "Cautioning someone is a communicative act and does not involve the physical relocation of the object.", "label": "false"}
+{"id": 510, "sentence": "Price it at paper book prices .", "reason": "Setting a price is a valuation process, not a physical moving of the object 'it' to a location.", "label": "false"}
+{"id": 122, "sentence": "Who enslaved them in the first place ?", "reason": "Enslavement is a coercive control and not about physically moving an object from one place to another.", "label": "false"}
+{"id": 489, "sentence": "Does it involve them in any way ?", "reason": "The verb 'involve' in this context discusses inclusion or participation rather than causing literal motion.", "label": "false"}
+{"id": 511, "sentence": "Did he target them in any way ?", "reason": "Targeting someone is about directing attention or action, not about moving an object along a directional path.", "label": "false"}
+{"id": 100, "sentence": "Or commanded troops in battle ?", "reason": "Commanding troops in battle is directive and strategic, not about causing physical, directional movement of the object.", "label": "false"}
+{"id": 166, "sentence": "Did they taper you off of it ?", "reason": "The phrase 'taper you off' refers to gradually reducing something rather than moving an object in space.", "label": "false"}
+{"id": 230, "sentence": "I have n't fished it in years .", "reason": "While fishing involves movement, in this sentence it does not indicate that the agent caused 'it' to move directionally; it describes an activity.", "label": "false"}
+{"id": 165, "sentence": "and I decided to very slowly taper me off it .", "reason": "Again, 'taper' here is used in the sense of gradual reduction or withdrawal, not in causing literal spatial motion.", "label": "false"}
+{"id": 119, "sentence": "It distorts it in a different way .", "reason": "Distortion here refers to altering appearance or form rather than causing an object to move through space.", "label": "false"}
+{"id": 95, "sentence": "Crack my knuckles on only one hand .", "reason": "Though cracking knuckles involves physical action, it does not involve causing the knuckles to move from one location to another in a directed manner.", "label": "false"}
+{"id": 263, "sentence": "I manage it in two ways .", "reason": "Managing is about overseeing or handling and does not involve physically moving the object in a particular direction.", "label": "false"}
+{"id": 103, "sentence": "He united them under one banner .", "reason": "Uniting in this context is metaphorical and does not involve the physical movement of the object 'them' in a literal spatial sense.", "label": "false"}
+{"id": 331, "sentence": "GLaDOS could n't repair it in time .", "reason": "Repairing involves fixing or restoring an object rather than moving it along a directional path.", "label": "false"}
+{"id": 311, "sentence": "We grant rights to people .", "reason": "Granting rights is an abstract action and does not entail causing an object to physically move.", "label": "false"}
+{"id": 330, "sentence": "Tap the pencil icon in the top left corner .", "reason": "Tapping in a user interface context is a selection action and not about moving the icon to a different location.", "label": "false"}
+{"id": 429, "sentence": "claps him on the back", "reason": "Clapping someone on the back is a form of physical contact rather than causing that person to move in a specific direction.", "label": "false"}
+{"id": 94, "sentence": "Crack it in half .", "reason": "Cracking something in half is about breaking it into pieces rather than causing it to move from one location to another.", "label": "false"}
+{"id": 436, "sentence": "Has it annexed territories from these countries ?", "reason": "Annexation refers to acquiring territory and is not a straightforward instance of causing an object to move in a literal directional sense.", "label": "false"}
+{"id": 537, "sentence": "Shaped me into a good person .", "reason": "Shaping in this context is metaphorical and pertains to personal transformation rather than physical movement.", "label": "false"}
+{"id": 419, "sentence": "Bid farewell to your friends !", "reason": "Bidding farewell is a communicative act (saying goodbye) and does not indicate moving an object in a literal directional manner.", "label": "false"}
+{"id": 189, "sentence": "I do n't reject the possibility that those other gods may have spoken or evidenced themselves in some way .", "reason": "The use of 'evidenced' here is about manifestation or expression rather than literally causing movement in a spatial direction.", "label": "false"}
+{"id": 551, "sentence": "Or prefer one over other ?", "reason": "Preferring one over another is an evaluative or comparative act, not a physical movement of an object.", "label": "false"}
+{"id": 538, "sentence": "so he shaped it in a way", "reason": "Similar to previous 'shape' examples, this is about molding or transforming and does not involve literal spatial movement.", "label": "false"}
+{"id": 8, "sentence": "Register it in his name .", "reason": "Registering is a formal or administrative act and does not concern physically moving the object to a different location.", "label": "false"}
+{"id": 607, "sentence": "Accumulate 14 trillion in debt 2 .", "reason": "Accumulating debt is an abstract financial concept and does not pertain to causing physical movement.", "label": "false"}
+{"id": 496, "sentence": "Shut myself in a room .", "reason": "Although 'shut myself in' implies confinement, it does not entail causing a literal directional movement of the object, but rather restricting location.", "label": "false"}
+{"id": 524, "sentence": "he shifts his weight from side to side .", "reason": "The verb 'shifts' here indicates that the agent is actively moving his weight from one side to the other, meeting the criteria of a caused-motion construction.", "label": "true"}
+```

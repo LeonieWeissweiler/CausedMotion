@@ -1,0 +1,10 @@
+0.0037697
+0.0075394
+```json
+{
+  "id": 498,
+  "sentence": "Funny idea , but they overdid the hell out of it .",
+  "reason": "The phrase 'overdid the hell out of it' is an idiom that does not describe a literal physical movement of an object intentionally caused by an agent. The prepositional phrase 'out of it' here does not indicate a physical destination for any object, so this sentence does not contain a caused-motion construction.",
+  "label": "false"
+}
+```

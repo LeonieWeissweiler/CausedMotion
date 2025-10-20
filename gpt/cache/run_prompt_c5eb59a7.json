@@ -1,0 +1,5 @@
+0.005930650000000001
+0.011861300000000002
+```jsonl
+{"id": 344, "sentence": "Make the author name larger and center it on the page.", "reason": "This instruction tells someone to reposition the author name so that it is centered on the page, which indicates a literal spatial move of the element to a specific location.", "label": "true"}
+```

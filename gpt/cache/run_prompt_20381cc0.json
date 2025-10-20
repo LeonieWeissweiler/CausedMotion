@@ -1,0 +1,5 @@
+0.0035255000000000004
+0.007051000000000001
+```
+{"id": "293", "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a positive instance because 'some dude' is causing the direct object 'I' to move down the boardwalk, fulfilling the criteria for a caused-motion construction.", "label": "true"}
+```

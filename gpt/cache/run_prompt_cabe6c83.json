@@ -1,0 +1,5 @@
+0.0031449
+0.0062898
+```json
+{"id": 411, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because the verb 'chip' in this context indicates that Gonzo is causing the ball (direct object 'it') to move onto the green, which fits the caused-motion construction.", "label": "true"}
+```

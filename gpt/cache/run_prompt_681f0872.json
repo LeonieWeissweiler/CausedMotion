@@ -1,0 +1,4 @@
+0.0003318
+```jsonl
+{"id": 353, "sentence": "I strongly suggest you to audition them in person .", "reason": "This is a negative example because auditioning refers to the act of performing or trying out in front of someone, but it does not involve a literal movement of the direct object (they) in the direction or manner specified by the prepositional phrase (in person).", "label": "false"}
+```

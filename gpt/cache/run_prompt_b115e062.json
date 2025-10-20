@@ -1,0 +1,4 @@
+0.00032910000000000003
+```jsonl
+{"id": 279, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "This is a negative example because while the media is cheerleading us into war, it does not indicate a literal physical movement of us into the war; it describes an abstract influence rather than a physical transition.", "label": "false"}
+```

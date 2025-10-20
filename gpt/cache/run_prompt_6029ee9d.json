@@ -1,0 +1,4 @@
+0.00033172499999999995
+```jsonl
+{"id": 88, "sentence": "I flush the toilet in public restrooms .", "reason": "This is a negative example because while the action of flushing can cause something to happen, the toilet itself is not moving to a different location; it is a fixed object and the prepositional phrase 'in public restrooms' does not indicate a motion-related destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003273
+0.0006546
+```jsonl
+{"id": 80, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a negative example because while toxins are being moved, 'from the body' does not represent a destination towards which the toxins are moving; rather, it indicates the source of the movement.", "label": "false"}
+```

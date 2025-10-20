@@ -1,0 +1,5 @@
+0.0003432
+0.0006864
+```jsonl
+{"id": 247, "sentence": "No one authorised airstrikes on Libya , there was no chance for gaddafi to defend himself , and I think Putin does n't like that America can seemingly set up a few pieces , take advantage of a foreign situation and make the country tear itself apart from the inside out .", "reason": "This is a negative example because the verb 'authorize' does not involve any physical movement of the airstrikes towards Libya; it refers to permission rather than causing action.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00433455
+0.0086691
+```
+{"id": "75", "sentence": "Tried to squat 100 kg in the gym without any help or spotter.", "reason": "This sentence does not depict a caused-motion construction. The verb 'squat' here refers to performing an exercise rather than causing the 100 kg (the direct object) to move from one place to another. The prepositional phrase 'in the gym' merely indicates the location of the exercise, not a destination that the object is moved into.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003318749999999999
+```jsonl
+{"id": 382, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a negative example because the smoke did not physically move into the face; rather, the verb 'burp' indicates an action that releases smoke towards the face without implying that the smoke is moving into it as a direction.", "label": "false"}
+```

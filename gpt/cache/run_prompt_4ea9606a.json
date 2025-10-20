@@ -1,0 +1,5 @@
+0.00396275
+0.0079255
+```
+{"id": 158, "sentence": "I was planning whether to confront them , or just escape when I realized I had huddled myself into a ball , was breathing shallow and had my eyes closed , getting very agitated and upset .", "reason": "This sentence describes the subject causing a physical change in their own posture, moving themselves into a ball. The use of 'huddled myself into a ball' indicates a literal movement of the direct object (myself) into a new spatial configuration (a ball), fulfilling the criteria for a caused-motion construction.", "label": "true"}
+```

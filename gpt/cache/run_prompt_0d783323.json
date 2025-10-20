@@ -1,0 +1,4 @@
+0.000331275
+```jsonl
+{"id": 58, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because while his face is described as moving into the path of the ball, the verb 'react' typically describes an internal process rather than a literal physical action that causes movement.", "label": "false"}
+```

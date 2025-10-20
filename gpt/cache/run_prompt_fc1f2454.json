@@ -1,0 +1,4 @@
+0.00033397499999999997
+```jsonl
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because while the verb 'chat' suggests interaction, it does not involve the physical movement of the ears away from the 'red guys'. The phrase 'off those red guys' is metaphorical and does not indicate a literal physical action.", "label": "false"}
+```

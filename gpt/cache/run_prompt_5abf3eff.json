@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 460, "sentence": "and he just sat down and chugged it within a minute or two and then left .", "reason": "This is a negative example because 'within a minute or two' specifies a time frame rather than a physical location or direction of movement. The direct object 'it' does not move; it is being consumed.", "label": "false"}
+```

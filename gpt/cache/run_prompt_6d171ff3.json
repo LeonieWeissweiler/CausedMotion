@@ -1,0 +1,5 @@
+0.000326175
+0.00065235
+```jsonl
+{"id": 352, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because 'the fifth' is a legal term, not a physical object that can move, and 'to both questions' does not specify a direction of movement.", "label": "false"}
+```

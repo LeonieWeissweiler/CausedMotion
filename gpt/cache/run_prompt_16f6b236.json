@@ -1,0 +1,5 @@
+0.00033495
+0.0006699
+```jsonl
+{"id": 295, "sentence": "Take Witcher for example ; they develop the concepts of discrimination , racism , poverty and struggle , they interweave it into the plot and its characters .", "reason": "This is a negative example because interweaving is not about motion into a destination; instead, it describes the process of combining elements within a narrative, not a physical movement into a location.", "label": "false"}
+```

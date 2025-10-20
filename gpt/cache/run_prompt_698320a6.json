@@ -1,0 +1,4 @@
+0.00029565
+```jsonl
+{"id": 198, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a negative example because 'dotting it across my face' does not involve causing 'it' to move to a different location; rather, it describes applying something onto the face, which doesn't constitute a literal motion towards or from a different location.", "label": "false"}
+```

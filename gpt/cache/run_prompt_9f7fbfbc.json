@@ -1,0 +1,5 @@
+0.00319715
+0.0063943
+```json
+{"id": 258, "sentence": "Here 's a drawing of your cat as requested by a redditor , when he barfs and poops the balls onto your bed later .", "reason": "This is a positive instance because the sentence describes the subject causing the movement of the balls (the direct object) onto the bed (specified by the prepositional phrase) through the act of pooping, which involves literal physical motion.", "label": "true"}
+```

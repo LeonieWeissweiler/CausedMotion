@@ -1,0 +1,53 @@
+0.00076185
+```jsonl
+{"id": 300, "sentence": "calibrate it to your liking", "reason": "The verb 'calibrate' does not imply causing the movement of a direct object in a literal sense.", "label": "false"}
+{"id": 124, "sentence": "wail a baseball at your back / leg", "reason": "The verb 'wail' indicates an action directed towards a location but does not clearly exemplify causing motion.", "label": "false"}
+{"id": 307, "sentence": "replicated it from scratch", "reason": "'Replicated' implies making a copy, not causing motion of a physical object.", "label": "false"}
+{"id": 42, "sentence": "chats the ears off those red guys", "reason": "'Chats' does not involve physical motion of an object.", "label": "false"}
+{"id": 60, "sentence": "react the protected molecule under basic conditions", "reason": "'React' describes a chemical interaction rather than a physical movement.", "label": "false"}
+{"id": 192, "sentence": "crumbling a brick at a time", "reason": "Crumbling does not represent a direct action causing the movement of the object mentioned.", "label": "false"}
+{"id": 432, "sentence": "factor that into their decision", "reason": "'Factor' suggests inclusion in thought, not physical motion.", "label": "false"}
+{"id": 268, "sentence": "poop my pants over this", "reason": "While this involves an action, it does not represent a caused motion of a physical object.", "label": "false"}
+{"id": 392, "sentence": "dribbled it into the net", "reason": "'Dribbled' indicates causing the ball to move into the net, fitting the caused-motion construction.", "label": "true"}
+{"id": 386, "sentence": "burp alcohol into your mouth", "reason": "The phrase indicates causing the action of moving alcohol into the mouth, fitting the construction.", "label": "true"}
+{"id": 499, "sentence": "nipped the ball over me", "reason": "'Nipped' indicates a movement of the ball intentionally over a subject, representing caused motion.", "label": "true"}
+{"id": 369, "sentence": "blast music in your ear", "reason": "'Blast' implies creating sound but does not represent physical movement of an object.", "label": "false"}
+{"id": 497, "sentence": "nipped the fins off of your betta", "reason": "'Nipped' suggests a removal action rather than caused motion of an object away from something.", "label": "false"}
+{"id": 251, "sentence": "specialize yourself in a certain area", "reason": "This is about focusing on skills, not causing an object to move literally.", "label": "false"}
+{"id": 113, "sentence": "crane his neck at the right angle", "reason": "'Crane' refers to movement of the neck, not causing an external object to move.", "label": "false"}
+{"id": 19, "sentence": "embark them on ships", "reason": "'Embark' can suggest causing movement of people to ships, fitting the caused-motion construction.", "label": "true"}
+{"id": 226, "sentence": "raining hell onto the enemy", "reason": "'Raining' suggests a metaphorical action rather than literal object motion, including the term "hell."" , "label": "false"}
+{"id": 118, "sentence": "dangling it into her mouth", "reason": "'Dangling' suggests a direct action of causing the object to move into a specific place (the mouth).", "label": "true"}
+{"id": 474, "sentence": "jettisoned them out of an airlock", "reason": "'Jettisoned' conveys a clear action of causing an object to move out into the space, which is a literal motion.", "label": "true"}
+{"id": 453, "sentence": "wander his happy ass out of the trench", "reason": "'Wander' describes a movement of the subject rather than causing an object to move.", "label": "false"}
+{"id": 291, "sentence": "hassle him off the ball", "reason": "'Hassle' implies a movement directed at a person, but not a caused motion of an object.", "label": "false"}
+{"id": 428, "sentence": "square my shoulders to my target", "reason": "'Square' refers to posture adjustment, not causing motion of an external object.", "label": "false"}
+{"id": 495, "sentence": "nip the remaining burning ash off the tip", "reason": "'Nip' suggests a removal action but does not explicitly indicate a directed movement of an object.", "label": "false"}
+{"id": 380, "sentence": "hospitalized themselves through drinking", "reason": "'Hospitalized' does not imply caused motion of a physical object, it's about a state.", "label": "false"}
+{"id": 249, "sentence": "discriminate good from evil", "reason": "'Discriminate' implies judgment and does not represent literal motion of an object.", "label": "false"}
+{"id": 448, "sentence": "trickled water down the wall", "reason": "'Trickled' suggests the movement of water in a downward direction, fitting the caused motion context.", "label": "true"}
+{"id": 437, "sentence": "slides it into her own pocket", "reason": "'Slides' indicates the action of moving an object into a specific location, representing caused motion.", "label": "true"}
+{"id": 27, "sentence": "disappearing people off the streets", "reason": "'Disappearing' does not involve physical movement of objects but rather a lack of presence.", "label": "false"}
+{"id": 220, "sentence": "abducted children under false pretenses", "reason": "'Abducted' indicates a literal action of moving children, satisfying the construction's requirements.", "label": "true"}
+{"id": 361, "sentence": "wept blood in Gethsemane", "reason": "'Wept' describes a non-physical motion related to internal experience, not a caused motion of an object.", "label": "false"}
+{"id": 86, "sentence": "glancing myself in the mirror", "reason": "'Glancing' suggests looking rather than causing any object's motion.", "label": "false"}
+{"id": 340, "sentence": "baptize people into their church", "reason": "'Baptize' refers to a ritual act rather than causing physical movement.", "label": "false"}
+{"id": 103, "sentence": "marching them at gunpoint", "reason": "'Marching' indicates causing people to move forward, representing the caused-motion construction.", "label": "true"}
+{"id": 483, "sentence": "struggled myself out of bed", "reason": "'Struggling' indicates personal effort but does not convey an external object being moved.", "label": "false"}
+{"id": 25, "sentence": "disappears people on a regular basis", "reason": "'Disappears' does not imply movement but rather suggests a state change.", "label": "false"}
+{"id": 478, "sentence": "hassle you out of bed", "reason": "'Hassle' describes putting pressure on someone but does not imply caused motion of an object.", "label": "false"}
+{"id": 167, "sentence": "huddled myself into a ball", "reason": "'Huddled' refers to positioning oneself and does not indicate literal movement of an external object.", "label": "false"}
+{"id": 452, "sentence": "trickling blood onto the stone floor", "reason": "'Trickling' describes movement of blood, which fits the cause motion context.", "label": "true"}
+{"id": 477, "sentence": "clubbing a bird out of the sky", "reason": "'Clubbing' indicates an action that causes the bird to move, meeting the criteria for caused motion.", "label": "true"}
+{"id": 461, "sentence": "rot the flesh off of his bones", "reason": "'Rot' describes decay but not a literal action of movement of an object.", "label": "false"}
+{"id": 221, "sentence": "abduct humans through their bedroom windows", "reason": "The verb 'abduct' suggests physically moving humans, therefore representing caused motion.", "label": "true"}
+{"id": 418, "sentence": "chipped it into the hole", "reason": "'Chipped' signals causing movement of an object into a specific location, indicating caused motion.", "label": "true"}
+{"id": 105, "sentence": "stumble myself into bed", "reason": "'Stumble' describes a physical action of movement but does not imply causing motion of an external object.", "label": "false"}
+{"id": 389, "sentence": "burped him over the shoulder", "reason": "'Burped' indicates a directed action but does not directly imply movement of the person being referenced.", "label": "false"}
+{"id": 90, "sentence": "flush them at home", "reason": "'Flush' suggests movement of water but could be understood in a non-literal sense; however, it could imply caused motion if referring to a toilet.", "label": "true"}
+{"id": 454, "sentence": "stay the hell out of it", "reason": "'Stay' indicates a condition of not entering but does not describe caused motion of an object.", "label": "false"}
+{"id": 168, "sentence": "huddling myself into a ball", "reason": "'Huddling' again refers to positioning oneself and does not cause the movement of an external object.", "label": "false"}
+{"id": 479, "sentence": "hassling people outside of a shop", "reason": "'Hassling' might imply pressure or movement towards individuals, but does not clearly indicate caused motion of an object.", "label": "false"}
+{"id": 351, "sentence": "ordain women to the priesthood", "reason": "'Ordain' involves an action of appointing but does not represent literal motion of a physical object.", "label": "false"}
+{"id": 48, "sentence": "bubble her from a distance", "reason": "'Bubble' does not suggest causing movement of an object in a literal way.", "label": "false"}
+```

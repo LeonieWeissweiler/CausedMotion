@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example because 'budge' in this context does not indicate any moving of the direct object 'me' in a literal sense; rather, it implies an inability to change the position, suggesting a lack of motion.", "label": "false"}
+```

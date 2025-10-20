@@ -1,0 +1,5 @@
+0.003531
+0.007062
+```
+{"id": 146, "sentence": "He stomped his foot through the guy 's face .", "reason": "This is a positive example because the verb 'stomp' causes the movement of his foot through the guy's face, fitting the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00032340000000000005
+```jsonl
+{"id": 133, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a positive example because the action of shuddering causes 'self' to move off the toilet.", "label": "true"}
+```

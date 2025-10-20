@@ -1,0 +1,5 @@
+0.0032692000000000003
+0.006538400000000001
+```
+{"id": 175, "sentence": "The professor actually chugs it down our throats .", "reason": "This is a positive example because the verb 'chug' is causing the object 'it' (presumably a drink) to physically move down our throats, indicating a literal caused-motion construction.", "label": "true"}
+```

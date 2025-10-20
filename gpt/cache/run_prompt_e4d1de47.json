@@ -1,0 +1,4 @@
+0.000339975
+```jsonl
+{"id": 461, "sentence": "Really , if some junky wants to rot the flesh off of his bones just to get high , I 'm not stopping them .", "reason": "This is a negative example because 'rotting' is a process that indicates decay or decomposition, not a literal movement to a specific location. The flesh is not moving off the bones in a physical sense, but rather it's deteriorating and detaching, which does not qualify as caused-motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033134999999999995
+```jsonl
+{"id": 28, "sentence": "I think it would be easier than disappearing someone over borders by land or plane .", "reason": "This is a negative example because 'disappear' in this context refers to a figurative action that does not involve the physical movement of the direct object 'someone' over 'borders'. There is no literal motion occurring.", "label": "false"}
+```

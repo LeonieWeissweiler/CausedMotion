@@ -1,0 +1,4 @@
+0.00033089999999999997
+```jsonl
+{"id": 407, "sentence": "The worst thing is Cruz is drooling hate at this conference and people are commenting on Carson .", "reason": "This is a negative example because the hate is not moving toward the conference; rather, it's an expression of feeling or emotion directed at the conference, which does not qualify as a literal physical motion.", "label": false}
+```

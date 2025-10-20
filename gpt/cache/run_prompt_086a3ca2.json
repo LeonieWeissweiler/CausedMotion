@@ -1,0 +1,5 @@
+0.0003237
+0.0006474
+```jsonl
+{"id": 322, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because 'generalized' implies a broad categorization rather than a physical movement, and 'everyone' does not represent a physical destination.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.00039375
+```jsonl
+{"id": 97, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "This is a positive example because the act of marching causes the troops to move into the country, indicating literal motion.", "label": true}
+{"id": 203, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a negative example because 'jettison' in this context refers to leaving or cutting off from life, not causing the direct object to move to a physical location.", "label": false}
+{"id": 233, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "This is a negative example because 'remark' does not involve any physical motion of the direct object to a location.", "label": false}
+{"id": 337, "sentence": "We shall erect statues in your honor", "reason": "This is a negative example because 'erect' implies assembling or building statues, which does not involve the statues moving from one place to another.", "label": false}
+{"id": 320, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the 'b' part of the sound .", "reason": "This is a negative example because while 'vibrate air' suggests motion, the prepositional phrase indicates it is not directing the motion to a physical location, but rather describes a state of sound production.", "label": false}
+```

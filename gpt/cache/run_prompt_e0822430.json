@@ -1,0 +1,4 @@
+0.000291
+```jsonl
+{"id": 314, "sentence": "I fired one bullet which crit him , shocking him onto the ground where he flopped around until he was dead .", "reason": "This is a positive example because the act of shocking caused him to move onto the ground, indicating literal motion.", "label": "true"}
+```

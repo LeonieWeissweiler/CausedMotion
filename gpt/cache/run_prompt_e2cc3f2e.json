@@ -1,0 +1,4 @@
+0.00032347500000000004
+```jsonl
+{"id": 441, "sentence": "I intend to wire it into my car .", "reason": "This is a positive example because the act of wiring implies causing 'it' to move into the car, indicating a literal motion.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.0003051
+```jsonl
+{"id": 438, "sentence": "Man , I used to sleepwalk so much as a kid my mom would deadbolt the doors from the inside of the house .", "reason": "This is a negative example because deadbolting the doors means securing them in place, and it does not involve any movement of the doors in the direction specified by the prepositional phrase. The subject (the mom) is not causing the doors to move anywhere; instead, she is keeping them from moving by locking them.", "label": "false"}
+```

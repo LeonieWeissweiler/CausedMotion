@@ -1,0 +1,4 @@
+0.00033509999999999996
+```jsonl
+{"id": 136, "sentence": "I would nod my head at you", "reason": "This is a negative example because while the head is moving, it is not moving in the direction of the prepositional object 'you'. Instead, the motion described (nodding) is not causing the head to move towards the direct object of any physical destination, but is rather a motion in place without an actual movement toward a location.", "label": "false"}
+```

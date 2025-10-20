@@ -1,0 +1,5 @@
+0.0032708500000000005
+0.006541700000000001
+```
+{"id": "421", "sentence": "Neymar chips it down the middle and points his fingers to the heavens.", "reason": "This is a positive instance because Neymar is deliberately causing the ball ('it') to move in a specific direction ('down the middle'), which matches the criteria of the caused-motion construction.", "label": "true"}
+```

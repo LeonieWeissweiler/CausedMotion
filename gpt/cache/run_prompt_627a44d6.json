@@ -1,0 +1,54 @@
+0.020891750000000004
+0.04178350000000001
+```
+{"id": 140, "label": "false", "reason": "The verb 'bitch' is used metaphorically and does not cause any literal motion of 'you' toward 'death'."}
+{"id": 392, "label": "false", "reason": "The verb 'collaspe' here is describing a change in appearance (turning grey) rather than causing an object to physically move in space."}
+{"id": 59, "label": "false", "reason": "The verb 'overdo' does not invoke a literal displacement of its object; it simply means to exceed a limit over time."}
+{"id": 485, "label": "false", "reason": "The sentence discusses work under conditions in Israel; 'labour' here does not involve causing physical motion of 'work'."}
+{"id": 75, "label": "false", "reason": "Even though 'dwelled itself into the city' uses a spatial preposition, it is used metaphorically and does not represent a literal caused motion."}
+{"id": 355, "label": "false", "reason": "The verb 'dwindle' refers to a reduction in revenue rather than causing an object to move from one location to another."}
+{"id": 469, "label": "false", "reason": "The use of 'pend' does not describe a literal movement of money; it is used attributively without a genuine movement trajectory."}
+{"id": 288, "label": "false", "reason": "The verb 'task' here is used in a figurative sense to assign duties rather than physically moving Vader in a spatial direction."}
+{"id": 410, "label": "false", "reason": "The verb 'coincide' here relates to aligning events within the client, not causing a physical displacement."}
+{"id": 280, "label": "false", "reason": "The phrase 'gear you over the sound' is slang and does not imply that 'you' are physically moved in a literal direction."}
+{"id": 209, "label": "false", "reason": "Although 'route' involves directing network traffic, it is not a literal physical displacement of an object."}
+{"id": 188, "label": "false", "reason": "The verb 'cooperate' is used in a non-literal manner and does not cause Chris to move in space toward the show."}
+{"id": 525, "label": "false", "reason": "The verb 'stray' is used metaphorically regarding thought direction rather than causing a literal spatial motion."}
+{"id": 475, "label": "false", "reason": "The verb 'awake' here refers to an internal, mental state rather than moving something physically within 'me'."}
+{"id": 316, "label": "false", "reason": "Although 'flock' can imply movement, in this sentence Dallas is the destination rather than an object being moved by an agent."}
+{"id": 247, "label": "false", "reason": "The verb 'engrave' is about inscribing, not about causing the object 'it' to move in the direction of the workshop."}
+{"id": 402, "label": "false", "reason": "The verb 'decentralize' describes redistributing power or development, not the literal movement of an object through space."}
+{"id": 88, "label": "false", "reason": "The use of 'doom' here does not involve physical movement; it describes causing destruction over time."}
+{"id": 15, "label": "false", "reason": "The action 'injure' refers to causing harm, not the literal movement of 'someone' through a physical space."}
+{"id": 339, "label": "false", "reason": "The verb 'swamp' describes being overwhelmed in a metaphorical sense rather than causing a physical displacement into mediocrity."}
+{"id": 253, "label": "false", "reason": "The verb 'theorize' does not denote motion; the prepositional phrase 'on level' pertains to an abstract idea rather than spatial movement."}
+{"id": 83, "label": "false", "reason": "'Doomed everyone on the planet' is a metaphorical construct and does not involve physically moving 'everyone' into a new location."}
+{"id": 172, "label": "false", "reason": "The phrase 'launder money on a massive scale' refers to an illegal process rather than causing an object to move from one place to another."}
+{"id": 184, "label": "false", "reason": "Although 'handcuff' involves physical restraint, 'handcuff themselves through the pipe' does not describe a literal caused motion trajectory."}
+{"id": 347, "label": "false", "reason": "While 'commute' involves travel, the direct object 'mile' is not the entity being moved; it describes a measure of distance."}
+{"id": 479, "label": "false", "reason": "The verb 'awake' in this context indicates an internal reaction rather than causing literal physical motion."}
+{"id": 426, "label": "false", "reason": "The verb 'gamble' in this sentence, combined with 'to death,' is metaphorical and does not result in any physical displacement."}
+{"id": 454, "label": "false", "reason": "The verb 'preside' is used in a figurative sense regarding overseeing cases, not to cause a case to move."}
+{"id": 480, "label": "false", "reason": "The sentence uses 'awoke' to refer to a mental state, not a literal movement of 'I' in space."}
+{"id": 563, "label": "false", "reason": "The verb 'persist' here does not denote a cause of physical movement; it is a non-spatial action."}
+{"id": 130, "label": "false", "reason": "The verb 'tempt' involves coaxing or influencing and does not result in a literal physical movement toward 'the dark side'."}
+{"id": 559, "label": "false", "reason": "Persisting in a database refers to data storage rather than causing the object 'it' to physically move."}
+{"id": 354, "label": "false", "reason": "The phrase 'dwindling other people out of money' refers to depriving people financially, not causing physical movement."}
+{"id": 237, "label": "false", "reason": "Using 'costume' to change characters is about transformation of appearance, not causing literal spatial movement."}
+{"id": 176, "label": "false", "reason": "While 'handcuff me to a bed' involves physical restraint, it attaches rather than moves the object in a directional, motion-causing manner."}
+{"id": 304, "label": "true", "reason": "Here, the verb 'crowd' is used to explicitly cause the object ('me') to be moved into a corner, fulfilling the criteria for caused-motion."}
+{"id": 377, "label": "false", "reason": "The verb 'pad' in this context means to add cushioning, and 'from the back' indicates a position rather than causing motion."}
+{"id": 325, "label": "false", "reason": "The verb 'mill' in a card game context is a game mechanic and does not involve a literal physical movement as defined."}
+{"id": 193, "label": "false", "reason": "The sentence uses 'cooperate' in a non-literal way; it does not cause an entity to move from one location to another."}
+{"id": 291, "label": "true", "reason": "A good rider 'tasks' a touring bike, meaning he causes the bike to be moved through the hills, which fits the caused-motion criteria."}
+{"id": 12, "label": "false", "reason": "The verb 'injure' indicates harm rather than causing any literal movement of 'myself'."}
+{"id": 258, "label": "false", "reason": "The verb 'theorized' is about abstract thought, and the prepositional phrase does not denote physical motion."}
+{"id": 537, "label": "false", "reason": "The verbs 'harry' and 'marginalize' refer to social actions, not the literal movement of an object as required."}
+{"id": 477, "label": "false", "reason": "The verb 'awoken' here is used in a mental or emotional sense, not in a literal cause-motion construction."}
+{"id": 218, "label": "false", "reason": "The sentence uses 'black' in a metaphorical, offensive sense; it does not imply causing literal movement."}
+{"id": 474, "label": "false", "reason": "The verb 'pend' in this context refers to waiting for approval, not to physically moving 'approval' from the bank."}
+{"id": 451, "label": "false", "reason": "The verb 'preside' is used in the context of performing a ritual rather than moving 'chastity' over 'act' literally."}
+{"id": 510, "label": "false", "reason": "The verb 'materialize' describes bringing something into existence rather than moving an object along a spatial path."}
+{"id": 153, "label": "false", "reason": "The phrase 'engine rooming the match' is nonstandard and does not convey a literal movement of the 'match'."}
+{"id": 215, "label": "false", "reason": "In 'black his name on top chat window', the verb 'black' is used in a formatting sense rather than to cause physical motion."}
+```

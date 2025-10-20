@@ -1,0 +1,8 @@
+0.00039134999999999994
+```jsonl
+{"id": 88, "sentence": "I flush the toilet in public restrooms.", "reason": "This is a negative example because flushing the toilet does not involve the toilet moving to another location; it is an action performed on the toilet, not a caused-motion construction.", "label": "false"}
+{"id": 153, "sentence": "Daiyu blushed an even deeper red at the compliment.", "reason": "This is a negative example because blushing is a change of state, not a physical movement towards a location.", "label": "false"}
+{"id": 72, "sentence": "I do n't understand how that does n't ( a ) rot the wood within the season and ( b ) get really nasty and impossible to clean as sugar and bacteria coexist within the pourous wood.", "reason": "This is a negative example because rotting is a process that describes a state change for the wood, not a movement to a new location.", "label": "false"}
+{"id": 257, "sentence": "I unleashed hell on them.", "reason": "This is a negative example because unleashing hell does not imply a literal movement of 'hell' to a location; it is more metaphorical and doesn't fit the caused-motion construction.", "label": "false"}
+{"id": 182, "sentence": "Make the plot mysterious & amp ; require players to use clues to branch the story in different directions.", "reason": "This is a negative example because branching a story in different directions does not imply that the story is moving to a physical location; it describes a narrative form, not a literal movement.", "label": "false"}
+```

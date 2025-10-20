@@ -1,0 +1,5 @@
+0.0031185
+0.006237
+```
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "This sentence is a positive example because the verb 'pitched' causes the flyer (the direct object) to move onto the ground, fulfilling the criteria for a caused-motion construction.", "label": "true"}
+```

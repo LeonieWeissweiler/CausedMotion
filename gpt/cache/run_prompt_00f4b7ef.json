@@ -1,0 +1,54 @@
+0.0192632
+0.0385264
+```
+{"id": "1360", "label": "false", "justification": "‘Pencil it in’ refers to scheduling an event rather than physically moving the object in a literal direction."}
+{"id": "4025", "label": "false", "justification": "The verb ‘bargain’ in this context is used figuratively and does not imply causing a literal physical motion."}
+{"id": "734", "label": "false", "justification": "‘Sifting fruit’ here is descriptive of an action but not of causing the fruit to move from one place to another in a literal, directional sense."}
+{"id": "101", "label": "false", "justification": "‘Reneged’ in this case refers to going back on offers, not causing any physical movement."}
+{"id": "1688", "label": "false", "justification": "Although ‘genuflect’ involves a physical gesture, in this sentence it is an emotional/figurative reaction rather than causing an object to move along a specified literal direction."}
+{"id": "725", "label": "false", "justification": "‘Squawked me out of the room’ is used colloquially to suggest forced removal, but it does not clearly represent a literal, physically-caused motion construction."}
+{"id": "3320", "label": "false", "justification": "‘Breached’ here refers to breaking a contract and does not involve causing physical movement."}
+{"id": "3276", "label": "false", "justification": "‘Soured them into Dean Bitterness Syndrome’ denotes a metaphorical transformation, not a literal caused motion."}
+{"id": "665", "label": "false", "justification": "‘Pointe this out’ is used in the sense of indicating or emphasizing, not of causing a physical movement from one location to another."}
+{"id": "969", "label": "false", "justification": "‘Refrigerating it into a solid unyielding ball’ is a transformation rather than causing a literal physical motion along a path."}
+{"id": "633", "label": "false", "justification": "‘Enraged me to no end’ reflects an emotional state, not the causing of a literal movement."}
+{"id": "3069", "label": "false", "justification": "‘Invoice you in a bit’ concerns billing and does not involve moving an object by causing it to travel."}
+{"id": "2542", "label": "false", "justification": "‘Mar the finish on a car’ means to damage the surface, not to physically move the finish from one place to another."}
+{"id": "3651", "label": "false", "justification": "‘Sanded it from 36 grit to 80 to 120’ describes a change in refinement, not a directional physical movement of the object."}
+{"id": "2293", "label": "false", "justification": "‘Irradiate them to death’ refers to exposing something to radiation; the ‘to’ phrase indicates a result rather than a literal directional movement."}
+{"id": "3195", "label": "false", "justification": "Although ‘stink face’ might seem like a physical act, the description ‘from baseline to baseline’ does not clearly indicate a caused motion of an object along a literal path."}
+{"id": "1448", "label": "false", "justification": "‘Foretell the outcome within the first 5 minutes’ is about prediction in time, not causing a physical motion."}
+{"id": "421", "label": "false", "justification": "‘Steep your juice within 2-4 minutes’ refers to infusing flavor, not to moving the juice from one location to another."}
+{"id": "2731", "label": "false", "justification": "‘Predetermine everything from the start’ is about predestination, not about causing an object to move along a spatial path."}
+{"id": "1022", "label": "false", "justification": "‘Parse it into a Soup object’ denotes converting or interpreting data rather than causing literal motion."}
+{"id": "2793", "label": "false", "justification": "‘Testify Christianity through your actions’ does not involve any physical movement imposed on an object."}
+{"id": "860", "label": "false", "justification": "‘Smudge the shit out of it’ is an idiom for defacing or obscuring; it does not indicate a literal physical motion of an object from one location to another."}
+{"id": "1465", "label": "false", "justification": "‘Idealize it at the same time’ expresses a mental or cultural attitude, not a literal motion."}
+{"id": "163", "label": "false", "justification": "‘Foisting it on us’ means imposing upon us without implying any physical movement along a path."}
+{"id": "3260", "label": "false", "justification": "‘Segue the theme song from Gilligan’s Island into Stairway to Heaven’ is used to denote a transition between songs, not the literal movement of an object."}
+{"id": "1493", "label": "false", "justification": "‘Chart it over time’ is about plotting data and does not involve a literal, directional movement."}
+{"id": "1262", "label": "false", "justification": "‘Scented anything from Bath & Body Works’ is describing a fragrance source rather than the physical movement of an object."}
+{"id": "171", "label": "false", "justification": "‘Foist unconscionable powers over individuals’ is metaphorical and does not involve causing physical motion."}
+{"id": "522", "label": "false", "justification": "‘Reuse it at some point’ deals with using something again in the future, not with moving it along a direction."}
+{"id": "1760", "label": "false", "justification": "‘Dismount me to my death’ is an unusual usage that does not clearly signal a literal caused motion as defined by the construction."}
+{"id": "606", "label": "false", "justification": "‘Intersect their forces within our area of operations’ refers to military maneuvers without a literal caused-motion of an object along a directional path."}
+{"id": "2263", "label": "false", "justification": "‘Massing them in the late game’ describes gathering units rather than causing a directed physical movement."}
+{"id": "2385", "label": "false", "justification": "‘Wrangling carts in a grocery store parking lot’ involves handling or herding, but the prepositional phrase indicates location rather than a directional motion from one point to another."}
+{"id": "1512", "label": "false", "justification": "‘Appalls me in a way’ describes an emotional reaction rather than a literal physical movement."}
+{"id": "3418", "label": "false", "justification": "‘Glean information in other ways’ is about acquiring knowledge, not about causing physical movement."}
+{"id": "147", "label": "false", "justification": "‘Acquiesce Israel on the Iran deal’ uses ‘acquiesce’ in a figurative sense and does not involve moving an object."}
+{"id": "2234", "label": "false", "justification": "‘Shackle themselves onto Snyder’ is metaphorical, referring to an affiliation rather than a literal physical attachment or movement."}
+{"id": "610", "label": "false", "justification": "‘Platted the game within a week’ indicates completion within a time frame, not causing any physical movement."}
+{"id": "2830", "label": "false", "justification": "‘Meld i170 at this point’ refers to combining elements, not to moving an object in a literal, spatial direction."}
+{"id": "3668", "label": "false", "justification": "‘Upholster an M-15 from my back’ is about covering or modifying an object, with the prepositional phrase indicating origin rather than a directional movement."}
+{"id": "3791", "label": "true", "justification": "‘Lob a scimitar at me’ clearly describes an agent causing the object (scimitar) to be thrown in a specific direction toward a target, fitting the caused-motion construction."}
+{"id": "39", "label": "false", "justification": "‘Resonates something within me’ is used figuratively to denote an emotional or metaphorical effect, not a literal movement."}
+{"id": "2297", "label": "false", "justification": "‘Irradiate life on earth’ means to expose life to radiation rather than to move it along a physical path."}
+{"id": "1751", "label": "false", "justification": "‘Crop it at the bottom’ refers to editing an image rather than causing the object to physically move."}
+{"id": "2890", "label": "false", "justification": "‘Befuddles me at times’ indicates a state of confusion, not a literal physical movement of the object."}
+{"id": "2259", "label": "false", "justification": "‘Fixated me towards the Zandalari’ uses ‘towards’ in a figurative sense and does not describe a literal caused motion."}
+{"id": "1809", "label": "false", "justification": "‘Ravage you in so many ways’ denotes inflicting damage rather than moving the object along a directional path."}
+{"id": "3036", "label": "false", "justification": "‘Nab Cutler over the weekend’ indicates capturing someone within a time frame rather than causing physical motion from one location to another."}
+{"id": "3802", "label": "false", "justification": "‘Excerpting a work in a review’ involves selecting a portion of text, not causing a literal movement along a spatial trajectory."}
+{"id": "1072", "label": "false", "justification": "‘Refrain yourself in the future’ is a directive about self-restraint and does not involve causing a physical motion."}
+```

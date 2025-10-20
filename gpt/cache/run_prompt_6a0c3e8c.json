@@ -1,0 +1,54 @@
+0.02093575
+0.0418715
+```
+{"id": 851, "label": "false", "justification": "The verb 'convulse' here describes an involuntary reaction rather than an agent causing movement in a specified literal direction."}
+{"id": 292, "label": "false", "justification": "The verb 'scent' is used in the sense of smelling rather than causing an object to move."}
+{"id": 465, "label": "false", "justification": "The verb 'accede' does not indicate causing physical movement; it means to yield or agree."}
+{"id": 750, "label": "false", "justification": "The verb 'procreate' is used in a reproductive sense, not to induce literal motion of an object."}
+{"id": 399, "label": "false", "justification": "While 'plait' involves arranging hair, it is about styling rather than causing the hair to move from one place to another."}
+{"id": 2, "label": "false", "justification": "The verb 'temper' relates to a process (like heat treatment) rather than moving an object in a directional, literal way."}
+{"id": 813, "label": "false", "justification": "Vowing revenge is a promise or intent and does not involve moving an object in space."}
+{"id": 168, "label": "false", "justification": "Here 'bolt' means to attach or add figuratively, not to cause an object to physically move along a trajectory."}
+{"id": 667, "label": "false", "justification": "The verb 'befuddle' means to confuse, which lacks the element of causing literal physical motion."}
+{"id": 799, "label": "false", "justification": "Although 'graze' involves animals moving, in this sentence it refers to feeding behavior rather than an agent causing directed movement of an object."}
+{"id": 218, "label": "false", "justification": "The verb 'blindfold' does not indicate causing a physical object to move; it simply affects someone's state."}
+{"id": 492, "label": "false", "justification": "The verb 'forego' means to do without, and does not involve moving an object in a literal, spatial sense."}
+{"id": 788, "label": "false", "justification": "The verb 'glean' refers to extracting information, not to causing physical motion of something in a direction."}
+{"id": 649, "label": "false", "justification": "Though 'slacking my way' is idiomatic for navigating, it does not involve an agent causing a physical object to move."}
+{"id": 170, "label": "false", "justification": "The verb 'prune' here means to remove or cut out people from a list, not to physically move them from one location to another."}
+{"id": 242, "label": "false", "justification": "The verb 'dupe' refers to deceiving and does not describe causing any literal motion."}
+{"id": 900, "label": "false", "justification": "While 'recline' implies adjusting a seat, it does not clearly describe an agent causing the object to move along a directional path."}
+{"id": 15, "label": "false", "justification": "The verb 'fathom' means to understand and does not involve motion at all."}
+{"id": 553, "label": "false", "justification": "The use of 'wrangle' in 'wrangles her own way' is idiomatic and metaphorical rather than denoting literal caused motion."}
+{"id": 51, "label": "false", "justification": "The verb 'wove' in this context is metaphorical for formation and does not involve causing physical movement of an object."}
+{"id": 639, "label": "false", "justification": "The verb 'gloat' is about expressing emotion and doesn't involve moving an object into a spatial destination."}
+{"id": 563, "label": "false", "justification": "The verb 'side' here is used in a figurative sense (to support) rather than causing motion."}
+{"id": 453, "label": "false", "justification": "The verb 'sentence' means to impose a penalty and does not involve any literal physical movement."}
+{"id": 77, "label": "false", "justification": "The verb 'sizzle' refers to cooking and does not describe causing an object to move in a given direction."}
+{"id": 255, "label": "true", "justification": "The phrase 'gun it in reverse' clearly implies causing the object (likely a vehicle) to move, with 'reverse' indicating the direction of travel."}
+{"id": 814, "label": "false", "justification": "The verb 'vow' is about promising and does not involve causing literal physical movement."}
+{"id": 659, "label": "false", "justification": "The verb 'froth' describes the creation of foam in milk; it does not entail moving the milk in a directional manner."}
+{"id": 187, "label": "false", "justification": "The verb 'panic' here is about inducing a state of anxiety rather than causing physical motion from one location to another."}
+{"id": 761, "label": "true", "justification": "The verb 'airlifted' explicitly describes an agent causing a person (him) to be moved to a hospital, with the preposition 'to' indicating direction."}
+{"id": 143, "label": "false", "justification": "The verb 'reciprocate' refers to returning an action or feeling and does not involve literal movement of an object."}
+{"id": 886, "label": "false", "justification": "The verb 'can' in this context means to fire or dismiss someone, not to physically move an object in a directional manner."}
+{"id": 817, "label": "false", "justification": "Although 'shunt' can mean to move aside, in this sentence it is used metaphorically (feminism outgrew something) rather than describing a literal physical motion."}
+{"id": 648, "label": "true", "justification": "The verb 'flop' here denotes causing something (wieners) to move into someone's face, which is a literal physical motion even if described with a negative construction."}
+{"id": 847, "label": "false", "justification": "The verb 'delude' refers to self-deception and the phrase 'into a sense of safety' is metaphorical, not literal movement."}
+{"id": 254, "label": "false", "justification": "The verb 'predominate' describes being prevalent and does not involve causing physical movement of an object."}
+{"id": 111, "label": "false", "justification": "The verb 'cluster' means to group together and is an abstract organization rather than causing literal movement in a specific direction."}
+{"id": 347, "label": "false", "justification": "Although the sentence mentions throwing a lightning bolt, the provided verb 'disintegrate' describes a transformation into dust, not movement in a spatial direction."}
+{"id": 412, "label": "false", "justification": "The verb 'dissipate' means to scatter or disperse, which is a diffusion process rather than an intentional, directed physical movement."}
+{"id": 62, "label": "false", "justification": "The verb 'elapse' is used in a temporal sense (time passing) and does not involve an agent causing motion."}
+{"id": 100, "label": "false", "justification": "The verb 'blood' in this context is used figuratively regarding players and does not describe a literal physical movement."}
+{"id": 55, "label": "false", "justification": "The verb 'colonize' here refers to settling or inhabiting and is not an example of an agent causing an object to move along a specified spatial direction."}
+{"id": 478, "label": "false", "justification": "The verb 'affiliate' is used in an abstract sense of aligning with a group, not causing physical movement."}
+{"id": 420, "label": "false", "justification": "The verb 'ritualise' describes performing a ritual and the prepositional phrase relates to intent; no physical movement is being caused."}
+{"id": 693, "label": "false", "justification": "The verb 'brag' is about boasting and does not involve causing an object to move."}
+{"id": 362, "label": "false", "justification": "The verb 'legalise' does not describe physical movement; it is about making something lawful."}
+{"id": 441, "label": "false", "justification": "While the sentence is complex, the provided verb 'urbanize' refers to developing or transforming areas rather than causing literal physical motion."}
+{"id": 867, "label": "true", "justification": "The verb 'lob' means to throw, which involves causing the object (scimitar) to move toward the target ('at me')."}
+{"id": 96, "label": "false", "justification": "The verb 'jog' here is ambiguous, but in context it appears to be used in a non-causative or non-literal sense rather than moving an object along a directional path."}
+{"id": 194, "label": "false", "justification": "The verb 'woo' in this sentence is used in a courtship context, and 'into bed' is a metaphor for intimacy rather than literal motion."}
+{"id": 416, "label": "false", "justification": "The verb 'swelter' refers to suffering from heat; even though it uses a reflexive 'itself' and a spatial preposition, it does not denote an agent causing deliberate physical movement."}
+```

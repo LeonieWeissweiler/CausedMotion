@@ -1,0 +1,54 @@
+0.018680750000000003
+0.037361500000000006
+```
+{"id": "927", "label": "false", "reason": "‘Dazzled his opponents into submission’ uses 'into submission' metaphorically rather than indicating literal physical movement."}
+{"id": "659", "label": "false", "reason": "‘Drooping the bat into the ball’ does not clearly describe causing a literal spatial movement of the bat along a path; it appears awkward and non‐literal."}
+{"id": "636", "label": "false", "reason": "‘Purses her lips into a hard line’ describes a change in expression rather than physically moving the lips through space."}
+{"id": "98", "label": "false", "reason": "‘Weight it towards your competent players’ is metaphorical and does not indicate physically moving the object."}
+{"id": "337", "label": "false", "reason": "‘Gestured something to him’ is a communicative action; it does not involve physically causing a direct object to move."}
+{"id": "12", "label": "false", "reason": "‘Misinform people through implication’ does not express a literal physical movement of the object."}
+{"id": "684", "label": "false", "reason": "‘Edge all factions on all 3 characters’ does not indicate a literal movement of an object in a spatial direction."}
+{"id": "116", "label": "true", "reason": "‘Snap it to the side’ clearly directs a physical object (‘it’) to move to a new, specified location."}
+{"id": "446", "label": "false", "reason": "‘Weld a nut on it’ involves attaching rather than moving the object from one place to another."}
+{"id": "407", "label": "false", "reason": "‘Recoil an Aerotank coil head on your own’ does not clearly indicate causing literal spatial motion of the direct object."}
+{"id": "815", "label": "false", "reason": "‘Hypnotising himself in order to forget him’ is a mental process and does not involve literal physical movement."}
+{"id": "312", "label": "false", "reason": "‘Pored myself into it’ is used metaphorically to mean deep immersion, not a literal movement into a physical location."}
+{"id": "358", "label": "false", "reason": "‘Rumble my ears on command’ refers to an internal vibrating sensation rather than physical displacement through space."}
+{"id": "471", "label": "false", "reason": "‘Grunting an order at me’ involves vocalizing an order and does not suggest physically moving the direct object."}
+{"id": "204", "label": "false", "reason": "‘Boycotting it in protest’ is an abstract action, not a literal caused motion of an object."}
+{"id": "227", "label": "false", "reason": "‘Partake an abomination to God’ is abstract and does not involve any literal physical movement."}
+{"id": "481", "label": "false", "reason": "‘Fates one on Amazon’ does not clearly denote causing physical movement in a spatial direction."}
+{"id": "39", "label": "false", "reason": "‘Muster a win’ is metaphorical, referring to gathering effort, not physically moving a win."}
+{"id": "391", "label": "false", "reason": "‘Chattering complaints in my ear’ is a figurative use of language and does not involve literal moving of complaints."}
+{"id": "110", "label": "false", "reason": "‘Disapprove something on the basis’ is an abstract evaluative act without any literal physical motion."}
+{"id": "832", "label": "false", "reason": "‘Etch it in stone’ refers to carving rather than causing the object to move in space."}
+{"id": "812", "label": "false", "reason": "‘Power them on its own’ does not involve causing a physical movement of the direct object."}
+{"id": "962", "label": "true", "reason": "‘Litter cigarette butts on the ground’ causes the cigarette butts to be scattered (moved) onto the ground."}
+{"id": "421", "label": "false", "reason": "‘Flinch anything in their way’ is used non-literally and does not clearly indicate a controlled physical displacement."}
+{"id": "340", "label": "false", "reason": "‘Gesturing something at me’ is a communicative act without causing literal spatial movement of the object."}
+{"id": "183", "label": "true", "reason": "‘Splutter coffee over a new jumper’ describes causing the coffee to be propelled (moved) onto the jumper."}
+{"id": "997", "label": "true", "reason": "‘Jetting himself into the air’ clearly indicates a literal, physical movement (propelling oneself upward)."}
+{"id": "422", "label": "false", "reason": "‘Flinching YOU into a headshot’ uses a metaphorical construction and does not describe literal spatial movement."}
+{"id": "181", "label": "false", "reason": "‘Spluttering herself into a froth’ is a figurative expression and does not indicate physical movement in space."}
+{"id": "904", "label": "false", "reason": "‘Jeopardise that’ is an abstract notion and does not involve the literal motion of the object."}
+{"id": "861", "label": "false", "reason": "‘Fete pedophiles in his home’ refers to celebrating and does not involve causing a literal movement."}
+{"id": "649", "label": "false", "reason": "‘Underlined it in red’ describes marking rather than moving the direct object."}
+{"id": "745", "label": "false", "reason": "‘Sprinting Europeans into the ground’ is used metaphorically in a sports context and does not describe literal physical displacement."}
+{"id": "700", "label": "true", "reason": "‘Perched himself onto my back’ clearly describes moving and positioning himself onto a specific physical location."}
+{"id": "105", "label": "false", "reason": "‘Premiere it at the Skrillex & Diplo NYE show’ involves showing or presenting, not moving the object."}
+{"id": "919", "label": "false", "reason": "‘Droning people in other countries’ is a reference to military actions that do not imply literally moving the people through space by the verb."}
+{"id": "651", "label": "false", "reason": "‘Underline it to me’ indicates emphasis rather than causing a physical movement of the object."}
+{"id": "366", "label": "false", "reason": "‘Dunno you from Adam’ is an idiomatic expression and does not involve any physical movement."}
+{"id": "619", "label": "false", "reason": "‘Snore a lot at night’ refers to an action without causing the object to physically move."}
+{"id": "905", "label": "false", "reason": "‘Jeopardises their seat on IFAB’ is an abstract action and does not indicate literal physical displacement."}
+{"id": "315", "label": "false", "reason": "‘Poring hot water over it’ uses 'pore' (instead of 'pour') and does not denote the intentional movement of an object in space."}
+{"id": "42", "label": "false", "reason": "‘Muster a response’ is an abstract action and does not suggest causing literal physical motion."}
+{"id": "130", "label": "false", "reason": "‘Ingrain it in your head’ refers to internalizing an idea rather than physically moving the object."}
+{"id": "440", "label": "false", "reason": "‘Rephrase it to something else’ involves altering wording rather than causing physical movement of the object."}
+{"id": "151", "label": "false", "reason": "‘Coalesce them in an understandable way’ describes ideas coming together abstractly, not physical motion."}
+{"id": "588", "label": "false", "reason": "‘Depopulating Syria at this time’ uses a temporal prepositional phrase and refers to a demographic change rather than a literal spatial movement."}
+{"id": "36", "label": "false", "reason": "‘Parade them on TV’ is an idiomatic expression referring to showing rather than physically moving an object."}
+{"id": "152", "label": "false", "reason": "‘Coalesce our own culture on a national level’ is abstract and does not involve a literal, spatial movement of an object."}
+{"id": "676", "label": "false", "reason": "‘Aches me to my bones’ is a figurative expression for pain, not literal motion."}
+{"id": "960", "label": "false", "reason": "‘Jingled my keys near it’ describes making noise with the keys and does not indicate causing the keys to move in a directed, spatial manner."}
+```

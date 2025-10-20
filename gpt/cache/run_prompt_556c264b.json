@@ -1,0 +1,5 @@
+0.00455455
+0.0091091
+```
+{"id": "261", "sentence": "Sadly , Cricket keeps boxing him in the face .", "reason": "This sentence does not depict a caused-motion construction. Although Cricket is engaging in boxing, the prepositional phrase 'in the face' designates the location where the punches land rather than indicating that the direct object is being physically moved toward that location.", "label": "false"}
+```

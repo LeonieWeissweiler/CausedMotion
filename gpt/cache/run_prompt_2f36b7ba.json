@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 336, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a negative example because while 'centering' implies positioning, 'itself' is not moving into a physical location; it is changing state to be in the correct position.", "label": "false"}
+```

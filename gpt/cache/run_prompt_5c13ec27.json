@@ -1,0 +1,4 @@
+0.000326475
+```jsonl
+{"id": 131, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because death is a state, not a physical destination, implying that the goat is not moving but rather entering a state of being.", "label": "false"}
+```

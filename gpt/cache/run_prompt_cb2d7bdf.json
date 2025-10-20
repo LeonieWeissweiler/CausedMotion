@@ -1,0 +1,4 @@
+0.00033157499999999997
+```jsonl
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because while the ears may be metaphorically considered to be receiving a lot of chatting or attention, they are not literally moving off the guys; it's an idiomatic expression rather than a physical motion.", "label": "false"}
+```

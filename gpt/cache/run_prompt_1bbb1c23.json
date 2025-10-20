@@ -1,0 +1,8 @@
+0.000390975
+```jsonl
+{"id": 148, "sentence": "Saige walked into the dining hall , stomping the snow off her boots as she took her jacket off and spotted him and smiled", "reason": "This is a positive example because the act of stomping causes the snow to move off her boots, representing actual motion.", "label": "true"}
+{"id": 395, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a positive example because the action of dribbling causes the ball to move, indicating literal motion.", "label": "true"}
+{"id": 116, "sentence": "If you 're constantly looking tired , bored or lazy , it primes people towards that thought .", "reason": "This is a negative example because the verb 'prime' does not involve causing physical motion of the direct object; rather, it describes a mental or conceptual influence.", "label": "false"}
+{"id": 338, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example as 'persecute' does not involve causing Christians to move to a location, it refers to an action that implies harm rather than physical movement.", "label": "false"}
+{"id": 23, "sentence": "You know the facts on how often the government will disappear people to Guantanamo ?", "reason": "This is a negative example because 'disappear' in this context does not denote motion towards a destination; instead, it implies a state of being removed or unseen without literal movement.", "label": "false"}
+```

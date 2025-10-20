@@ -1,0 +1,4 @@
+5.3175e-05
+```jsonl
+{"id": 48, "verb": "bubble", "direct object": "she", "preposition": "from", "prepositional object": "distance", "reason": "The verb 'bubble' does not indicate causing motion; instead, it describes a state or action related to the subject 'she' without a clear agent-object causative relationship. It does not fit the definition of a caused-motion construction since there is no movement of the direct object in a literal sense caused by the subject.", "label": "false"}
+```

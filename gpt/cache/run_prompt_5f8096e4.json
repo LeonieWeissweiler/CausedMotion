@@ -1,0 +1,53 @@
+0.0007839
+```jsonl
+{"id": 127, "sentence": "wailing it to everyone", "reason": "The sentence does not indicate an action that causes an object to move literally; it involves communication rather than physical motion.", "label": "false"}
+{"id": 160, "sentence": "lounges himself on his bed", "reason": "This describes a state of relaxation and does not depict an object being caused to move in a literal sense.", "label": "false"}
+{"id": 238, "sentence": "defer that to someone", "reason": "This is a metaphorical expression of passing responsibility rather than causing literal motion of an object.", "label": "false"}
+{"id": 289, "sentence": "hassling me over it", "reason": "This does not describe a physical motion but rather an action of annoyance or disturbance, lacking literal movement.", "label": "false"}
+{"id": 470, "sentence": "stomping a dude outside of a bar", "reason": "This indicates a literal action causing a person (the object) to move in a specified direction (outside of a bar).", "label": "true"}
+{"id": 355, "sentence": "struggle him to the ground", "reason": "This shows a direct action where one person is causing another (the object) to move to a specific location (the ground).", "label": "true"}
+{"id": 371, "sentence": "blast them into oblivion", "reason": "This contains a direct action causing objects to move to a specified extreme location (into oblivion).", "label": "true"}
+{"id": 85, "sentence": "startled myself on multiple occasions", "reason": "The sentence discusses an emotional state rather than any physical motion of an object.", "label": "false"}
+{"id": 400, "sentence": "drooling praise over Fidel Castro", "reason": "This is a metaphorical expression of admiration without the literal movement of objects.", "label": "false"}
+{"id": 304, "sentence": "segment it into individual parts", "reason": "This describes the action of dividing something rather than causing a physical motion of an object in space.", "label": "false"}
+{"id": 421, "sentence": "chips it down the middle", "reason": "This suggests a physical action that causes an object (the entity being chipped) to move (into two parts) in a literal sense.", "label": "true"}
+{"id": 158, "sentence": "gossiping it to others", "reason": "This involves communication rather than a physical action that causes an object to move.", "label": "false"}
+{"id": 315, "sentence": "shocked me towards the end", "reason": "This describes an emotional reaction rather than a literal motion of an object.", "label": "false"}
+{"id": 38, "sentence": "bewitch that cute girl from the office", "reason": "This indicates influence rather than causing literal motion of an object.", "label": "false"}
+{"id": 244, "sentence": "club you over the head", "reason": "This depicts a literal action where one person (the subject) causes another (the object) to experience physical movement (over the head).", "label": "true"}
+{"id": 69, "sentence": "rot it over time", "reason": "This describes a process of decay rather than a physical motion, so it does not qualify as caused motion.", "label": "false"}
+{"id": 106, "sentence": "stumble yourself into interaction", "reason": "This implies awkward social movement rather than a deliberate cause of literal motion of another object.", "label": "false"}
+{"id": 387, "sentence": "burping me to death", "reason": "This is more of an expression than a physical action causing a movement; it lacks a clear direct object movement.", "label": "false"}
+{"id": 151, "sentence": "Peers his head from the bush", "reason": "The action doesn't indicate causing another object to move in a specific direction; it's an observational act.", "label": "false"}
+{"id": 261, "sentence": "boxing him in the face", "reason": "This indicates a physical action, causing the person (the object) to move in response to the boxing action.", "label": "true"}
+{"id": 163, "sentence": "huddle everyone into the top left room", "reason": "This suggests causing a group of people (the object) to move to a specific location (the top left room).", "label": "true"}
+{"id": 31, "sentence": "budge you off the bike", "reason": "This indicates causing another (the object) to move away from a position (off the bike).", "label": "true"}
+{"id": 184, "sentence": "crumble it into a ball", "reason": "This suggests causing an object (something being crumbled) to take on a specific shape, indicating movement in the process.", "label": "true"}
+{"id": 8, "sentence": "pitches one inning in a game", "reason": "This describes participation in an activity without indicating direct motion of an object as a result of a cause.", "label": "false"}
+{"id": 269, "sentence": "recycle it into something", "reason": "This involves transforming an item rather than causing a literal, spatial motion of an object.", "label": "false"}
+{"id": 487, "sentence": "dribbling the air out of the ball", "reason": "This describes an action involving the manipulation of a ball rather than causing another object to move spatially.", "label": "false"}
+{"id": 241, "sentence": "stalling Parliament over demonetisation", "reason": "This is a political tactic rather than a literal action resulting in the movement of an object.", "label": "false"}
+{"id": 139, "sentence": "nodding Pate down the stairs", "reason": "This suggests a person (the subject) causing another (the object) to move physically (down the stairs).", "label": "true"}
+{"id": 141, "sentence": "stomped everything in my path", "reason": "This indicates an action causing multiple objects to be moved or destroyed, indicating motion.", "label": "true"}
+{"id": 129, "sentence": "wail you across the face", "reason": "This indicates causing a physical reaction or motion of the addressed person (the object) with specificity.", "label": "true"}
+{"id": 199, "sentence": "jettisoned it into space", "reason": "This illustrates a direct action causing an object to move (into space).", "label": "true"}
+{"id": 246, "sentence": "clubbing the head off a goblin", "reason": "This suggests a physical action that causes the object (the goblin's head) to move violently from its original position.", "label": "true"}
+{"id": 211, "sentence": "clash heads on certain issues", "reason": "This is a figurative expression and does not depict an actual object being caused to move literally.", "label": "false"}
+{"id": 223, "sentence": "rain hell on them", "reason": "This is a metaphorical expression without any literal motion of foreign objects being caused by a subject.", "label": "false"}
+{"id": 2, "sentence": "staring you in the face", "reason": "This describes a state of awareness rather than causing an object to move in any literal sense.", "label": "false"}
+{"id": 18, "sentence": "wander Chicago over the Thanksgiving weekend", "reason": "This denotes an individual's movement rather than an object being caused to move by someone else.", "label": "false"}
+{"id": 143, "sentence": "stomped it to death", "reason": "This depicts an action causing an object to suffer a literal outcome (death) due to movement caused by the action.", "label": "true"}
+{"id": 265, "sentence": "poop our pants on purpose", "reason": "This describes an involuntary act rather than an intentional movement caused by an agent.", "label": "false"}
+{"id": 76, "sentence": "squat you over his head", "reason": "This suggests causing another (you) to be physically moved to a specific position (over his head).", "label": "true"}
+{"id": 490, "sentence": "chip ice out of a grocery store freezer", "reason": "This involves causing an object (ice) to move from one location (the freezer) which indicates literal motion.", "label": "true"}
+{"id": 430, "sentence": "squaring the thing inside the brackets", "reason": "This indicates an action of formatting that does not describe the literal motion of an object.", "label": "false"}
+{"id": 381, "sentence": "overheated it in the microwave", "reason": "This describes a change in temperature rather than a direct action that causes movement of an object.", "label": "false"}
+{"id": 284, "sentence": "rust it within 30 minutes", "reason": "This refers to a process that causes degradation rather than movement in space of an object.", "label": "false"}
+{"id": 146, "sentence": "stomped his foot through the guy's face", "reason": "This describes a direct action where one object (the foot) causes another object (the face) to move or react.", "label": "true"}
+{"id": 451, "sentence": "trickle them onto the market", "reason": "This suggests a gradual action causing objects (goods) to physically move to a specific location (the market).", "label": "true"}
+{"id": 66, "sentence": "rots a country from the inside", "reason": "This describes a process of decay rather than causing literal motion of an object.", "label": "false"}
+{"id": 403, "sentence": "drool it onto my keyboard", "reason": "This depicts an action that literally causes an object (saliva) to move onto another (the keyboard).", "label": "true"}
+{"id": 133, "sentence": "shuddered my self off the toilet", "reason": "This suggests a motion of self from a position but is not an instance of caused motion because it doesn't involve an external agent.", "label": "false"}
+{"id": 144, "sentence": "Stomp it down the drain", "reason": "This describes a literal action causing an object (it) to move towards a specified location (down the drain).", "label": "true"}
+{"id": 171, "sentence": "chug beer from a bottle", "reason": "This describes an action of consuming and does not involve causing another object to move.", "label": "false"}
+```

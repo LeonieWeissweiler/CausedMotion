@@ -1,0 +1,4 @@
+0.00034042499999999994
+```jsonl
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a negative example because while 'nip' suggests quick motion, in this context it refers to a situation where the ball is not being physically moved by the subject, but rather it describes a potential action that has occurred, making it a non-literal situation without a clear destination for the ball.", "label": "false"}
+```

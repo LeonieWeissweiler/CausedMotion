@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 281, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because 'hassling' implies an action of bothering or harassing, but it does not involve the physical movement of the direct object 'kid' to a location specified by the preposition 'outside'.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.00038505
+```jsonl
+{"id": 219, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "This is a positive example because the act of abducting implies the movement of people from the street to the van.", "label": "true"}
+{"id": 299, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because presuming guilt does not involve any physical motion of the direct object (guilt), it is merely a mental action.", "label": "false"}
+{"id": 134, "sentence": "Nod your head in agreement", "reason": "This is a negative example because nodding the head is an action but does not involve moving the head to a specific destination; 'agreement' is not a location.", "label": "false"}
+{"id": 275, "sentence": "I hopped my bike across some rocks to cross a stream .", "reason": "This is a positive example because hopping the bike is causing the bike to move across the rocks, which is a clear instance of motion.", "label": "true"}
+{"id": 476, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because praying the demon out does not involve the actual motion of the demon; it is a figurative expression rather than a physical movement.", "label": "false"}
+```

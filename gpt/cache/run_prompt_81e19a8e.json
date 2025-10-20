@@ -1,0 +1,5 @@
+0.005368
+0.010736
+```
+{"id": "121", "sentence": "I ve also had an opportunity to wail it off a few tree branches , and while they were nt too substantial , niether the lens or housing show any sign of damage .", "reason": "The sentence follows the caused-motion construction: the subject causes the direct object 'it' to move off a location specified by a prepositional phrase ('off a few tree branches'). Despite the unusual verb 'wail', it is used here to indicate that the motion is being caused, thus fitting the criteria for a positive example.", "label": "true"}
+```

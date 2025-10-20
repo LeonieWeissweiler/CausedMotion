@@ -1,0 +1,54 @@
+0.018035050000000004
+0.03607010000000001
+```
+{"id": "498", "label": "false", "reason": "The sentence uses 'tinkered' metaphorically to indicate transformation into oblivion, not literally causing the object to move."}
+{"id": "633", "label": "false", "reason": "Although fire is mentioned, 'breathing fire in your face' is figurative and does not describe an agent causing the physical movement of an object."}
+{"id": "812", "label": "false", "reason": "The verb 'root' here means to fix in place rather than to cause an object to move in a literal, directional sense."}
+{"id": "892", "label": "true", "reason": "The sentence clearly describes the agent causing the plane to move into the building."}
+{"id": "238", "label": "false", "reason": "While 'enfilading fire' suggests directing fire, it is not a literal instance of an agent causing an object to move along a path."}
+{"id": "612", "label": "false", "reason": "The verb 'proceed' in this context does not involve causing literal motion of an object."}
+{"id": "78", "label": "false", "reason": "The verb 'mingle' does not denote causing an object to move in a physical, directional way."}
+{"id": "667", "label": "false", "reason": "The sentence describes duration ('lasts 5 minutes') rather than the agent causing an object’s movement."}
+{"id": "455", "label": "false", "reason": "Even though 'loitering' is used with a direct object, it does not indicate causing the object to move; it simply states a presence in that location."}
+{"id": "702", "label": "false", "reason": "The verb 'locate' is about finding something, not causing its movement in a literal sense."}
+{"id": "730", "label": "false", "reason": "The sentence involves refusing service, which does not entail causing an object to move."}
+{"id": "1257", "label": "false", "reason": "'Surrendering' something for peace is a transfer or giving up, not a literal caused-motion construction."}
+{"id": "959", "label": "false", "reason": "The verb 'render' here does not involve causing the object to change spatial location or move."}
+{"id": "462", "label": "true", "reason": "The sentence describes an agent causing physical movement by 'tramping' shit into your house and onto the carpet."}
+{"id": "966", "label": "false", "reason": "The verb 'obey' does not imply an agent causing the object to move; it is about following orders."}
+{"id": "1032", "label": "false", "reason": "Although 'stop' is used, it does not represent an agent causing an object to move along a direction."}
+{"id": "1201", "label": "false", "reason": "The verb 'anchor' fixes the object in place rather than causing it to move."}
+{"id": "1120", "label": "true", "reason": "To 'extradite him to the US' involves the agent causing the person to be physically transferred to the US, satisfying the literal movement requirement."}
+{"id": "62", "label": "false", "reason": "Microwaving fish is about heating, not causing the fish to move from one place to another in a literal direction."}
+{"id": "575", "label": "false", "reason": "While 'go' can denote movement, here the phrase 'going the limit' uses 'limit' as a metaphorical concept, not a literal object being moved."}
+{"id": "615", "label": "false", "reason": "The verb 'aim' directs attention rather than causing the object to physically move along that direction."}
+{"id": "508", "label": "false", "reason": "The sentence describes commuting, which is the subject’s own movement rather than an agent causing movement of an object per the construction."}
+{"id": "67", "label": "false", "reason": "Searing food involves cooking, not inducing literal motion of the object."}
+{"id": "587", "label": "false", "reason": "The use of 'care' in this sentence does not indicate any causal movement of the team."}
+{"id": "950", "label": "false", "reason": "The phrase 'disposes men to heroic actions' is metaphorical and refers to influencing behavior, not physically moving an object."}
+{"id": "930", "label": "false", "reason": "To 'originate the content' is about creating content, with no aspect of physically moving an object."}
+{"id": "314", "label": "false", "reason": "The verb 'intrust' refers to handing over responsibility rather than causing the physical movement of money."}
+{"id": "717", "label": "false", "reason": "Frying in oil is a cooking process and does not involve causing an object to move in a literal, directional way."}
+{"id": "185", "label": "false", "reason": "Burgeoning sexuality is a metaphor for development and does not reflect an agent causing literal motion."}
+{"id": "912", "label": "false", "reason": "The verb 'guess' does not involve causing an object to move."}
+{"id": "1196", "label": "false", "reason": "Logging everything in MFP pertains to recording data rather than causing a physical movement."}
+{"id": "1159", "label": "false", "reason": "Drying involves removing moisture, not inducing a directional movement of the object."}
+{"id": "661", "label": "false", "reason": "Deciding is an internal mental action and does not relate to causing an object to move."}
+{"id": "673", "label": "false", "reason": "Using 'vanishes' regarding Zelda is figurative and does not denote the agent causing physical movement of the object."}
+{"id": "277", "label": "false", "reason": "The verb 'except' relates to exclusion from rules, not a motion of an object."}
+{"id": "774", "label": "false", "reason": "Although 'descend' indicates movement, the sentence is metaphorical (world descending into chaos) rather than a literal caused-motion instance."}
+{"id": "263", "label": "false", "reason": "The sentence uses 'honk' to indicate making noise with a horn; it does not describe causing the horn to move."}
+{"id": "1087", "label": "false", "reason": "Delighting someone does not involve causing the object to move in any literal, physical direction."}
+{"id": "59", "label": "false", "reason": "In this context, 'jacking it to porn' is an idiomatic expression and does not involve causing a physical movement."}
+{"id": "1189", "label": "false", "reason": "Blowing money is a figurative expression for spending and does not mean causing money to physically move."}
+{"id": "699", "label": "false", "reason": "The sentence is about prohibiting discrimination, which does not involve an agent causing motion of an object."}
+{"id": "654", "label": "false", "reason": "Graduating from college is a metaphor for completing studies and does not involve literal physical movement of the object."}
+{"id": "1177", "label": "false", "reason": "Reporting in game refers to notifying about a player and does not involve physically moving an object along a path."}
+{"id": "367", "label": "false", "reason": "While 'loll' involves a change in position, the sentence simply describes a posture rather than an agent causing a deliberate movement of an object."}
+{"id": "18", "label": "false", "reason": "The verb 'hunger' is used in a non-motion sense describing a state, not causing physical movement."}
+{"id": "846", "label": "false", "reason": "To 'bind' is to tie or secure, not to cause an object to move in a specific direction."}
+{"id": "1168", "label": "false", "reason": "The allocation of resources is an abstract act and does not involve causing an object to physically move."}
+{"id": "1207", "label": "false", "reason": "Indicating something to someone is a communicative act rather than causing physical movement."}
+{"id": "599", "label": "false", "reason": "Wondering is a mental process and does not involve an agent producing movement in a literal, directional sense."}
+{"id": "210", "label": "false", "reason": "The phrase 'stooped me in my tracks' is idiomatic and does not represent an agent causing an object to move along a literal path."}
+```

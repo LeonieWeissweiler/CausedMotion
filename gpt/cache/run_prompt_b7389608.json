@@ -1,0 +1,4 @@
+0.000337275
+```jsonl
+{"id": 115, "sentence": "This used to happen when I first got the tank and would prime the coils through the side - holes .", "reason": "This is a negative example because while the action of priming is described, the coils are not actually moving through the holes; the prepositional phrase 'through the side - holes' does not indicate a direction of motion for the coils, but rather suggests the method of priming.", "label": "false"}
+```

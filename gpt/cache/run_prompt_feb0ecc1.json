@@ -1,0 +1,5 @@
+0.00330605
+0.0066121
+```json
+{"id": 381, "sentence": "She overheated it in the microwave , forgot it and left to go to the store .", "reason": "The verb 'overheat' does not describe causing the direct object to move from one location to another; it describes a change in temperature rather than a physical relocation, so this does not meet the criteria of a literal caused-motion construction.", "label": "false"}
+```

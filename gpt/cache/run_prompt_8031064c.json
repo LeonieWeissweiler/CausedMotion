@@ -1,0 +1,5 @@
+0.0003249
+0.0006498
+```jsonl
+{"id": 477, "sentence": "I used to chip ice out of a grocery store freezer and change broken fan blades .", "reason": "This is a positive example because the action of chipping ice causes the ice to move out of the freezer.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00029902499999999996
+```jsonl
+{"id": 442, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a negative example because the act of wiring does not describe a physical motion where 'it' is caused to move through the holes; it merely describes the action of connecting or threading wire without implying movement of 'it' as a direct object.", "label": "false"}
+```

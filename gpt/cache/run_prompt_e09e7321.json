@@ -1,0 +1,4 @@
+0.0003468
+```jsonl
+{"id": 205, "sentence": "Anyway , the engines are mounted with shear pins designed to allow the engines to rip off if necessary in a crash landing , but a mechanism to jettison them on command sounds scarier than just taking the ( tiny ) risk .", "reason": "This is a negative example because while the verb 'jettison' suggests the engines would be moved, the phrase 'on command' does not specify a physical location for the engines to move to, but rather implies an action that can be executed at will without indicating direction or destination.", "label": "false"}
+```

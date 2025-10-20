@@ -1,0 +1,5 @@
+0.006559850000000001
+0.013119700000000001
+```
+{"id": 333, "sentence": "Make the author name larger and center it on the page .", "reason": "This sentence instructs someone to reposition the author name so that it is aligned in the center of the page. The verb 'center' causes the direct object ('it', referring to the author name) to move to the specified spatial location ('on the page'), satisfying the criteria for a caused-motion construction.", "label": "true"}
+```

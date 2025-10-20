@@ -1,0 +1,4 @@
+0.00035475
+```jsonl
+{"id": 179, "sentence": "See this article   & gt ; In a 26 - page affidavit , Minton elaborated on his earlier testimony in the case , arguing that Tampa attorney Ken Dandar asked him to lie , drew up false court records for him to sign and urged him to generate bad publicity for Scientology to prejudice potential jurors in the McPherson wrongful death case .", "reason": "This is a negative example because 'prejudice' is used here to describe an action that affects the jurors' opinions or perspectives, but it does not involve a physical movement towards a location or through a medium, hence there is no caused-motion construction present.", "label": false}
+```

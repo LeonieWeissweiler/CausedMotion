@@ -1,0 +1,4 @@
+0.00033209999999999994
+```jsonl
+{"id": 419, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because chipping refers to breaking or fragmenting something into smaller parts, which does not involve the movement of the direct object 'it' into the prepositional object 'pieces' in a spatial sense.", "label": "false"}
+```

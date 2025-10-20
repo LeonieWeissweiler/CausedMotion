@@ -1,0 +1,5 @@
+0.00282535
+0.0056507
+```
+{"id": 87, "sentence": "He marched me to the principals office and left.", "reason": "This is a caused-motion construction because the verb 'march' indicates that the subject caused 'me' to move towards the office, which is a literal movement.", "label": "true"}
+```

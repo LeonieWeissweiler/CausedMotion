@@ -1,0 +1,5 @@
+0.000328275
+0.00065655
+```jsonl
+{"id": 329, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "This is a negative example because baptism is a ritual or process that does not involve the literal movement of people into the church; it refers to a change of status rather than physical motion.", "label": "false"}
+```

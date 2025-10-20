@@ -1,0 +1,54 @@
+0.014419350000000003
+0.028838700000000005
+```
+{"id": 355, "sentence": "Do n't deposit money into account .", "reason": "The sentence instructs depositing money but does not literally cause the money to move along a physical path; it's a financial transaction rather than a literal motion.", "label": "false"}
+{"id": 716, "sentence": "You have to obey a lawful order from a police officer .", "reason": "The verb 'obey' does not indicate any literal movement of the direct object in a physical direction.", "label": "false"}
+{"id": 710, "sentence": "You can contract HIV from oral sex .", "reason": "The construction describes a process of contracting an illness, not a literal movement of an object.", "label": "false"}
+{"id": 764, "sentence": "mate sweep it to the side .", "reason": "The sentence instructs an agent to cause 'it' to move 'to the side', which is a literal spatial movement.", "label": "true"}
+{"id": 449, "sentence": "here I 'd settle for being able to conceive it in the first place .", "reason": "The verb 'conceive' refers to forming an idea and does not express a literal physical motion.", "label": "false"}
+{"id": 101, "sentence": "The guy is essentially hiking himself off the side to get more of the hull in the water , so he sails more efficiently .", "reason": "The agent is causing his own body ('himself') to move off the side, which is a literal physical movement.", "label": "true"}
+{"id": 115, "sentence": "& gt;there are some poisonous fruit that are not only hanging , but striving thanks to Christianity I do n't really think it 's Christianity that does that to them .", "reason": "Although 'striving' suggests effort, it is not a literal caused physical movement in a specified direction.", "label": "false"}
+{"id": 456, "sentence": "Oh you 're gon na rattle your tail at me huh ?", "reason": "While 'rattle your tail' implies movement, it is more an expression of agitation rather than a clear cause of literal directional movement.", "label": "false"}
+{"id": 488, "sentence": "Debate it to death ?", "reason": "The phrase 'to death' is idiomatic and does not denote a literal physical movement of 'it'.", "label": "false"}
+{"id": 400, "sentence": "You boil water on a stove .", "reason": "The verb 'boil' relates to heating water, not causing its movement along a trajectory.", "label": "false"}
+{"id": 171, "sentence": "; Mongols were highly tolerant of most religions , and typically sponsored several at the same time .", "reason": "The verb 'sponsor' does not express a physical movement or spatial relocation of its object.", "label": "false"}
+{"id": 439, "sentence": "Or rotates it in the other direction .", "reason": "The verb 'rotate' directs the object to move in a spatial, literal way by turning it in a specified direction.", "label": "true"}
+{"id": 43, "sentence": "I project it on others .", "reason": "The verb 'project' in this context is used metaphorically and does not indicate a literal physical movement.", "label": "false"}
+{"id": 86, "sentence": "Thanks for warning me off it .", "reason": "The construction does not indicate any literal physical movement; it is about cautioning rather than moving an object.", "label": "false"}
+{"id": 533, "sentence": "They should let you type in \" Mastery \" and line them from top to bottom with your most mastery .", "reason": "While 'line them from top to bottom' gives a spatial arrangement, it describes arranging items rather than causing them to move along a path.", "label": "false"}
+{"id": 307, "sentence": "wukong normally shrinks it into the size of a pin and stowed it away in his ear !", "reason": "The verb 'shrink' here changes the size of the object rather than moving it along a spatial path; the subsequent 'stowed it away' is about storage.", "label": "false"}
+{"id": 447, "sentence": "But what you say does reassure me to some extent .", "reason": "The sentence does not describe any physical motion; 'reassure' is an emotional or mental effect.", "label": "false"}
+{"id": 268, "sentence": "Continuing his amazing form from last year .", "reason": "The sentence is descriptive and does not involve causing physical movement of an object.", "label": "false"}
+{"id": 524, "sentence": "Crash a plane into a building .", "reason": "The verb 'crash' explicitly directs the plane to move and collide with the building, constituting a literal caused-motion.", "label": "true"}
+{"id": 727, "sentence": "so i can merge it to my account ...", "reason": "The verb 'merge' in this context refers to combining data or accounts rather than causing a literal physical movement.", "label": "false"}
+{"id": 164, "sentence": "Starve themselves to death ?", "reason": "The verb 'starve' does not describe a physical motion but a process of deprivation leading to death.", "label": "false"}
+{"id": 294, "sentence": "Elect them to office ?", "reason": "The verb 'elect' is used in a figurative sense regarding political office, not in terms of physical movement.", "label": "false"}
+{"id": 365, "sentence": "Radical progressives will deem anything to the right of them as reactionary conservatives .", "reason": "The verb 'deem' is judgmental and does not involve causing literal movement.", "label": "false"}
+{"id": 682, "sentence": "We will be soaring her in NH .", "reason": "Although 'soar' implies flight, the construction 'soaring her' is unorthodox and does not clearly indicate causing a literal spatial movement of a direct object.", "label": "false"}
+{"id": 155, "sentence": "Worry yourself to death ?", "reason": "The phrase 'to death' is idiomatic and the verb 'worry' does not denote physical movement.", "label": "false"}
+{"id": 506, "sentence": "i never assumed malice on your part .", "reason": "The construction involves assumption and does not involve a physical motion of any object.", "label": "false"}
+{"id": 207, "sentence": "He would n't contribute much on offense , though .", "reason": "The verb 'contribute' is used in a non-physical sense and does not respectively cause any literal movement.", "label": "false"}
+{"id": 518, "sentence": "Make sure they want to dedicate time into it :)", "reason": "The use of 'dedicate time' is abstract and does not describe a literal physical movement as required by the construction.", "label": "false"}
+{"id": 786, "sentence": "If you believe that your rights were violated , you can commence an action in federal court under 42 USC 1983 .", "reason": "The verb 'commence' starts a process, but does not indicate literal motion of an object in a spatial direction.", "label": "false"}
+{"id": 515, "sentence": "We 'll dedicate it in her honor .", "reason": "The action of dedicating in this sentence is honorific and abstract rather than describing a literal movement.", "label": "false"}
+{"id": 215, "sentence": "Can I claim it in his name ?", "reason": "The verb 'claim' does not result in any literal spatial movement of the direct object.", "label": "false"}
+{"id": 632, "sentence": "We imprison people at a rate that makes China blush .", "reason": "While 'imprison' indicates confinement, it does not involve causing an object to move along a spatial path in the literal sense.", "label": "false"}
+{"id": 619, "sentence": "he is hatching one off my eggs", "reason": "The verb 'hatch' typically describes a biological process rather than an agent causing an object to move along a spatial trajectory.", "label": "false"}
+{"id": 151, "sentence": "Illegally bet it in a sports game .", "reason": "The verb 'bet' is related to wagering and does not imply a physical movement of the direct object.", "label": "false"}
+{"id": 487, "sentence": "I do n't like debating people over the internet .", "reason": "The verb 'debate' is an abstract communicative act and does not involve literal motion.", "label": "false"}
+{"id": 706, "sentence": "You should reconsider priorities in life .", "reason": "The verb 'reconsider' deals with thought processes rather than causing any physical movement.", "label": "false"}
+{"id": 209, "sentence": "Attached his name to it ?", "reason": "The act of attaching in this instance is metaphorical (affixing an idea or association) rather than physically moving an object along a path.", "label": "false"}
+{"id": 516, "sentence": "so I decided to dedicate time on it .", "reason": "The phrase 'dedicate time' is abstract and does not involve causing a literal physical movement.", "label": "false"}
+{"id": 446, "sentence": "He was supportive and reassured me at the time .", "reason": "The verb 'reassured' relates to emotional comfort rather than causing a physical motion.", "label": "false"}
+{"id": 424, "sentence": "Bind it to a key", "reason": "While 'bind' suggests fastening, it does not involve moving an object through space from one location to another.", "label": "false"}
+{"id": 63, "sentence": "Take a deep breath , orient yourself to the world you live in .", "reason": "Although 'orient' can imply positioning, in this context it is used to mean becoming aware rather than physically moving an object.", "label": "false"}
+{"id": 569, "sentence": "When they do nt even inform themselves on issues .", "reason": "The verb 'inform' here is abstract and does not result in any physical displacement.", "label": "false"}
+{"id": 321, "sentence": "Admitted it on the Internet .", "reason": "The verb 'admit' is used in a non-physical sense, with no literal direction of movement.", "label": "false"}
+{"id": 327, "sentence": "Harmonizing laws across countries is good .", "reason": "The verb 'harmonize' involves creating consistency and does not describe a physical movement.", "label": "false"}
+{"id": 372, "sentence": "Said it at the time .", "reason": "The act of saying does not involve causing any literal movement along a spatial direction.", "label": "false"}
+{"id": 368, "sentence": "That works , I said my \" atheist prayer \" as i deemed it at the time .", "reason": "The verb 'deem' is used to express judgment and carries no meaning of physical movement.", "label": "false"}
+{"id": 537, "sentence": "Immunity is given all the time to compel testimony from people .", "reason": "The verb 'compel' is used in a figurative sense here (forcing testimony), not to denote a literal physical movement.", "label": "false"}
+{"id": 594, "sentence": "Freak the shit out of me .", "reason": "While the verb 'freak' suggests causing an extreme reaction, it does not clearly indicate a literal physical movement of an object.", "label": "false"}
+{"id": 266, "sentence": "Will he continue this into next season ?", "reason": "The verb 'continue' is temporal and does not express a literal physical motion in a spatial direction.", "label": "false"}
+{"id": 625, "sentence": "Banks should n't have originated them in the first place .", "reason": "The verb 'originate' does not cause a literal physical movement of an object, but rather refers to creation or initiation.", "label": "false"}
+```

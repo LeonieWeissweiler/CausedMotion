@@ -1,0 +1,4 @@
+0.00032954999999999996
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because the action of revolving is metaphorical and does not indicate physical movement; 'in thy mind' is not a physical destination.", "label": "false"}
+```

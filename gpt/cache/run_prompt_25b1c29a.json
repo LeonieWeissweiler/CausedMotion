@@ -1,0 +1,5 @@
+0.00032302499999999995
+0.0006460499999999999
+```jsonl
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "This is a positive example because the action of pitching causes the direct object 'it' to move onto the ground.", "label": true}
+```

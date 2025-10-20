@@ -1,0 +1,4 @@
+0.00032234999999999995
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a positive example because the air is moving out of the ball as it is being dribbled.", "label": true}
+```

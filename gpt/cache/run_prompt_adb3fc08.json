@@ -1,0 +1,6 @@
+0.0056875
+0.011375
+```jsonl
+{"id": 57, "label": false, "reason": "This is a negative example because 'in thy mind' is not a physical location, and the act of revolving in this context is metaphorical and not causing literal physical movement."}
+{"id": 327, "label": false, "reason": "This is a negative example because 'in the direction' is metaphorical and refers to the intention or manner of progressing, not a literal physical movement or location."}
+```

@@ -1,0 +1,4 @@
+0.0002967
+```jsonl
+{"id": 298, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because 'recollect' refers to the mental act of remembering, which does not involve any physical movement of the direct object, 'memories.' The prepositional phrase 'from your past' indicates a source but not a physical destination where something is moved.", "label": "false"}
+```

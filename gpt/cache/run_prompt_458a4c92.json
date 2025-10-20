@@ -1,0 +1,4 @@
+0.000292575
+```jsonl
+{"id": 257, "sentence": "I unleashed hell on them .", "reason": "This is a negative example because 'unleashing hell' is a metaphorical expression and does not represent a literal motion of the direct object 'hell' towards the prepositional object 'them'. There is no actual physical movement involved.", "label": "false"}
+```

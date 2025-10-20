@@ -1,0 +1,5 @@
+0.0038687000000000005
+0.007737400000000001
+```json
+{"id": "286", "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "The sentence describes a creative process (embroidering) happening at a location rather than causing the physical movement of the pillows. The prepositional phrase 'at hobby stores' indicates the location of the activity, not a destination for motion.", "label": "false"}
+```

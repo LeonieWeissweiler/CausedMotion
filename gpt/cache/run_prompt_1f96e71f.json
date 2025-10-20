@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 71, "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .", "reason": "This is a negative example because 'rot' refers to a process of decay rather than a literal movement of the brain or any object through the eyeballs; it describes a state rather than a motion.", "label": "false"}
+```

@@ -1,0 +1,10 @@
+0.00574475
+0.0114895
+```
+{
+  "id": 217,
+  "sentence": "They began strafing and bombing the KOF artillery , raining hell onto the enemy below .",
+  "reason": "Although the sentence involves physical actions like strafing and bombing, the clause 'raining hell onto the enemy' uses 'hell' in a figurative, hyperbolic sense rather than referring to a tangible object that is physically moved. Therefore, it does not meet the criteria for a literal caused-motion construction.",
+  "label": "false"
+}
+```

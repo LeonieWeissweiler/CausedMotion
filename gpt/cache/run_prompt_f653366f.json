@@ -1,0 +1,10 @@
+0.0040832
+0.0081664
+```
+{
+  "id": 380,
+  "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"",
+  "reason": "This sentence does not describe a literal movement of an object in a particular spatial direction. Instead, 'hospitalized themselves' refers to the act of admitting themselves to a hospital, and 'through drinking' indicates the method or cause rather than a spatial location. Thus, this does not fulfill the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

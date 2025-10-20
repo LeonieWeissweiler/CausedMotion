@@ -1,0 +1,9 @@
+0.00042742499999999994
+0.0008548499999999999
+```jsonl
+{"id": 408, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because 'chipping it into tiny pieces' suggests a state change rather than a physical movement of 'it' towards 'pieces'.", "label": "false"}
+{"id": 187, "sentence": "I dot it under my eyes and on my cheekbones / browbone to add some light without shimmer .", "reason": "This is a negative example because the dotting action does not cause 'it' to move to a different location, rather it merely applies it to the skin.", "label": "false"}
+{"id": 334, "sentence": "how can i center it to the middle of the main towers base ?", "reason": "This is a negative example because 'centering it to the middle' describes an action of positioning rather than moving 'it' physically.", "label": "false"}
+{"id": 213, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a positive example because 'abducted' implies that 'people' are being moved from one location to another, while 'brought them over to mexico' emphasizes the physical movement.", "label": "true"}
+{"id": 127, "sentence": "I would nod my head at you", "reason": "This is a negative example because 'nodding' does not imply movement of 'head' to a new location; it's more of an action performed rather than a movement.", "label": "false"}
+```

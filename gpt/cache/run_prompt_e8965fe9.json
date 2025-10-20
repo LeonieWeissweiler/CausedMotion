@@ -1,0 +1,5 @@
+0.000333825
+0.00066765
+```jsonl
+{"id": 337, "sentence": "I would recommend you take some time to center yourself through meditation , prayer or reflection .", "reason": "This is a negative example because 'center yourself' does not imply physical movement; it refers to achieving a state of focus or balance, not a motion in space. The prepositional phrase 'through meditation' indicates the means rather than a destination.", "label": "false"}
+```

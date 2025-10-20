@@ -1,0 +1,51 @@
+label	verb	direct_object	preposition	prepositional_object	sentence	verb_i	direct_object_i	preposition_i	prepositional_object_i	reason
+0	giggle	myself	to	tear	I actually giggled myself to tears .	2	3	[4]	5	This is a negative example because being 'in tears' is a state, not a location, so the subject here didn't move but rather changed state.
+1	giggle	excretion	into	air	Nope , they just giggle their microscopic excretions into the air .	4	7	[8]	10	This is a positive example because the act of giggling is causing the excretions to move
+0	fade	it	into	color	I 'll stop it from repeating and fade it into a single background color .	7	8	[9]	13	This is a negative example which describes the act of fading a color so that it can't be told apart from the background color, which means that nothing moved.
+0	hover	mouse	over	it	Just hover your mouse over it	1	3	[4]	5	This is a negative example because the mouse is hovering over it, but it is not moving, it is staying in place while hovering.
+1	hover	she	out of	room	Once she was strapped back in he started to hover her out of the room .	9	10	[11, 12]	14	This is a positive example because they are moving her out of the room by hovering.
+1	tug	he	to	ground	They tug him to the ground and start jumping on him and licking his face .	1	2	[3]	5	This is a positive example because someone was tugged and that moved him to the ground.
+1	gulp	it	from	bottle	I gulped it from the bottle while watching old movies .	1	2	[3]	5	This is a positive example because what was in the bottle moved from the bottle because the person was drinking it.
+0	gulp	it	in	go	I would rather take the spoon , I can gulp it in one go .	9	10	[11]	13	This is a negative example because one go is not a destination, it specifies the manner of gulping.
+0	trail	Clinton	in	poll	Cruz was trailing Clinton in basically every poll .	2	3	[4]	7	This is a negative example because no movement is happening, the sentence describes the relative position of two politicians in a poll.
+1	trail	finger	down	chest	She began trailing a finger down his chest .	2	4	[5]	7	This is a positive example because she is moving the finger down his chest.
+0	wheeze	himself	to	death	He stopped for ten minutes while wheezing himself to death .	6	7	[8]	9	This is a negative example because death is a state, not a physical location.
+1	wheeze	himself	to	floor	It is not cute to watch your dog wheeze himself to the floor because he was so excited you picked up his tug of war rope .	8	9	[10]	12	This is a positive example because the wheezing is causing the dog to move to the floor.
+1	bounce	it	off	wall	I bounced it off the wall .	1	2	[3]	5	This is a positive example because the ball moved off the wall.
+0	bounce	idea	off	other	We bounce ideas off each other .	1	2	[3]	5	This is a negative example because an idea can't physically move.
+0	shiver	myself	to	death	I was in bed for about a week and thought I was going to shiver myself to death .	14	15	[16]	17	This is a negative example because death is a state, not a destination of a physical movement.
+0	dart	eye	to	side	She needs to stop darting her eyes to the side every time she says something	4	6	[7]	9	This is a negative example because her eyes are rotating but they're not moving.
+1	dart	tongue	into	mouth	He nervously darted his tongue into her mouth .	2	4	[5]	7	This is a positive example because his tongue is moving into her mouth.
+0	overflow	sink	in	bathroom	For some reason every time i overflow the sink in Dalia 's bathroom , the Sheik always comes up to investigate ...	6	8	[9]	12	This is a negative example because the sink is not moving.
+1	overflow	water	into	pan	Most importantly the toilet was overflowing water into the pan , almost on constant flush .	5	6	[7]	9	This is a positive example because the water is moving into the pan.
+0	wriggle	way	out of	it	You 're trying to wriggle your way out of it now !	4	6	[7, 8]	9	This is a negative example because while something is moving, it is not the direct object way.
+1	wriggle	himself	into	position	At one point he wriggles himself into position to block a soccer ball with his head while Latin on the street .	4	5	[6]	7	This is a positive example because he is moving himself into position.
+0	swim	lap	in	pool	I swim laps in the pool .	1	2	[3]	5	This is a negative example because while I am moving, the laps are not moving.
+0	lap	I	on	track	My wife lapped me on the scoring track .	2	3	[4]	7	This is a negative example because I am moving, but my wife is not causing me to move.
+0	nibble	you	to	death	He will nibble you to death !	2	3	[4]	5	This is a negative example because death is a state, not a location.
+1	nibble	chocolate	off	side	I eat my Twix by nibbling the chocolate off the sides , then off the top , then eat the caramel and cookie .	5	7	[8]	10	This is a positive example because the chocolate is moving off the sides.
+0	gaze	she	in	eye	I aimed at her , and gazed her in her eyes before I successfully hit her face with the snowball .	6	7	[8]	10	This is a negative example because a gaze is not something that can physically move.
+0	gallop	horse	in	field	I choose to be the one that goes hiking with friends into waterfalls , out galloping horses in open fields , and having fun times with my SO .	15	16	[17]	19	This is a negative example because the horses are moving, but they are not moving in the direction of the field, they are already in it.
+1	gallop	horse	through	field	I can confirm that galloping a horse through an open field is amazing .	4	6	[7]	10	This is a positive example because the horse is moving through the field.
+0	scramble	they	in	pan	I scramble them in the hot pan .	1	2	[3]	6	This is a negative example because the eggs are not moving in the direction of the pan, they are already in it.
+1	scramble	it	into	rice	Once it firms a little , scramble it into the rice .	6	7	[8]	10	This is a positive example because the eggs are moving into the rice.
+1	encrust	jewel	onto	box	To continue with your explanation , we see not only that this man here can afford to encrust rare and obviously expensive jewels onto his box of ' Fruity Pebbles ' brand breakfast cereal , but also that he can afford the ' Family Size ' box .	17	22	[23]	25	This is a positive example because the jewels are moving onto the box.
+1	peel	paint	off	wall	I peel paint off walls .	1	2	[3]	4	This is a positive example because the paint is moving off the wall.
+0	peel	banana	from	bottom	I peel bananas from the bottom	1	2	[3]	5	This is a negative example because the banana is not moving, only the peel is, and it is not moving from the bottom.
+1	plow	car	into	crowd	In my defense I was actually very drunk when I plowed my car into that crowd of pedestrians .	10	12	[13]	15	This is a positive example because I caused tha car to move into the crowd.
+0	plow	snow	in	winter	I plow snow in the winter	1	2	[3]	5	This is a negative example because in the winter is a time, not a location.
+0	cake	themselves	in	makeup	And drag queens cake themselves in makeup .	3	4	[5]	6	This is a negative example because the drag queens are not moving.
+1	cake	makeup	on	face	I would cake makeup on my face to hide it .	2	3	[4]	6	This is a positive example because the makeup is moving onto the face.
+0	char	it	to	crisp	Whereas WWE charred it to a crisp and drowned it in A-1 sauce .	2	3	[4]	6	This is a negative example because it is changing state to a crips, not moving.
+0	ferment	it	in	bucket	I fermented it in a 3 gallon food grade plastic bucket .	1	2	[3]	10	This is a negative example because it is staying in the bucket and not moving.
+1	hurry	he	to	hospital	When the child collapsed , the mother hurried him to the hospital , where he died .	7	8	[9]	11	This is a positive example because the child is moving to the hospital.
+0	hurry	you	through	meal	I will take my time or hurry you through a meal , there are no rules against that .	6	7	[8]	10	This is a negative example because the meal here is an action, not a destination
+0	blacken	it	in	pan	I love blackening it in a roasting pan .	2	3	[4]	7	This is a negative example because it is not moving, it is staying in the pan.
+0	crochet	they	into	bag	I rarely use them but my girlfriend is crocheting them into reusable shopping bags ...	8	9	[10]	13	This is a negative example because the bags are not moving, they are being made into something else.
+1	hurtle	we	into	space	"When "" nice guys "" change their MO to target "" nice girls "" the equilibrium will tilt the earth off its axis and hurtle us into space , thus settling this tired argument for all eternity ."	24	25	[26]	27	This is a positive example because we are moving into space.
+1	drip	juice	into	it	Then you drip juice into it and vape .	2	3	[4]	5	This is a positive example because the juice is moving into it.
+1	gnaw	it	off	bone	As in you literally gnaw it off the bone .	4	5	[6]	8	This is a positive example because it is moving off the bone
+1	twitch	head	to	side	I twitch my head to the side .	1	3	[4]	6	This is a positive example because the head is moving to the side.
+1	snort	coke	off	ass	He snorted coke off my ass	1	2	[3]	5	This is a positive example because the coke moved off my ass.
+1	sneeze	sand	off of	nose	I ca n't tell if she 's smiling or is she 's about to sneeze the sand off of her nose .	14	16	[17, 18]	20	This is a positive example because the sand moves off her nose.
+1	burrow	itself	into	ground	It was like a little rocket that tried to burrow itself into the ground .	9	10	[11]	13	This is a positive example because the rocket moves into the ground.

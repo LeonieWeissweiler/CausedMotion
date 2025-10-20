@@ -1,0 +1,6 @@
+0.0056075
+0.011215
+```jsonl
+{"id": 57, "reason": "This is a negative example because the wheel is 'revolving in thy mind', which is metaphorical and not literal physical movement.", "label": false}
+{"id": 327, "reason": "This is a negative example because 'progressing things in the direction of dating' is metaphorical and doesn't describe literal physical movement.", "label": false}
+```

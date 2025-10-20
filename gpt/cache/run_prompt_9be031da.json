@@ -1,0 +1,4 @@
+0.000344175
+```jsonl
+{"id": 16, "sentence": "As an engineer , just wait until you wander your butt into a land evidence vault to look up deeds and have to convert from chains and links to decimal feet .", "reason": "This is a negative example because while 'wander' suggests movement, the usage here implies a casual or metaphorical sense of movement rather than a literal physical motion that causes the direct object (butt) to move into the vault. The butt itself is not being actively moved by an agent, hence it's not a caused-motion construction.", "label": "false"}
+```

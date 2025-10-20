@@ -1,0 +1,5 @@
+0.0035629000000000004
+0.007125800000000001
+```
+{"id": 309, "sentence": "Only because it thins your deck to 56 cards", "reason": "This sentence does not involve a literal physical movement. The verb 'thins' describes a process of reducing the number of cards in the deck, which is a change in state rather than moving the deck from one location to another.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000329775
+0.00065955
+```jsonl
+{"id": 253, "sentence": "They will box it inside another box usually.", "reason": "This is a negative example because while the act of boxing implies putting something in a box, the prepositional phrase 'inside another box' suggests that the direct object 'it' is already being contained and not moving to a new location.", "label": "false"}
+```

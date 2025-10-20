@@ -1,0 +1,4 @@
+0.00032760000000000005
+```jsonl
+{"id": 98, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because the act of marching implies that the subjects (Repubs) are causing the direct object (us) to move in the direction specified (into every war).", "label": "true"}
+```

@@ -1,0 +1,8 @@
+0.00039945
+```jsonl
+{"id": 291, "sentence": "If you 're stronger , try to stay close to him and hassle him off the ball .", "reason": "This is a positive example because the act of hassling causes him to move off the ball, indicating a literal motion.", "label": "true"}
+{"id": 428, "sentence": "I square my shoulders to my target on the lane but walk straight without drifting .", "reason": "This is a negative example because squaring shoulders does not involve a movement of the shoulders to a location; it is an adjustment in position rather than a caused motion.", "label": "false"}
+{"id": 495, "sentence": "Smoker here , i carry two cartons one with and one without cigarettes , once done smoking i nip the remaining burning ash off the tip , that is still literring but at least biodegradable and amounts to a little dust .", "reason": "This is a positive example because nipping the ash off the tip indicates that the ash is being moved away from the tip, denoting literal motion.", "label": "true"}
+{"id": 380, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This is a negative example because 'hospitalized' describes a state resulting from an action rather than indicating motion of the direct object towards a location.", "label": "false"}
+{"id": 249, "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because discriminating good from evil is an evaluative action and does not involve any physical motion of the objects mentioned.", "label": "false"}
+```

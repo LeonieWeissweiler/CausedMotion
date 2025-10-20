@@ -1,0 +1,5 @@
+0.000327375
+0.00065475
+```jsonl
+{"id": 370, "sentence": "She overheated it in the microwave , forgot it and left to go to the store .", "reason": "This is a negative example because the action of overheating describes a change in state of the object rather than causing it to move to a specific location.", "label": "false"}
+```

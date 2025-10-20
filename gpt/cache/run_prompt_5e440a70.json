@@ -1,0 +1,14 @@
+0.000549375
+0.00109875
+```jsonl
+{"id": 88, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "This is a positive example because the troops are being moved into the country, causing the motion of the direct object.", "label": "true"}
+{"id": 96, "sentence": "suddenly have to puke , and projectile vomit half way down our hallway , then stumble myself into bed .", "reason": "This is a positive example because the speaker is moving themselves into bed, indicating literal motion.", "label": "true"}
+{"id": 439, "sentence": "Use one of these pumps to trickle water from the main tank into the flask - probably would be enough to turn it over slowly , and keep the water fresh .", "reason": "This is a negative example because the water is not moving from the tank; it is being trickled into a flask, but the direction does not indicate a literal movement of the direct object from one point to another.", "label": "false"}
+{"id": 303, "sentence": "I fired one bullet which crit him , shocking him onto the ground where he flopped around until he was dead .", "reason": "This is a positive example because the action of shocking him directly causes his motion onto the ground.", "label": "true"}
+{"id": 50, "sentence": "Accepting that the races have genetic differences that incline them to different behavior .", "reason": "This is a negative example because 'incline' does not indicate physical motion toward a literal destination; it describes a tendency, not an action that moves something.", "label": "false"}
+{"id": 199, "sentence": "They likely wo n't unless the console release massively invigorates interest in this game .", "reason": "This is a negative example because 'invigorate' does not create a literal movement of interest into a physical location.", "label": "false"}
+{"id": 297, "sentence": "They coded them into the game .", "reason": "This is a positive example because the action of coding them indicates that the direct objects are being moved into a new context within the game.", "label": "true"}
+{"id": 131, "sentence": "Dope , I was nodding my head within the first 10 seconds .", "reason": "This is a negative example because while there is movement, 'nodding my head' does not result in movement to a specific physical location, instead it describes an action done at a moment.", "label": "false"}
+{"id": 120, "sentence": "I reel back and wail you across the face with my staff in an attempt to knock you out", "reason": "This is a positive example because the subject is wailing the direct object across a physical space, indicating that the direct object moves as a result of the action.", "label": "true"}
+{"id": 358, "sentence": "And they blast music in your ear the entire time .", "reason": "This is a negative example because while music might be loud, it is not literally moving; it is being played in the ear without indicating any physical motion of the music itself.", "label": "false"}
+```

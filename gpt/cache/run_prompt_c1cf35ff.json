@@ -1,0 +1,4 @@
+0.00033659999999999994
+```jsonl
+{"id": 472, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because while the verb 'gossip' is used in a construction suggesting movement, it does not actually involve a literal physical moving of 'you' out of town; rather, it suggests spreading rumors or talk that could lead to someone being forced out, which is more metaphorical than physical.", "label": "false"}
+```

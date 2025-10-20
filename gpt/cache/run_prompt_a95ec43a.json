@@ -1,0 +1,4 @@
+0.000287925
+```jsonl
+{"id": 392, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because the act of dribbling is causing the object to move into the net, which signifies a literal motion direction.", "label": "true"}
+```

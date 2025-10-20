@@ -1,0 +1,5 @@
+0.0003285
+0.000657
+```jsonl
+{"id": 146, "sentence": "Jordan can leap 4 feet into the air .", "reason": "This is a negative example because while Jordan is leaping, 'feet' is not the moving object; it refers to the distance or height of the leap rather than an object being caused to move into the air.", "label": "false"}
+```

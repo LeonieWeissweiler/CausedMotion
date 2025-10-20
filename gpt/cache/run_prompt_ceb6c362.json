@@ -1,0 +1,4 @@
+0.000288525
+```jsonl
+{"id": 463, "sentence": "It flushes water out of your body and into your colon .", "reason": "This is a positive example because the action of flushing causes water to move out of the body and into the colon, indicating literal motion.", "label": true}
+```

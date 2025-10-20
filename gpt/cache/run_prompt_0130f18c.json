@@ -1,0 +1,4 @@
+0.000326625
+```jsonl
+{"id": 307, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because replicating does not involve a physical movement of the direct object 'it' from 'scratch'; it describes creating or copying something rather than causing it to move.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0035299000000000007
+0.0070598000000000015
+```
+{"id": 239, "sentence": "Nothing more frustrating than having the ball bounce to The New Guy out along the boards and having him club it down the wall as soon as someone pressures him , when a simple drop pass to one of his teammates would have given us a perfectly reasonable offensive set .", "reason": "This is a positive example because the sentence describes an agent ('him') causing the ball ('it') to move in the direction specified by the prepositional phrase 'down the wall' via the action 'club'.", "label": "true"}
+```

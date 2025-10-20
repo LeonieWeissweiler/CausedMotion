@@ -1,0 +1,5 @@
+0.003707
+0.007414
+```
+{"id": "391", "sentence": "He dribbles himself into trouble too often.", "reason": "This is a negative example because 'trouble' is an abstract state rather than a literal, physical location. While the structure resembles a caused-motion construction, the destination ('trouble') does not represent an actual physical space where a movement occurs.", "label": "false"}
+```

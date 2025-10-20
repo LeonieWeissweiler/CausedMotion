@@ -1,0 +1,4 @@
+0.000323325
+```jsonl
+{"id": 485, "sentence": "Our navy would blast them out of the sky .", "reason": "This is a positive example because the action of blasting causes them to move out of the sky, indicating a literal motion.", "label": "true"}
+```

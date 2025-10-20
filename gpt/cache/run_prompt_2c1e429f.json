@@ -1,0 +1,4 @@
+0.00033614999999999996
+```jsonl
+{"id": 48, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "This is a negative example because the verb 'bubble' suggests protecting or creating a barrier rather than causing physical movement of 'she' from a distance; thus, it does not represent a literal caused-motion construction.", "label": "false"}
+```

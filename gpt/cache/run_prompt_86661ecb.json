@@ -1,0 +1,10 @@
+0.0037422
+0.0074844
+```
+{
+  "id": "466",
+  "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night.",
+  "reason": "This sentence does not depict a literal caused-motion construction. The verb 'hassle' does not cause 'people' to move in the direction indicated by 'outside of a shop'; it simply describes the location where the hassling occurred.",
+  "label": "false"
+}
+```

@@ -1,0 +1,5 @@
+4.8524999999999994e-05
+9.704999999999999e-05
+```jsonl
+{"id": 228, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "reason": "The verb 'rain' implies that the agent (Satan) is causing the direct object (acid) to move in a literal manner to a specific location (down your throat). This fits the definition of a caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0003342
+0.0006684
+```jsonl
+{"id": 384, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because the verb 'dribble' describes how the ball is being moved, but 'at stupid speed' does not indicate a direction or location where the ball is moving to. Instead, it describes the manner of the action without specifying a destination.", "label": "false"}
+```

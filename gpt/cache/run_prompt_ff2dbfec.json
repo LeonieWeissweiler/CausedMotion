@@ -1,0 +1,54 @@
+0.0006901499999999999
+0.0013802999999999999
+```jsonl
+{"id": 122, "sentence": "repost this in thread", "reason": "No physical motion or movement is indicated; it's metaphorical.", "label": "false"}
+{"id": 157, "sentence": "frowned eyebrows in concern", "reason": "This does not denote a motion caused by an agent; it describes a facial expression.", "label": "false"}
+{"id": 355, "sentence": "struggle him to ground", "reason": "Suggests a physical action but lacks clarity on whether it's causing motion; also, 'struggle' doesn't clearly imply motion.", "label": "false"}
+{"id": 330, "sentence": "progress it up pitch", "reason": "Indicates a movement up the pitch, implying literal motion caused by an agent.", "label": "true"}
+{"id": 9, "sentence": "pitched idea on Tank", "reason": "Metaphoric action related to speaking about an idea, not literal motion.", "label": "false"}
+{"id": 250, "sentence": "time yourself in shower", "reason": "No indication of physical motion; it's about monitoring time.", "label": "false"}
+{"id": 165, "sentence": "huddle everyone into room", "reason": "Indicates a clear intended motion of people being moved into a room by an agent.", "label": "true"}
+{"id": 306, "sentence": "interweave it into plot", "reason": "A metaphorical expression indicating connection rather than literal motion.", "label": "false"}
+{"id": 0, "sentence": "depend deal on type", "reason": "No motion is implied; it's a statement on reliance rather than physical movement.", "label": "false"}
+{"id": 271, "sentence": "mating engine to transmission", "reason": "Suggests a connection rather than movement; mating does not imply literal motion.", "label": "false"}
+{"id": 276, "sentence": "hopped fence onto property", "reason": "Illustrates literal motion over the fence, caused by an agent.", "label": "true"}
+{"id": 82, "sentence": "squat bike up hill", "reason": "Indicates an action causing the bike to move up the hill.", "label": "true"}
+{"id": 191, "sentence": "crumble them under tap", "reason": "Describes a process rather than a caused motion; 'crumble' doesn't indicate movement of subjects.", "label": "false"}
+{"id": 347, "sentence": "center itself into position", "reason": "Implies a movement to a specific position, caused by an agent or entity.", "label": "true"}
+{"id": 473, "sentence": "chugged it within minute", "reason": "Indicates an action causing the object to move quickly, around time-frame.", "label": "true"}
+{"id": 399, "sentence": "drooled blood on shirt", "reason": "This describes an action unrelated to caused motion; no movement of objects is indicated.", "label": "false"}
+{"id": 319, "sentence": "vibrate eyes at will", "reason": "It describes an ability related to motion but not causing an object to literally move.", "label": "false"}
+{"id": 152, "sentence": "peered head under cart", "reason": "No explicit motion of the head caused by an agent; it's about looking rather than moving something.", "label": "false"}
+{"id": 54, "sentence": "foraging food in Alabama", "reason": "Describes an act of searching rather than causing movement of an object.", "label": "false"}
+{"id": 259, "sentence": "box people into categories", "reason": "Metaphorical language; doesn't denote physical movement of people.", "label": "false"}
+{"id": 91, "sentence": "flush it into sewers", "reason": "Indicates causing an object (it) to move into a location (sewers), fulfilling the construction.", "label": "true"}
+{"id": 256, "sentence": "authorised airstrikes on Libya", "reason": "While it suggests an action, it's not about literal movement of an object.", "label": "false"}
+{"id": 430, "sentence": "squaring thing inside brackets", "reason": "Involves positioning but does not imply causing movement of an object in a direction.", "label": "false"}
+{"id": 1, "sentence": "caption this in English", "reason": "Is a request without any implication of physical movement; no caused motion.", "label": "false"}
+{"id": 459, "sentence": "politicized themselves out of homes", "reason": "Metaphorical transformation, not physical movement of an object.", "label": "false"}
+{"id": 80, "sentence": "squat bar onto hooks", "reason": "Indicates a motion of the bar onto hooks, showing a caused action.", "label": "true"}
+{"id": 222, "sentence": "abducted people near border", "reason": "Indicates the literal movement of abducted individuals, fulfilling the caused motion." , "label": "true"}
+{"id": 431, "sentence": "snooze it in sleep", "reason": "Does not indicate causing physical motion of an object; it's about sleeping.", "label": "false"}
+{"id": 498, "sentence": "nip faces through bars", "reason": "Describes an action but does not indicate a caused movement of an object in a direction.", "label": "false"}
+{"id": 455, "sentence": "budge them out of way", "reason": "Indicates an action where the subject is causing the direct object to move.", "label": "true"}
+{"id": 328, "sentence": "progress ball down field", "reason": "Indicates literal motion caused by an agent, fulfilling the caused motion construction.", "label": "true"}
+{"id": 404, "sentence": "drooled himself to death", "reason": "Describes an action but not a caused motion of an object; it's self-destructive.", "label": "false"}
+{"id": 436, "sentence": "tether it to ground", "reason": "Implies connection but does not indicate physical motion in a direction.", "label": "false"}
+{"id": 58, "sentence": "reacted face into path", "reason": "Does not illustrate motion of an object caused by an agent; metaphorical expression.", "label": "false"}
+{"id": 5, "sentence": "pitch idea to them", "reason": "Involves communication rather than literal physical movement of an object.", "label": "false"}
+{"id": 283, "sentence": "rusted themselves onto discs", "reason": "Describes a condition rather than a caused movement; not implying motion.", "label": "false"}
+{"id": 128, "sentence": "wailed it across room", "reason": "Suggests literal motion of the object across the room, caused by the subject.", "label": "true"}
+{"id": 270, "sentence": "venture opinion on matters", "reason": "Metaphorical expression regarding thoughts; no literal motion indicated.", "label": "false"}
+{"id": 239, "sentence": "stalls you in air", "reason": "Indicates a halting without the clear implied movement of an object.", "label": "false"}
+{"id": 405, "sentence": "drooled buckets in sleep", "reason": "No physical movement implied; describes a state related to drooling, not motion.", "label": "false"}
+{"id": 195, "sentence": "dot everything in sight", "reason": "Describes an action but no physical movement of an object; abstract expression.", "label": "false"}
+{"id": 197, "sentence": "dot countryside within march", "reason": "Describes an act but lacks indication of caused literal movement.", "label": "false"}
+{"id": 32, "sentence": "budge me on that", "reason": "Does not indicate physical motion; it’s a figurative expression.", "label": "false"}
+{"id": 305, "sentence": "mutates humans into creatures", "reason": "Metaphorical change indicating transformation but not physical motion caused by an agent.", "label": "false"}
+{"id": 487, "sentence": "dribbling air out of ball", "reason": "Describes a process but not a caused motion of an object in a causal structure.", "label": "false"}
+{"id": 458, "sentence": "react CO2 out of air", "reason": "Describes a chemical process rather than a caused motion of a physical object.", "label": "false"}
+{"id": 429, "sentence": "square it across field", "reason": "Indicates causing an object to move across the field, showing a caused motion.", "label": "true"}
+{"id": 78, "sentence": "squat bar off ground", "reason": "Implies a literal action causing the bar to move off the ground.", "label": "true"}
+{"id": 56, "sentence": "forage it off ground", "reason": "Indicates movement of the object from ground to another location, fulfilling the caused motion construction.", "label": "true"}
+{"id": 24, "sentence": "disappearing people into camps", "reason": "Describes a process of people disappearing but lacks physical movement described directly.", "label": "false"}
+```

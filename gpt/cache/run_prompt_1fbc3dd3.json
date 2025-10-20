@@ -1,0 +1,54 @@
+0.015159650000000002
+0.030319300000000004
+```
+{"id": 516, "label": "false", "justification": "The sentence 'trend it on twitter' uses 'trend' in a figurative sense and does not involve causing any literal movement."}
+{"id": 627, "label": "false", "justification": "Although it mentions 'sound the alarm on this', the act of sounding an alarm does not cause an object to physically move in space."}
+{"id": 453, "label": "false", "justification": "The sentence 'Sickens me to my core' is metaphorical; 'sicken' does not describe causing a literal, physical movement."}
+{"id": 324, "label": "false", "justification": "The verb 'petition' indicates making a request rather than causing an object to move in a literal, spatial sense."}
+{"id": 609, "label": "false", "justification": "The verb 'suspect' does not involve causing any literal motion; it describes a mental state or belief."}
+{"id": 572, "label": "false", "justification": "The sentence expresses a hope for something good in the future; it does not involve an agent causing a physical object to move."}
+{"id": 1024, "label": "false", "justification": "The verb 'terminate' in this context is about ending a process rather than causing a literal physical movement."}
+{"id": 982, "label": "false", "justification": "The phrase 'decorate my desk at work' describes an act of decoration rather than causing the desk or any object to physically move."}
+{"id": 715, "label": "false", "justification": "Although 'danced themselves to death' involves physical movement, the construction is reflexive and idiomatic, and 'to death' is a result rather than a literal spatial destination."}
+{"id": 136, "label": "false", "justification": "The use of 'remand him in custody' is a legal procedure and does not involve causing a literal spatial movement of an object."}
+{"id": 467, "label": "false", "justification": "The sentence is unclear and does not cleanly depict an agent causing a literal movement; it appears to be a descriptive scene without a clear caused-motion construction."}
+{"id": 1049, "label": "false", "justification": "The verb 'deprive' here does not imply that the agent is physically moving the object; it is used in a metaphorical or abstract sense."}
+{"id": 925, "label": "false", "justification": "'Hatch an egg' refers to an animal's natural process rather than an agent causing the egg to move along a spatial path."}
+{"id": 1139, "label": "false", "justification": "The verb 'obsess' describes an emotional or mental state rather than causing a literal movement of an object."}
+{"id": 1307, "label": "false", "justification": "The sentence 'Three people staffed it at a time' uses 'staff' in the sense of providing people, not causing an object to move."}
+{"id": 475, "label": "false", "justification": "The sentence 'bulged your lower discs in your back' describes a physiological effect rather than an agent causing an object to physically move from one location to another."}
+{"id": 530, "label": "false", "justification": "Though it describes a contact ('rap you on the knuckles'), it is not a caused-motion construction since the verb does not denote causing a spatial movement of the direct object."}
+{"id": 712, "label": "false", "justification": "In 'I just hiked Apoxee Trail near West Palm Beach', the subject is moving along a trail rather than causing the trail (direct object) to move."}
+{"id": 180, "label": "false", "justification": "The sentence 'reelected him to a 2nd term' describes a political process, not the literal movement of an object in space."}
+{"id": 1204, "label": "false", "justification": "The verb 'apply' in this context means to put something into effect or use something in a context, not moving it physically."}
+{"id": 1217, "label": "false", "justification": "The verb 'judge' is used in the sense of evaluation rather than causing any literal movement."}
+{"id": 969, "label": "false", "justification": "Although 'merge it into the main branch' involves a change of state, it is a software or abstract process rather than causing literal spatial movement."}
+{"id": 5, "label": "false", "justification": "The sentence 'immigrating people from shithole 3rd world countries' refers to the process of immigration, which is not clearly a construction where an agent causes the movement in a direct, controlled manner."}
+{"id": 1268, "label": "false", "justification": "The verb 'remember' involves recalling and does not indicate any physical movement of the direct object."}
+{"id": 671, "label": "false", "justification": "The use of 'account it in the price' is metaphorical and does not involve any literal motion."}
+{"id": 916, "label": "false", "justification": "The phrase 'freak the shit out of me' is idiomatic and describes an emotional reaction rather than causing a literal spatial movement."}
+{"id": 249, "label": "false", "justification": "The verb 'affront' describes an offense or insult and does not entail causing a physical motion."}
+{"id": 845, "label": "false", "justification": "While 'dissolve it into warm water' involves mixing substances, it does not indicate an agent causing the object to move along a specific spatial trajectory."}
+{"id": 506, "label": "false", "justification": "Even though the bartender 'nods them towards a table', the act of nodding is a gesture that signals movement rather than directly causing the objects to move."}
+{"id": 1255, "label": "false", "justification": "The verb 'assure' is used here to indicate giving reassurance, not causing any literal motion."}
+{"id": 790, "label": "false", "justification": "The phrase 'sucks the life out of you' is metaphorical and does not involve a literal movement of an object through space."}
+{"id": 199, "label": "false", "justification": "The verb 'unbind' is about releasing a connection, not initiating a movement of the object away from a location."}
+{"id": 589, "label": "false", "justification": "The usage of 'remaining' in 'Eyes on Fire' is an atypical usage that does not describe an agent causing literal spatial movement."}
+{"id": 1218, "label": "false", "justification": "The verb 'promise' does not denote causing any literal movement; it is a commitment made verbally."}
+{"id": 424, "label": "false", "justification": "The verb 'power' in this command does not imply that the object 'it' is being moved in a spatial direction."}
+{"id": 1252, "label": "false", "justification": "The verb 'invest' in this context refers to allocating time and does not involve physical movement of the object."}
+{"id": 1013, "label": "false", "justification": "The phrase 'stem immigration' is used metaphorically referring to controlling a process, not causing any physical movement."}
+{"id": 625, "label": "false", "justification": "Although 'retire it from service' implies removal, it is a metaphorical or functional removal rather than a literal spatial movement."}
+{"id": 486, "label": "false", "justification": "The command 'Jingle your keys at them' involves producing sound; while keys may move, the emphasis is on the sound and not on causing a spatial relocation."}
+{"id": 1055, "label": "false", "justification": "The phrase 'led me to that conclusion' uses 'lead' metaphorically and does not involve causing physical movement according to a spatial path."}
+{"id": 47, "label": "false", "justification": "The verb 'apprentice' here means to train oneself under someone; it does not involve an agent causing an object to move in space."}
+{"id": 886, "label": "true", "justification": "The sentence 'Crash a plane into a building' clearly describes an agent causing the plane (the direct object) to move into a building, fulfilling the criteria of a literal, caused-motion construction."}
+{"id": 150, "label": "false", "justification": "The verb 'yellow' refers to causing discoloration, not causing an object to move from one location to another."}
+{"id": 203, "label": "false", "justification": "The verb 'relearn' denotes the act of learning again and does not involve causing a literal spatial movement."}
+{"id": 230, "label": "false", "justification": "The verb 'rumble' as used here describes a sound or effect rather than an agent causing physical movement of the ears as objects."}
+{"id": 1054, "label": "false", "justification": "The verb 'classify' involves sorting into categories and does not entail causing an object to move spatially."}
+{"id": 688, "label": "false", "justification": "The act of 'projecting it onto others' is metaphorical, referring to attributing qualities, not causing literal movement."}
+{"id": 240, "label": "false", "justification": "The sentence 'I Goggled it on the Bing' uses 'goggle' in the sense of searching online rather than causing a physical movement."}
+{"id": 95, "label": "false", "justification": "While 'remodeled the only bathroom' involves a change of form, it does not involve an agent causing the bathroom (the direct object) to move along a spatial path."}
+{"id": 343, "label": "false", "justification": "The verb 'queue' means to place in order, not to cause a physical movement of the direct object in a literal sense."}
+```

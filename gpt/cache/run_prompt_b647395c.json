@@ -1,0 +1,5 @@
+0.00011925
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "The verb 'revolve' suggests a mental action rather than a physical motion, and 'in thy mind' does not indicate literal movement of the direct object 'it'. Therefore, it does not meet the criteria for caused-motion construction.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "The verb 'progress' implies a change in state rather than causing literal movement of the direct object 'things', and 'in the direction of dating' is not a clear physical movement. Thus, it does not constitute a caused-motion construction.", "label": "false"}
+```

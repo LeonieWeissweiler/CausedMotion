@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 142, "sentence": "Peers his head from the bush and tilts his head Mira ....", "reason": "This is a negative example because while 'peering' might suggest looking or moving one's head in a direction, the head itself does not actually move from the bush in a literal sense; it is more about the action of looking.", "label": "false"}
+```

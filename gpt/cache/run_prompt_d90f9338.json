@@ -1,0 +1,5 @@
+0.000338325
+0.00067665
+```jsonl
+{"id": 316, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because while the verb 'progress' may imply movement, the phrase 'in the direction of dating' does not represent a physical destination where 'things' are literally moving. Instead, it refers to a conceptual or metaphorical direction, which does not fulfill the criteria for a caused-motion construction.", "label": "false"}
+```

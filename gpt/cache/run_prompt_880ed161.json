@@ -1,0 +1,5 @@
+0.00432685
+0.0086537
+```
+{"id": 114, "sentence": "This time I just march at him and wail him in the face .", "reason": "The verb 'wail' does not indicate that the direct object is being moved from one location to another; it describes a vocal action that does not cause him to physically move. Although the sentence includes motion ('march at him'), it does not cause 'him' to move to the prepositional phrase ('in the face').", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033659999999999994
+0.0006731999999999999
+```jsonl
+{"id": 279, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because the verb 'hassle' implies an action of bothering or harassing, but it does not indicate any physical movement of the direct object 'people' in the direction specified by the preposition 'in the street'. Instead, it describes a situation where the subject is not causing the people to move anywhere.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000324975
+```jsonl
+{"id": 415, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example because chipping a tooth results in a change in state (the tooth being broken) rather than a literal movement to a different location.", "label": "false"}
+```

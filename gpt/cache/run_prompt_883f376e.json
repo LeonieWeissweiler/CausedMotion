@@ -1,0 +1,9 @@
+0.00041745
+0.0008349
+```jsonl
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "This is a positive example because the action of pitching causes 'it' to move off the cliff.", "label": "true"}
+{"id": 308, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because although the action involves changing the position of the eyes, it does not constitute movement in the sense required for caused-motion construction.", "label": "false"}
+{"id": 258, "sentence": "Here 's a drawing of your cat as requested by a redditor , when he barfs and poops the balls onto your bed later .", "reason": "This is a positive example because the action of pooping causes the balls to move onto the bed.", "label": "true"}
+{"id": 119, "sentence": "Mad , I picked up this high tech hunk of junk and wailed it across the room , putting a hole in my wall .", "reason": "This is a positive example because the action of wailing involves throwing 'it' across the room, indicating motion.", "label": "true"}
+{"id": 111, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "This is a negative example because glowing does not involve physical movement to a different location; it describes a state of being.", "label": "false"}
+```

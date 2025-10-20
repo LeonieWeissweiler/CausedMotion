@@ -1,0 +1,4 @@
+0.00028672500000000004
+```jsonl
+{"id": 439, "sentence": "I wired it to you .", "reason": "This is a positive example because the act of wiring implies that 'it' is being moved or sent towards 'you', which indicates physical motion.", "label": "true"}
+```

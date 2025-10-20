@@ -1,0 +1,5 @@
+0.00032797500000000004
+0.0006559500000000001
+```jsonl
+{"id": 43, "sentence": "Why would you bubble it in the first place ?", "reason": "This is a negative example because the act of bubbling does not indicate any physical movement of the direct object 'it' to a specific location; rather, it suggests a process occurring within or at the place.", "label": "false"}
+```

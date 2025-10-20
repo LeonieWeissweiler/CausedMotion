@@ -1,0 +1,38 @@
+0.017265050000000004
+0.03453010000000001
+```
+{"id": 1839, "label": "false", "reason": "Breastfeeding does not involve causing the child to move along a spatial path; it describes feeding rather than a literal physical motion."}
+{"id": 902, "label": "false", "reason": "Daydreaming is a mental activity and does not entail causing a physical object to move in a literal spatial direction."}
+{"id": 1718, "label": "false", "reason": "Weaving is about creating a pattern and does not involve causing the object to move along a specific physical direction."}
+{"id": 2232, "label": "false", "reason": "Shackling here is used metaphorically to imply restraint through fear rather than causing physical movement."}
+{"id": 2872, "label": "false", "reason": "The phrase 'squirrel your way to' is a whimsical expression and does not involve the agent physically moving an object along a spatial path."}
+{"id": 2661, "label": "false", "reason": "Defanging refers to altering or disarming something and does not describe causing an object's literal movement into a new location."}
+{"id": 2932, "label": "false", "reason": "Compartmentalizing information is an abstract process rather than causing the information to physically move along a path."}
+{"id": 814, "label": "false", "reason": "Wooing someone is about courting and does not involve causing the direct object to physically move in space."}
+{"id": 2298, "label": "false", "reason": "Irradiating the area changes its condition; it does not involve an agent causing the area to move in a literal, directional manner."}
+{"id": 108, "label": "false", "reason": "Terrifying someone into submission is metaphorical and involves a change of state rather than physically moving the object."}
+{"id": 2465, "label": "false", "reason": "Hailing a cab through an app summons a vehicle but doesn’t have the agent directly causing the cab’s physical movement along a specified spatial path."}
+{"id": 2069, "label": "false", "reason": "Affiliating oneself through actions is abstract and does not involve literal physical movement of the object."}
+{"id": 952, "label": "false", "reason": "Fluffing oneself through a game (Persona 3) is a figurative expression and does not involve causing physical movement in space."}
+{"id": 895, "label": "false", "reason": "Daydreaming scenarios in one’s head is a mental activity, not causing physical motion of the scenario as an object."}
+{"id": 383, "label": "false", "reason": "Lagging something out of something is idiomatic and does not describe causing literal physical movement along that direction."}
+{"id": 122, "label": "false", "reason": "Joking 'Megatron over Calvatron' is a non-literal usage and does not imply that an agent is causing physical movement."}
+{"id": 130, "label": "false", "reason": "Situating oneself under covers describes a positioning process and does not involve an agent causing a directed physical motion of an object."}
+{"id": 1728, "label": "false", "reason": "Plaiting refers to braiding and does not involve causing the direct object to move along a spatial path in the way required by a caused-motion construction."}
+{"id": 2418, "label": "false", "reason": "Weddding someone is a relational or social action rather than an action that causes physical movement along a spatial direction."}
+{"id": 356, "label": "false", "reason": "The expression 'chocked the shit out of her' is slang and metaphorical, not indicating that the agent induced literal physical movement of the object."}
+{"id": 2233, "label": "false", "reason": "Shackling itself out of fear is used metaphorically and does not represent an agent causing the object to move along a literal direction."}
+{"id": 3654, "label": "false", "reason": "Overtopping the seawall relates to water levels exceeding the wall, not an agent causing the seawall to move in a directional manner."}
+{"id": 3033, "label": "false", "reason": "Nabbing something 'out of the air' is about grabbing it, but it doesn’t clearly entail the agent causing the object's directed movement as required by the construction."}
+{"id": 2771, "label": "false", "reason": "Disenfranchising someone is a metaphorical removal of rights rather than causing a literal physical motion."}
+{"id": 419, "label": "false", "reason": "Steeping 'hell out of it' is a process of infusion and extraction, not causing an object to move along a spatial trajectory."}
+{"id": 3016, "label": "false", "reason": "Retrofit in this context means installing or modifying a system, which does not involve causing the object to move along a directional spatial path."}
+{"id": 571, "label": "false", "reason": "Prearranging events across (meta-)time is an abstract concept, not a literal spatial movement of an object."}
+{"id": 914, "label": "false", "reason": "Shortening something is a change in size or duration, not a process where an agent causes the object to physically move along a direction."}
+{"id": 1003, "label": "false", "reason": "‘Ham-roiling’ in this instance is used idiomatically and does not clearly indicate the agent causing the object to move in a literal spatial direction."}
+{"id": 1126, "label": "false", "reason": "Regressing Y on X is a statistical operation, not a literal caused motion where the agent causes the object to move in space."}
+{"id": 3037, "label": "false", "reason": "Nabbing something through Amazon is similar to previous 'nab' examples; it does not clearly depict an agent causing the physical motion of the object along a specified directional path."}
+{"id": 102, "label": "false", "reason": "Leaking and reneging are abstract actions and do not involve causing the direct object to move physically in a specific spatial direction."}
+{"id": 456, "label": "false", "reason": "Bordering is a stative description of adjacency and does not involve an agent causing the direct object (Arkansas) to move toward a location."}
+{"id": 2619, "label": "true", "reason": "Looting implies actively removing something from its location (corpse) and thus causes a transfer (movement) of the object from one place to another in a literal physical sense."}
+```

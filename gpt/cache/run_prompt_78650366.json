@@ -1,0 +1,5 @@
+0.00032579999999999995
+0.0006515999999999999
+```jsonl
+{"id": 112, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "This is a negative example because death is a state, not a location, so the subject here didn't move but rather changed state or condition.", "label": "false"}
+```

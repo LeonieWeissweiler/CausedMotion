@@ -1,0 +1,10 @@
+0.0036047
+0.0072094
+```json
+{
+  "id": 168,
+  "sentence": "Can your chug a beer under 3 seconds ?",
+  "reason": "This is a negative example because the prepositional phrase 'under 3 seconds' specifies a time constraint rather than a spatial destination. The verb 'chug' here refers to quickly drinking a beer, which does not constitute causing the beer to move in a literal, directional sense.",
+  "label": "false"
+}
+```

@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 127, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because while 'wailing it to everyone else' suggests communication, it does not indicate that 'it' is physically moving to anyone; rather, 'it' is being vocalized or expressed, which does not constitute a literal movement.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.0004272
+0.0008544
+```jsonl
+{"id": 369, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This is a negative example because 'hospitalized' refers to a state or condition and not a literal movement to a location.", "label": "false"}
+{"id": 217, "sentence": "They began strafing and bombing the KOF artillery , raining hell onto the enemy below .", "reason": "This is a positive example because 'raining hell' suggests that hell is being moved onto the enemy as a result of the action.", "label": "true"}
+{"id": 154, "sentence": "Why block reinforcements when you can kill the boss and then huddle everyone into the top left room with a high build dismount ?", "reason": "This is a positive example because 'huddle' implies moving everyone into the room, which is a literal movement.", "label": "true"}
+{"id": 177, "sentence": "You can crumble it in your hands .", "reason": "This is a negative example because while something is being crumbled, it is not moving in a literal direction, but rather changing state; it is not a physical movement to a location.", "label": "false"}
+{"id": 397, "sentence": "They did market it to people .", "reason": "This is a negative example because 'market' refers to an action directed at an audience, but it does not involve a physical movement of 'it' to a place; there’s no literal motion.", "label": "false"}
+```

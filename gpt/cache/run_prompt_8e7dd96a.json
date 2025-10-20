@@ -1,0 +1,5 @@
+0.00033
+0.00066
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because while 'he' is performing the action of pitching, the 'inning' is not moving into or out of the 'game', it is a part of the game itself and therefore does not represent a caused-motion construction.", "label": false}
+```

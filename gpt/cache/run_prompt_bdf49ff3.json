@@ -1,0 +1,5 @@
+0.0047465
+0.009493
+```
+{"id": 274, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This is a negative example because the sentence does not indicate that the agent is causing the wall itself to move. Instead, the subject is using the wall as an obstacle to scale over, so the wall remains stationary.", "label": "false"}
+```

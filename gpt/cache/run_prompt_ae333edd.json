@@ -1,0 +1,54 @@
+0.02483965
+0.0496793
+```
+{"id": 36, "reason": "The sentence uses 'bewitched me into bed' where the agent causes the subject to move into bed, satisfying the literal cause‐motion construction.", "label": "true"}
+{"id": 331, "reason": "‘Immortalize him in song’ does not imply physical movement; the prepositional phrase 'in song' is metaphorical.", "label": "false"}
+{"id": 349, "reason": "The act of weeping causes the tear to move into the beard, which fits the cause‐motion construction.", "label": "true"}
+{"id": 470, "reason": "‘Struggled myself out of bed’ clearly shows that the subject is moving from one location (bed) due to the action.", "label": "true"}
+{"id": 136, "reason": "‘Stomped us at home’ describes an action taking place at a location rather than moving the object to a new destination.", "label": "false"}
+{"id": 343, "reason": "Although the structure uses 'to death', death is a state rather than a physical destination, so it is not a literal movement.", "label": "false"}
+{"id": 107, "reason": "The phrase 'primes people towards that thought' deals with abstract ideas (thought) rather than a physical destination.", "label": "false"}
+{"id": 181, "reason": "‘Crumble it onto the tobacco’ has the agent causing the object (hash) to be moved onto a new location, satisfying the construction.", "label": "true"}
+{"id": 189, "reason": "‘Dot it across my face’ clearly describes moving the object (the dot) in a physical space (across the face).", "label": "true"}
+{"id": 83, "reason": "Flushing the toilet on an airplane does not involve causing the toilet itself to move; the movement concerns the water, not the object given.", "label": "false"}
+{"id": 186, "reason": "‘Dot everything in sight in’ does not indicate a spatial movement of the direct object; it simply means applying dots where they are visible.", "label": "false"}
+{"id": 325, "reason": "Exaggerating it 'in my head' is a mental, not a physical, movement, so it does not meet the criteria.", "label": "false"}
+{"id": 232, "reason": "Stalling Parliament 'over demonetisation' describes an abstract or political action rather than physically moving Parliament.", "label": "false"}
+{"id": 454, "reason": "‘Shuddered myself out of my seat’ involves the subject moving from the seat, clearly fitting the caused-motion criteria.", "label": "true"}
+{"id": 447, "reason": "Using 'react CO2 out of the air' refers to a chemical reaction process rather than physically moving CO2 from one place to another.", "label": "false"}
+{"id": 51, "reason": "Foraging apples from an orchard implies picking (removing) apples from their original location, thus meeting the construction.", "label": "true"}
+{"id": 478, "reason": "The sentence uses a metaphor by equating depression to a giant rock; therefore, chipping a piece off is not a literal movement.", "label": "false"}
+{"id": 444, "reason": "‘Budge them out of the way’ clearly indicates moving the crates from one location to another.", "label": "true"}
+{"id": 148, "reason": "Frowning one's eyebrows 'in concern' is a facial expression rather than an act causing physical movement of an object.", "label": "false"}
+{"id": 395, "reason": "Drooling blood 'down my chin' causes the blood to move along a physical path, fulfilling the cause‐motion criteria.", "label": "true"}
+{"id": 116, "reason": "Wailing 'it on the guitar' refers to playing the instrument rather than causing the object to move physically.", "label": "false"}
+{"id": 338, "reason": "Centering the ball 'towards the net' implies a directional movement of the ball induced by the agent.", "label": "true"}
+{"id": 23, "reason": "Using 'disappear people to Guantanamo' implies an abstract or figurative disappearance rather than a literal movement to a destination.", "label": "false"}
+{"id": 35, "reason": "The trembling of CDs 'on the floor' describes a state of shaking rather than an intentional movement of the object to a new location.", "label": "false"}
+{"id": 360, "reason": "Blasting them 'into oblivion' uses 'oblivion' in an abstract sense, not as a literal physical destination.", "label": "false"}
+{"id": 98, "reason": "Hobbling oneself 'to the bathroom' involves the subject causing themselves to move to a specific physical location.", "label": "true"}
+{"id": 295, "reason": "Interweaving 'it into the plot' is a metaphorical construction related to storytelling rather than physical motion.", "label": "false"}
+{"id": 185, "reason": "Dotting foundation 'on my face' clearly involves causing the object (foundation) to move and be applied onto the face.", "label": "true"}
+{"id": 316, "reason": "Progressing 'things in the direction of dating' is used in a metaphorical sense and does not result in actual physical movement.", "label": "false"}
+{"id": 321, "reason": "Stationing troops 'in those countries' implies placing or moving them into locations, fulfilling the cause‐motion criteria.", "label": "true"}
+{"id": 424, "reason": "Superseding law 'in most cases' is an abstract legal relation rather than a physical act of moving an object.", "label": "false"}
+{"id": 150, "reason": "Gossiping 'love into existence' is a metaphorical act of creation rather than causing literal physical movement.", "label": "false"}
+{"id": 282, "reason": "Hassling someone 'down the boardwalk' does not clearly indicate that the direct object is being physically caused to move in a directed way.", "label": "false"}
+{"id": 40, "reason": "Coupling 'this to fact' is a linking operation rather than causing a physical movement of an object.", "label": "false"}
+{"id": 193, "reason": "Jettisoning 'it from his ship' directly involves causing the object to be thrown and move away from the ship.", "label": "true"}
+{"id": 63, "reason": "Wronging someone 'from Afghanistan' is about mistreatment and does not involve causing physical motion.", "label": "false"}
+{"id": 274, "reason": "Rusting 'themselves onto the discs' describes a chemical adhesion rather than forcing a physical relocation of the object.", "label": "false"}
+{"id": 235, "reason": "Clubbing someone 'over the head' indicates striking rather than moving the object from one location to another.", "label": "false"}
+{"id": 373, "reason": "Burping him 'on my shoulder' describes an action performed while holding him, without causing a directed movement to a new location.", "label": "false"}
+{"id": 22, "reason": "As with similar examples, disappearing people in this context is a figurative act and does not cause a literal movement.", "label": "false"}
+{"id": 413, "reason": "Inventorying everything 'in my car' is about counting or listing items present, not causing them to physically move.", "label": "false"}
+{"id": 135, "reason": "Stomping something 'down the drain' clearly describes causing the object to be moved in a downward direction towards the drain.", "label": "true"}
+{"id": 309, "reason": "Vibrating air 'through your nasal cavity' involves causing the air to move through a physical passage.", "label": "true"}
+{"id": 176, "reason": "Crumbled them 'into the bowl' indicates that the object is being moved into a new location, fitting the construction.", "label": "true"}
+{"id": 433, "reason": "Wiring a plug 'onto it' involves affixing the plug to something, which is a form of causing the plug to move to that location.", "label": "true"}
+{"id": 183, "reason": "The phrase 'a brick at a time' is an adverbial indication of pace rather than a directional movement; the brick is not being moved into a new location.", "label": "false"}
+{"id": 49, "reason": "Bubbling soda 'onto my counter' describes the liquid moving onto the counter due to the action, satisfying the cause‐motion criterion.", "label": "true"}
+{"id": 194, "reason": "Jettisoning them 'from my life' uses 'life' in an abstract sense, not as a literal physical location.", "label": "false"}
+{"id": 480, "reason": "Trickling them 'out to the public' describes causing the object (rock) to move in a directed manner to the public, meeting the construction.", "label": "true"}
+{"id": 490, "reason": "Mediating the conflict 'in Ukraine' is an abstract, diplomatic action rather than a literal movement of the conflict into Ukraine.", "label": "false"}
+```

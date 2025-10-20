@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 83, "sentence": "Also flushing the toilet on an airplane .", "reason": "This is a negative example because the sentence describes the action of flushing the toilet but does not indicate that the toilet or any part of it is moving to a location; it describes the act itself without any physical motion involved in a location context.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.0003324
+0.0006648
+```jsonl
+{"id": 415, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This is a negative example because the action of squaring the ball does not actually involve the ball moving into the box; it's a pass described in terms of placement rather than physical motion into a location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003357
+0.0006714
+```jsonl
+{"id": 238, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This is a negative example because the verb 'club' indicates a physical action towards the subject (her), but it does not denote motion of the direct object (she) across a location. Instead, it signifies a forceful action without indicating her movement across the face.", "label": "false"}
+```

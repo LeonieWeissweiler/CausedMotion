@@ -1,0 +1,4 @@
+0.00033105
+```jsonl
+{"id": 478, "sentence": "They will hassle you out of bed .", "reason": "This is a negative example because while it uses the preposition 'out of,' 'bed' is not a literal destination; rather, it implies a state of being in bed and does not indicate any physical movement of 'you' out of 'bed.'", "label": "false"}
+```

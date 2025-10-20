@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 60, "sentence": "Now you 're politicizing it in much the same way .", "reason": "This is a negative example because 'in much the same way' describes a manner of action rather than a physical destination or movement. The sentence indicates a shift in perspective or approach rather than the literal movement of the direct object.", "label": "false"}
+```

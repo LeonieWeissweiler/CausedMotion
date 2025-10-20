@@ -1,0 +1,5 @@
+0.003255450000000001
+0.006510900000000002
+```
+{"id": 82, "sentence": "You ca n't just flush it into the sewers .", "reason": "This is a positive instance because the verb 'flush' is used to move the direct object 'it' into the sewers, indicating a literal caused-motion construction.", "label": "true"}
+```

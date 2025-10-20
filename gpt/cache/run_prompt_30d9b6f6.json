@@ -1,0 +1,8 @@
+0.000384
+```jsonl
+{"id": 175, "sentence": "The professor actually chugs it down our throats .", "reason": "This is a positive example because the action of chugging directs the object 'it' to move down our throats which indicates literal motion.", "label": "true"}
+{"id": 473, "sentence": "and he just sat down and chugged it within a minute or two and then left .", "reason": "This is a negative example because 'within a minute or two' does not represent a literal direction or movement, rather it just indicates the time taken to chug.", "label": "false"}
+{"id": 427, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because 'squares himself' does not indicate actual motion towards a location; it describes a positioning rather than movement.", "label": "false"}
+{"id": 441, "sentence": "I intend to wire it into my car .", "reason": "This is a negative example because while wiring suggests an action, the phrase 'into my car' refers to a connection rather than literal movement of the object.", "label": "false"}
+{"id": 434, "sentence": "He premises the question on the assumption that it is ecologically feasible .", "reason": "This is a negative example because 'premises the question on' implies a foundation of logic or reasoning rather than any physical movement of objects.", "label": "false"}
+```

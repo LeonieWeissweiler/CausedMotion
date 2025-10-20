@@ -1,0 +1,4 @@
+0.00033397499999999997
+```jsonl
+{"id": 41, "sentence": "And one PM chatted themselves into the operations area and cut me off on way from the bathroom to the datacenter .", "reason": "This is a negative example because while the subject is chatting themselves, it does not imply actual movement into the operations area; 'chat' does not cause a physical motion of 'themselves' into a location.", "label": "false"}
+```

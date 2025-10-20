@@ -1,0 +1,5 @@
+0.000338175
+0.00067635
+```jsonl
+{"id": 138, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because the teams are not moving; 'stomping teams' refers to defeating them, which is metaphorical rather than literal motion. The phrase 'within 15 minutes' does not indicate a destination or literal movement of the teams.", "label": false}
+```

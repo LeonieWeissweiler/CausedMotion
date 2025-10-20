@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because 'over' in this context does not indicate a physical movement of the pants to a specific location; rather, it suggests a state of action or condition related to the pants, not a direction or movement toward a physical destination.", "label": "false"}
+```

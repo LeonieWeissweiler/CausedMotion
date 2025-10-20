@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 280, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "This is a negative example because rusting refers to a chemical change and does not involve literal movement to or from a specific physical location, thus it does not fit the caused-motion construction.", "label": "false"}
+```

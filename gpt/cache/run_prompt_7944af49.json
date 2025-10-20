@@ -1,0 +1,54 @@
+0.019377050000000003
+0.03875410000000001
+```
+{"id": "174", "label": "false", "justification": "The verb 'season' does not cause the object 'it' to move; it describes applying seasoning, not a spatial movement."}
+{"id": "4", "label": "false", "justification": "While 'pet' is an action, it does not cause the object to move; the prepositional phrase 'through the fence' does not indicate a literal movement caused by the action."}
+{"id": "29", "label": "false", "justification": "The verb 'whistle' does not cause the direct object 'it' to move; it merely indicates an action performed at work."}
+{"id": "183", "label": "false", "justification": "The verb 'endeavor' here does not denote causing the object 'Rhodes' to move, but rather an action or attempt, with no literal spatial movement."}
+{"id": "99", "label": "false", "justification": "Rejuvenating does not involve moving the object 'me' in any literal spatial sense; it is an abstract change."}
+{"id": "98", "label": "false", "justification": "To 'court them to your side' is metaphorical persuasion, not a literal caused motion of the object."}
+{"id": "131", "label": "false", "justification": "Using 'wintered' in a horticultural context does not imply causing physical movement of the object 'it' to a location."}
+{"id": "124", "label": "false", "justification": "The verb 'comprehend' is cognitive and does not cause any literal movement of the object 'it'."}
+{"id": "198", "label": "false", "justification": "Although 'thrashes' is an action, it does not cause a literal spatial movement of 'it' in the direction indicated by 'to death'."}
+{"id": "134", "label": "true", "justification": "The verb 'pipe' here causes the direct object 'things' to be moved into 'it' (through a conduit), fitting the caused-motion construction."}
+{"id": "178", "label": "false", "justification": "The idiomatic expression 'seasons the SHIT out of it' is hyperbolic and does not denote a literal physical movement."}
+{"id": "120", "label": "false", "justification": "The verb 'atrophy' does not involve any literal spatial movement of the 'brain' toward a 'point'."}
+{"id": "34", "label": "false", "justification": "Even though 'clawed its way' sounds dynamic, the direct object 'way' is idiomatic and does not represent an object being moved by the agent."}
+{"id": "48", "label": "false", "justification": "Neutering does not result in any physical movement of 'it'; 'to the point of irrelevance' is a metaphorical extension."}
+{"id": "169", "label": "false", "justification": "The verb 'sadden' affects an emotion and does not cause any literal movement of the object."}
+{"id": "138", "label": "true", "justification": "The verb 'pipe' in this sentence implies causing the direct object 'them' to be channeled or moved 'in a single line', matching the caused-motion construction."}
+{"id": "149", "label": "false", "justification": "The verb 'source' here relates to obtaining from a place and not causing any literal physical movement."}
+{"id": "132", "label": "false", "justification": "The use of 'winter' in this context refers to a horticultural process, not to causing literal movement of 'everything' from one location."}
+{"id": "127", "label": "false", "justification": "The action 'comprehend' does not physically move 'it' to 'some degree'; it is an abstract cognitive action."}
+{"id": "21", "label": "false", "justification": "While 'heel' can imply movement in certain contexts, here it does not clearly indicate causing the object 'it' to move down to the drain in a literal sense."}
+{"id": "81", "label": "false", "justification": "The term 'offer sheeted' is sports jargon and does not involve causing the direct object 'Sakic' to physically move towards a 'contract'."}
+{"id": "77", "label": "false", "justification": "The verb 'screem' (scream) does not involve physically moving 'misogyny' toward 'chance'; the prepositional phrase here is non-literal."}
+{"id": "9", "label": "false", "justification": "Although 'detach' suggests removal, the phrase 'on one side of the watch' indicates location rather than a directional, caused movement of the band."}
+{"id": "82", "label": "false", "justification": "The use of 'sheeted' in sports slang does not indicate causing a physical movement of 'him' toward a measurement ('6.5 m')."}
+{"id": "164", "label": "false", "justification": "The verb 'refresh' here is used metaphorically to indicate updating or reminding, not causing literal movement of 'yourself' onto 'rule'."}
+{"id": "119", "label": "false", "justification": "The verb 'atrophy' does not imply any physical movement of 'job' into 'sector'; it is used in a metaphorical sense."}
+{"id": "89", "label": "false", "justification": "Although 'defrost' is a physical process, it does not cause the object 'it' to move into the 'microwave'; it merely takes place therein."}
+{"id": "68", "label": "false", "justification": "The verb 'chirp' when applied to a person is non-literal and doesn't cause any movement of the object 'me' towards 'the end'."}
+{"id": "53", "label": "false", "justification": "The verb 'strand' typically means to leave someone in place rather than causing a literal movement to a specified location."}
+{"id": "90", "label": "false", "justification": "The act of 'defrosting' does not cause the direct object to move onto the counter; it describes a process that happens in a location."}
+{"id": "94", "label": "false", "justification": "Courting in this instance is metaphorical interaction and does not cause the object 'her' to physically move in any direction."}
+{"id": "41", "label": "false", "justification": "The verb 'hibernate' when applied to apps is metaphorical; it does not cause literal movement of the 'apps' into the 'background'."}
+{"id": "93", "label": "false", "justification": "Defrosting under warm water is a process affecting temperature, not a physical relocation of 'it' into a different spatial location."}
+{"id": "116", "label": "false", "justification": "Believing an article from someone does not involve the article being moved by the verb; it is an abstract relation."}
+{"id": "199", "label": "false", "justification": "Though 'reeking havoc' is a vivid phrase, it does not describe causing a literal motion of 'havoc' on 'the system'."}
+{"id": "157", "label": "true", "justification": "The verb 'retract' explicitly causes the direct object 'testicles' to move into 'my body', which fits the definition of caused-motion."}
+{"id": "25", "label": "false", "justification": "Whistling does not cause the object 'it' to move; the prepositional phrase 'to myself' is not indicating physical movement."}
+{"id": "180", "label": "false", "justification": "The use of 'endeavor' here is metaphorical (reducing HP) and does not involve moving the object in a literal, spatial sense."}
+{"id": "147", "label": "false", "justification": "Microwaving people to death is a hyperbolic, non-literal usage, and does not involve causing a physical movement."}
+{"id": "74", "label": "false", "justification": "The phrase 'balding your fists from pleasure' is metaphorical and does not involve a literal movement of the fists."}
+{"id": "58", "label": "false", "justification": "Counterattacking in a fight does not involve causing the direct object 'people' to just move in a specified direction; it describes fighting actions."}
+{"id": "152", "label": "false", "justification": "The verb 'source' here is used in an abstract sense (to obtain information) and does not cause literal motion."}
+{"id": "17", "label": "false", "justification": "Scolding does not result in the physical movement of the object; 'over it' is a prepositional phrase that is not directional in the caused-motion sense."}
+{"id": "49", "label": "false", "justification": "Spaying and neutering are procedures that do not induce a literal spatial movement of the direct object."}
+{"id": "92", "label": "false", "justification": "Defrosting meat from the freezer describes a process without any indication of causing the meat to physically move."}
+{"id": "75", "label": "false", "justification": "The verb 'bald' in this context is used in a non-literal, idiomatic sense, and does not cause the dog to move."}
+{"id": "141", "label": "false", "justification": "Although 'jack' can mean to lift, in this context 'he jacks it from me' is slang for taking something rather than causing a physical, directional movement."}
+{"id": "20", "label": "false", "justification": "The usage of 'heeled' here in 'I heeled myself in the balls' is idiomatic and does not clearly indicate a spatial motion of the object."}
+{"id": "96", "label": "false", "justification": "Courting in this sentence is used in a romantic/metaphorical sense and does not cause the object to move."}
+{"id": "31", "label": "false", "justification": "The phrase 'claw you to death' is a hyperbolic expression and does not denote causing literal movement of the object toward 'death' in the spatial sense."}
+```

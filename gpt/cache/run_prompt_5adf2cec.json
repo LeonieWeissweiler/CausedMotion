@@ -1,0 +1,54 @@
+0.015371400000000002
+0.030742800000000004
+```
+{"id": 504, "sentence": "Knit it on really big needles ?", "reason": "The verb 'knit' refers to the act of fabricating or stitching; it does not cause the direct object to physically move in a specified direction.", "label": "false"}
+{"id": 313, "sentence": "They can only delay it to a certain point .", "reason": "The verb 'delay' does not move the object; it refers to postponement rather than causing physical motion.", "label": "false"}
+{"id": 529, "sentence": "This amazed me in 2 ways .", "reason": "The verb 'amaze' does not involve moving the direct object along a spatial path.", "label": "false"}
+{"id": 476, "sentence": "Not gather dust on a shelf .", "reason": "Although 'gather' might imply accumulation, it does not indicate that the agent is causing a physical motion of dust along a direction.", "label": "false"}
+{"id": 412, "sentence": "Chill it in the fridge .", "reason": "The verb 'chill' means to cool something and does not entail causing the object to move to the fridge.", "label": "false"}
+{"id": 147, "sentence": "Or maybe restrain her in some way .", "reason": "The verb 'restrain' means to limit or prevent movement, not to cause movement.", "label": "false"}
+{"id": 478, "sentence": "I recalled it from memory .", "reason": "The verb 'recall' here refers to retrieving from memory, not causing physical motion of an object.", "label": "false"}
+{"id": 320, "sentence": "Download app on phone .", "reason": "The verb 'download' refers to transferring data and does not physically move the direct object along a spatial path.", "label": "false"}
+{"id": 177, "sentence": "Prosecute them in a court of law .", "reason": "The verb 'prosecute' is legal action and does not involve causing a physical movement.", "label": "false"}
+{"id": 155, "sentence": "ended up tabling him in 4 turns .", "reason": "The verb 'table' in this context is used in a game metaphorically, not to physically move the direct object.", "label": "false"}
+{"id": 536, "sentence": "Greeting me in the morning .", "reason": "The verb 'greet' does not cause the direct object to move along a given direction.", "label": "false"}
+{"id": 318, "sentence": "It 'd be interesting to trip balls in such a way .", "reason": "Despite the verb 'trip' sometimes implying a stumble, in this idiomatic usage 'trip balls' it does not denote a literal caused-motion movement.", "label": "false"}
+{"id": 88, "sentence": "Donate money to charity", "reason": "The verb 'donate' involves giving something away, but does not physically move the object along a spatial trajectory.", "label": "false"}
+{"id": 350, "sentence": "I 'll approve them on a case - by - case basis .", "reason": "The verb 'approve' is about granting permission and does not cause movement of the direct object.", "label": "false"}
+{"id": 152, "sentence": "[ Brother will betray brother to death , and a father his child .", "reason": "The verb 'betray' does not involve a spatial displacement of the object, but rather a moral or relational action.", "label": "false"}
+{"id": 198, "sentence": "As a result , they conference me to the older group .", "reason": "The verb 'conference' is used in a figurative sense and does not literally cause the object to move in space.", "label": "false"}
+{"id": 592, "sentence": "steal it in the first place ?", "reason": "While 'steal' involves taking something, the prepositional phrase 'in the first place' does not indicate a literal spatial direction of motion.", "label": "false"}
+{"id": 420, "sentence": "I hope OptimusTom did n't bid any money on it .", "reason": "The verb 'bid' does not result in physical movement of the direct object.", "label": "false"}
+{"id": 148, "sentence": "I would have barely restrained myself from violence if that happened to me .", "reason": "The verb 'restrain' in this context implies holding back and does not cause a physical displacement.", "label": "false"}
+{"id": 209, "sentence": "She could bleed them to death", "reason": "The verb 'bleed' does not cause the object to move in a literal, spatial sense; it describes a process of blood loss.", "label": "false"}
+{"id": 297, "sentence": "Climbing a rope in gym class", "reason": "The verb 'climb' here describes an activity performed on the rope, but it does not involve causing the rope itself to move along a path.", "label": "false"}
+{"id": 561, "sentence": "So my mom speeds me to the hospital ...", "reason": "The verb 'speed' here is used to indicate that the agent (mom) is causing the object ('me') to move in a specified direction (to the hospital) in a literal, physical sense.", "label": "true"}
+{"id": 375, "sentence": "Can I train them in any way ?", "reason": "The verb 'train' means to instruct or practice and does not inherently cause physical motion of the direct object.", "label": "false"}
+{"id": 183, "sentence": "They credited it to my account .", "reason": "The verb 'credit' in this context is a financial or attributional action, not a literal movement of the object.", "label": "false"}
+{"id": 137, "sentence": "Advertise it on reddit .", "reason": "The verb 'advertise' does not cause a literal physical movement of the object.", "label": "false"}
+{"id": 395, "sentence": "Practise it in custom game .", "reason": "The verb 'practise' refers to rehearsing or performing an activity and does not involve causing the direct object to move physically.", "label": "false"}
+{"id": 184, "sentence": "Credited you in the description .", "reason": "The verb 'credit' does not involve a physical displacement; it denotes acknowledgement.", "label": "false"}
+{"id": 130, "sentence": "Trying to sneak a peek in the men 's room huh ?", "reason": "The verb 'sneak' is used in an idiomatic sense here and does not cause the direct object to move along a physical path.", "label": "false"}
+{"id": 164, "sentence": "Both can hone your skills in different ways .", "reason": "The verb 'hone' refers to improving or sharpening skills, not physically moving them.", "label": "false"}
+{"id": 255, "sentence": "Did n't we discontinue it in favor of the JSF ?", "reason": "The verb 'discontinue' means to end or stop something and does not involve causing a physical motion of the object.", "label": "false"}
+{"id": 628, "sentence": "Distribute it in any way .", "reason": "While 'distribute' can involve handing out items, in this construction it is not presented as a literal caused-motion where the object is moved along a spatial path.", "label": "false"}
+{"id": 17, "sentence": "Publish it in a journal .", "reason": "The verb 'publish' refers to making something public and does not cause the direct object to move physically.", "label": "false"}
+{"id": 569, "sentence": "Spread it to the people !", "reason": "The verb 'spread' in this context is used in an informational or metaphorical sense rather than causing literal spatial motion of the object.", "label": "false"}
+{"id": 460, "sentence": "7 billion people , 7 billion polluting the shit out of the environment .", "reason": "The verb 'pollute' describes contaminating the environment, not physically moving the direct object along a particular spatial path.", "label": "false"}
+{"id": 461, "sentence": "Sign him to a contract .", "reason": "The verb 'sign' is used in the sense of formal agreement and does not indicate causing the object to physically move.", "label": "false"}
+{"id": 411, "sentence": "chills me to the bone", "reason": "The phrase 'chills me to the bone' is an idiom and does not involve a literal, physical movement of the object.", "label": "false"}
+{"id": 168, "sentence": "I have countless international colleagues from : China , Japan , Lebanon , Israel and India who continue to challenge and aspire me to greater professional and academic development .", "reason": "The verb 'aspire' in this construction does not convey physical motion of the direct object.", "label": "false"}
+{"id": 406, "sentence": "He confided this to me .", "reason": "The verb 'confide' means to share in trust and does not cause any literal physical movement.", "label": "false"}
+{"id": 499, "sentence": "Organize it in a specific way .", "reason": "The verb 'organize' involves arranging or ordering rather than causing the direct object to move through space.", "label": "false"}
+{"id": 58, "sentence": "Integrate them into society ?", "reason": "The verb 'integrate' means to incorporate and does not physically move the object along a spatial path.", "label": "false"}
+{"id": 235, "sentence": "Or rearrange them in any way .", "reason": "Although 'rearrange' can involve physically moving items, here it refers to changing the order or configuration rather than causing spatial movement along a specified direction.", "label": "false"}
+{"id": 636, "sentence": "Practice it on your own .", "reason": "The verb 'practice' refers to repeated exercise or performance, not to causing an object to move physically.", "label": "false"}
+{"id": 435, "sentence": "You can annex them in one war .", "reason": "The verb 'annex' means to acquire territory in a political sense, not to physically move the direct object along a spatial path.", "label": "false"}
+{"id": 442, "sentence": "Did I pile them into the car and make up an errand ?", "reason": "The verb 'pile' here involves physically moving and placing the objects ('them') into the car, following the directional cue 'into the car', which satisfies the caused-motion construction.", "label": "true"}
+{"id": 56, "sentence": "Is that gaming the system in any way ?", "reason": "The verb 'game' in this context is used idiomatically (to manipulate) and does not cause the object to move along a specific spatial path.", "label": "false"}
+{"id": 400, "sentence": "Sue them over it .", "reason": "The verb 'sue' pertains to legal action and does not involve causing literal physical motion.", "label": "false"}
+{"id": 341, "sentence": "He negotiated it in his contract .", "reason": "The verb 'negotiate' is used in a relational or contractual sense, not to cause the object to move physically.", "label": "false"}
+{"id": 635, "sentence": "Just practice it in any way .", "reason": "The verb 'practice' again refers to rehearsing an activity without implying any physical motion of the direct object.", "label": "false"}
+{"id": 403, "sentence": "He intercepted it in the end zone", "reason": "Although 'intercept' occurs in a sports context, the action involves catching or taking possession of something already in motion rather than causing the object to move along a specified path.", "label": "false"}
+{"id": 179, "sentence": "Feinstein , who chairs the Select Committee on Intelligence , did n't sign this .", "reason": "The verb 'chair' here denotes a leadership or organizational role and does not involve causing any physical movement of the direct object.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033465000000000003
+0.0006693000000000001
+```jsonl
+{"id": 490, "sentence": "Have you thought about using your enormous wealth and your status as an international man of letters to mediate the conflict in Ukraine ?", "reason": "This is a negative example because 'mediate' does not refer to a physical movement of the 'conflict'. Instead, it refers to an action of negotiation and does not involve the conflict actually moving in or out of a location.", "label": "false"}
+```

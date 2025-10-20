@@ -1,0 +1,9 @@
+0.000435675
+0.00087135
+```jsonl
+{"id": 59, "sentence": "My tools sputter the metal onto the wafer whereas there are other metal tools that use organometallic precursors to react metal onto the wafer .", "reason": "This is a negative example because 'to react' doesn't describe a physical movement of the metal; it refers to a chemical reaction rather than a caused-motion movement.", "label": "false"}
+{"id": 368, "sentence": "Worst was getting tricked into hospitalizing myself into a mental hospital , and not being told it was literally the worst one in the area .", "reason": "This is a negative example because 'to hospitalize' refers to a state of being placed in a hospital, not a physical move from one location to another, even if hypothetical.", "label": "false"}
+{"id": 163, "sentence": "He had to chug it on the spot .", "reason": "This is a negative example because 'on the spot' does not denote a movement of the direct object; it refers to the moment of action rather than a physical location.", "label": "false"}
+{"id": 210, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "This is a positive example because the act of abducting leads to the movement of people off the street and into the van, representing a clear caused-motion construction.", "label": "true"}
+{"id": 251, "sentence": "Then I box them in cardboard boxes .", "reason": "This is a negative example because the phrase 'in cardboard boxes' indicates that the items are inside the boxes and not moving into them; the action does not involve a literal movement of the direct object.", "label": "false"}
+```

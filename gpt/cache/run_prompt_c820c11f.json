@@ -1,0 +1,5 @@
+0.00034267499999999997
+0.0006853499999999999
+```jsonl
+{"id": 150, "sentence": "It is important to note that that piece was a work of Fiction Chicago writer Rebecca Makkai bring us the story of a reality television producer attempting to gossip love into existence — and just how complicated that gets .", "reason": "This is a negative example because the verb 'gossip' in this context does not imply a literal movement of the direct object 'love' into a physical location 'existence'; instead, it suggests an abstract action that does not involve physical motion.", "label": "false"}
+```

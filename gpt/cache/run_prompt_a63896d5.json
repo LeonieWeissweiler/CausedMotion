@@ -1,0 +1,5 @@
+0.0031394000000000005
+0.006278800000000001
+```json
+{"id": 229, "sentence": "I will defer that to someone else.", "reason": "The verb 'defer' is not describing a literal, physical movement of the direct object 'that' toward a location, but rather a metaphorical transfer of responsibility. Hence, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

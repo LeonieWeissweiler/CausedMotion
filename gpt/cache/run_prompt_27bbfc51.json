@@ -1,0 +1,4 @@
+0.0003258
+```jsonl
+{"id": 153, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because blushing is a change of state (the color changing) rather than a literal movement of an object toward a location.", "label": "false"}
+```

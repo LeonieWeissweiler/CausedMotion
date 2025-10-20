@@ -1,0 +1,53 @@
+0.0007725
+```jsonl
+{"id": 482, "sentence": "vibrated itself off of table", "reason": "The sentence suggests that the object (itself) vibrated and moved off the table, indicating caused motion.", "label": "true"}
+{"id": 492, "sentence": "wired money out of account", "reason": "The act of wiring money implies that money is caused to move out of the account.", "label": "true"}
+{"id": 172, "sentence": "chug it on spot", "reason": "The verb 'chug' implies causing the object (it) to move instantly in that context, although 'on spot' is less clear.", "label": "true"}
+{"id": 390, "sentence": "witch us off island", "reason": "The phrase 'witch us off' implies causing movement from an island, indicating caused motion.", "label": "true"}
+{"id": 110, "sentence": "flouted law in ways", "reason": "This does not imply caused motion, as 'flouted' refers more to ignoring than literally moving.", "label": "false"}
+{"id": 79, "sentence": "squat them into oblivion", "reason": "The verb 'squat' is not a literal motion leading directly to a location but rather a state change.", "label": "false"}
+{"id": 466, "sentence": "legislated them out of existence", "reason": "This refers to legal action rather than physical movement, so it does not describe caused motion.", "label": "false"}
+{"id": 174, "sentence": "chugging beers at party", "reason": "This sentence does not imply causing beers to move, rather it describes an action taken by a subject.", "label": "false"}
+{"id": 485, "sentence": "blast them out of sky", "reason": "The verb 'blast' indicates causing a direct motion (removing them from the sky), representing caused motion.", "label": "true"}
+{"id": 357, "sentence": "partnering him in defense", "reason": "The verb 'partnering' does not represent physical movement of the object, so it is not caused motion.", "label": "false"}
+{"id": 81, "sentence": "squatting bar under guidance", "reason": "The action of squatting does not imply causation of movement of the bar in a literal sense.", "label": "false"}
+{"id": 412, "sentence": "spiral rope across front", "reason": "Spiraling may imply a motion but doesn't indicate that the object is caused to move from one place to another.", "label": "false"}
+{"id": 388, "sentence": "burped coke through nose", "reason": "This implies expelling coke, which isn't a caused motion of an object moving to a new location.", "label": "false"}
+{"id": 3, "sentence": "staring me down street", "reason": "This does not include an act of motion related to an object moving; 'staring down' is not caused motion.", "label": "false"}
+{"id": 445, "sentence": "trickle water into mouth", "reason": "The action 'trickle' refers to water flowing in a more gradual sense rather than being caused to move.", "label": "false"}
+{"id": 414, "sentence": "spiral tongue over nipples", "reason": "This does not reflect a cause and motion of a body object, but rather a description of physical contact.", "label": "false"}
+{"id": 142, "sentence": "stomped them into ground", "reason": "The act of 'stomping' indicates causing the object to move downwards into the ground, representing caused motion.", "label": "true"}
+{"id": 301, "sentence": "constrain myself to genre", "reason": "Constraining does not imply physical motion or movement of an object; it is metaphorical.", "label": "false"}
+{"id": 229, "sentence": "raining goldfish inside centre", "reason": "Raining implies a downward motion but does not indicate causation in the way required for caused motion.", "label": "false"}
+{"id": 112, "sentence": "crane pianos to floors", "reason": "The verb 'crane' suggests moving pianos, indicating that it is caused motion from one place to another.", "label": "true"}
+{"id": 214, "sentence": "abduct children in van", "reason": "The word 'abduct' implies causing children to move into a van, thus representing caused motion.", "label": "true"}
+{"id": 488, "sentence": "drool beer out of mouth", "reason": "This suggests a physical expulsion rather than the movement of the object as a caused motion.", "label": "false"}
+{"id": 359, "sentence": "wept tears at end", "reason": "The act of weeping does not cause tears to move anywhere; this is more an expression of emotion.", "label": "false"}
+{"id": 332, "sentence": "station troops in countries", "reason": "Staging troops can imply arranging but does not reflect causing them to physically move from one point to another.", "label": "false"}
+{"id": 366, "sentence": "meditate myself into trance", "reason": "This does not include a physical movement of an object; rather, it describes a mental state change.", "label": "false"}
+{"id": 101, "sentence": "march them through desert", "reason": "The verb 'march' signifies causing them to move from one place to another across the desert, indicating caused motion.", "label": "true"}
+{"id": 287, "sentence": "embroider flower over it", "reason": "This doesn't imply a physical movement of the flower but rather a decorative action, so it's not caused motion.", "label": "false"}
+{"id": 13, "sentence": "pitch it off cliff", "reason": "The action of 'pitching' indicates causing the object to move off a cliff, representing caused motion.", "label": "true"}
+{"id": 308, "sentence": "coded them into game", "reason": "The term 'coded' does not indicate physical movement of an object but rather pertains to a digital process.", "label": "false"}
+{"id": 258, "sentence": "certify you in state", "reason": "Certifying does not pertain to physical movement; it involves an acknowledgment without a spatial context.", "label": "false"}
+{"id": 119, "sentence": "dangling it on string", "reason": "Dangling does not imply a caused motion towards a new location but describes a passive state.", "label": "false"}
+{"id": 111, "sentence": "crane it into place", "reason": "The verb 'crane' implies moving something into position, suggesting that it's caused motion.", "label": "true"}
+{"id": 47, "sentence": "bubble them at time", "reason": "This does not reflect caused motion of the objects moving literally; it's more of a state.", "label": "false"}
+{"id": 15, "sentence": "wander streets in search", "reason": "Wandering does not cause movement of an object to a distinct location; rather, it describes an aimless action.", "label": "false"}
+{"id": 16, "sentence": "wander butt into vault", "reason": "This implies movement into a vault but does not indicate direct causation involving an object being moved.", "label": "false"}
+{"id": 216, "sentence": "abducted me into van", "reason": "The term 'abducted' implies causing the subject to be moved into a van, thus representing caused motion.", "label": "true"}
+{"id": 302, "sentence": "derive pleasure from it", "reason": "This does not involve motion; it describes an emotional or mental state.", "label": "false"}
+{"id": 44, "sentence": "bubbles air through it", "reason": "Bubbling does not indicate linear motion from one point to another and is metaphorical.", "label": "false"}
+{"id": 279, "sentence": "cheerleading us into war", "reason": "While there’s a sense of prompting, it does not directly imply literal movement of the subject to a location.", "label": "false"}
+{"id": 456, "sentence": "bubbling co2 out of airlock", "reason": "This describes a gaseous release rather than a physical movement of an object being caused to move somewhere.", "label": "false"}
+{"id": 498, "sentence": "nip faces through bars", "reason": "Nipping suggests an action that might imply contact but does not indicate moved objects in a spatial way.", "label": "false"}
+{"id": 346, "sentence": "center yourself in moment", "reason": "Centering does not imply any literal motion of an object but rather an abstract idea of mental focus.", "label": "false"}
+{"id": 52, "sentence": "incline them to behavior", "reason": "Inclining refers to an influence rather than a physical movement of an object going somewhere.", "label": "false"}
+{"id": 377, "sentence": "blast people off ledges", "reason": "The act of 'blasting' implies causing people to move swiftly off a ledge, indicating caused motion.", "label": "true"}
+{"id": 71, "sentence": "rot brain through eyeballs", "reason": "Rotting does not indicate a movement of an object but rather a dissolution or change, not literal motion.", "label": "false"}
+{"id": 114, "sentence": "priming it in black", "reason": "Priming does not involve the physical movement of an object to a location, so it doesn't count as caused motion.", "label": "false"}
+{"id": 125, "sentence": "wailing it on guitar", "reason": "Wailing implies a sound production, not an act of physically moving the object elsewhere.", "label": "false"}
+{"id": 140, "sentence": "nodding head within seconds", "reason": "Nodding describes a motion of a part of the body but does not convey the type of action specified for caused motion.", "label": "false"}
+{"id": 379, "sentence": "hospitalizing myself into hospital", "reason": "This describes entering a hospital but does not indicate a direct cause of motion involving an object.", "label": "false"}
+{"id": 12, "sentence": "pitch it from angle", "reason": "'Pitch' can suggest causing the motion of the object in a direction but is less direct about movement to a new location.", "label": "false"}
+```

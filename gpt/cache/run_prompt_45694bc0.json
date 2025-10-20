@@ -1,0 +1,4 @@
+0.0003288
+```jsonl
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because 'in sight' refers to visibility rather than a physical moving location, and the act of contaminating does not imply that 'everything' moves towards or into any physical space.", "label": "false"}
+```

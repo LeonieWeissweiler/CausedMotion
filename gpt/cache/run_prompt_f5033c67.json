@@ -1,0 +1,4 @@
+0.00029489999999999996
+```jsonl
+{"id": 282, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "This is a negative example because rusting is a process that causes deterioration rather than physical movement to a location; therefore, the car is not moving to the 'bone'.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.01815715
+0.0363143
+```
+{"id": 209, "label": "false", "reason": "The verb 'sniffle' is not used to cause the glue to move to the bottles; it describes an act of inhaling rather than causing a physical displacement."}
+{"id": 227, "label": "false", "reason": "The verb 'writhe' here does not denote causing a concrete, directional movement of the direct object but rather a twisting motion that is not clearly forced by an agent."}
+{"id": 509, "label": "false", "reason": "Decentralizing is a metaphorical action related to system configuration and does not involve literally moving an object in space."}
+{"id": 145, "label": "false", "reason": "Cataloging items is an organizational action rather than causing a physical, directional motion of the objects."}
+{"id": 309, "label": "false", "reason": "Dripping water on something describes the flow of a liquid, not an agent deliberately moving an object along a specific path."}
+{"id": 103, "label": "false", "reason": "Consenting sex in a particular position is descriptive of a state and does not embody an agent-caused physical displacement."}
+{"id": 60, "label": "false", "reason": "Erecting a statue is about constructing or raising it, not about moving an existing object along a spatial path as required by the caused‐motion construction."}
+{"id": 172, "label": "false", "reason": "The sentence is describing profit (or lack thereof), which is metaphorical and does not involve causing motion."}
+{"id": 523, "label": "false", "reason": "Enshrining something in law is an abstract, metaphorical use and not a literal movement of an object in space."}
+{"id": 375, "label": "false", "reason": "Although 'slopes' describes a physical incline, it does not involve an agent causing an object to move in a specific direction."}
+{"id": 17, "label": "false", "reason": "Coding something into a game is a metaphorical insertion rather than an action where an agent causes a literal movement of an object."}
+{"id": 261, "label": "false", "reason": "Tarring everyone with the same brush is metaphorical labeling; it does not involve an agent causing the physical motion of its object."}
+{"id": 20, "label": "false", "reason": "Polarizing people into camps is metaphorical grouping rather than causing literal motion in space."}
+{"id": 130, "label": "false", "reason": "Dribbling piss on the floor describes a bodily function and liquid discharge, not an agent deliberately moving an object with controlled direction."}
+{"id": 254, "label": "false", "reason": "Galloping used here is figurative (Gish Galloping in debate) and does not involve causing a literal, directional movement of the object."}
+{"id": 346, "label": "false", "reason": "The verb 'course' in this context is used non-literally regarding academic progression and lacks a literal, spatial movement of the object."}
+{"id": 433, "label": "false", "reason": "Overdoing it on carbs is a figurative action and does not describe an agent causing a physical discharge or movement."}
+{"id": 394, "label": "false", "reason": "Inducting someone into a hall of fame is a metaphorical admission rather than causing literal motion from one place to another."}
+{"id": 452, "label": "false", "reason": "Tempting someone into sin is metaphorical and does not involve causing a literal movement in space."}
+{"id": 149, "label": "false", "reason": "Snoozing in this context refers to delaying an action (a digital reminder) with no literal movement of a physical object."}
+{"id": 12, "label": "false", "reason": "Interweaving something into a story is a metaphorical embedding and does not involve an agent causing a literal directional movement."}
+{"id": 544, "label": "false", "reason": "Yearning for freedom from colonialism is metaphorical desire, not a literal physical motion caused by an agent."}
+{"id": 379, "label": "false", "reason": "Flickering here is used in a figurative or visual sense, rather than to denote an agent causing the direct object to move."}
+{"id": 326, "label": "false", "reason": "Despite the sentence involving sliding, the provided verb is 'wince', which does not involve causing an object to physically move along a path."}
+{"id": 251, "label": "false", "reason": "Flecking spit on someone's face describes an act of spattering rather than an agent deliberately propelling an object in a specific spatial direction."}
+{"id": 457, "label": "true", "reason": "The sentence shows an agent (the roommate) causing a person (I) to be moved to an Urgent Care, fitting the caused‐motion construction."}
+{"id": 188, "label": "false", "reason": "Chiming the light on someone does not describe the act of causally moving a physical object; it appears to be a misuse of the verb."}
+{"id": 488, "label": "false", "reason": "Crowding someone does not entail causing them to move in a particular direction; it simply means gathering around them."}
+{"id": 14, "label": "false", "reason": "Replicating something in a game is about duplication and does not involve the literal movement of an object along a spatial path."}
+{"id": 277, "label": "true", "reason": "The verb 'hurry' explicitly involves causing someone to move to a destination (the hospital), matching the criteria for a caused‐motion construction."}
+{"id": 75, "label": "false", "reason": "Abstaining on a resolution is an abstract political action, not a literal movement of an object initiated by an agent."}
+{"id": 289, "label": "false", "reason": "Looming 'it' over someone's head is a static positioning rather than an act of causing an object to move along a spatial path."}
+{"id": 39, "label": "false", "reason": "Rebelling does not denote causing a literal spatial motion of the direct object and is used in a more figurative sense."}
+{"id": 293, "label": "false", "reason": "Creeping out of someone is an idiom expressing discomfort or fear, without a literal, agent-initiated movement of an object."}
+{"id": 183, "label": "false", "reason": "Nipping something in the bud is an idiomatic expression for stopping a process early, not a literal caused movement of an object."}
+{"id": 448, "label": "false", "reason": "Interfering does not involve causing the object to move in space; it describes hindrance or obstruction."}
+{"id": 269, "label": "false", "reason": "Caking oneself in makeup is about applying a substance rather than causing an object to be moved along a directional path."}
+{"id": 491, "label": "false", "reason": "Flocking in this sentence refers to a metaphorical gathering and does not describe an agent causing the object to literally move."}
+{"id": 187, "label": "false", "reason": "Chiming in with free water is not a causative movement of the water; it is used in a non-spatial, figurative sense."}
+{"id": 178, "label": "false", "reason": "Wiring money into an account is a metaphor for electronic transfer and does not involve literal physical movement of an object."}
+{"id": 468, "label": "false", "reason": "Routing traffic to a server is a network configuration act and, although it involves direction, it is metaphorical rather than literal physical movement."}
+{"id": 428, "label": "false", "reason": "Reprinting cards refers to producing copies and does not involve causing movement of an object along a spatial path."}
+{"id": 490, "label": "false", "reason": "Flocking used here is metaphorical; it does not clearly represent an agent causing an object to move in a literal, physical direction."}
+{"id": 244, "label": "false", "reason": "Tantalising someone to an 'end' is a figurative expression of desire rather than an act that causes literal movement."}
+{"id": 200, "label": "false", "reason": "Crumpling something in one's hands indicates a transformation in shape rather than causing it to move along a directional trajectory."}
+{"id": 237, "label": "false", "reason": "Frolicking out of a backyard is an unusual use of the verb and does not conform to an agent causing the object to physically move; the insertion of an expletive further obscures the literal motion."}
+{"id": 297, "label": "false", "reason": "Intimidating others into silence is metaphorical and does not describe causing a physical object to move through space."}
+{"id": 516, "label": "false", "reason": "Interfering in the game is an abstract interference without any indication of physically moving an object in a directional manner."}
+{"id": 358, "label": "false", "reason": "Biking 'it' in 51 minutes expresses completing a journey rather than causing an object to move; the phrase does not clearly indicate that 'it' itself is being moved by the agent."}
+{"id": 387, "label": "false", "reason": "Nesting something in a statement is a programming metaphor and does not involve an agent causing literal motion of an object in space."}
+```

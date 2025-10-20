@@ -1,0 +1,5 @@
+0.000340725
+0.00068145
+```jsonl
+{"id": 152, "sentence": "Within moments she lounged herself across his unwilling lap taking control of his hands and running them over her flabby boobs and other further unspeakable folds of fat despite being in a crowded room of a casual party .", "reason": "This is a negative example because lounging implies a position rather than a motion. While she is positioning herself on his lap, there is no indication of an actual movement across the lap that fits the caused-motion construction.", "label": "false"}
+```

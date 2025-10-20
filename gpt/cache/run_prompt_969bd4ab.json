@@ -1,0 +1,10 @@
+0.00314765
+0.0062953
+```json
+{
+  "id": 257,
+  "sentence": "You poop yourself to death .",
+  "reason": "This sentence uses 'to death' as a figurative endpoint rather than a literal physical location; death is a state, not a place where the object is moved, so it does not meet the criteria for a literal caused-motion construction.",
+  "label": "false"
+}
+```

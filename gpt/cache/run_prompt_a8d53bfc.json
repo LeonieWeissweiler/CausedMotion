@@ -1,0 +1,4 @@
+0.00032227499999999996
+```jsonl
+{"id": 144, "sentence": "Stomp it down the drain", "reason": "This is a positive example because the verb 'stomp' implies causing the direct object 'it' to move down towards the drain.", "label": "true"}
+```

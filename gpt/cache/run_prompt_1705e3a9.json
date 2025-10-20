@@ -1,0 +1,5 @@
+0.00033089999999999997
+0.0006617999999999999
+```jsonl
+{"id": 349, "sentence": "I just wept a single tear into my beard .", "reason": "This is a negative example because while a tear may exist, it does not involve literal movement; rather, it suggests a state of being emotional. The beard is not a destination that the tear is traveling to in the usual sense of motion.", "label": "false"}
+```

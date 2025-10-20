@@ -1,0 +1,5 @@
+0.000329625
+0.00065925
+```jsonl
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard .", "reason": "This is a negative example because while the old people are moving, they are not causing anything to move in a specified direction towards a physical destination (the 'search' is not a location).", "label": "false"}
+```

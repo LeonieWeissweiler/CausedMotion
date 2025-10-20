@@ -1,0 +1,54 @@
+0.0179675
+0.035935
+```jsonl
+{"id": 46, "reason": "This sentence describes 'bubbling' her from a distance, which doesn't physically move her from one location to another. It is metaphorical or figurative.", "label": false}
+{"id": 252, "reason": "Boxing someone in the face does not involve causing the direct object (him) to move. The action of boxing only describes hitting.", "label": false}
+{"id": 260, "reason": "Recycling something into something useful does not describe literal physical movement to a new location. It describes transformation or repurposing.", "label": false}
+{"id": 70, "reason": "Squatting them into oblivion is metaphorical, as oblivion is not a physical destination. Thus, no literal caused motion occurs.", "label": false}
+{"id": 386, "reason": "Dribbling a basketball near a location does not involve physically moving the basketball to a specified location. It only describes an action near a place.", "label": false}
+{"id": 427, "reason": "Deadbolting doors from the inside does not involve moving the doors but rather locking them in place. No caused motion occurs.", "label": false}
+{"id": 204, "reason": "Abducting her from her home involves physically removing her from her home, which constitutes caused motion.", "label": true}
+{"id": 298, "reason": "Thinning a deck to 56 cards represents a transformation or reduction, not a physical movement of the deck to a new location.", "label": false}
+{"id": 219, "reason": "Raining hot acid down your throat involves physically moving (falling) the acid into a specified location (throat).", "label": true}
+{"id": 299, "reason": "Thinning the weak from the herd involves separation or selection, not physical movement of the weak to a new location.", "label": false}
+{"id": 134, "reason": "Stomping something to death describes inflicting harm resulting in a state change (death), not physical movement.", "label": false}
+{"id": 275, "reason": "Rusting something within 30 minutes describes a chemical process, not a physical movement to a new location.", "label": false}
+{"id": 474, "reason": "Dribbling the air out of a ball refers to releasing air from the ball, not physically moving the air to a specified location.", "label": false}
+{"id": 126, "reason": "Nodding someone towards a door describes a figurative indication, not physically moving the person towards the door.", "label": false}
+{"id": 492, "reason": "Captaining a team to a title is metaphorical and does not involve physically moving the team to the title.", "label": false}
+{"id": 441, "reason": "Trickling blood onto the stone floor describes blood physically moving due to gravity to the floor, which is literal caused motion.", "label": true}
+{"id": 73, "reason": "Squatting your bike up the hill seems metaphorical or absurd as squatting doesn't cause the bike to move here.", "label": false}
+{"id": 234, "reason": "Unsubscribing a channel into the ground is metaphorical and does not involve physical movement of the channel.", "label": false}
+{"id": 329, "reason": "Baptizing people into a church posthumously is metaphorical, describing the act of admission without physical movement of the people.", "label": false}
+{"id": 202, "reason": "Clashing heads on issues is metaphorical and represents conflict rather than literal movement of heads.", "label": false}
+{"id": 255, "reason": "Converting something to a format is a transformation, not a physical motion to a specified location.", "label": false}
+{"id": 335, "reason": "Centering yourself in a moment is metaphorical and does not describe physical movement to a new location.", "label": false}
+{"id": 376, "reason": "Burping someone to death describes causing a state change (death) rather than physical motion to a new location.", "label": false}
+{"id": 380, "reason": "Dribbling oneself into trouble is metaphorical, as trouble is not a literal physical location.", "label": false}
+{"id": 367, "reason": "Hospitalizing someone in the past does not imply physical movement caused by the subject. It informs where they were taken but omits explicitly caused motion.", "label": false}
+{"id": 290, "reason": "Constraining oneself to a genre is a metaphorical constraint that doesn't involve physical movement.", "label": false}
+{"id": 108, "reason": "Dangling something in front of someone describes positioning, not physical movement into a new location.", "label": false}
+{"id": 33, "reason": "The sentence describes a lack of movement ('hasn't budged'), so there is no motion occurring.", "label": false}
+{"id": 137, "reason": "Stomping a foot through someone's face involves causing literal motion of the foot through the face, fitting caused-motion criteria.", "label": true}
+{"id": 205, "reason": "Abducting children in a van implies physically moving the children into the van, which is caused motion.", "label": true}
+{"id": 161, "reason": "Chugging a beer in seconds describes consuming it (changing location metaphorically), not physical caused motion.", "label": false}
+{"id": 482, "reason": "Nipping ash off the tip involves shifting the ash to a different location, qualifying as caused motion.", "label": true}
+{"id": 117, "reason": "Wailing a baton into someone's shin involves causing literal movement of the baton into the shin, fitting the caused-motion criteria.", "label": true}
+{"id": 28, "reason": "Disappearing someone over borders implies movement but is metaphorical and not caused motion of the direct object.", "label": false}
+{"id": 166, "reason": "Chugging something down a throat involves physically moving the liquid down the throat, which is caused motion.", "label": true}
+{"id": 350, "reason": "Weeping blood in Gethsemane describes blood's emergence but not its movement to another location.", "label": false}
+{"id": 467, "reason": "Thinning something out to a consistency describes altering its state, not literal physical motion to a location.", "label": false}
+{"id": 285, "reason": "Interspersing English into a conversation is metaphorical and does not involve physical movement of English.", "label": false}
+{"id": 352, "reason": "Pleading the fifth to a question is metaphorical and does not involve physical movement.", "label": false}
+{"id": 499, "reason": "To spirit someone out of the country indicates physically moving them out, which qualifies as caused motion.", "label": true}
+{"id": 138, "reason": "Stomping teams within a time frame is metaphorical, as no physical motion occurs to the teams.", "label": false}
+{"id": 463, "reason": "Praying a demon out of a person is metaphorical and does not describe literal physical caused motion of the demon.", "label": false}
+{"id": 236, "reason": "Clubbing someone into submission is metaphorical, as submission is not a literal physical location.", "label": false}
+{"id": 409, "reason": "Chipping a tooth at a party describes breaking it, not moving it to a new location.", "label": false}
+{"id": 494, "reason": "Injuring someone on purpose describes harm, not physical motion of the direct object.", "label": false}
+{"id": 438, "reason": "Trickling water over the cats describes causing water to flow over their body, fitting caused motion criteria.", "label": true}
+{"id": 273, "reason": "Rusting a car to the bone is metaphorical and describes a state change rather than physical movement.", "label": false}
+{"id": 87, "reason": "Marching someone to the principal's office describes physically moving them to a new location, fitting caused-motion criteria.", "label": true}
+{"id": 411, "reason": "Chipping a golf ball onto the green describes causing it to move onto a new location, qualifying as caused motion.", "label": true}
+{"id": 311, "reason": "Vibrating someone into submission is metaphorical and does not describe literal caused motion.", "label": false}
+```

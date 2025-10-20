@@ -1,0 +1,5 @@
+0.0003333
+0.0006666
+```jsonl
+{"id": 427, "sentence": "Man , I used to sleepwalk so much as a kid my mom would deadbolt the doors from the inside of the house .", "reason": "This is a negative example because while the mom is locking the doors, it does not describe any motion of the door itself; rather, it refers to a state of being secured from the inside.", "label": "false"}
+```

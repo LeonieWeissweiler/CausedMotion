@@ -1,0 +1,4 @@
+0.0003336
+```jsonl
+{"id": 395, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because although the robot is dribbling the ball, the preposition 'at' indicates speed rather than a physical direction or movement towards a location. The sentence does not describe a literal caused motion of the ball to a specific destination.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.01456455
+0.0291291
+```
+{"id": "11", "label": "false", "justification": "The verb 'allege' does not cause any literal physical movement of its direct object."}
+{"id": "566", "label": "false", "justification": "The verb 'date' relates to engaging in a social relationship, not causing any physical movement."}
+{"id": "257", "label": "false", "justification": "The verb 'note' is about noticing; there is no physical displacement or movement involved."}
+{"id": "541", "label": "true", "justification": "The verb 'ship' refers to the act of sending an object from one location to another, a clear instance of causing movement."}
+{"id": "479", "label": "false", "justification": "The verb 'wish' does not result in any literal movement; it’s more about expressing a sentiment."}
+{"id": "659", "label": "false", "justification": "Pronouncing something 'to oneself' does not lead to any physical relocation or movement of an object."}
+{"id": "390", "label": "false", "justification": "The verb 'feel' here does not involve causing a physical movement of the direct object."}
+{"id": "394", "label": "false", "justification": "The verb 'revise' refers to making changes and has no relation to causing physical motion of an object."}
+{"id": "65", "label": "false", "justification": "Although 'orienting yourself on a map' involves spatial awareness, it does not describe an agent causing an object to move."}
+{"id": "610", "label": "false", "justification": "The verb 'hatch' describes a biological process rather than an agent causing an object’s movement."}
+{"id": "761", "label": "false", "justification": "Despite the phrase 'sweep her off her feet' suggesting movement, it is idiomatic and metaphorical rather than literal caused-motion."}
+{"id": "763", "label": "false", "justification": "The phrase 'sweep him into office' is metaphorical for winning an election, not a literal movement."}
+{"id": "642", "label": "false", "justification": "The verb 'gasp' describes a reactive physical response and does not involve causing an object to move in a directional sense."}
+{"id": "156", "label": "false", "justification": "The verb 'worry' does not involve moving the direct object; it pertains to an emotional state."}
+{"id": "112", "label": "false", "justification": "‘Fry’ refers to cooking, and while it mentions a location ('from the inside'), it does not involve actual physical movement."}
+{"id": "48", "label": "false", "justification": "The verb 'license' is about granting permission, not about causing any physical movement of the object."}
+{"id": "93", "label": "false", "justification": "The verb 'hike' here does not clearly fit a caused-motion pattern where an agent moves a direct object along a directional path."}
+{"id": "505", "label": "false", "justification": "The verb 'assume' deals with belief or inference rather than causing a physical motion."}
+{"id": "521", "label": "false", "justification": "The verb 'threaten' involves verbal action and intimidation, not physical movement of the object."}
+{"id": "141", "label": "false", "justification": "The verb 'refuse' in this context does not involve causing a physical change in location of the direct object."}
+{"id": "700", "label": "false", "justification": "The verb 'render' in this sentence refers to providing a service and does not involve causing physical motion."}
+{"id": "737", "label": "false", "justification": "The verb 'disconnect' refers to breaking a connection rather than moving an object from one location to another."}
+{"id": "408", "label": "false", "justification": "The verb 'pair' indicates grouping items together and does not involve moving an object along a directional path."}
+{"id": "597", "label": "false", "justification": "The usage of 'freak' here is colloquial and does not denote causing literal physical movement."}
+{"id": "438", "label": "false", "justification": "The phrase 'age the shit out of you' is idiomatic, referring to causing aging rather than a literal movement."}
+{"id": "598", "label": "false", "justification": "The verb 'freak' is used here in a non-literal sense, without causing any actual movement."}
+{"id": "269", "label": "false", "justification": "While 'burst' might imply a sudden action, in this sentence it does not clearly denote causing the object to move along a specified direction."}
+{"id": "551", "label": "false", "justification": "The verb 'educate' involves imparting knowledge rather than causing a physical movement."}
+{"id": "775", "label": "false", "justification": "Although 'ooze' describes a substance moving, it is a natural process rather than an intentional action of an agent causing an object to move."}
+{"id": "252", "label": "false", "justification": "The verb 'believe' relates to acceptance of a notion, not physical movement."}
+{"id": "792", "label": "false", "justification": "The verb 'bear' here is about supporting weight, not about instigating movement in a directional sense."}
+{"id": "271", "label": "false", "justification": "The phrase 'burst my bubble' is metaphorical and does not involve a literal physical movement."}
+{"id": "146", "label": "false", "justification": "Although 'grow' involves development from a seed, it is not a case of an agent moving an object along a specified direction."}
+{"id": "469", "label": "true", "justification": "The verb 'return' implies moving an object back to a specific location ('to the store') and is a clear caused-motion construction."}
+{"id": "658", "label": "false", "justification": "The verb 'pronounce' focuses on speech and has no connection with moving an object."}
+{"id": "405", "label": "false", "justification": "The verb 'pair' here is about arranging items and does not describe causing an object to move from one place to another."}
+{"id": "511", "label": "false", "justification": "Although 'fold' involves movement, the prepositional phrase 'over itself' does not indicate movement from one location to another in the sense required."}
+{"id": "671", "label": "false", "justification": "The verb 'rock' in this context is colloquial (likely referring to performing or wearing something) and does not imply moving an object."}
+{"id": "217", "label": "false", "justification": "The verb 'claim' is used in a figurative sense and does not involve literal physical movement of the object."}
+{"id": "322", "label": "false", "justification": "The verb 'admit' here relates to entering or allowing entry into a location, but it is not used as a caused-motion construction where an agent puts an object into motion."}
+{"id": "580", "label": "false", "justification": "The verb 'cry' in this sentence refers to an expression rather than causing the object to move."}
+{"id": "216", "label": "false", "justification": "The verb 'claim' does not result in physical movement; it relates to asserting ownership or rights."}
+{"id": "67", "label": "false", "justification": "The verb 'prohibit' indicates banning or forbidding, not causing the object to move."}
+{"id": "274", "label": "false", "justification": "The verb 'vary' is about differences or changes in degree and does not involve literal physical movement."}
+{"id": "410", "label": "false", "justification": "The verb 'perceive' involves sensory recognition and does not denote causing an object to move."}
+{"id": "323", "label": "false", "justification": "The verb 'admit' in this instance does not cause any literal movement; it is used in the sense of conceding or accepting."}
+{"id": "783", "label": "false", "justification": "The verb 'omit' refers to leaving something out and does not involve physical motion of the direct object."}
+{"id": "234", "label": "false", "justification": "The verb 'cool' here indicates a process of temperature change, not physical movement in a directional sense."}
+{"id": "57", "label": "false", "justification": "The verb 'shine' involves emitting light, not moving an object from one location to another."}
+{"id": "332", "label": "false", "justification": "The verb 'postpone' indicates delaying an event and does not involve causing any literal physical movement."}
+```

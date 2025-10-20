@@ -1,0 +1,4 @@
+0.0003252
+```jsonl
+{"id": 62, "sentence": "Now you 're politicizing it in much the same way .", "reason": "This is a negative example because politicizing it refers to changing its context or meaning, not causing it to physically move in a specific direction.", "label": "false"}
+```

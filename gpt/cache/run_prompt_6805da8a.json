@@ -1,0 +1,9 @@
+0.00044602499999999996
+0.0008920499999999999
+```jsonl
+{"id": 116, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...\"", "reason": "This is a negative example because wailing on the guitar does not indicate that 'it' is moving; it is a manner of playing, not a physical motion of the direct object.", "label": "false"}
+{"id": 338, "sentence": "While I do n't pass to specific players I absolutly attempt to center the ball towards the net and away from the corners.", "reason": "This is a negative example because centering the ball towards the net does not imply that the ball moves physically; it describes the intended direction of the action but not a clear caused-motion.", "label": "false"}
+{"id": 23, "sentence": "You know the facts on how often the government will disappear people to Guantanamo?", "reason": "This is a positive example because 'disappear' can be interpreted as the government causing the people to move to Guantanamo, which qualifies as a caused-motion construction.", "label": "true"}
+{"id": 35, "sentence": "You know, If an actual earthquake happened and trembled all those CDs on the floor, I would spend the week reorganizing the entire collection.", "reason": "This is a negative example because while the earthquake trembles the CDs, it does not imply that the CDs are moving anywhere; instead, it describes the effect of the quake, not a literal motion caused by the subject.", "label": "false"}
+{"id": 360, "sentence": "I want to blast them into oblivion.", "reason": "This is a positive example because the action of blasting implies causing 'them' to move into the state referred to as 'oblivion', which is a clear instance of caused-motion.", "label": "true"}
+```

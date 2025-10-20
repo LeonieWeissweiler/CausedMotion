@@ -1,0 +1,5 @@
+0.0045034
+0.0090068
+```
+{"id": "25", "sentence": "; Considering the government regularly disappears people on a regular basis as we speak , why is this hard to believe ?", "reason": "The verb 'disappear' in this sentence does not indicate causing literal physical motion of the people to a spatial destination. Instead, it implies that people are made to vanish or be removed, and the prepositional phrase 'on a regular basis' serves as a measure of frequency rather than specifying a physical location. Therefore, the construction does not meet the criteria for a caused-motion instance.", "label": "false"}
+```

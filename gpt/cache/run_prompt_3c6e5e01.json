@@ -1,0 +1,5 @@
+0.0043208000000000005
+0.008641600000000001
+```json
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party.", "reason": "The sentence does not indicate that Abed is causing the beers to move toward a literal destination; instead, the prepositional phrase 'at this party' simply locates the action. The action of 'chugging' here pertains to consuming rather than moving the object in a directional sense.", "label": "false"}
+```

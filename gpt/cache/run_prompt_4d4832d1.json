@@ -1,0 +1,5 @@
+0.00476025
+0.0095205
+```
+{"id": "87", "sentence": "One guy literally said if we did n't take his red tail shark he was gon na flush it down the , now he 's my red tail shark .", "reason": "This sentence describes an agent planning to flush the red tail shark (referenced by 'it') down the toilet, thereby causing the object to move in a literal manner. Although the context is a bit unconventional, the construction meets the criteria for a caused-motion construction.", "label": "true"}
+```

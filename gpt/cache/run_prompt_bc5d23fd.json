@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 337, "sentence": "I would recommend you take some time to center yourself through meditation, prayer or reflection.", "reason": "This is a negative example because 'center yourself' in this context refers to a mental or emotional state rather than a physical movement to a location. There is no literal motion occurring.", "label": "false"}
+```

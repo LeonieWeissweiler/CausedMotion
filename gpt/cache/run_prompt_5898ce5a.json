@@ -1,0 +1,54 @@
+0.0295119
+0.0590238
+```
+{"id": 122, "reason": "The prepositional destination 'death' indicates a change of state rather than a literal spatial location, so the movement is metaphorical.", "label": "false"}
+{"id": 157, "reason": "Huddling oneself into a ball describes a literal repositioning of the body into a new shape or position, which fits the caused‐motion criteria.", "label": "true"}
+{"id": 355, "reason": "Meditating oneself into a trance describes a change in mental state, not a literal physical relocation of the object (oneself).", "label": "false"}
+{"id": 330, "reason": "Indulging someone in a fantasy is metaphorical—it does not involve causing an object to move to a physical location.", "label": "false"}
+{"id": 9, "reason": "Pitching an idea on Shark Tank is a figurative use of 'pitch' meaning to present something, not to cause its physical movement along a path.", "label": "false"}
+{"id": 250, "reason": "Boxing people into categories is an idiomatic metaphor for classifying, not literally moving people into a spatial destination.", "label": "false"}
+{"id": 165, "reason": "Chugging beers at a party describes fast consumption rather than causing the beer to move to a new location; the 'at this party' indicates the setting, not a destination.", "label": "false"}
+{"id": 306, "reason": "Emigrating Jews to Palestine refers to self-initiated relocation and does not clearly depict an agent causing the motion of the direct object to a destination.", "label": "false"}
+{"id": 0, "reason": "The verb 'depend' indicates reliance rather than causing an object (deal) to move in a literal spatial direction.", "label": "false"}
+{"id": 271, "reason": "Rusting is a chemical process that alters the object rather than moving it from one place to another; the phrase 'from the inside out' is descriptive rather than a literal destination.", "label": "false"}
+{"id": 276, "reason": "Embroidering a flower over something describes decorating by applying a design rather than causing the flower to physically move into a new location.", "label": "false"}
+{"id": 82, "reason": "Flushing something into the sewers clearly indicates that the item is caused to move into a different location, fulfilling the caused-motion construction.", "label": "true"}
+{"id": 191, "reason": "Jettisoning everything in the hangar uses a locative phrase that describes where the items already are rather than specifying a destination they are being moved to.", "label": "false"}
+{"id": 347, "reason": "Saying that oil 'weeped' from the oil filter cover describes the oil moving from the cover, which fits the criteria for a literal caused-motion construction.", "label": "true"}
+{"id": 473, "reason": "Burping beer out of one's nose describes the beer being expelled (moved) from the nose, fitting a literal motion of the object.", "label": "true"}
+{"id": 399, "reason": "Spiraling sauce on top implies that the sauce is being moved (swirled) and applied onto the top, which is a literal caused-motion action.", "label": "true"}
+{"id": 319, "reason": "Having the ball progress up the pitch describes causing the ball to move in a direction (up the pitch), which matches the caused-motion construction.", "label": "true"}
+{"id": 152, "reason": "Lounging oneself across someone’s lap indicates that the subject moves their body across a physical space, satisfying a literal movement.", "label": "true"}
+{"id": 54, "reason": "Foraging something off the ground implies the action of removing or picking it up from the ground, thereby moving it from one location to another.", "label": "true"}
+{"id": 259, "reason": "Pooping one's pants describes a bodily function and does not involve causing the direct object (pants) to move to a designated spatial destination.", "label": "false"}
+{"id": 91, "reason": "Marching the streets in protest involves people moving along the streets, but the construction here is about the agents moving themselves rather than causing an object to move.", "label": "false"}
+{"id": 256, "reason": "Similarly, pooping one's pants on purpose describes a bodily function rather than causing the object 'pant' to travel to a specified destination.", "label": "false"}
+{"id": 430, "reason": "Wiring something into a car clearly describes causing the object (the wire) to be placed inside the car, showing a literal spatial movement.", "label": "true"}
+{"id": 1, "reason": "Captioning something in English means providing a label or translation—it does not involve any physical movement of the object.", "label": "false"}
+{"id": 459, "reason": "Gossiping someone out of town is a figurative expression indicating social ostracism, not a literal cause of physical movement to a spatial destination.", "label": "false"}
+{"id": 80, "reason": "Flushing toxins from the body involves a literal process where substances are moved out of the body, which fits the caused-motion criteria.", "label": "true"}
+{"id": 222, "reason": "Speculating in a thread is an intellectual activity and does not involve any physical movement of the object (this).", "label": "false"}
+{"id": 431, "reason": "Wiring something through the holes clearly entails moving the object (wire) along a spatial path (through the holes), which is a literal movement.", "label": "true"}
+{"id": 498, "reason": "Overdoing something 'out of it' is figurative language and does not involve the physical relocation of an object.", "label": "false"}
+{"id": 455, "reason": "Nodding one's head 'out of respect' is an idiomatic expression that does not denote the head being moved to a spatial destination in the literal sense.", "label": "false"}
+{"id": 328, "reason": "Debuting something to a crowd is about its introduction rather than its physical relocation, so it does not meet the caused-motion criteria.", "label": "false"}
+{"id": 404, "reason": "Chipping a tooth in half describes breaking rather than causing the tooth to move from one location to another.", "label": "false"}
+{"id": 436, "reason": "Trickling information to someone is metaphorical for a slow process of revealing details, not the literal physical movement of information.", "label": "false"}
+{"id": 58, "reason": "Reacting a molecule under basic conditions refers to a chemical reaction, not a physical movement from one location to another.", "label": "false"}
+{"id": 5, "reason": "Pitching an idea to someone is used figuratively to mean presenting an idea, not causing the idea to physically move toward them.", "label": "false"}
+{"id": 283, "reason": "Botching calls in the games refers to making mistakes rather than causing a physical movement of any object.", "label": "false"}
+{"id": 128, "reason": "Nodding it into the net in this sports context describes using one's head to direct the ball into the net—a literal movement of the ball.", "label": "true"}
+{"id": 270, "reason": "Cheerleading someone into war is a metaphorical expression for incitement and does not imply a literal physical movement of the object.", "label": "false"}
+{"id": 239, "reason": "Clubbing something down the wall describes causing the ball to move along the wall, which fulfills the literal cause-motion construction.", "label": "true"}
+{"id": 405, "reason": "Chipping ice off a windshield describes physically removing ice from the windshield, thereby moving it from one location to another.", "label": "true"}
+{"id": 195, "reason": "Jettisoning something 'at' a time uses a temporal rather than a spatial destination, so it does not describe a literal movement.", "label": "false"}
+{"id": 197, "reason": "Jettisoning something near the bad guys describes physically discarding it so that it ends up near them, which qualifies as a literal caused-motion action.", "label": "true"}
+{"id": 32, "reason": "Budge me on that is an idiomatic expression about not being easily persuaded rather than a description of physical movement.", "label": "false"}
+{"id": 305, "reason": "Pioneering advances in medicine deals with initiating progress and is not about causing a physical object to move, so it does not fit the construction.", "label": "false"}
+{"id": 487, "reason": "Pitchforking hay onto the back of a truck involves using an instrument to physically move the hay to a new location, which matches the criteria.", "label": "true"}
+{"id": 458, "reason": "Blushing oneself out of a room is a figurative expression pertaining to embarrassment, not literal movement of the object (oneself).", "label": "false"}
+{"id": 429, "reason": "Wiring something in parallel refers to an electrical setup and does not indicate that the object is physically moving to a new location.", "label": "false"}
+{"id": 78, "reason": "Flushing something down (the toilet) clearly involves causing the object to move to a new location, fulfilling the literal movement requirement.", "label": "true"}
+{"id": 56, "reason": "Reacting one's face into the path of the ball is an uncommon, forced construction that does not clearly indicate a literal physical movement of the face to a spatial destination.", "label": "false"}
+{"id": 24, "reason": "Disappearing people into secret torture camps is a figurative use of 'disappear' and does not describe an agent causing physical movement to a literal location.", "label": "false"}
+```

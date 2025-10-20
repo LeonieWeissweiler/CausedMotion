@@ -1,0 +1,4 @@
+0.00029775
+```jsonl
+{"id": 313, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room.", "reason": "This is a negative example because the sentence describes a state of shock experienced by everyone in the room, but it does not indicate any physical motion of 'everyone' caused by the subject. The verb 'shock' here does not imply causing movement in a literal sense.", "label": "false"}
+```

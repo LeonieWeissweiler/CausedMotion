@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'from that angle' refers to a perspective or manner of presentation, not a physical location to which 'it' is being moved.", "label": "false"}
+```

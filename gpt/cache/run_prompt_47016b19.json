@@ -1,0 +1,54 @@
+0.025223550000000004
+0.05044710000000001
+```
+{"id": 104, "reason": "The sentence describes the French marching 'them' (men) towards the enemy, which is a literal caused-motion scenario where the agent causes the direct object to move.", "label": "true"}
+{"id": 206, "reason": "Jettisoning 'it' near the bad guys indicates that the agent is causing a physical object to be thrown toward a location.", "label": "true"}
+{"id": 354, "reason": "Struggling oneself 'to death' is idiomatic; 'death' is a state rather than a physical location, so there is no literal movement of the object.", "label": "false"}
+{"id": 200, "reason": "Although Vader might jettison everything in the hangar, the prepositional phrase ('in the hangar') only locates the items rather than indicating movement from one location to another.", "label": "false"}
+{"id": 62, "reason": "Politicizing 'it' in a particular way is metaphorical and does not involve physically causing an object to move.", "label": "false"}
+{"id": 242, "reason": "Apologizing 'them to death' is an idiomatic expression where 'death' is a state, not a physical destination into which something is caused to move.", "label": "false"}
+{"id": 67, "reason": "Rotting 'my brain on the internet' describes a change of state rather than causing the brain to physically move; the internet is not a physical destination.", "label": "false"}
+{"id": 109, "reason": "Prioritizing 'it' over other things is a figurative arrangement of importance, not the literal physical movement of an object.", "label": "false"}
+{"id": 296, "reason": "Intersperse English into their conversation is a figurative insertion rather than causing a direct object to move through space.", "label": "false"}
+{"id": 415, "reason": "Chipping a tooth in half refers to breaking or damaging it rather than causing the tooth to move from one location to another.", "label": "false"}
+{"id": 121, "reason": "Grinning oneself 'to death' is an idiomatic expression referring to a state change rather than literal physical displacement.", "label": "false"}
+{"id": 267, "reason": "When he barfs and poops the balls onto your bed, the action literally causes the excrement (the balls) to move onto the bed.", "label": "true"}
+{"id": 169, "reason": "Hemming 'them' to the right length refers to sewing or altering fabric, which does not involve causing the direct object to move through space.", "label": "false"}
+{"id": 383, "reason": "Burping smoke 'in class' describes the act of expelling smoke that moves into the ambient space; this is treated as a literal caused-motion of the smoke.", "label": "true"}
+{"id": 34, "reason": "Grounding 'it' in reality is a metaphorical expression with no literal physical movement of the direct object.", "label": "false"}
+{"id": 364, "reason": "Retreating troops from Ukraine describes self-movement rather than an agent causing an object to move to a specific destination.", "label": "false"}
+{"id": 30, "reason": "Trying to budge 'me' from that position implies an attempt by an external agent to physically move the person from a specific location.", "label": "true"}
+{"id": 402, "reason": "Tilting back his head and drooling 'it' into his mouth shows the agent causing the drool to move into a specific destination (his mouth).", "label": "true"}
+{"id": 463, "reason": "Flushing water out of your body and into your colon involves moving the water from one physical location to another, fitting the caused-motion construction.", "label": "true"}
+{"id": 356, "reason": "Struggling 'my whole way' through middle school is used metaphorically for enduring difficulties, not for moving an object in a literal spatial sense.", "label": "false"}
+{"id": 384, "reason": "Burping 'him' on the shoulder does not indicate that the burp is causing him to move; it more likely describes a manner of handling, not a caused-motion.", "label": "false"}
+{"id": 10, "reason": "Pitching 'them' over the walls clearly indicates that the action causes the objects to be thrown across a physical barrier.", "label": "true"}
+{"id": 173, "reason": "Chugging 'it' through a straw means the liquid is being forced from one location to another, fulfilling the literal movement requirement.", "label": "true"}
+{"id": 344, "reason": "Centering 'it' on the page is an instruction for layout adjustment, a metaphorical spatial arrangement rather than a literal physical movement.", "label": "false"}
+{"id": 115, "reason": "Priming 'the coils through the side-holes' appears technical and does not involve physically causing the coils to move from one location to another.", "label": "false"}
+{"id": 365, "reason": "Loaning money to people is a financial transaction and does not involve moving a physical object to a new physical location.", "label": "false"}
+{"id": 61, "reason": "Sputtering metal onto the wafer involves physically depositing metal in a specific location, which fits the caused-motion construction.", "label": "true"}
+{"id": 231, "reason": "Speculating 'this' in another thread is a mental action without any physical movement; the thread is a forum, not a spatial destination.", "label": "false"}
+{"id": 264, "reason": "Converting 'it' to any format involves transformation, not the physical movement of the object from one location to another.", "label": "false"}
+{"id": 224, "reason": "Raining arrows from the sky describes a natural phenomenon. Despite the spatial language, there is no agent explicitly causing an object to move in a controlled manner.", "label": "false"}
+{"id": 314, "reason": "Firing a bullet that 'shocks him onto the ground' indicates that the bullet’s impact causes him to be moved onto the ground.", "label": "true"}
+{"id": 358, "reason": "Weeping oil from the oil filter cover describes the oil being expelled and moving away from the cover, satisfying the literal movement requirement.", "label": "true"}
+{"id": 159, "reason": "Gossiping 'love into existence' is a metaphorical expression and does not involve physically moving an object into a literal location.", "label": "false"}
+{"id": 102, "reason": "Marching an army on Rome is a classic literal caused-motion scenario where the agent moves the army (direct object) towards a destination.", "label": "true"}
+{"id": 312, "reason": "Inferring 'that' from a comment is a cognitive process and does not involve the physical movement of an object.", "label": "false"}
+{"id": 374, "reason": "Using a laser rifle to blast 'them' from a distance suggests that the agent’s action causes the object to be propelled away over a spatial distance.", "label": "true"}
+{"id": 491, "reason": "Chipping a piece off of the rock is used metaphorically regarding depression; the rock is a metaphor and the chipping does not represent literal physical movement.", "label": "false"}
+{"id": 339, "reason": "Debuting 'it' to a crowd is about presenting something rather than causing an object to move physically from one location to another.", "label": "false"}
+{"id": 376, "reason": "Blasting a hole through a wall creates an opening rather than moving a physical object from one location to another, so it does not qualify.", "label": "false"}
+{"id": 84, "reason": "Startling 'me' off my bike clearly indicates an action causing the person to be physically moved off the bike.", "label": "true"}
+{"id": 281, "reason": "Rusting 'itself into place' describes a change of state (fixation) rather than causing physical movement towards a destination.", "label": "false"}
+{"id": 243, "reason": "Unsubscribing their channel 'into the fucking ground' is a metaphorical expression and does not involve literal physical movement.", "label": "false"}
+{"id": 65, "reason": "Wronging someone 'from Afghanistan' is a figurative use of language; it does not involve moving a physical object to a new location.", "label": "false"}
+{"id": 64, "reason": "Tormenting 'me' in middle school is about causing distress rather than physically moving the direct object, thus it does not meet the criteria.", "label": "false"}
+{"id": 272, "reason": "Hopping 'the fence' implies that the subject is moving over the fence, but here the fence is the direct object and is not being moved; rather, the subject is the one moving.", "label": "false"}
+{"id": 425, "reason": "Cataloging 'it' in one’s mind involves mental organization with no literal physical movement of an object.", "label": "false"}
+{"id": 248, "reason": "Clubbing 'it' down the wall clearly indicates that the action causes the object (likely a ball) to move along a specific spatial trajectory (down the wall).", "label": "true"}
+{"id": 43, "reason": "Chatting 'you through it' refers to a communicative process rather than causing the direct object to physically move to a location.", "label": "false"}
+{"id": 419, "reason": "Chipping 'it into tiny pieces' (referring to a tooth) is about breaking rather than causing physical movement from one location to another; as with similar cases, this does not qualify.", "label": "false"}
+{"id": 493, "reason": "Trickling 'them out to' the public indicates that the cartels cause the objects (rocks) to be gradually moved from one storage to a new location, fitting the caused-motion construction.", "label": "true"}
+```

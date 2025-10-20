@@ -1,0 +1,5 @@
+0.00033405
+0.0006681
+```jsonl
+{"id": 262, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is a negative example because 'mating' does not involve the physical movement of the engine in relation to the transmission; it refers to the process of connecting or pairing them rather than causing one to move toward another.", "label": "false"}
+```

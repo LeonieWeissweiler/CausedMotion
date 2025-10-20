@@ -1,0 +1,5 @@
+0.0003312
+0.0006624
+```jsonl
+{"id": 79, "sentence": "I flush the toilet in public restrooms .", "reason": "This is a negative example because the toilet is not moving; it is being flushed, but the flush does not indicate any motion of the toilet itself, and 'in public restrooms' refers to the location where the action is occurring rather than a movement toward a destination.", "label": false}
+```

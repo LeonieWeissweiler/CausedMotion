@@ -1,0 +1,5 @@
+0.0031427
+0.0062854
+```
+{"id": 471, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because 'opt' in this context means to choose not to participate, not to physically move the children. The phrase 'out of state tests' does not indicate a literal spatial movement.", "label": "false"}
+```

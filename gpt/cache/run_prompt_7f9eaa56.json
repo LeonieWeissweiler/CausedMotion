@@ -1,0 +1,54 @@
+0.017534550000000003
+0.035069100000000006
+```
+{"id": 1962, "label": "false", "reason": "The verb 'adhere' is used in the sense of complying rather than causing the markings to move."}
+{"id": 3646, "label": "false", "reason": "Although 'sand' implies an action on a surface, it does not involve causing the direct object to move in a literal spatial direction."}
+{"id": 3852, "label": "false", "reason": "The verb 'ventilate' here refers to the process of circulating air (or heat) rather than causing the direct object to move along the specified direction."}
+{"id": 1951, "label": "false", "reason": "The sentence uses 'sentence' in a legal context, not to cause literal motion of the teens."}
+{"id": 68, "label": "false", "reason": "The construction 'indentured himself' means to become bound by contract, not to physically move oneself."}
+{"id": 206, "label": "true", "reason": "The verb 'wove' is used to indicate causing the object ('you') to be moved to 'Mommy' in a literal, caused-motion sense."}
+{"id": 1834, "label": "false", "reason": "Breastfeeding does not involve causing the direct object (babies) to move along a specified spatial direction."}
+{"id": 422, "label": "false", "reason": "Steeping is about immersion in a liquid (or under light) rather than moving an object through space."}
+{"id": 2006, "label": "false", "reason": "The verb 'accede' implies yielding or agreeing rather than moving the direct object ('kashmir') through space."}
+{"id": 3540, "label": "false", "reason": "Vowing is a promise and does not involve causing literal motion of the object ('this') toward the prepositional object ('you')."}
+{"id": 3933, "label": "false", "reason": "The use of 'shin' here describes a physical hit, not the act of moving the direct object across space as required by the construction."}
+{"id": 65, "label": "false", "reason": "The verb 'accustome' (to accustom) involves habituation, not physically causing an object to move."}
+{"id": 231, "label": "false", "reason": "Warping changes shape but does not cause the object to move in the direction indicated by the prepositional phrase."}
+{"id": 3702, "label": "false", "reason": "While 'shoving them away' appears motional, the labeled verb is 'repress', which does not entail causing literal spatial movement."}
+{"id": 564, "label": "true", "reason": "Norway 'ploughs the snow off the road,' which is a clear instance of an agent causing an object (snow) to move off the road."}
+{"id": 3233, "label": "false", "reason": "The phrase 'spike the hell out of it' is idiomatic and does not imply causing the direct object to move in a literal spatial manner."}
+{"id": 1693, "label": "false", "reason": "Festooning involves decorating by hanging but does not cause the object to move along a specified spatial direction."}
+{"id": 943, "label": "false", "reason": "Fluffing in the dryer does not involve causing the object to move from one place to another; it is an agitation process."}
+{"id": 1739, "label": "false", "reason": "The expression 'plod your way' is idiomatic for moving oneself; the direct object 'way' is not being caused to move by an external agent."}
+{"id": 2347, "label": "false", "reason": "Resurfacing here refers to restoring a surface rather than causing the object to move towards the 'point'."}
+{"id": 776, "label": "false", "reason": "'Cawing someone to death' is an idiom and does not entail causing literal motion of the direct object toward 'death'."}
+{"id": 1089, "label": "false", "reason": "Foiling a kiteboard in this context refers to a technique in sports rather than causing the kiteboard to move literally in a direction."}
+{"id": 2476, "label": "false", "reason": "Reinterpreting does not involve literal spatial motion of the direct object."}
+{"id": 2844, "label": "false", "reason": "The command 'Buddy me' is about social interaction (or gameplay) rather than causing physical movement towards 'game'."}
+{"id": 2877, "label": "false", "reason": "To 'squirrel it up' is an idiomatic expression meaning to hide or store away, not a literal causing of motion along a spatial path."}
+{"id": 1657, "label": "false", "reason": "Scavenging in this context (likely a game term) does not denote physically moving the object to 'Varolz' as an instance of caused-motion."}
+{"id": 46, "label": "false", "reason": "Laboring something into existence is a creative process rather than causing the direct object to move."}
+{"id": 7, "label": "false", "reason": "Channeling is more about directing energy rather than causing the object to move in a physical, literal manner."}
+{"id": 3829, "label": "false", "reason": "Phasing someone 'off' a team is a figurative removal, not a literal spatial movement."}
+{"id": 3592, "label": "false", "reason": "Alternating something into a routine is an ordering process, not a literal cause of movement."}
+{"id": 2629, "label": "false", "reason": "Defiling here means to spoil or desecrate, rather than physically moving the direct object."}
+{"id": 1507, "label": "false", "reason": "Disintegrating does not involve causing literal spatial motion of the direct object but rather its destruction."}
+{"id": 3410, "label": "false", "reason": "The verb 'repent' used with 'it off all their beliefs' is figurative and does not describe a literal caused-motion event."}
+{"id": 365, "label": "false", "reason": "Peeing one's pants occurs as a bodily function and does not constitute causing the object ('pant') to move in space."}
+{"id": 3101, "label": "false", "reason": "Planing in this context means to smooth or shape, not to cause the object to move from its origin."}
+{"id": 3694, "label": "false", "reason": "Deluding oneself 'to this point' is metaphorical and does not involve causing literal spatial movement."}
+{"id": 272, "label": "false", "reason": "Deviating details 'over time' does not equate to causing the direct object to physically move in a specified direction."}
+{"id": 1104, "label": "true", "reason": "Gunning 'it up the hill' clearly indicates causing the object ('it') to move up the hill."}
+{"id": 2822, "label": "false", "reason": "While 'down the stretch' implies a spatial direction, 'slacked it' does not clearly involve an agent causing the object to move; it's more idiomatic."}
+{"id": 769, "label": "false", "reason": "Dinging here is an idiomatic expression referring to damaging or denting, not causing the object to move."}
+{"id": 773, "label": "false", "reason": "The verb 'ding' in this sentence is used idiomatically (as in teasing or affecting) rather than causing literal movement."}
+{"id": 2352, "label": "false", "reason": "Resurfacing in this instance refers to refinishing rather than moving the object through a spatial path."}
+{"id": 783, "label": "false", "reason": "Dallying cars refers to idling or lingering rather than causing them to be moved along from one location."}
+{"id": 766, "label": "false", "reason": "The expression 'ding you on that' is idiomatic and does not involve a literal spatial motion of the direct object."}
+{"id": 3337, "label": "false", "reason": "Submerging in this context describes immersing something in water; the phrase 'over night' functions as a temporal marker rather than a spatial direction."}
+{"id": 2265, "label": "false", "reason": "Massing troops near a border is about gathering rather than explicitly causing the troops to move in the direction indicated."}
+{"id": 368, "label": "false", "reason": "Peeing one's pants 'out of fear' is a physiological reaction and does not meet the criteria for a literal caused-motion construction."}
+{"id": 2286, "label": "false", "reason": "Infesting itself 'into our very lives' is used metaphorically rather than describing the literal movement of the direct object."}
+{"id": 587, "label": "false", "reason": "Reciprocation here involves a mutual action, not the literal moving of an object in a spatial direction."}
+{"id": 1464, "label": "false", "reason": "Idealizing people 'from your past' is a mental or emotional process and does not involve a literal caused-motion event."}
+```

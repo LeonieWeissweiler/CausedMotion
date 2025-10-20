@@ -1,0 +1,5 @@
+0.00032264999999999996
+0.0006452999999999999
+```jsonl
+{"id": 428, "sentence": "I wired it to you.", "reason": "This is a positive example because the act of wiring implies transferring or connecting it, thereby causing it to move or exist in relation to you.", "label": "true"}
+```

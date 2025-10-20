@@ -1,0 +1,4 @@
+0.00033449999999999994
+```jsonl
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because 'progress things' describes an attempt to improve or advance a situation, but does not involve a physical movement of 'things' in the specified direction. Rather, it refers to an abstract concept of progress rather than a literal motion.", "label": "false"}
+```

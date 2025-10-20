@@ -1,0 +1,5 @@
+6.285e-05
+```jsonl
+{"id": 57, "sentence": "revolving it in thy mind", "reason": "The verb 'revolving' does not indicate a literal motion of a physical object, as it describes a thought process rather than causing an object to move in a physical space. Therefore, it does not qualify as a caused-motion construction.", "label": "false"}
+{"id": 327, "sentence": "progress things in the direction", "reason": "The verb 'progress' suggests a movement or development but does not imply that an agent is causing a direct object to move in a specified direction. The phrase lacks a clear physical motion, making it ineligible for caused-motion construction.", "label": "false"}
+```

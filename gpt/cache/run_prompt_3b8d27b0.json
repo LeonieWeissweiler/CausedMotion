@@ -1,0 +1,5 @@
+0.0032884500000000005
+0.006576900000000001
+```
+{"id": "169", "sentence": "Progress occurs one funeral at a time", "reason": "This sentence does not describe an agent causing an object to move in a literal, physical way. The verb 'occur' describes an event happening rather than causing physical motion, and 'one funeral at a time' is a manner of progression, not a physical destination.", "label": "false"}
+```

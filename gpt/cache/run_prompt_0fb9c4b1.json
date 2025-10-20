@@ -1,0 +1,4 @@
+0.00033375
+```jsonl
+{"id": 469, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?\"", "reason": "This is a negative example because the agreement is not moving over the spirit; instead, it is a state of nodding that does not imply any physical movement.", "label": "false"}
+```

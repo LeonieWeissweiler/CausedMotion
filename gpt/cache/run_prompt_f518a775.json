@@ -1,0 +1,54 @@
+0.01752375
+0.0350475
+```jsonl
+{"id": 266, "label": "true", "reason": "The bike is being moved across the rocks by hopping, which indicates a caused-motion construction."}
+{"id": 254, "label": "false", "reason": "Death is not a physical location but a state, so no literal movement occurs here."}
+{"id": 384, "label": "false", "reason": "The ball is being dribbled at a speed, but speed is not a destination or physical location, so no caused-motion is evident."}
+{"id": 497, "label": "false", "reason": "Ideas cannot physically move, so this does not fit the caused-motion construction."}
+{"id": 226, "label": "false", "reason": "Gears are a state or condition here, not a physical destination, so no literal motion is being described."}
+{"id": 495, "label": "false", "reason": "Oblivion is metaphorical and not a physical destination, so this is not caused-motion."}
+{"id": 113, "label": "false", "reason": "The thread is not a physical location causing motion, as 'repost' refers to an action performed digitally."}
+{"id": 19, "label": "true", "reason": "The units are explicitly described as being embarked onto ships, which involves a literal physical motion."}
+{"id": 218, "label": "true", "reason": "The radioactive debris is described as moving over the area due to the explosion, which constitutes caused motion."}
+{"id": 118, "label": "false", "reason": "The phrase 'wailing it to everyone' is figurative and does not describe physical motion."}
+{"id": 364, "label": "true", "reason": "Fans are causing air to move through the heatsink, constituting a clear caused-motion construction."}
+{"id": 385, "label": "true", "reason": "The ball is physically moved through the legs by dribbling, so this fits the caused-motion construction."}
+{"id": 437, "label": "true", "reason": "Water is physically trickling down the wall due to the pipe, so this is an instance of caused motion."}
+{"id": 293, "label": "false", "reason": "Segmenting into parts is metaphorical and does not involve literal physical motion."}
+{"id": 493, "label": "false", "reason": "Being overshadowed is a metaphorical usage and does not describe physical movement."}
+{"id": 378, "label": "false", "reason": "The person is burping a baby, but no caused physical motion of the baby is evident."}
+{"id": 241, "label": "false", "reason": "Timing yourself in the shower is not related to physical movement; it describes an abstract concept."}
+{"id": 446, "label": "true", "reason": "The bagels are physically being foraged out of the dumpster, which involves caused motion."}
+{"id": 435, "label": "false", "reason": "The context of trickling money into the economy is metaphorical and does not describe physical motion."}
+{"id": 27, "label": "true", "reason": "The people are physically being removed off the streets, so this is a clear instance of caused motion."}
+{"id": 220, "label": "false", "reason": "Goldfish raining inside a shopping centre does not indicate literal motion; it is a dream scenario."}
+{"id": 469, "label": "true", "reason": "The phone vibrating caused itself to physically move off the table, fitting the caused-motion construction."}
+{"id": 86, "label": "false", "reason": "Sleeping up to 22 hours is related to time, not literal movement or physical location."}
+{"id": 361, "label": "false", "reason": "Blasting the horn at someone is a sound-related action, not a physical motion involving movement."}
+{"id": 103, "label": "true", "reason": "Craning pianos to upper floors involves causing the piano to move, qualifying as caused motion."}
+{"id": 481, "label": "false", "reason": "The phrase 'nip it in the bud' is metaphorical and does not involve physical motion."}
+{"id": 25, "label": "false", "reason": "Disappearing people on a regular basis refers to an abstract or figurative action, not literal physical movement."}
+{"id": 307, "label": "false", "reason": "Vibrating itself to pieces is metaphorical and does not describe movement in a literal sense."}
+{"id": 167, "label": "true", "reason": "The vehicle is described as chugging itself up the hill, a literal caused-motion construction."}
+{"id": 450, "label": "true", "reason": "Here, water is being caused to move out of one location (body) into another (colon), fitting caused-motion."}
+{"id": 475, "label": "true", "reason": "Beer is physically moving out of the mouth and onto the shirt due to drooling, constituting caused motion."}
+{"id": 410, "label": "true", "reason": "The ball is physically chipped down the middle, fitting the caused-motion construction."}
+{"id": 221, "label": "false", "reason": "Raining bullets towards the enemy is a metaphorical use and not physical caused motion."}
+{"id": 416, "label": "false", "reason": "Squaring oneself in front describes positioning but does not involve caused motion."}
+{"id": 105, "label": "false", "reason": "Priming it in black relates to a color application and not to literal movement."}
+{"id": 371, "label": "false", "reason": "Burping smoke in someone's face relates to expelling gas, not causing an object to move."}
+{"id": 90, "label": "true", "reason": "The object described as 'it' is explicitly being moved down the field, fitting the caused-motion construction."}
+{"id": 452, "label": "true", "reason": "The baby is being physically moved in the carriage while strolling, making this caused motion."}
+{"id": 168, "label": "false", "reason": "Chugging a beer relates to consuming it, not causing it to move physically."}
+{"id": 240, "label": "false", "reason": "Discriminating good from evil is metaphorical and does not describe literal movement."}
+{"id": 402, "label": "false", "reason": "Spiraling something in the wrong direction is metaphorical and does not refer to physical motion."}
+{"id": 48, "label": "false", "reason": "Bubbling something up the ladder is figurative and does not entail literal motion."}
+{"id": 104, "label": "false", "reason": "Craning one's neck at an angle describes rotation but does not involve moving the neck from one place to another."}
+{"id": 206, "label": "true", "reason": "The person is kidnapped and physically moved away, making this caused motion."}
+{"id": 247, "label": "false", "reason": "Authorizing airstrikes on Libya is abstract and does not describe a literal motion."}
+{"id": 200, "label": "false", "reason": "Being captivated is metaphorical and does not involve causing physical movement."}
+{"id": 62, "label": "false", "reason": "Tormenting someone in middle school is figurative and lacks literal movement."}
+{"id": 477, "label": "true", "reason": "Ice is physically being moved out of the freezer, so this is triggered caused motion."}
+{"id": 147, "label": "true", "reason": "Leaping off a cliff involves physically moving oneself, so this fits the construction."}
+{"id": 146, "label": "true", "reason": "Leaping into the air involves physically moving in the direction specified, qualifying as caused motion."}
+```

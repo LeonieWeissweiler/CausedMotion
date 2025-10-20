@@ -1,0 +1,54 @@
+0.020112400000000002
+0.040224800000000005
+```
+{"id": 276, "label": "false", "justification": "The verb 'gear' does not denote causing a physical, literal movement of the direct object in the direction of the prepositional phrase 'at a time'."}
+{"id": 82, "label": "false", "justification": "The verb 'doom' is metaphorical here and does not cause any literal physical motion."}
+{"id": 414, "label": "false", "justification": "To 'socialize' does not involve causing an object to move physically; the phrase 'at a young age' does not indicate literal spatial movement."}
+{"id": 191, "label": "false", "justification": "The verb 'cooperate' does not describe causing physical movement; 'at its base' is not a literal directional motion."}
+{"id": 450, "label": "false", "justification": "Using 'presided' in relation to 'power' does not involve causation of a literal physical motion."}
+{"id": 101, "label": "false", "justification": "The verb 'digress' is used in a metaphorical sense and does not cause the direct object 'us' to physically move from the issue."}
+{"id": 311, "label": "false", "justification": "Although 'crowding' can be physical, here it describes opponents surrounding him rather than an agent causing an object to move in a specified direction."}
+{"id": 494, "label": "false", "justification": "The phrase 'labouring your way through' refers to enduring or progressing, not causing a literal motion of an object along a spatial path."}
+{"id": 507, "label": "false", "justification": "The verb 'materialize' here refers to creation rather than causing an object to move physically along a spatial direction."}
+{"id": 152, "label": "true", "justification": "In this sentence, 'room himself into the air' is used to indicate that the agent causes his own body (the direct object) to move upward, fitting the caused-motion construction."}
+{"id": 320, "label": "true", "justification": "The act of shaving is said to 'flock other men towards us', which implies that the action literally causes the direct object to move in the direction of 'towards us'."}
+{"id": 54, "label": "false", "justification": "The verb 'overdo' is used idiomatically and does not cause any physical motion of the object."}
+{"id": 259, "label": "false", "justification": "The use of 'theorize' is abstract and does not describe causing literal physical movement of the direct object."}
+{"id": 91, "label": "false", "justification": "Although the phrase 'cheat it into play' has a directional preposition, the verb 'cheat' does not denote causing a physical movement of the object."}
+{"id": 390, "label": "false", "justification": "While 'trample' can imply physical force, in this context the idea of 'trampling the world from East to West' is used metaphorically rather than describing a literal caused-motion."}
+{"id": 256, "label": "false", "justification": "The verb 'theorize' is used in an abstract sense, not as a literal agent causing an object to move."}
+{"id": 488, "label": "false", "justification": "Here 'labour it into a cake' is a metaphor for mixing ingredients rather than causing the object to move along a spatial trajectory."}
+{"id": 368, "label": "false", "justification": "Although 'equalise' is used with a prepositional phrase, it refers to balancing pressure rather than causing physical movement of the direct object."}
+{"id": 433, "label": "false", "justification": "The verb 'shade' with the phrase 'in the normal way' does not denote a caused physical movement of the direct object."}
+{"id": 1, "label": "false", "justification": "The term 'overshadow' is figurative and does not indicate causing literal physical motion of the direct object."}
+{"id": 232, "label": "false", "justification": "The verb 'sprawl' here is used in a sports idiom context and does not describe an agent causing a direct object to move along a spatial path."}
+{"id": 536, "label": "false", "justification": "The phrase 'marginalize people into groups' is abstract; it doesn’t describe a literal physical movement of people."}
+{"id": 222, "label": "false", "justification": "The action of 'blacking an F over it' refers to marking or editing, not causing physical movement of the object."}
+{"id": 150, "label": "false", "justification": "Here 'room him at the Churchill Hotel' refers to providing accommodation rather than causing him to move physically in a spatial direction."}
+{"id": 57, "label": "false", "justification": "The phrase 'overdo it from time to time' is idiomatic, with no literal spatial movement indicated."}
+{"id": 174, "label": "false", "justification": "The verb 'launder' in this context relates to money in a figurative sense, not to a literal movement over time."}
+{"id": 328, "label": "false", "justification": "Although 'milling' involves moving cards in a game, it is an abstract game mechanic and not a literal instance of physical caused-motion as defined."}
+{"id": 500, "label": "false", "justification": "The verb 'cherish' combined with the idiom 'the fuck out of it' does not involve causing literal motion."}
+{"id": 136, "label": "false", "justification": "While 'tempt you off the iron path' might imply deviation, it is used metaphorically rather than to indicate literal physical displacement."}
+{"id": 384, "label": "true", "justification": "The verb 'trample' clearly describes causing the direct object ('it') to move into the muddy ground, fitting the caused-motion construction."}
+{"id": 274, "label": "false", "justification": "The phrase 'geared it to the same level' is used figuratively for adjusting performance and does not denote a literal physical motion."}
+{"id": 349, "label": "false", "justification": "The verb 'commute' here is used in an idiomatic, hyperbolic sense and does not express a literal spatial movement of the direct object."}
+{"id": 58, "label": "false", "justification": "The idiom 'overdo the hell out of it' does not involve causing the object to physically move."}
+{"id": 369, "label": "false", "justification": "While 'equalise' appears with a directional preposition, it refers to balancing outcomes via tax policy rather than causing literal spatial movement."}
+{"id": 446, "label": "false", "justification": "The phrase 'sympathize the shit out of people' is idiomatic and does not describe a physical movement of the direct object."}
+{"id": 5, "label": "false", "justification": "The use of 'overshadowed' is metaphorical, not describing an action that physically moves the direct object along a spatial path."}
+{"id": 283, "label": "false", "justification": "The verb 'task' is used to assign a duty rather than to cause literal physical movement."}
+{"id": 128, "label": "false", "justification": "Although 'tempt you into sin' suggests causing a deviation, it is metaphorical and not a literal induced spatial movement."}
+{"id": 541, "label": "false", "justification": "The verb 'marginalize' here is abstract and refers to social or political isolation rather than literal physical movement."}
+{"id": 239, "label": "false", "justification": "The verb 'costume' is used in the sense of dressing or styling, not to cause physical motion along a directional path."}
+{"id": 444, "label": "false", "justification": "The phrase 'sympathize you on some aspects' is figurative and does not involve inducing literal physical motion."}
+{"id": 195, "label": "false", "justification": "The verb 'rout' in this context is used in a figurative or technical sense (routing data or items), not to indicate causing literal physical movement."}
+{"id": 197, "label": "true", "justification": "Here 'rout them from the field' is used in a military context to describe causing the enemy to physically retreat, fitting the caused-motion construction."}
+{"id": 568, "label": "false", "justification": "The verb 'persist' refers to storing or preserving data rather than causing any physical movement within a literal spatial location."}
+{"id": 305, "label": "false", "justification": "The verb 'crowd' describes a car's positioning relative to the speaker, but it does not involve the agent causing the direct object to move along a specified direction."}
+{"id": 216, "label": "false", "justification": "The expression 'blacked that from my memory' is idiomatic for erasing, with no literal physical movement of an object."}
+{"id": 552, "label": "false", "justification": "The verb 'yearn' paired with the phrase 'freedom from western colonialism' is abstract and does not cause a literal physical displacement."}
+{"id": 405, "label": "false", "justification": "The verb 'coincide' here is used in a non-spatial sense; it does not involve the agent causing the direct object to move in a literal direction."}
+{"id": 528, "label": "false", "justification": "The verb 'stray' does not denote an agent causing another to move physically; the phrase 'off of alcohol' is abstract and metaphorical."}
+{"id": 321, "label": "false", "justification": "Although the phrase 'mill them to death' uses a directional preposition, it is an idiomatic expression for killing rather than indicating literal physical movement."}
+```

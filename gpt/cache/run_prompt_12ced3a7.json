@@ -1,0 +1,5 @@
+0.004140400000000001
+0.008280800000000001
+```
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This sentence does not describe an agent causing literal motion of an object from one location to another. 'Squat' here refers to performing a weightlifting exercise, and the 210 pounds represents the weight used rather than an object being physically moved toward a destination.", "label": "false"}
+```

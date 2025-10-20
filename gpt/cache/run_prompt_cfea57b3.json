@@ -1,0 +1,4 @@
+0.000300825
+```jsonl
+{"id": 48, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "This is a negative example because 'bubbling' in this context is not causing 'her' to move; rather, it suggests providing support or protection from a distance. There is no literal motion of the direct object involved.", "label": "false"}
+```

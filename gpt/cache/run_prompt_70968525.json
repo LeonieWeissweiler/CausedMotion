@@ -1,0 +1,4 @@
+0.0003294
+```jsonl
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering refers to stitching a flower onto a surface, and does not involve the physical movement of the flower in the direction specified by the prepositional phrase 'over it'.", "label": "false"}
+```

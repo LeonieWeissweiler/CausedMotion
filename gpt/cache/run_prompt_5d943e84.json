@@ -1,0 +1,5 @@
+0.00033547499999999996
+0.0006709499999999999
+```jsonl
+{"id": 187, "sentence": "I dot it under my eyes and on my cheekbones / browbone to add some light without shimmer .", "reason": "This is a negative example because while the action of dotting is described, the substance 'it' is not moving to a new location; it is being applied onto the surface under the eyes, which does not represent a literal motion to a physical destination.", "label": "false"}
+```

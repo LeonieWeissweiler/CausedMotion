@@ -1,0 +1,54 @@
+0.00040034999999999995
+```csv
+id,label,reason
+46,False,The sentence describes a chemical process and does not involve an agent causing an object to move in a literal sense.
+252,False,The sentence lacks a clear agent causing physical motion of an object.
+260,True,The subject "I" causes "them" (the boxes) to move by boxing them.
+70,False,The description is about a pipe rotting and does not involve caused motion.
+474,True,The crew is jettisoning "them" (the two Russian crew members) out of an airlock, indicating motion caused by an agent.
+487,True,"Mo" is causing "the air" to move out of "the ball," representing a literal motion.
+204,False,"It" and "shit" refer to bodily functions and do not represent physical motion caused by an agent.
+298,False,"Try and recollect" does not imply movement of any object in a physical sense.
+219,True,"I used to abduct people" suggests the agent causing others to move into a van.
+299,False,This expresses a presumption and does not describe any physical causation or movement.
+382,False,The action described is metaphorical and does not involve caused motion.
+134,False,Nodding one's head is a voluntary action, not a caused motion involving an object.
+275,True,"I hopped my bike" indicates the subject causing the bike to move across some rocks.
+287,False,Embroidering a flower does not depict an object being caused to move in a literal sense.
+381,True,"She overheated it in the microwave" suggests causing food to move and change state through heating.
+126,True,"Wailed that baton into" implies causing the baton to move toward a person’s shin.
+71,False,The rays from the screen rot the brain but do not depict an agent causing an object to move.
+504,False,"Giggled myself into" is metaphorical; no physical movement caused by an agent.
+73,False,Sprouting does not imply caused motion of an object in a literal sense.
+234,False,Designating a spot does not involve an agent causing an object to move literally.
+329,False,Gaming does not imply any physical movement caused by an agent.
+202,True,"He can always jettison it from his ship" indicates an agent causing an object to move away from the ship.
+255,False,"Escalates to extreme levels" is metaphorical; no physical movement is implied.
+335,False,Hinted does not involve physical motion caused by an agent.
+428,False,Walking straight does not depict an object being caused to physically move in a specific direction.
+518,True,"Uses his wand to hover the ball towards you” suggests causing the ball to move literally.
+367,False,Disputing an item does not involve a literal motion of objects.
+290,False,Hassling does not refer to causing any physical object to move.
+108,True,Fragmenting implies causing DNA to move into smaller pieces.
+33,False,Not budging implies a lack of motion rather than caused motion.
+137,True,"Dodge a defender, run through another" implies physical motion caused by the subject.
+205,True,"A mechanism to jettison them" suggests a cause for objects moving away from a spacecraft.
+161,False,Running hands over someone does not involve an agent causing an external object to move.
+412,False,"Spiraling some climbing rope" suggests manipulation but lacks a clear caused motion by an agent.
+16,False,"Wander your butt into" does not depict a literal moving object.
+420,False,A chipped tooth does not indicate any physical movement caused by an agent.
+117,True,"Dangling it in front of me" suggests causing an object to move closer to the speaker.
+28,False,"Disappearing someone" is a metaphorical expression without direct physical causation.
+397,False,Complaining does not involve causing an object to move in a literal sense.
+393,False,Dribbling in the bathroom does not imply moving an object caused by an agent.
+431,False,"Snooze it" lacks a clear description of an object’s physical motion.
+166,False,Huddling does not imply caused motion of another object.
+350,False,Adjusting spacing does not describe an agent causing movement in a literal sense.
+112,False,"Crane grand pianos" is an unusual construction without clear literal motion caused.
+285,False,Embroidering logos does not indicate literal movement caused by an agent.
+352,False,Elaborating does not imply any physical motion of an object.
+327,False,"Progress things" does not particularly describe caused motion.
+138,False,"Nodded my face" does not show an agent causing an object to move literally.
+497,False,The query about tiger barbs does not describe any physical motion caused by an agent.
+236,False,Profiling does not involve the literal movement of an object.
+```

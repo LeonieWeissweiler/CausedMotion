@@ -1,0 +1,5 @@
+0.00749485
+0.0149897
+```
+{"id": 151, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "The verb 'lounge' in this context describes adopting a relaxed, reclined position rather than causing a literal movement of an object to a new location. Unlike other clear caused-motion examples, it does not send the direct object (himself) in a directed, purposeful physical motion, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

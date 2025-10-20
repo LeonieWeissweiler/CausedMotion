@@ -1,0 +1,5 @@
+0.005235450000000001
+0.010470900000000002
+```json
+{"id": 110, "sentence": "Try dangling it on a string inside the PC case .", "reason": "This sentence instructs an agent to cause the object 'it' to move by suspending it on a string, which is a literal physical movement consistent with the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00032835000000000004
+```jsonl
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "This is a negative example because while money is being transferred, it does not involve physical movement in a literal sense; it's more about the change of ownership rather than moving to a location.", "label": "false"}
+```

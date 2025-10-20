@@ -1,0 +1,8 @@
+0.00038092499999999995
+```jsonl
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because the wall crumbling refers to a process of deterioration, and does not involve the brick moving to a specified location.", "label": "false"}
+{"id": 432, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factoring into' a decision does not involve any physical movement of 'that', it's a decision-making process, not a literal motion.", "label": "false"}
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because pooping my pants is a state that does not involve movement of 'pants' in a physical direction.", "label": "false"}
+{"id": 392, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because the act of dribbling caused the object 'it' to move into the net, indicating a literal motion.", "label": "true"}
+{"id": 386, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a negative example because burping 'into' the mouth does not indicate a movement of 'alcohol' to a new location, it's about release, not motion.", "label": "false"}
+```

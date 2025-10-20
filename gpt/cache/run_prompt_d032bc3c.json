@@ -1,0 +1,4 @@
+0.0002937
+```jsonl
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' does not imply a literal physical movement of the direct object 'people', but rather a state of being gone. The phrase 'at will' indicates the ability to cause disappearance, not motion to a physical location.", "label": "false"}
+```

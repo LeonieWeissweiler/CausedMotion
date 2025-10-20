@@ -1,0 +1,9 @@
+0.00044324999999999996
+0.0008864999999999999
+```jsonl
+{"id": 46, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "This is a negative example because 'bubbling' here refers to a protective maneuver, rather than causing actual movement toward a location; she is not being moved.", "label": "false"}
+{"id": 252, "sentence": "Sadly , Cricket keeps boxing him in the face .", "reason": "This is a negative example because 'boxing' in this context does not refer to moving the direct object (him) anywhere; instead, it refers to him being hit, which doesn't imply motion toward a location.", "label": "false"}
+{"id": 260, "sentence": "Maybe they could recycle it into something useful .", "reason": "This is a negative example because 'recycle' does not denote literal movement of the direct object (it) into a physical location; rather, it implies changing the state of the object.", "label": "false"}
+{"id": 70, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a positive example because 'squat' here implies causing them (the direct object) to move into a position of oblivion, which denotes a literal direction of motion.", "label": "true"}
+{"id": 386, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because 'dribble' does not entail the basketball being moved to a specific location; rather, it describes maintaining possession of the basketball near the location.", "label": "false"}
+```

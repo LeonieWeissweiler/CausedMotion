@@ -1,0 +1,5 @@
+0.0003297
+0.0006594
+```jsonl
+{"id": 328, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for.", "reason": "This is a negative example because while it suggests introducing something (debuting it), there is no physical motion occurring towards the crowd; it is more about presenting rather than moving.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000328725
+```jsonl
+{"id": 484, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because opting out is not a literal motion; it refers to a choice or decision regarding participation, and does not involve any physical movement of the children or tests.", "label": "false"}
+```

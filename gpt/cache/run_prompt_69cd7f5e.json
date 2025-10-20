@@ -1,0 +1,10 @@
+0.004689850000000001
+0.009379700000000001
+```json
+{
+  "id": 353,
+  "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire.",
+  "reason": "This is a positive instance because the verb 'retreat' is causing the Russian troops to move from Ukraine, which fits the literal caused-motion construction.",
+  "label": "true"
+}
+```

@@ -1,0 +1,4 @@
+0.000346125
+```jsonl
+{"id": 83, "sentence": "As I said in my first post if you want to get your numbers in the weight room up that is perfectly fine just do n't expect to be able to squat as much when you take the belt off or try and squat something outside the gym .", "reason": "This is a negative example because the action of squatting refers to the act of performing the movement, but 'something outside the gym' is not indicating that the object is being moved; it's describing a location or situation in which the squatting action may take place.", "label": "false"}
+```

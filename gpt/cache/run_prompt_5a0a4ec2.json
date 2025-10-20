@@ -1,0 +1,5 @@
+0.0035051500000000007
+0.007010300000000001
+```
+{"id": 241, "sentence": "If you time yourself in the shower and force yourself to develop order you do everything in , it 's hard to break the habit once it 's formed .", "reason": "This is a negative example because 'time yourself in the shower' means to measure how long you spend in the shower; the verb 'time' does not cause the physical movement of the direct object (yourself) toward a destination, it rather refers to an action of measurement.", "label": "false"}
+```

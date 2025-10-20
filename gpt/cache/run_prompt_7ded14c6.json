@@ -1,0 +1,4 @@
+0.00029475
+```jsonl
+{"id": 425, "sentence": "Some have , most are just cataloging it in their minds .", "reason": "This is a negative example because cataloging refers to organizing or keeping track of something mentally, which does not involve any physical motion towards a destination. The direct object 'it' is not moving anywhere, merely being stored in the mind.", "label": "false"}
+```

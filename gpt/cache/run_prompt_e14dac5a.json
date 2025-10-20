@@ -1,0 +1,5 @@
+0.00033292500000000003
+0.0006658500000000001
+```jsonl
+{"id": 198, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "This is a negative example because while the sentence mentions the action of jettisoning, it is in the context of pretending and does not describe a literal movement of the subject 'she' off the edge.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000328875
+0.00065775
+```jsonl
+{"id": 148, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because frowning does not cause the eyebrows to move to or change position in concern; it describes a facial expression rather than a literal motion.", "label": "false"}
+```

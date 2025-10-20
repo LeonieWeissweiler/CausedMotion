@@ -1,0 +1,4 @@
+0.0003315
+```jsonl
+{"id": 339, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for.", "reason": "This is a negative example because while it suggests introducing something (debuting it), there is no literal physical movement of 'it' toward the 'crowd', making it not fit the caused-motion construction.", "label": "false"}
+```

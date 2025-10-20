@@ -1,0 +1,10 @@
+0.0035458500000000006
+0.007091700000000001
+```
+{
+  "id": 129,
+  "sentence": "I nodded my face onto my keyboard .",
+  "reason": "This is a positive example because the act of nodding is being used to cause the movement of the face onto the keyboard, fulfilling the criteria for a literal caused-motion construction.",
+  "label": "true"
+}
+```

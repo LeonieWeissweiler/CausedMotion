@@ -1,0 +1,9 @@
+0.00041767499999999995
+0.0008353499999999999
+```jsonl
+{"id": 371, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a negative example because the smoke is not moving into the face; the act of burping does not cause the smoke to move in a literal physical sense, rather it is an expulsion into a general area.", "label": "false"}
+{"id": 90, "sentence": "Let 's march it down the field", "reason": "This is a positive example because the act of marching indicates that 'it' is being caused to move down the field.", "label": "true"}
+{"id": 452, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a positive example because the act of strolling indicates that the baby is being moved in the carriage.", "label": "true"}
+{"id": 168, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because 'under 3 seconds' indicates time rather than a physical destination, and the beer itself is not moving to a location.", "label": "false"}
+{"id": 240, "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because 'discriminate' does not involve any physical motion of the direct object 'good' in relation to 'evil'.", "label": "false"}
+```

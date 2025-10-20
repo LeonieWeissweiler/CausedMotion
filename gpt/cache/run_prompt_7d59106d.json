@@ -1,0 +1,5 @@
+0.0033385000000000003
+0.006677000000000001
+```
+{"id": 74, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds.", "reason": "This sentence is not a positive example of caused-motion construction. The verb 'garnish' here means to legally withhold money, and the prepositional phrase 'from your current job' indicates the source of the wages rather than a destination where a physical object is moved. There is no literal physical movement of an object.", "label": "false"}
+```

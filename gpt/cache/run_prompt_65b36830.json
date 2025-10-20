@@ -1,0 +1,5 @@
+0.0030437000000000003
+0.006087400000000001
+```
+{"id": 192, "sentence": "If all else fails they can fly her up and jettison her in the air just in case.", "reason": "This sentence is a caused-motion instance because the verb 'jettison' causes the direct object 'her' to move in the direction specified ('in the air'). The action involves explicitly moving her into the air, which meets the criteria for the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00033022499999999996
+0.0006604499999999999
+```jsonl
+{"id": 42, "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "This is a negative example because while air is being bubbled, it is not moving to a specific location as indicated by the prepositional phrase 'through it', which refers to the substance rather than a physical location.", "label": "false"}
+```

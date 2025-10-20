@@ -1,0 +1,4 @@
+0.0003357
+```jsonl
+{"id": 331, "sentence": "If lack of meditation prevents progress , then meditation must be the only thing progressing you on the path .", "reason": "This is a negative example because although 'you' are mentioned, the verb 'progress' does not indicate a literal movement of the direct object 'you' along the path; instead, it implies development or advancement, which is metaphorical and not a physical motion.", "label": "false"}
+```

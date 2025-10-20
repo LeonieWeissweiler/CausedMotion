@@ -1,0 +1,9 @@
+0.000425775
+0.00085155
+```jsonl
+{"id": 36, "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This is a negative example because being bewitched does not entail physical movement into bed; it describes a state caused by enchantment, not a literal motion.", "label": "false"}
+{"id": 331, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because immortalizing is not a physical movement; it refers to the act of making someone remembered or celebrated, which does not involve literal motion.", "label": "false"}
+{"id": 349, "sentence": "I just wept a single tear into my beard .", "reason": "This is a negative example because weeping does not move the tear into the beard; rather, it signifies a state where the tear ends up on the beard, not a motion into it.", "label": "false"}
+{"id": 470, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This is a positive example because struggling oneself out of bed entails a literal movement away from the bed, indicating the agent caused the subject to move.", "label": "true"}
+{"id": 136, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a positive example because 'stomped' implies an action that caused movement, with 'us' being moved as a result of the action, which is literal in this context.", "label": "true"}
+```

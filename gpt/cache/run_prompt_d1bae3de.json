@@ -1,0 +1,4 @@
+0.00034305
+```jsonl
+{"id": 241, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned .", "reason": "This is a negative example because the verb 'stall' does not involve the physical motion of 'Parliament' moving in a direction specified by 'over demonetisation.' The construction implies a cessation of action rather than a caused-movement of a physical object.", "label": "false"}
+```

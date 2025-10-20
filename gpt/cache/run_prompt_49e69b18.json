@@ -1,0 +1,5 @@
+0.0003237
+0.0006474
+```jsonl
+{"id": 175, "sentence": "Just take aluminum foil and crumble it into a ball .", "reason": "This is a positive example because the action of crumbling causes the aluminum foil to move into the shape of a ball.", "label": "true"}
+```

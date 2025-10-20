@@ -1,0 +1,4 @@
+0.00029534999999999994
+```jsonl
+{"id": 114, "sentence": "I started by priming it in black .", "reason": "This is a negative example because 'priming it in black' describes the process of applying a primer, which does not involve any literal movement of the direct object to a different location. The direct object does not move; instead, it undergoes a treatment or preparation.", "label": "false"}
+```

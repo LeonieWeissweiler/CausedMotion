@@ -1,0 +1,4 @@
+0.00029002499999999996
+```jsonl
+{"id": 134, "sentence": "Nod your head in agreement", "reason": "This is a negative example because the act of nodding does not involve moving the head to a different location; it is simply a physical gesture of agreement without a specified destination for the head's motion.", "label": "false"}
+```

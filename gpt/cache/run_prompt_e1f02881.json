@@ -1,0 +1,5 @@
+0.000330675
+0.00066135
+```jsonl
+{"id": 474, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a negative example because 'air' is not a physical object that is being caused to move in a literal sense; rather, it describes the removal of air from the ball, which is a state change rather than a motion.", "label": "false"}
+```

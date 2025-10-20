@@ -1,0 +1,4 @@
+0.00033022499999999996
+```jsonl
+{"id": 278, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because 'cater' in this context does not imply moving the direct object 'it' to the destination 'needs'; rather, it refers to adapting or fulfilling the needs, which is not a physical motion.", "label": "false"}
+```

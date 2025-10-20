@@ -1,0 +1,54 @@
+0.000501825
+```csv
+id,reason,label
+111,The verb "crane" indicates an agent causing "it" to move into place, which aligns with caused-motion construction.,True
+96,"Marched" indicates "me" is moved to the principals office, showing caused-motion construction.,True
+209,"Captivated" does not indicate literal motion of an object, so it's not a caused-motion construction.,False
+201,"Fly" and "jettison" suggest causing "her" to move up and out in a literal sense, thus fitting caused-motion construction.,True
+366,"Meditate myself into a trance" does not indicate literal motion of an object, so it's not a caused-motion construction.,False
+377,"Blast" indicates an agent causing people to fall off ledges; however, it does not convey literal motion of a direct object, so not caused-motion construction.,False
+245,"Club" indicates causing "them" to move into submission, thus fitting caused-motion construction.,True
+336,"Exaggerate" does not indicate literal motion of an object, so it's not a caused-motion construction.,False
+154,"Gasped" and "blushed" do not indicate motion of a direct object, so it's not a caused-motion construction.,False
+105,"Puke" and "stumble" indicate actions but do not depict a direct object being caused to move in a specific direction, so not caused-motion.,False
+118,"Twirling" and "dangling" do suggest motion but lack a clear caused-motion structure involving a direct object moving in a direction, so not caused-motion.,False
+365,The verb "loan" does not involve causing an object to move, so it's not a caused-motion construction.,False
+475,"Seed" suggests causing "them" to come down, which relates to literal motion – hence it fits caused-motion construction.,True
+132,"Shudders" does not depict a direct object moving from one location to another, so it's not a caused-motion construction.,False
+505,"Giggled" does not indicate a direct object being moved in a specific direction, so it's not a caused-motion construction.,False
+314,"Fired" indicates an action but does not show a direct object being caused to move in a specified direction, so not caused-motion.,False
+388,"Burped" does not involve literal motion of a direct object, so it's not a caused-motion construction.,False
+333,"Generalized" does not indicate literal movement of an object, so it's not a caused-motion construction.,False
+389,"Burped" does not suggest motion of an object but rather an action performed by the subject – no caused-motion here.,False
+494,"Nipped" does not indicate direct movement of an object, so it's not a caused-motion construction.,False
+330,"Progress" does not indicate movement of a direct object in a literal direction, so it's not a caused-motion construction.,False
+414,"Spiral" does not describe the motion of an object being caused to move in a specific direction, so it's not a caused-motion construction.,False
+155,"Leap" indicates literal motion into the air, speaking to the caused-motion construction.,True
+315,"Shock" does not imply a direct object moving in a specified direction, so it's not caused-motion construction.,False
+241,"Blamed" does not indicate literal motion of a direct object, so it's not a caused-motion construction.,False
+407,"Drooling" does not convey direct motion of an object in a particular direction, so it's not a caused-motion construction.,False
+160,"Fiddling" does not depict a direct object moving in a specified direction, so it's not caused-motion construction.,False
+8,"Pitches" does not involve any direct object moving in a literal sense in a specified direction, thus not caused-motion.,False
+262,"Box" does not indicate a direct object being caused to move in a specific direction, so it's not a caused-motion construction.,False
+249,"Discriminate" does not suggest literal motion of an object, so it's not a caused-motion construction.,False
+198,"Dot" does not depict an object moving in a specified direction, so it's not a caused-motion construction.,False
+398,"Shooting" does not indicate a direct object being caused to move literally, so not caused-motion construction.,False
+467,"Shuddered" does not indicate a direct object moving in a directed manner, so it's not a caused-motion construction.,False
+402,"Drool" indicates causing something (it) to move into the mouth, thus fitting the caused-motion construction.,True
+473,"Chugged" does not indicate the motion of a direct object, so it's not a caused-motion construction.,False
+254,"Contaminated" indicates causing motion (the food being made contaminated), thus it's an instance of caused-motion construction.,True
+196,"Dot" does not depict literal movement of an object in a specified direction, so it's not caused-motion construction.,False
+143,"Stomped" indicates causing "it" (the object) to be moved to death, thus fitting caused-motion construction.,True
+520,"Tug" indicates causing "him" to move to the ground, fitting the caused-motion construction.,True
+372,"Blasted" does not indicate direct movement of an object, so it's not a caused-motion construction.,False
+153,"Blushed" does not indicate motion of a direct object, so it's not a caused-motion construction.,False
+37,"Bewitched" does not describe literal motion of an object, so it's not a caused-motion construction.,False
+297,"Killed" does not involve causing an object to move in a specified direction, so it's not a caused-motion construction.,False
+100,"Marching" does not indicate a direct object moving in a specified direction, so it's not a caused-motion construction.,False
+258,"Certify" does not depict the movement of a direct object, so it's not a caused-motion construction.,False
+448,"Trickled" does indicate movement downwards but does not provide a clear agent causing this, so it's not a caused-motion construction.,False
+151,"Peering" does not indicate a direct object moving in a specific direction, so it's not a caused-motion construction.,False
+261,"Boxing" does not indicate an object being caused to move in a specified direction, so it's not a caused-motion construction.,False
+481,"Vibrate" does not depict a directed motion of a direct object, thus not caused-motion construction.,False
+59,"Reacting" does not indicate a direct object being caused to move in a specified manner, so it's not a caused-motion construction.,False
+```

@@ -1,0 +1,5 @@
+7.0275e-05
+```jsonl
+{"id": 57, "verb": "revolve", "direct object": "it", "preposition": "in", "prepositional object": "mind", "reason": "The verb 'revolve' does not indicate a physical motion caused by an agent in a literal sense; it suggests a conceptual or mental motion rather than the literal movement of an object.", "label": "false"}
+{"id": 327, "verb": "progress", "direct object": "thing", "preposition": "in", "prepositional object": "direction", "reason": "The verb 'progress' implies forward movement or advancement but does not denote an agent causing a direct physical motion of an object in a literal manner.", "label": "false"}
+```

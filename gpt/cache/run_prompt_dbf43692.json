@@ -1,0 +1,4 @@
+0.000326775
+```jsonl
+{"id": 471, "sentence": "Asriel blushes himself out of the room .", "reason": "This is a negative example because blushing does not physically move the subject himself out of the room; it's an emotional state and does not cause literal movement to a different location.", "label": "false"}
+```

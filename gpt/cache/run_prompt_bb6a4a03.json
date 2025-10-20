@@ -1,0 +1,4 @@
+0.0003264
+```jsonl
+{"id": 122, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because while 'reposting' implies an action, 'in the trade thread' does not indicate a movement towards a specific destination but rather a location where the action occurs.", "label": false}
+```

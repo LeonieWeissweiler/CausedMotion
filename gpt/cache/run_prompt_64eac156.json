@@ -1,0 +1,54 @@
+0.018998100000000004
+0.03799620000000001
+```
+{"id": 48, "label": "false", "justification": "The verb 'labor' in this context does not physically cause the direct object to move along a spatial path; it describes enduring college rather than causing a literal movement."}
+{"id": 1778, "label": "false", "justification": "The verb 'kneel' does not involve causing the object to move, and the phrasing is idiomatic rather than literal movement."}
+{"id": 2171, "label": "false", "justification": "Although 'outmaneuvered' suggests strategic movement, it is used metaphorically here and does not physically move the direct object."}
+{"id": 3098, "label": "false", "justification": "The verb 'plane' here refers to shaving material rather than causing an object to travel along a spatial trajectory."}
+{"id": 597, "label": "false", "justification": "The verb 'intersect' describes a geometric relationship between a line and an object, not a caused-motion action."}
+{"id": 3961, "label": "false", "justification": "To 'spay' refers to sterilization and does not involve moving the direct object along a particular direction."}
+{"id": 990, "label": "false", "justification": "The verb 'backfire' is used in a figurative sense here (and in a series of non-motion-related actions) rather than causing literal movement."}
+{"id": 148, "label": "false", "justification": "The verb 'acquiesce' in this context means to submit, not to physically move an object along a spatial direction."}
+{"id": 774, "label": "false", "justification": "The verb 'ding' refers to causing a dent or noise rather than moving the object into a new location."}
+{"id": 3675, "label": "false", "justification": "The verb 'admonish' is about scolding and does not involve causing any physical motion of the direct object."}
+{"id": 165, "label": "false", "justification": "The verb 'foist' means to impose something, typically in a metaphorical or abstract sense, not causing literal movement."}
+{"id": 3374, "label": "false", "justification": "The verb 'bath' here is used in the sense of cleaning, not to make the direct object move along a spatial path."}
+{"id": 2910, "label": "false", "justification": "The verb 'author' is about creating or writing, not about causing motion of an object."}
+{"id": 2075, "label": "false", "justification": "The verb 'button' implies fastening rather than moving an object from one place to another."}
+{"id": 3112, "label": "false", "justification": "The verb 'regroup' refers to assembling or gathering abstract groups rather than causing literal physical motion of an object."}
+{"id": 1186, "label": "false", "justification": "The verb 'handcraft' describes making something and does not involve causing a physical movement along a spatial trajectory."}
+{"id": 1289, "label": "false", "justification": "The verb 'slate' here is used in the metaphorical sense of criticizing, not to cause a literal movement."}
+{"id": 2873, "label": "false", "justification": "Even though the phrase 'squirrel your way' suggests movement, it is used idiomatically and does not involve an agent physically causing the object to move."}
+{"id": 1456, "label": "false", "justification": "The verb 'prospering' is not about causing physical motion; it is used in a non-literal way regarding species."}
+{"id": 2995, "label": "false", "justification": "The verb 'confiscate' means to seize, but the prepositional phrase 'to me' does not indicate causing a literal movement along a spatial path."}
+{"id": 2221, "label": "false", "justification": "The verb 'afflict' is used in an abstract sense (causing suffering), not in the literal sense of moving an object."}
+{"id": 3029, "label": "false", "justification": "The verb 'nab' means to grab or catch but does not create a caused-motion scenario where the object is moved along a specified direction."}
+{"id": 3794, "label": "true", "justification": "The verb 'lob' clearly indicates that the agent is causing the direct object to move physically toward a target ('to him')."}
+{"id": 718, "label": "false", "justification": "The verb 'squawk' refers to emitting a sound and does not involve causing physical movement of the direct object."}
+{"id": 2433, "label": "false", "justification": "The verb 'side' here refers to placing or positioning in a non-literal way rather than causing the object to traverse a spatial path."}
+{"id": 818, "label": "false", "justification": "The verb 'gush' describes the flow of blood naturally rather than an agent causing the blood to move intentionally."}
+{"id": 1647, "label": "false", "justification": "The verb 'necessitates' is about requiring an action (violence) and does not involve causing an object to move along a spatial direction."}
+{"id": 3588, "label": "false", "justification": "The verb 'alternate' implies a change in order or position but does not depict the agent causing an object to move from one location to another."}
+{"id": 2712, "label": "false", "justification": "The verb 'stalemate' refers to a game situation and does not describe a literal physical movement of the direct object."}
+{"id": 3914, "label": "false", "justification": "The verb 'saddle' is used metaphorically to signify taking on responsibility, not to physically attach and induce movement."}
+{"id": 697, "label": "false", "justification": "The verb 'bolt' in this context means to attach or add quickly rather than to cause the object to move through space."}
+{"id": 2117, "label": "false", "justification": "The verb 'invalidate' is about nullifying data within a time window, not about causing any physical motion."}
+{"id": 3399, "label": "false", "justification": "The verb 'officiate' here relates to performing a ceremonial role (converting someone) and is metaphorical rather than literal movement."}
+{"id": 352, "label": "true", "justification": "The verb 'part' in the phrase 'part it out of the way' explicitly indicates that the agent is causing the object to move from its current position."}
+{"id": 2968, "label": "false", "justification": "The verb 'ski' involves the subject moving over a surface (Bohemia), not causing an object to move along a specified direction."}
+{"id": 377, "label": "false", "justification": "The verb 'mesmerize' is used in a figurative sense to describe influencing state of mind, not causing physical movement."}
+{"id": 2977, "label": "false", "justification": "Although the sentence involves skiing, the structure describes the subject skiing on bumps rather than causing the bumps to move."}
+{"id": 1436, "label": "false", "justification": "The verb 'worsens' affects a condition (depression) rather than moving a physical object along a spatial direction."}
+{"id": 2159, "label": "false", "justification": "The verb 'associated' is used to link concepts and is not about causing an object to move."}
+{"id": 945, "label": "false", "justification": "The verb 'fluff' here describes adjusting or making something fluffy, not causing a literal movement along a direction."}
+{"id": 2527, "label": "false", "justification": "The verb 'garble' refers to distorting sound and does not describe an action that moves a direct object in space."}
+{"id": 2448, "label": "false", "justification": "The verb 'preface' means to introduce and is not used to indicate causing physical motion."}
+{"id": 3994, "label": "false", "justification": "Even though the sentence contains two verb phrases, the extracted verb 'pressurize' changes a state rather than moving the object along a spatial path."}
+{"id": 2168, "label": "true", "justification": "The verb 'boom' in this context indicates moving the object ('it') over the subject, fulfilling the caused-motion criteria."}
+{"id": 1214, "label": "true", "justification": "The verb 'beam' clearly describes an action in which the direct object is physically transported ('beamed') out of you."}
+{"id": 1064, "label": "false", "justification": "The verb 'sin' is used in a non-standard or figurative manner and does not imply causing a literal movement."}
+{"id": 3382, "label": "false", "justification": "Even though 'bath' appears again, it refers to washing oneself outside of a shower/bath, not causing a physical movement of an object."}
+{"id": 1496, "label": "false", "justification": "The verb 'chart' in this context is about planning a course metaphorically, not causing the object to physically move."}
+{"id": 2608, "label": "false", "justification": "Both 'Crown your way' and 'Jack your way' are used metaphorically to suggest achieving something, rather than causing a literal movement of an object."}
+{"id": 3240, "label": "false", "justification": "The verb 'skyrocket' here describes a steep increase in popularity in a figurative sense, not the physical motion of an object."}
+```

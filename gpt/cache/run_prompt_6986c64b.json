@@ -1,0 +1,5 @@
+0.00033352500000000004
+0.0006670500000000001
+```jsonl
+{"id": 27, "sentence": "I screwed my courage up to tell people and that 's when the Govt started disappearing people off the streets .", "reason": "This is a negative example because 'disappear' refers to becoming invisible or ceasing to exist rather than moving to a different physical location. The people are not literally moving off the streets, they are vanishing.", "label": "false"}
+```

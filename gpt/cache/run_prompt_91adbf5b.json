@@ -1,0 +1,5 @@
+0.004547950000000001
+0.009095900000000002
+```
+{"id": 446, "sentence": "I forage bagels out of the dumpster at Einstein 's on 1500 East.", "reason": "This is a positive example because the act of foraging causes the bagels to be physically removed or moved out of the dumpster, following the direction specified by 'out of'.", "label": "true"}
+```

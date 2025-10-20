@@ -1,0 +1,5 @@
+0.000347775
+0.00069555
+```jsonl
+{"id": 196, "sentence": "Anyway , the engines are mounted with shear pins designed to allow the engines to rip off if necessary in a crash landing , but a mechanism to jettison them on command sounds scarier than just taking the ( tiny ) risk .", "reason": "This is a negative example because 'jettison' typically implies discarding or letting go of something rather than moving it in a specific direction. The direct object 'they' (the engines) are not being moved to a physical location but are instead being let go, which does not fit the caused-motion construction.", "label": false}
+```

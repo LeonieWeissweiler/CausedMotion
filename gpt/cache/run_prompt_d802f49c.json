@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 499, "sentence": "US condemns act - and then spirits him out of the country where he committed the crimes !", "reason": "This is a positive example because 'spirits him out of the country' indicates that he is being moved or transported from one location to another, which fits the definition of the caused-motion construction.", "label": true}
+```

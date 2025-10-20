@@ -1,0 +1,4 @@
+0.0003381
+```jsonl
+{"id": 72, "sentence": "I do n't understand how that does n't ( a ) rot the wood within the season and ( b ) get really nasty and impossible to clean as sugar and bacteria coexist within the pourous wood .", "reason": "This is a negative example because 'rot' refers to a state of degradation, not a movement to a location, and 'within the season' indicates a time frame rather than a spatial direction.", "label": "false"}
+```

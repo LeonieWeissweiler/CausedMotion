@@ -1,0 +1,4 @@
+0.0003249
+```jsonl
+{"id": 432, "sentence": "They factor that into their decision .", "reason": "This is a negative example because the decision is not a physical location to which 'that' is moving; instead, it's an abstract concept being included in their decision-making process.", "label": "false"}
+```

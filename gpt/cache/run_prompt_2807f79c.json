@@ -1,0 +1,5 @@
+0.0003279
+0.0006558
+```jsonl
+{"id": 183, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because the brick is not physically moving; it is only described as crumbling, which refers to a state of disintegration rather than a literal movement to a specific location.", "label": false}
+```

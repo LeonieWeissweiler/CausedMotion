@@ -1,0 +1,4 @@
+0.00033622499999999995
+```jsonl
+{"id": 442, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a negative example because while wiring involves passing the wire through holes, the direct object 'it' (which most likely is the wire itself) is not moving into a destination; instead, it is simply being placed in a manner that doesn't constitute a literal movement.", "label": "false"}
+```

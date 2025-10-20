@@ -1,0 +1,5 @@
+0.00032205
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because 'revolving it in thy mind' refers to a mental action and not a physical movement, so no actual motion of 'it' is happening.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because 'progress things in the direction of dating' describes an abstract process rather than a physical movement of 'things', so there is no literal caused-motion involved.", "label": "false"}
+```

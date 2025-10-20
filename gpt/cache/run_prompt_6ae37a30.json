@@ -1,0 +1,10 @@
+0.00579975
+0.0115995
+```json
+{
+  "id": 485,
+  "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .",
+  "reason": "This sentence qualifies as a caused-motion construction because the action of 'nipping' causes the faces to move through the bars. The direct object (face) is relocated in the direction indicated by the prepositional phrase ('through the bars'), meeting the criteria for literal physical movement.",
+  "label": "true"
+}
+```

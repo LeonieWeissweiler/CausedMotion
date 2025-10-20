@@ -1,0 +1,4 @@
+0.00029902499999999996
+```jsonl
+{"id": 127, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because while the act of wailing involves vocal expression, 'it' cannot physically move to 'everyone' as a result of the wailing. 'To everyone' indicates direction but does not imply physical motion of the direct object.", "label": "false"}
+```

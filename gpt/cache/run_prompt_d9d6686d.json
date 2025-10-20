@@ -1,0 +1,53 @@
+0.0008682
+```jsonl
+{"id": 221, "sentence": "I 'd secretly abduct humans through their bedroom windows and perform sexual acts on them when they are half conscious while showing them a picture of an owl .", "reason": "The sentence involves 'abduct' which indicates causing humans to move through the window.", "label": "true"}
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "No movement of an object caused by an agent.", "label": "false"}
+{"id": 341, "sentence": "I shall indulge you in this fantasy .", "reason": "No literal motion involves an agent causing an object to move.", "label": "false"}
+{"id": 289, "sentence": "All the doctors were hassling me over it .", "reason": "No physical motion is involved.", "label": "false"}
+{"id": 512, "sentence": "I 'll stop it from repeating and fade it into a single background color .", "reason": "No physical motion involved; 'fade' is not a literal movement.", "label": "false"}
+{"id": 85, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "No physical motion of an object caused by an agent.", "label": "false"}
+{"id": 296, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "No caused motion; 'interspersing' is metaphorical here.", "label": "false"}
+{"id": 47, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "No literal motion of an object is caused here.", "label": "false"}
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "'pitched it on the ground' indicates causing the flyer to move to the ground.", "label": "true"}
+{"id": 540, "sentence": "Even if those women are obese gossipy cunts who can barely wheeze themselves down the stairwell only to stop right at the bottom and have a smoke .", "reason": "'wheeze themselves down' suggests a movement caused but it's metaphorical.", "label": "false"}
+{"id": 277, "sentence": "They usually bloom it in water before adding .", "reason": "No physical movement; 'bloom' is not literal movement of an object.", "label": "false"}
+{"id": 226, "sentence": "They began strafing and bombing the KOF artillery , raining hell onto the enemy below .", "reason": "No direct cause of motion; 'raining' is metaphorical.", "label": "false"}
+{"id": 38, "sentence": "I dunno , I 'd certainly like to bewitch that cute girl from the office downstairs .", "reason": "No literal motion of an object caused by an agent.", "label": "false"}
+{"id": 423, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "No physical motion; 'magnify' does not indicate literal movement.", "label": "false"}
+{"id": 449, "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them .", "reason": "'trickled water over them' indicates causing water to move over the cats.", "label": "true"}
+{"id": 486, "sentence": "To be fair to me I just burped beer out of my nose .", "reason": "'burped beer out' indicates causing the beer to move out of the nose.", "label": "true"}
+{"id": 93, "sentence": "I plan on flushing it within a day and having no results to show for it .", "reason": "'flushing it' indicates causing the object to move downward, thus literal motion.", "label": "true"}
+{"id": 458, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels .", "reason": "No physical movement of an object is being caused.", "label": "false"}
+{"id": 416, "sentence": "It was 31 when I was chipping ice off my windshield this morning .", "reason": "'chipping ice off' implies motion but not a clear caused-motion construction.", "label": "false"}
+{"id": 229, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "Metaphorical; 'raining goldfish' is not literal motion.", "label": "false"}
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "No direct cause of motion.", "label": "false"}
+{"id": 485, "sentence": "Our navy would blast them out of the sky .", "reason": "'blast them out' indicates a cause of motion of an object.", "label": "true"}
+{"id": 127, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "No literal motion is involved.", "label": "false"}
+{"id": 55, "sentence": "I believe they foraged it into extinction .", "reason": "No physical motion; 'foraged' does not indicate movement of an object.", "label": "false"}
+{"id": 312, "sentence": "I inferred that from your comment .", "reason": "No physical motion involved.", "label": "false"}
+{"id": 206, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "'jettison' indicates causing something to move away from the source.", "label": "true"}
+{"id": 31, "sentence": "Many drivers will try to scare you or budge you off the bike and floor it if they are annoyed with you .", "reason": "'budge you off' indicates causing you to move from the bike.", "label": "true"}
+{"id": 50, "sentence": "now how do we bubble this up the corp ladders ?", "reason": "Metaphorical; 'bubble up' does not indicate physical motion.", "label": "false"}
+{"id": 526, "sentence": "Cruz was trailing Clinton in basically every poll .", "reason": "No literal motion involved.", "label": "false"}
+{"id": 399, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "'drooled blood on' implies movement but does not fit caused-motion criteria.", "label": "false"}
+{"id": 210, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "No literal motion of an object is present.", "label": "false"}
+{"id": 326, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "'disband them in' indicates causing peasants to move to a new location.", "label": "true"}
+{"id": 464, "sentence": "All that wonderful clean water and he flushes it out to sea .", "reason": "'flushes it out' indicates causing water to move to a new location.", "label": "true"}
+{"id": 514, "sentence": "Once she was strapped back in he started to hover her out of the room .", "reason": "'hover her out' indicates causing her to move out of the room.", "label": "true"}
+{"id": 509, "sentence": "You sir made me giggle my coffee onto my lap .", "reason": "'made me giggle my coffee onto' indicates causing coffee to spill and move onto the lap.", "label": "true"}
+{"id": 48, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "No literal motion of an object caused.", "label": "false"}
+{"id": 97, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "'marched troops into' indicates cause of motion.", "label": "true"}
+{"id": 208, "sentence": "They likely wo n't unless the console release massively invigorates interest in this game .", "reason": "No physical movement of an object is being caused.", "label": "false"}
+{"id": 340, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "'baptize people into' indicates a movement caused by the agent.", "label": "true"}
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "'wail a baseball at' indicates causing a baseball to move.", "label": "true"}
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "No literal motion; 'apologizes them' is not a caused-motion construction.", "label": "false"}
+{"id": 67, "sentence": "I rot my brain on the internet and snack on salty , fatty foods until I 'm engorged with filth and crawl onto my sheet - less bed and slumber until the crack of noon .", "reason": "No cause of motion present.", "label": "false"}
+{"id": 324, "sentence": "What happens when your phone vibrates itself off the stand ?", "reason": "'vibrates itself off' indicates movement but it's reflexive and not an agent causing it.", "label": "false"}
+{"id": 109, "sentence": "He has prioritised it over other things .", "reason": "No physical motion caused by an agent present.", "label": "false"}
+{"id": 337, "sentence": "We shall erect statues in your honor", "reason": "'erect statues in' indicates causing statues to be moved, thus literal motion.", "label": "true"}
+{"id": 471, "sentence": "Asriel blushes himself out of the room .", "reason": "'blushes himself out' is not a direct cause of physical movement.", "label": "false"}
+{"id": 121, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "No physical movement is indicated.", "label": "false"}
+{"id": 263, "sentence": "Because JDS would try to box him to death .", "reason": "Metaphorical expression; 'box to death' is not literal.", "label": "false"}
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "No caused motion; 'segment it into' is not literal motion.", "label": "false"}
+{"id": 169, "sentence": "I hemmed them to the right length", "reason": "'hemmed them to' indicates a movement to adjust them.", "label": "true"}
+```

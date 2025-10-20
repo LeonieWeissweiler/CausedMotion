@@ -1,0 +1,4 @@
+0.000329625
+```jsonl
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "This is a positive example because the verb 'jettison' indicates that she is being caused to move off the edge, which is a literal motion.", "label": "true"}
+```

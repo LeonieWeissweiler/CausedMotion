@@ -1,0 +1,5 @@
+0.0034479500000000004
+0.006895900000000001
+```json
+{"id": 359, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because 'wept' does not cause the tears to literally move to a spatial destination. The prepositional phrase 'at the end' refers to a moment in time or context rather than a physical location that the tears are moving toward.", "label": "false"}
+```

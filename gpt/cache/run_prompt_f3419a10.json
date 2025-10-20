@@ -1,0 +1,5 @@
+0.0029931000000000003
+0.0059862000000000005
+```
+{"id": 302, "sentence": "I derive pleasure from it.", "reason": "This is a negative example because 'derive' in this context is used metaphorically to mean 'obtain' or 'receive' pleasure, and there is no literal physical movement of the direct object in the direction specified by the prepositional phrase.", "label": "false"}
+```

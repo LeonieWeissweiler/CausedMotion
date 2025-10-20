@@ -1,0 +1,4 @@
+0.00029534999999999994
+```jsonl
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because while squatting involves moving the weight, the sentence describes a static action with respect to the gym, not indicating that the pounds are moving anywhere. The direct object 'pound' does not suggest motion in a literal sense.", "label": "false"}
+```

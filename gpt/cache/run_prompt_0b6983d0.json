@@ -1,0 +1,54 @@
+0.0177969
+0.0355938
+```
+{"id": 933, "label": "false", "justification": "The verb 'hydrate' does not indicate causing physical movement of the object 'it' in the direction provided ('in water'); it is a chemical or preparatory process."}
+{"id": 2708, "label": "false", "justification": "Although there is a prepositional phrase, 'stalemate' does not involve physically moving the object 'him' in the specified direction; it describes a competitive or strategic state."}
+{"id": 187, "label": "false", "justification": "The construction 'astonishes me into a headache' is metaphorical, with no literal physical movement of the object 'me' to a new location."}
+{"id": 284, "label": "false", "justification": "The verb 'hunker' here is used in a non-standard, figurative way to imply confining or situating, but not in the literal sense of causing physical movement in a directional manner."}
+{"id": 2885, "label": "false", "justification": "The verb 'hiss' does not cause the direct object 'something' to move; the prepositional phrase 'under her breath' describes the manner of speaking rather than a literal movement."}
+{"id": 787, "label": "false", "justification": "While 'panic myself into asthma attacks' uses a motion-like preposition, it is a metaphorical expression referring to inducing a state rather than causing physical motion."}
+{"id": 2364, "label": "false", "justification": "The verb 'trapped' along with 'into marriage' indicates being forced into a state rather than a literal physical movement of the object."}
+{"id": 1481, "label": "false", "justification": "The verb 'animate', though it implies giving life, does not literally cause the object 'it' to move physically in the direction indicated by 'in some way'."}
+{"id": 3529, "label": "false", "justification": "The verb 'decompose' refers to breaking something apart chemically or biologically, not causing the object 'it' to physically move into parts."}
+{"id": 3626, "label": "true", "justification": "The verb 'stow' explicitly involves causing the object 'them' to be moved and placed at the destination 'my parents house', which fits the caused-motion construction."}
+{"id": 2533, "label": "false", "justification": "Although the sentence involves an act of violence, 'rape' here does not explicitly denote causing the object to move in a literal directional sense as required by the construction."}
+{"id": 2574, "label": "false", "justification": "The phrase 'springing a leak' is an idiomatic or descriptive phrase that does not involve an agent causing the direct object 'leak' to move toward a destination."}
+{"id": 3397, "label": "false", "justification": "The verb 'officiate' in the context of a marriage license is not about causing movement; it refers to performing a formal act and does not involve literal motion."}
+{"id": 1200, "label": "false", "justification": "The verb 'brew' means to prepare a beverage and does not imply causing the object 'it' to move toward a literal location, even though 'at home' indicates location."}
+{"id": 2261, "label": "false", "justification": "The verb 'fixate' is used to indicate a mental focus and does not cause the object 'themselves' to move in a literal, directional sense."}
+{"id": 322, "label": "false", "justification": "Although 'sizzle it onto a curling iron' includes a spatial preposition, 'sizzle' here refers to a cooking process applied to 'it' rather than causing a literal physical motion."}
+{"id": 1550, "label": "false", "justification": "The construction 'fortify Snape's position' refers to strengthening a state or status, not causing the 'position' (the object) to move physically."}
+{"id": 3777, "label": "false", "justification": "The verb 'mint' here is used in a figurative or creative sense and does not involve causing the direct object 'lot' to physically move towards 'I'."}
+{"id": 511, "label": "false", "justification": "Renovating 'it' to a standard is about altering condition or appearance rather than causing the object to move to a new location."}
+{"id": 2196, "label": "false", "justification": "The verb 'diversify' with respect to an 'economy' is abstract and does not involve the literal movement of the object over time."}
+{"id": 1881, "label": "false", "justification": "The verb 'pedestrianize' refers to converting an area to pedestrian use, not causing the object 'it' to physically move along a path."}
+{"id": 2988, "label": "false", "justification": "Although 'confiscate' involves the removal of an object, there is no explicit direction given that indicates a physical motion of 'guns' from one location to another."}
+{"id": 177, "label": "false", "justification": "The idiom 'wit the shit out of' is figurative and does not denote a literal action of causing the object 'shit' to move in a physical direction."}
+{"id": 3305, "label": "false", "justification": "The verb 'gentrify' is about socio-economic change and does not involve the literal physical movement of an object (here 'portion') to a destination."}
+{"id": 1083, "label": "false", "justification": "The verb 'foil' in this context means to counter or prevent, not causing the object 'attack' to physically move from 'groups'."}
+{"id": 2472, "label": "false", "justification": "The verb 'reinterpret' is about redefining or understanding differently, and the phrase 'to the point' is metaphorical rather than describing literal movement."}
+{"id": 1408, "label": "false", "justification": "The verb 'intermarry' refers to the act of marrying across groups and does not involve causing the object 'those' to physically move into the territories."}
+{"id": 3471, "label": "false", "justification": "The verb 'exterminate' refers to annihilation over time and 'over time' signifies duration, not a physical directional movement of the object."}
+{"id": 1470, "label": "false", "justification": "The verb 'idealize' in this context is about perception of proportions within limits and does not imply physical movement of the object 'proportions'."}
+{"id": 396, "label": "false", "justification": "The verb 'bias' does not cause the object 'I' to move; rather, it indicates a change in perspective or prejudice, which is not a physical motion."}
+{"id": 1556, "label": "false", "justification": "Although the phrase 'from the inside out' suggests a direction, 'demolish' here means to destroy rather than physically move the object 'it'."}
+{"id": 379, "label": "false", "justification": "The verb 'mesmerize' pertains to captivating attention and does not involve causing the object 'woman' to physically move along a spatial path."}
+{"id": 418, "label": "false", "justification": "The verb 'steep' means to soak, not to cause the object 'it' to physically move; 'to my liking' describes a qualitative outcome, not a motion."}
+{"id": 1378, "label": "false", "justification": "Here 'accentuate' refers to emphasizing significance within language, which is an abstract process with no literal physical motion of 'significance'."}
+{"id": 3127, "label": "false", "justification": "The verb 'deregulate' is about policy change, and the prepositional phrase 'across the board' is idiomatic; there is no literal movement of the object 'industry'."}
+{"id": 3920, "label": "false", "justification": "Although the sentence uses physical body parts and spatial prepositions, 'pulls her leg' and 'saddles herself' are idiomatic expressions and do not involve a literal caused motion of the object."}
+{"id": 881, "label": "false", "justification": "The verb 'malfunction' describes an error occurring with the 'wireless' and does not involve an agent causing a literal movement of it."}
+{"id": 636, "label": "false", "justification": "The verb 'enraged' expresses emotion, and 'at the time' indicates a temporal reference, not a literal physical movement of the object 'me'."}
+{"id": 1138, "label": "false", "justification": "The verb 'purport' here means to claim or profess, and there is no literal physical movement of the object 'myself' towards the location 'on site'."}
+{"id": 1393, "label": "false", "justification": "The verb 'poise' in this title refers to a posture or positioning rather than an action where an agent causes a movement of the object 'herself'."}
+{"id": 1731, "label": "false", "justification": "The verb 'plait' refers to braiding, which is a method of arrangement rather than causing an object ('it') to move along a spatial pathway in the literal sense."}
+{"id": 2859, "label": "false", "justification": "The verb 'invert' in 'inverts the colors' means to change order or polarity, not to physically move the object 'color' onto another object."}
+{"id": 653, "label": "false", "justification": "The verb 'intrude' is used in a figurative sense to indicate unwanted interference into someone's life, with no literal movement of 'yourself' into a physical location."}
+{"id": 3300, "label": "false", "justification": "The phrase 'gentrify the shit out of it' is hyperbolic and metaphorical, lacking a literal physical motion where an agent causes the object to move."}
+{"id": 3108, "label": "false", "justification": "The verb 'regroup' in a mathematical context refers to rearrangement of terms rather than a literal spatial movement of 'it' into a new form."}
+{"id": 26, "label": "false", "justification": "The verb 'heed' means to listen or pay attention, and 'out of fear' explains motivation; there is no literal action causing the object 'advice' to move."}
+{"id": 3560, "label": "true", "justification": "The verb 'shunt' clearly indicates causing the direct object ('them', referring to a file or files) to be moved onto another server, fulfilling the literal caused-motion criteria."}
+{"id": 3315, "label": "false", "justification": "The verb 'holler' is used colloquially to mean 'call' and does not imply causing the direct object 'I' to move towards the prepositional object."}
+{"id": 1139, "label": "false", "justification": "Though 'purport' is used, it refers to claiming or presenting an argument over 'religious believes' and does not involve any literal physical movement."}
+{"id": 2413, "label": "false", "justification": "The verbs in this sentence, such as 'dieds' and 'rapes', function in a non-standard or metaphorical manner and do not indicate a literal movement of the direct object 'they' into 'afterlife'."}
+```

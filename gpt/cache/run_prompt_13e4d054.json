@@ -1,0 +1,4 @@
+0.000333525
+```jsonl
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a negative example because although she is nodding, the motion indicated by 'towards the door' does not refer to the movement of the direct object 'I'. Instead, the nod only indicates direction without causing the direct object to move to that location.", "label": "false"}
+```

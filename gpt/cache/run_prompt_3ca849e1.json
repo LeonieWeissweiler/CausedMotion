@@ -1,0 +1,4 @@
+0.00032767500000000004
+```jsonl
+{"id": 480, "sentence": "I thinned it out to the same consistency as paint and even used a paint pallet .", "reason": "This is a negative example because thinning something out refers to changing its state or quality, not to a literal movement to or from a specific physical location.", "label": "false"}
+```

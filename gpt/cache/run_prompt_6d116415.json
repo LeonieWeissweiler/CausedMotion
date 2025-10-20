@@ -1,0 +1,8 @@
+0.000392325
+```jsonl
+{"id": 66, "sentence": "Corruption rots a country from the inside", "reason": "This is a negative example because 'rotting' refers to a process that degrades the country rather than causing it to move to another location. There is no literal motion involved.", "label": "false"}
+{"id": 403, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "This is a positive example because choking on the drink causes the drink to move onto the keyboard, indicating actual motion.", "label": "true"}
+{"id": 133, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a negative example because 'shuddering off' refers to an involuntary reaction rather than an act causing something to move to another location; thus, there's no actual motion involved.", "label": "false"}
+{"id": 144, "sentence": "Stomp it down the drain", "reason": "This is a positive example because 'stomping it down the drain' clearly indicates that the action of stomping causes the object to move into the drain.", "label": "true"}
+{"id": 171, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This is a negative example because even though 'chugging' implies drinking quickly, it does not describe any motion of the beer itself into a destination; instead, it references the action of drinking.", "label": "false"}
+```

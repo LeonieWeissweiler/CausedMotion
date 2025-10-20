@@ -1,0 +1,4 @@
+0.00030517500000000003
+```jsonl
+{"id": 76, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium.", "reason": "This is a negative example because while 'squat' implies a motion, in this context it refers to the potential action of lifting someone as a display of strength rather than an actual movement occurring. The phrase does not describe a literal movement towards a destination, but rather an hypothetical, metaphorical scenario.", "label": "false"}
+```

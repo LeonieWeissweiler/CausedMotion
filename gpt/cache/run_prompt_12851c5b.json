@@ -1,0 +1,5 @@
+0.000335625
+0.00067125
+```jsonl
+{"id": 47, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because bubbling does not indicate a movement of the object 'it' under the liquid; it refers to the action of forming bubbles in a liquid, which does not involve a physical motion of 'it' to a new location.", "label": "false"}
+```

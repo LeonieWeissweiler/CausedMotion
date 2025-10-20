@@ -1,0 +1,5 @@
+0.0003333
+0.0006666
+```jsonl
+{"id": 437, "sentence": "At the top of the wall was a thin pipe , which trickled water down the wall .", "reason": "This is a negative example because the water is trickling down the wall, but it is not being caused to move by an agent; the sentence only describes the action of the water as it flows down the wall from the pipe.", "label": "false"}
+```

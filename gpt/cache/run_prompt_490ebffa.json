@@ -1,0 +1,4 @@
+0.00029565
+```jsonl
+{"id": 376, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This is a negative example because while 'blasting a hole' implies that a hole was created, it does not involve an object being caused to move in a literal sense towards a destination. The hole is the result of the action rather than a direct motion of an object.", "label": "false"}
+```

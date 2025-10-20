@@ -1,0 +1,4 @@
+0.000334425
+```jsonl
+{"id": 282, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "This is a negative example because rusting is a process of deterioration and not a movement to a physical location. The phrase 'to the bone' refers to the extent or degree of rusting, not indicating a literal movement.", "label": "false"}
+```

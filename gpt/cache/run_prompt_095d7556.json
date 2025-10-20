@@ -1,0 +1,5 @@
+0.00032219999999999997
+0.0006443999999999999
+```jsonl
+{"id": 354, "sentence": "I never loan money to people .", "reason": "This is a negative example because the money is not moving to the people; it is about the act of lending without physical movement.", "label": "false"}
+```

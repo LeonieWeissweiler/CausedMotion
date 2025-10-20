@@ -1,0 +1,4 @@
+0.00032752499999999995
+```jsonl
+{"id": 289, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because 'hassle' does not describe a physical motion moving towards a specific location; instead, it implies pressure or annoyance without literal movement to or over a destination.", "label": "false"}
+```

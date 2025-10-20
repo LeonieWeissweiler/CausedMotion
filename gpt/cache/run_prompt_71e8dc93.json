@@ -1,0 +1,4 @@
+0.00029805
+```jsonl
+{"id": 398, "sentence": "Dribbling the ball towards the basket , he gives her a slight shrug before shooting the ball from past the arc and watching it bounce off the backboard to go in .", "reason": "This is a positive example because the action of dribbling the ball is causing the ball to move towards the basket, which is a literal motion.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0003294
+0.0006588
+```jsonl
+{"id": 300, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because while people can be influenced or categorized, the verb 'polarize' does not describe a literal movement into a camp; it describes a change in opinion or alignment, not a physical motion.", "label": false}
+```

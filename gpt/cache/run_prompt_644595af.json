@@ -1,0 +1,54 @@
+0.01919005
+0.0383801
+```
+{"id": 1890, "label": "false", "reason": "The verb 'hark' means to listen and does not cause any physical movement of the object; it lacks a literal spatial motion."}
+{"id": 464, "label": "true", "reason": "Parking involves moving an object (typically a vehicle) into a designated location; the prepositional phrase ‘near my house’ indicates the target location."}
+{"id": 2862, "label": "true", "reason": "The verb 'invert' is used to indicate causing the penis to move (or change orientation) into a vagina, which is a literal, spatial change in position."}
+{"id": 3060, "label": "false", "reason": "Though 'backpedaling' implies a retreating movement, 'to death' is an idiomatic or hyperbolic expression, and the overall construction is not a clear instance of the caused-motion construction with a literal spatial destination."}
+{"id": 1671, "label": "false", "reason": "The verb 'munch' refers to eating rather than causing an object to move along a spatial path."}
+{"id": 2262, "label": "false", "reason": "While 'massing' troops can imply gathering, it does not clearly involve causing the direct object to move along a specified spatial path as required by the construction."}
+{"id": 56, "label": "false", "reason": "The verb 'fathom' in this context means to comprehend or measure, not to cause literal spatial motion."}
+{"id": 2256, "label": "false", "reason": "Although the verb 'fixate' is paired with a directional preposition, in this biological context it denotes a chemical or functional process rather than the literal movement of nitrogen."}
+{"id": 1272, "label": "false", "reason": "The phrase 'undercook beans to the point' relates to a degree of cooking rather than causing any physical movement of the beans."}
+{"id": 648, "label": "false", "reason": "The verb 'contend' here refers to competing for power, not physically moving an object from one location to another."}
+{"id": 3785, "label": "false", "reason": "The verb 'encase' means to surround or enclose; the object isn’t being moved through space, it’s being enveloped."}
+{"id": 2493, "label": "false", "reason": "Patenting an object is a legal action that does not involve causing any physical movement."}
+{"id": 2580, "label": "false", "reason": "While 'sprung' can denote a sudden movement, in this context 'leaks' refers to the onset of a condition rather than a literal spatial movement of an object."}
+{"id": 3180, "label": "false", "reason": "The verb 'subside' in this construction refers to an economic or political process rather than a literal causation of spatial movement."}
+{"id": 3267, "label": "false", "reason": "The use of 'segue' here refers to a transition between ideas or memories rather than causing the direct object to move along a spatial trajectory."}
+{"id": 1985, "label": "true", "reason": "The verb 'moor' involves dragging or moving a boat to anchor it in a specific place, fulfilling the criteria of a caused-motion construction."}
+{"id": 3944, "label": "false", "reason": "The verb 'con' means to deceive someone out of money; it does not entail the physical movement of the direct object."}
+{"id": 1179, "label": "false", "reason": "Though 'followup' is paired with 'eyes on', it is used in a metaphorical sense rather than indicating a literal spatial movement."}
+{"id": 3574, "label": "false", "reason": "The verb 'stump' is used here to denote baffling or confusing someone and does not describe any literal motion."}
+{"id": 2249, "label": "false", "reason": "The verb 'languish' does not cause a physical movement of the board; it describes a state of decline or stagnation."}
+{"id": 3931, "label": "false", "reason": "While light is being shone 'onto' something, the action is one of illumination, not a physical relocation of the object."}
+{"id": 3520, "label": "false", "reason": "The verb 'localize' refers to identifying or adapting something for a specific context, not causing any movement."}
+{"id": 211, "label": "false", "reason": "The verb 'flourish' is used metaphorically to mean developing or expanding an idea, rather than to cause literal spatial movement."}
+{"id": 1810, "label": "false", "reason": "The verb 'ravage' describes violent damage rather than causing a literal spatial movement of the direct object."}
+{"id": 3812, "label": "false", "reason": "The verb 'budget' pertains to allocating funds; there is no literal movement of any physical object implied."}
+{"id": 2041, "label": "false", "reason": "The verb 'find' (or 'finding' as presented) is about discovering something rather than causing it to move."}
+{"id": 2550, "label": "false", "reason": "The verb 'mar' means to spoil or damage; it does not involve attributing a literal spatial movement to the direct object."}
+{"id": 3957, "label": "true", "reason": "The verb 'spay' is used in a way that causes the object to be dispersed 'into the air', indicating a literal spatial movement."}
+{"id": 2123, "label": "false", "reason": "The verb 'forego' refers to the act of foregoing or relinquishing something, with no intent to move the object physically."}
+{"id": 768, "label": "false", "reason": "The verb 'ding' refers to causing a dent rather than moving the object from one place to another."}
+{"id": 222, "label": "false", "reason": "Although 'colonize' involves relocating people, here Mars (the object) is not being moved; rather, people are moving to Mars."}
+{"id": 1692, "label": "false", "reason": "The verb 'festoon' involves decorating or adorning an object, not physically moving it along a spatial path."}
+{"id": 1892, "label": "false", "reason": "The verb 'industrialized' describes economic and political changes rather than causing a literal spatial movement."}
+{"id": 3212, "label": "false", "reason": "The verb 'prepay' relates to financial arrangements and does not involve any physical movement."}
+{"id": 2693, "label": "false", "reason": "The verb 'proliferate' here means to increase in number or to spread out, but not in the sense of causing a directed physical motion."}
+{"id": 4, "label": "true", "reason": "The verb 'channel' in this context is used to denote the directing or guiding of energy from one dimension, which fits the caused-motion construction."}
+{"id": 2107, "label": "false", "reason": "The phrase 'misplacing anger onto Rory' is metaphorical, referring to emotional misdirection rather than literal spatial movement."}
+{"id": 1655, "label": "false", "reason": "Although the preposition 'onto' appears, 'scavenge' here means to search or collect and does not involve causing an object to move along a spatial path."}
+{"id": 474, "label": "false", "reason": "The verb 'cluster' means to group items together; it does not in itself indicate that the direct object is physically moved to a specified spatial location."}
+{"id": 1324, "label": "false", "reason": "The verb 'balk' means to hinder or refuse, and it does not denote causing an object to move in a literal, spatial sense."}
+{"id": 3143, "label": "false", "reason": "The verb 'excel' as used here is metaphorical, referring to surpassing or outdoing in quality, not to physically moving someone into a space."}
+{"id": 3890, "label": "true", "reason": "The verb 'canter' involves moving at a specific gait, and the phrase 'down the gravel driveway' specifies the spatial path along which the object is to be moved."}
+{"id": 360, "label": "false", "reason": "The verb 'chock' typically means to secure or block movement rather than to cause a literal movement in a directed spatial path; the usage here is unclear and does not clearly indicate a caused-motion construction."}
+{"id": 3151, "label": "false", "reason": "The verb 'memorialize' refers to commemorating and does not involve causing any physical movement."}
+{"id": 150, "label": "false", "reason": "The verb 'acquiesce' means to agree or comply, and here it does not involve causing a physical movement of the direct object."}
+{"id": 2253, "label": "false", "reason": "Although 'fixates' is paired with a locational phrase, it describes a biochemical process rather than the literal movement of nitrogen."}
+{"id": 1640, "label": "false", "reason": "The verb 'necessitate' indicates requirement and does not involve causing any object to move."}
+{"id": 2713, "label": "false", "reason": "The verb 'stalemate' is used metaphorically to describe a deadlock rather than to cause the direct object to move along a spatial path."}
+{"id": 2876, "label": "true", "reason": "The verb 'squirrel' in this context is used to describe a furtive, physical movement of 'yourselves' onto the sites, matching the caused-motion construction."}
+{"id": 2029, "label": "false", "reason": "The phrase 'word regression' is used in reference to software terminology and does not involve any literal spatial movement."}
+```

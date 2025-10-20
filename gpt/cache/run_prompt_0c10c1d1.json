@@ -1,0 +1,5 @@
+0.0032846000000000004
+0.006569200000000001
+```
+{"id": 367, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because the prepositional phrase 'in the past' refers to a time period rather than a spatial destination, so it does not trigger a literal movement of the direct object.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0034111000000000002
+0.0068222000000000005
+```
+{"id": 209, "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "This is a positive instance because the verb 'abduct' is causing the little kids (direct object) to be moved into the army (destination), fitting the caused-motion construction.", "label": "true"}
+```

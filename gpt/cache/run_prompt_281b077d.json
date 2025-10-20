@@ -1,0 +1,5 @@
+0.0059653000000000015
+0.011930600000000003
+```json
+{"id": "374", "sentence": "Use the laser rifle to blast them from a distance.", "reason": "The sentence does not indicate that the direct object is moving toward a destination. The prepositional phrase 'from a distance' specifies the location of the action rather than the target of the movement, so it does not describe a literal, directional motion.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.01795145
+0.0359029
+```
+{"id": 1291, "label": "false", "reason": "The verb 'slate' here is used metaphorically; it does not cause the direct object to physically move in the direction indicated by the prepositional phrase."}
+{"id": 1978, "label": "false", "reason": "The verb 'object' is used in an abstract sense (inserting a topic into conversation) rather than causing a literal physical motion of its object."}
+{"id": 3296, "label": "true", "reason": "Winston is depicted as paddling a boat through water, which is a clear instance of causing an object (the boat) to move through a medium (water)."}
+{"id": 453, "label": "false", "reason": "The construction 'borders Russia at any point' describes a spatial relation rather than an agent causing a motion."}
+{"id": 1662, "label": "false", "reason": "The verb 'fatigue' denotes wearing someone down, not causing a literal spatial movement."}
+{"id": 3632, "label": "true", "reason": "Stowing bicycles 'outside the venue' involves intentionally moving the bicycles to a specific location, fitting the caused‐motion construction."}
+{"id": 3271, "label": "false", "reason": "The verb 'sour' here is used in a figurative sense (affecting feelings) rather than to cause a physical motion."}
+{"id": 3649, "label": "false", "reason": "The instruction 'sand the paint off of it' is about removing a layer rather than causing the object to move."}
+{"id": 2958, "label": "false", "reason": "‘Package him in a trade’ does not imply causing physical movement of the direct object in a particular direction."}
+{"id": 3855, "label": "false", "reason": "Ventilating a patient at a higher breathing rate does not involve causing a physical directed movement of the patient."}
+{"id": 3256, "label": "false", "reason": "The use of 'procreate' in this context is abstract and does not entail causing an object to move from one place to another."}
+{"id": 201, "label": "false", "reason": "‘Wove me in my mother’s womb’ is metaphorical/creative imagery and does not reflect an agent physically moving an object."}
+{"id": 3788, "label": "false", "reason": "‘Encase him’ means to surround or cover him rather than explicitly causing him to move toward a direction indicated by the prepositional phrase."}
+{"id": 1585, "label": "false", "reason": "‘Disgruntled his way out of Pittsburgh’ is a figurative way of expressing leaving, not a clear instance of causing the object to move in a literal, preposition-specified direction."}
+{"id": 1848, "label": "false", "reason": "Wrestling at Wrestlemania involves physical confrontation but the prepositional phrase is a locative indicator (the event location) rather than indicating a directed motion of the object."}
+{"id": 3696, "label": "false", "reason": "‘Delude yourself from reality’ is metaphorical, affecting one’s mindset rather than causing a literal physical movement."}
+{"id": 1281, "label": "false", "reason": "The verb 'clog' refers to blocking rather than moving an object directionally."}
+{"id": 2583, "label": "false", "reason": "‘Declaimed me from China’ does not imply a literal movement; it is used in an abstract or figurative sense."}
+{"id": 735, "label": "true", "reason": "The giant rake 'sifted me off the top of the water', which clearly indicates causing the direct object to move off a specific location."}
+{"id": 2321, "label": "true", "reason": "‘Paling water out of a leaky sinking boat’ (a play on ‘bailing’) involves actively causing water to be moved out of the boat."}
+{"id": 3678, "label": "false", "reason": "‘Admonished him’ is an act of scolding, not of causing physical movement in a spatial direction."}
+{"id": 2151, "label": "false", "reason": "‘Overrate’ is used in an evaluative sense and does not involve causing physical movement."}
+{"id": 3194, "label": "false", "reason": "‘Stink beer’ means to emit an odor rather than to cause the beer to move in a particular direction."}
+{"id": 3983, "label": "false", "reason": "The use of 'crossbreed' here refers to mixing seeds genetically rather than causing them to move onto the land as a spatial, literal motion."}
+{"id": 3861, "label": "false", "reason": "‘Linger debts’ is figurative and does not involve moving a physical object along a spatial path."}
+{"id": 3982, "label": "false", "reason": "The phrase ‘crossbreed supertuck’ is a specialized or slang expression and does not clearly denote the action of causing an object to move directionally."}
+{"id": 1569, "label": "false", "reason": "‘Legalise euthanasia under’ does not describe a movement but rather a regulatory or status change."}
+{"id": 2362, "label": "true", "reason": "‘Rage dragons towards a single air defence’ involves directing the dragons (the object) to move towards a specified target."}
+{"id": 2149, "label": "false", "reason": "‘Overrate him’ is an evaluative remark without any physical movement of the object."}
+{"id": 2386, "label": "true", "reason": "Old ladies 'wrangle it from you' indicates that they are actively trying to physically take and move 'it' away from you."}
+{"id": 2247, "label": "false", "reason": "‘Farm them over the weekend’ uses 'farm' in a context that does not suggest causing physical movement of the object."}
+{"id": 2349, "label": "false", "reason": "‘Resurfacing the road’ refers to repairing or restoring the surface and does not involve moving the road to a different location."}
+{"id": 2112, "label": "false", "reason": "‘Invalidated it from the start’ is about negating validity, not causing any physical motion."}
+{"id": 2650, "label": "false", "reason": "Although the nun is tied 'onto the railroad tracks', the act of hogtying does not clearly function as a caused-motion construction; it is primarily an act of restraint rather than inducing motion."}
+{"id": 427, "label": "false", "reason": "‘Blooding young players’ is slang for giving them an opportunity, not about causing them to move in a physical, directional sense."}
+{"id": 3747, "label": "true", "reason": "Scoffing food 'into their mouth' clearly involves causing the food to move from one location into another (the mouth)."}
+{"id": 3925, "label": "false", "reason": "‘Shinning the pen light’ is about directing light rather than making an object move; the light’s trajectory is fixed by its nature."}
+{"id": 385, "label": "false", "reason": "‘Lag everyone’ refers to causing delay rather than causing physical directional movement of the direct object."}
+{"id": 2551, "label": "false", "reason": "The verb 'conflict' here is used in an abstract sense and does not involve a literal movement as specified by the construction."}
+{"id": 3202, "label": "false", "reason": "‘Rewording a question on the front page’ involves modifying language, not causing any physical movement."}
+{"id": 2706, "label": "true", "reason": "The team 'funnels gold onto him', which indicates causing gold (the object) to move in a directed manner towards him."}
+{"id": 549, "label": "false", "reason": "‘Thriving business in DC’ does not include any element of causing an object to move in a spatial direction."}
+{"id": 2847, "label": "false", "reason": "‘Buddy the fuck out of you’ is a slang expression that does not clearly indicate a physical movement of the direct object in a specified direction."}
+{"id": 1861, "label": "false", "reason": "‘Piss money into the wind’ is figurative and does not denote a literal movement of money from one place to another."}
+{"id": 3301, "label": "false", "reason": "The verb 'gentrify' refers to demographic change rather than a spatial, physical movement of an object."}
+{"id": 1906, "label": "false", "reason": "Snorkeling the Reef 'off the coast' describes the location of an activity and does not involve causing the Reef itself to move."}
+{"id": 3071, "label": "false", "reason": "‘Invoice them’ involves billing and does not equate to causing any physical movement in the specified direction."}
+{"id": 1428, "label": "false", "reason": "‘Neighbour someone from the western tech group’ describes a relational or locative association rather than an action that causes physical movement of the direct object."}
+{"id": 1774, "label": "false", "reason": "‘Strut my t3 from my naxx days’ is a figurative usage referring to style or display rather than causing an object to move."}
+{"id": 416, "label": "false", "reason": "‘Steep them on side’ refers to soaking grains and does not involve the causation of physical movement of the direct object."}
+```

@@ -1,0 +1,4 @@
+0.00033052499999999997
+```jsonl
+{"id": 151, "sentence": "Peers his head from the bush and tilts his head Mira ....", "reason": "This is a negative example because while the head is appearing (peering), it is not moving to or from a specific location in a literal sense; it's more about the visibility or stance of the head, not a physical motion.", "label": "false"}
+```

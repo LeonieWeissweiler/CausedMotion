@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 259, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "This is a negative example because 'boxing people into categories' refers to categorizing without physical movement; it does not involve the literal or physical movement of the direct object 'people'.", "label": "false"}
+```

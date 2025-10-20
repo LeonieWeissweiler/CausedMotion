@@ -1,0 +1,5 @@
+0.00032595
+0.0006519
+```jsonl
+{"id": 39, "sentence": "You should accustom yourself to it .", "reason": "This is a negative example because the act of accustoming oneself does not involve physical movement towards a location, but rather a mental or emotional adjustment to a state or condition.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0034941500000000006
+0.006988300000000001
+```
+{"id": 250, "sentence": "If you time yourself in the shower and force yourself to develop order you do everything in , it 's hard to break the habit once it 's formed .", "reason": "The sentence uses 'time yourself in the shower' to mean measuring the duration of your shower, not to physically cause yourself to move into the shower. The direct object is not being moved by the verb, but rather the measurement is taking place within a location.", "label": "false"}
+```

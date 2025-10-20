@@ -1,0 +1,55 @@
+0.01920215
+0.0384043
+```
+{"id": 236, "label": "false", "reason": "The verb 'costume' is used in the sense of dressing up a character rather than causing literal physical motion of an object."}
+{"id": 334, "label": "false", "reason": "The verb 'swamp' does not cause an object to move spatially; it is used metaphorically to indicate overwhelming but not to induce a literal motion."}
+{"id": 93, "label": "false", "reason": "Cheating one's way to the top is a metaphorical use and does not involve literal movement of a physical object."}
+{"id": 318, "label": "false", "reason": "Although it describes people 'flocking downtown', the direct object 'downtown' is a destination rather than an object being moved by an external agent."}
+{"id": 472, "label": "false", "reason": "The use of 'pend' here does not describe causing literal movement of the direct object; it is used in a non-motion, game-specific context."}
+{"id": 229, "label": "true", "reason": "Isaac tackles the giant and 'sprawls it onto its back', which is a clear instance of causing an object (the giant) to move to a new position."}
+{"id": 430, "label": "false", "reason": "Gambling danettas off Kadala is a game mechanic process that does not involve the agent causing literal physical motion of the object."}
+{"id": 362, "label": "false", "reason": "Equalising Carries to his level is a change of game statistics rather than causing physical motion of an object."}
+{"id": 98, "label": "true", "reason": "Cheating the card 'it' onto the battlefield involves the agent causing the card to move into play, meeting the criteria for a caused-motion construction."}
+{"id": 538, "label": "false", "reason": "Marginalizing in this sentence is used metaphorically about social exclusion rather than causing literal motion."}
+{"id": 55, "label": "false", "reason": "Overdoing something 'to the point of satire' is a metaphorical expression and does not involve causing an object to move."}
+{"id": 509, "label": "false", "reason": "Materializing bacon on command creates the object rather than causing a pre-existing object to move from one location to another."}
+{"id": 206, "label": "false", "reason": "Routing audio from one source to another refers to signal transfer and does not involve the literal physical movement of an object."}
+{"id": 31, "label": "false", "reason": "Reprinting crap 'out of' a card is not a literal movement but rather a figurative description of copying, not a caused-motion construction."}
+{"id": 50, "label": "false", "reason": "Brainstorming more into the archives is a mental exercise and does not involve causing literal movement of the object."}
+{"id": 562, "label": "false", "reason": "Persisting data on disk is about storage in computing, not about physically moving an object."}
+{"id": 439, "label": "false", "reason": "Shading safeties over top refers to applying a cover or protection, not causing a physical movement of an object."}
+{"id": 210, "label": "false", "reason": "Routing 'it' on the driver's side is a figurative usage referring to arrangement rather than causing physical movement."}
+{"id": 534, "label": "false", "reason": "Marginalizing them from society is a metaphorical concept and does not refer to causing literal spatial motion."}
+{"id": 181, "label": "false", "reason": "Handcuffing here is used metaphorically in a legal/political sense and does not cause the object to move from one location to another."}
+{"id": 549, "label": "false", "reason": "Lapsed funding uses 'lapse' in a temporal or figurative sense, not to indicate caused physical movement of funding."}
+{"id": 49, "label": "false", "reason": "Brainstorming deception ideas 'over' the next few weeks involves planning rather than causing literal motion of objects."}
+{"id": 48, "label": "false", "reason": "Brainstorming ideas from a theme is a conceptual process without a physical moving of the direct object."}
+{"id": 97, "label": "false", "reason": "Cheating oneself 'from' an experience is metaphorical and does not involve causing a physical movement."}
+{"id": 208, "label": "false", "reason": "Routing audio into 'it' is a technical process rather than a caused-motion construction where an agent causes an object to move."}
+{"id": 408, "label": "false", "reason": "Coinciding stories from an old show is a figurative construction and does not entail physical motion of an object."}
+{"id": 124, "label": "false", "reason": "Economizing energy 'at' a certain time is about resource management, not causing literal movement."}
+{"id": 242, "label": "false", "reason": "Laser engraving a name 'on' something is a marking process and does not involve the object physically moving."}
+{"id": 295, "label": "false", "reason": "Retaliating 'the shit out of you' is an idiomatic expression and does not involve causing actual movement of the object."}
+{"id": 292, "label": "false", "reason": "Retaliating him 'to death' is metaphorical and does not describe a process in which the agent causes an object to move along a path."}
+{"id": 67, "label": "false", "reason": "Scripting something from scratch is a creative process and does not involve causing motion of an object."}
+{"id": 417, "label": "false", "reason": "Socializing health care through an institution refers to administrative structuring rather than moving an object from one place to another."}
+{"id": 109, "label": "false", "reason": "Repaid damage to a deck is a repair process and does not involve causing an object to move in space."}
+{"id": 466, "label": "false", "reason": "Enshrining freedom 'from' religion uses 'enshrine' in a figurative sense rather than implying that an object is physically moved."}
+{"id": 573, "label": "false", "reason": "Heightening emotions towards someone is an abstract, metaphorical use of the verb, not a literal caused-motion construction."}
+{"id": 121, "label": "false", "reason": "Economizing themselves to death is a metaphor for overexertion and does not involve the agent causing physical motion of the object."}
+{"id": 263, "label": "true", "reason": "Here 'surged' refers to the act of causing troops to move (advance) in Afghanistan, a literal physical movement of the object (troops)."}
+{"id": 548, "label": "false", "reason": "Time-lapsing the shit out of clouds is a figurative expression involving photographic techniques rather than causing the clouds to physically move."}
+{"id": 169, "label": "false", "reason": "Laundering money to a campaign is a financial metaphor and does not involve moving the money in a literal spatial sense."}
+{"id": 495, "label": "false", "reason": "Cherishing 'it' in some ways is an abstract emotional action and does not result in literal movement."}
+{"id": 34, "label": "true", "reason": "Staggering him 'out of it' implies that the agent causes him to move out of a location, fulfilling the criteria for a caused-motion construction."}
+{"id": 434, "label": "false", "reason": "Shading everything on the other side of the line refers to covering or tinting rather than causing physical motion."}
+{"id": 567, "label": "false", "reason": "Persisting information over time is about retention and processing, not about causing an object to move."}
+{"id": 323, "label": "true", "reason": "Milling half your deck means causing cards (the object) to move from the deck (library) to another zone, fulfilling a literal caused-motion construction."}
+{"id": 36, "label": "false", "reason": "Staggering them 'to death' is used idiomatically to indicate overwhelming force rather than causing a literal spatial movement to a destination."}
+{"id": 3, "label": "false", "reason": "Overshadowing 'it' to the point of irrelevance is metaphorical and does not involve a literal spatial movement of an object."}
+{"id": 463, "label": "false", "reason": "Enshrining the Lord 'within' our hearts is a metaphorical, non-spatial concept rather than a caused-motion instance."}
+{"id": 503, "label": "false", "reason": "Cherishing harmony 'within' his family is an abstract, emotional state and does not involve physical movement."}
+{"id": 497, "label": "false", "reason": "Cherishing him 'from' this day forward describes a commitment and does not correspond to the physical movement required in a caused-motion construction."}
+{"id": 436, "label": "false", "reason": "Washing and shading 'it' at the same time refers to changing its appearance rather than causing it to move."
+}
+```

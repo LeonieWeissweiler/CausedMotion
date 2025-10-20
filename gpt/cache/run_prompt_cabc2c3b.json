@@ -1,0 +1,5 @@
+0.0033011000000000004
+0.006602200000000001
+```jsonl
+{"id": 147, "sentence": "Plus , Dark Souls physics are silly so the hero might end up leaping himself off a cliff .", "reason": "This is a positive example because the hero is causing himself to move by leaping off the cliff, and the prepositional phrase 'off a cliff' specifies the direction of the literal physical movement.", "label": "true"}
+```

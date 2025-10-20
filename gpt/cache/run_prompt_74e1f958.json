@@ -1,0 +1,4 @@
+0.00033015
+```jsonl
+{"id": 191, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because the crumbling does not involve a literal movement of the direct object (them) in any physical direction, but is rather a state of breaking apart.", "label": "false"}
+```

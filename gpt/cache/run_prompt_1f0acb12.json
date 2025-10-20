@@ -1,0 +1,4 @@
+0.00029302500000000003
+```jsonl
+{"id": 269, "sentence": "Maybe they could recycle it into something useful .", "reason": "This is a negative example because recycling involves processing an object, but it does not describe a physical movement of 'it' into a specified direction or location. Instead, 'into something useful' describes a transformation rather than a literal movement.", "label": false}
+```

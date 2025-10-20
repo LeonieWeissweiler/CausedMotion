@@ -1,0 +1,4 @@
+0.000300825
+```jsonl
+{"id": 384, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin .", "reason": "This is a negative example because burping does not involve the direct object (he) moving to a different location; rather, it is an act of expelling air and possibly contents from the mouth without inducing motion of the direct object itself.", "label": "false"}
+```

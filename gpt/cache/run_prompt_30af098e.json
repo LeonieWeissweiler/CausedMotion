@@ -1,0 +1,5 @@
+0.0032890000000000003
+0.0065780000000000005
+```
+{"id": 494, "sentence": "Did you injure him on purpose before ?", "reason": "This is a negative instance because 'injure' in this sentence is about causing harm rather than causing literal physical movement. The prepositional phrase 'on purpose' does not denote a physical direction or location, so it does not fit the caused-motion construction.", "label": "false"}
+```

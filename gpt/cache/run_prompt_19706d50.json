@@ -1,0 +1,5 @@
+0.00032984999999999997
+0.0006596999999999999
+```jsonl
+{"id": 75, "sentence": "Nearly startled me off my bike , cunt .", "reason": "This is a negative example because while 'startle' suggests a sudden movement, it does not literally cause the subject (me) to move off the bike; it describes the effect of the startling rather than an actual movement to a location.", "label": false}
+```

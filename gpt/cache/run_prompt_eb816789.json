@@ -1,0 +1,4 @@
+0.00033502499999999997
+```jsonl
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a negative example because while the ball is mentioned to be nipped over, it is not a physical direction where the ball is being moved by the player, but rather describes an action that has occurred.", "label": "false"}
+```

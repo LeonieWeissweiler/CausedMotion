@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while the action of hopping is described, the fence does not move in the direction of the yard; rather, the speaker is indicating that they are transgressing a boundary. The fence itself is a static object in this context.", "label": "false"}
+```

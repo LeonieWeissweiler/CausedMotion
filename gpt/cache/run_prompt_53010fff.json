@@ -1,0 +1,4 @@
+0.00033607499999999997
+```jsonl
+{"id": 182, "sentence": "Make the plot mysterious & amp ; require players to use clues to branch the story in different directions .", "reason": "This is a negative example because while the verb 'branch' suggests a form of directionality, it does not involve the physical movement of the story itself in any literal sense. The sentence refers to branching the narrative or choices rather than causing the story to move to a literal location.", "label": "false"}
+```

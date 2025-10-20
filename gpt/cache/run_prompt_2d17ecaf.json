@@ -1,0 +1,4 @@
+0.000329175
+```jsonl
+{"id": 229, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "This is a negative example because 'raining goldfish' is metaphorical, and the goldfish are not literally moving into the shopping centre; it's an imagined scenario rather than a physical motion.", "label": "false"}
+```

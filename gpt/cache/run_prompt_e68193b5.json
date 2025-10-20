@@ -1,0 +1,5 @@
+0.00033397499999999997
+0.0006679499999999999
+```jsonl
+{"id": 121, "sentence": "I ve also had an opportunity to wail it off a few tree branches , and while they were nt too substantial , niether the lens or housing show any sign of damage .", "reason": "This is a positive example because the act of wailing is causing it to move off the tree branches, which indicates a literal motion.", "label": "true"}
+```

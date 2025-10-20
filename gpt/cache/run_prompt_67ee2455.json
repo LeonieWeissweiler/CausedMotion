@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 149, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a positive example because the cleat is moving onto someone's face, implying a physical action that causes the cleat to move in that direction.", "label": "true"}
+```

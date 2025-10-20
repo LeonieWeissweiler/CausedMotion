@@ -1,0 +1,4 @@
+0.00032910000000000003
+```jsonl
+{"id": 209, "sentence": "It captivated me from the start .", "reason": "This is a negative example because while 'it' may invoke a strong emotion, the direct object 'I' is not physically moving from the start; rather, 'captivated' describes an emotional state rather than a literal motion.", "label": "false"}
+```

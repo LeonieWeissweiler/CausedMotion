@@ -1,0 +1,5 @@
+0.000326925
+0.00065385
+```jsonl
+{"id": 206, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a positive example because the act of abduction involves causing her to move against her will or to a different location.", "label": "true"}
+```

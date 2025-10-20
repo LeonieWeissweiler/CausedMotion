@@ -1,0 +1,5 @@
+0.000325575
+0.00065115
+```jsonl
+{"id": 423, "sentence": "He premises the question on the assumption that it is ecologically feasible .", "reason": "This is a negative example because the question is being based on an assumption, but there is no literal movement of the question towards the assumption.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.0206745
+0.041349
+```
+{"id": 163, "label": "false", "justification": "The verb 'accredit' here does not indicate causing an object to move along a physical path."}
+{"id": 592, "label": "false", "justification": "The verb 'suppose' is about thinking, not causing any physical movement."}
+{"id": 466, "label": "false", "justification": "Although Littlefinger causes an action regarding the marriage, 'annul' does not indicate a literal movement of an object."}
+{"id": 93, "label": "false", "justification": "Here 'boot' is used in a technical or figurative sense (starting a system), not to physically move an object."}
+{"id": 142, "label": "true", "justification": "The sentence describes deliberately directing the urine ('it') on an arc into the toilet, a clear instance of causing physical motion."}
+{"id": 393, "label": "false", "justification": "The verb 'smirk' is used figuratively ('smirks his way through') and does not involve literal physical displacement."}
+{"id": 1182, "label": "false", "justification": "The verb 'warm' indicates heating, not causing an object to move spatially."}
+{"id": 740, "label": "false", "justification": "Starving oneself does not involve physically moving an object along a spatial path."}
+{"id": 600, "label": "false", "justification": "The verb 'participate' here does not denote causing any physical movement."}
+{"id": 1130, "label": "false", "justification": "The construction 'haunts me to this day' is figurative and does not involve literal movement."}
+{"id": 161, "label": "false", "justification": "The verb 'revel' (or 'reveal' as intended) does not indicate a physical motion of the direct object."}
+{"id": 775, "label": "false", "justification": "Although 'descend' indicates movement, the plane’s descent is self-initiated, not an instance of an agent causing an object to move via a prepositional phrase."}
+{"id": 255, "label": "true", "justification": "The instruction 'glide it over the skin' clearly directs the object ('it') to move over a surface."}
+{"id": 1098, "label": "false", "justification": "The verb 'number' here means to assign numbers and does not involve directing an object to move physically."}
+{"id": 940, "label": "false", "justification": "The verb 'desire' is about wanting and does not convey any motion."}
+{"id": 88, "label": "false", "justification": "'Misinforming' does not imply causing physical movement; the prepositional phrase refers to a methodological order rather than spatial direction."}
+{"id": 541, "label": "false", "justification": "The verb 'upstart' means to create or establish and does not entail causing an object to move along a physical path."}
+{"id": 1236, "label": "false", "justification": "While 'populate' involves putting items in a space, it does not clearly indicate a deliberate physical movement of an object in a specific direction."}
+{"id": 704, "label": "false", "justification": "The verb 'warn' is about alerting and does not cause a physical object to move."}
+{"id": 735, "label": "false", "justification": "The phrase 'bet dollars to donuts' is an idiomatic expression and does not imply moving an object along a spatial path."}
+{"id": 198, "label": "false", "justification": "The verb 'autofilter' is a technical term and does not describe a literal caused-motion scenario."}
+{"id": 778, "label": "false", "justification": "The verb 'note' involves observing or recording, not physically moving an object."}
+{"id": 189, "label": "false", "justification": "Although 'smother' can physically cover, here it does not indicate causing a directed literal movement."}
+{"id": 1302, "label": "false", "justification": "The verb 'conceal' is about hiding and does not imply causing an object (face) to physically move."}
+{"id": 689, "label": "false", "justification": "The verb 'project' in this context is used figuratively (projecting ideas), not to send an object moving in a spatial direction."}
+{"id": 440, "label": "false", "justification": "The verb 'crackle' is descriptive of sound or effect and does not denote a physical movement of the object."}
+{"id": 318, "label": "false", "justification": "The verb 'backbite' is a figurative term for criticizing and does not involve moving an object."}
+{"id": 1282, "label": "true", "justification": "The command 'Ride a bike in a city' clearly involves causing the bike (object) to move through space."}
+{"id": 696, "label": "false", "justification": "The verb 'orient' refers to adjusting direction rather than causing movement along a spatial path."}
+{"id": 865, "label": "false", "justification": "Here, 'return' is used in the sense of reverting condition, not just physically moving something to a location."}
+{"id": 326, "label": "false", "justification": "The verb 'hearten' is emotional and does not involve literal physical motion."}
+{"id": 13, "label": "false", "justification": "The phrase 'whistling Farmer in the Dell' refers to a song title and the verb does not indicate moving the direct object."}
+{"id": 569, "label": "false", "justification": "Although 'lead America' sounds directive, the construction is metaphorical and not a literal caused-motion of an object."}
+{"id": 1206, "label": "false", "justification": "The verb 'indicate' is about signifying and does not cause any physical motion."}
+{"id": 919, "label": "false", "justification": "The verb 'diminish' reduces quantity or quality and does not denote a physical movement of an object."}
+{"id": 451, "label": "false", "justification": "The archaic 'quoth' simply means 'said' and does not involve causing movement."}
+{"id": 859, "label": "false", "justification": "While 'rattled' suggests shaking, in this context it is used figuratively ('to my core') rather than to describe a literal physical displacement."}
+{"id": 1301, "label": "false", "justification": "Though the sentence structure includes a direct object and a prepositional phrase, 'shout fire' is an exclamatory command and does not physically move 'fire'."}
+{"id": 407, "label": "false", "justification": "The verb 'idle' means to let something remain inactive rather than causing it to move."}
+{"id": 1149, "label": "false", "justification": "The verb 'long' here refers to holding a position in trading, not a physical motion."}
+{"id": 54, "label": "false", "justification": "The verb 'comprehend' pertains to understanding and does not involve causing movement."}
+{"id": 1232, "label": "false", "justification": "Although 'swing' can describe movement, in this context it is used metaphorically to indicate a favorable shift rather than moving an object physically."}
+{"id": 1034, "label": "true", "justification": "The phrase 'Head it to the keeper' instructs the movement of an object ('it') toward a specified destination, fitting the caused-motion construction."}
+{"id": 476, "label": "false", "justification": "Even though 'bulge' describes a physical protrusion ('eyes out of the sockets'), it is not an instance of an agent deliberately causing an object to move in a directional manner."}
+{"id": 447, "label": "false", "justification": "The verb 'deform' refers to changing shape rather than moving an object from one location to another along a trajectory."}
+{"id": 191, "label": "false", "justification": "The verb 'disable' does not denote causing a change in the object's location, but rather changing its state."}
+{"id": 61, "label": "false", "justification": "To 'microwave' something means to heat it, not to move it along a spatial path."}
+{"id": 65, "label": "false", "justification": "The verb 'retract' here describes a bodily adjustment (the tendon dropping them) that is more about altering position in place rather than an object moving along a path as the result of an agent’s directive."}
+{"id": 864, "label": "true", "justification": "The command 'Return it to the store' clearly instructs that the object be moved to a specified location."}
+{"id": 1209, "label": "false", "justification": "The verb 'connect' implies linking or joining rather than causing an object to move in a physical direction."}
+```

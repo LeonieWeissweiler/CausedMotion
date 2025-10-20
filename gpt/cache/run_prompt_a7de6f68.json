@@ -1,0 +1,4 @@
+0.000293325
+```jsonl
+{"id": 203, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a positive example because the act of jettisoning implies causing 'them' to move away from 'my life', indicating a literal movement of the object.", "label": true}
+```

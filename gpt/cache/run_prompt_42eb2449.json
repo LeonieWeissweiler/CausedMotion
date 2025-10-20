@@ -1,0 +1,4 @@
+0.00033052499999999997
+```jsonl
+{"id": 249, "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because 'discriminate' in this context does not involve moving the direct object 'good' away from 'evil'; rather, it describes the act of distinguishing between them, which does not fit the caused-motion construction.", "label": "false"}
+```

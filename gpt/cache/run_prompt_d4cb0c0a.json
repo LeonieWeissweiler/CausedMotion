@@ -1,0 +1,5 @@
+0.0030200500000000003
+0.0060401000000000005
+```json
+{"id": 300, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "The verb 'calibrate' in this sentence does not cause literal physical movement of the direct object 'it' in a spatial direction. Instead, it implies an adjustment or fine-tuning to meet personal preferences, which is abstract rather than causing motion.", "label": "false"}
+```

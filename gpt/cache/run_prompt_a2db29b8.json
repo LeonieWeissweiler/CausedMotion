@@ -1,0 +1,4 @@
+0.000329925
+```jsonl
+{"id": 210, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "This is a negative example because standardizing does not involve the literal movement of the UI; it refers to making it uniform rather than causing it to move to a new location.", "label": "false"}
+```

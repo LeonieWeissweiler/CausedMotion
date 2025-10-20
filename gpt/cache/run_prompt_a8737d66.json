@@ -1,0 +1,5 @@
+0.00032669999999999997
+0.0006533999999999999
+```jsonl
+{"id": 257, "sentence": "You poop yourself to death .", "reason": "This is a negative example because death is a state, not a destination, meaning that the direct object 'yourself' is not moving towards a physical location but rather refers to a state of being.", "label": "false"}
+```

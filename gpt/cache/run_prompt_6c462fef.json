@@ -1,0 +1,5 @@
+0.0045705
+0.009141
+```json
+{"id": 347, "sentence": "It weeped oil from the oil filter cover.", "reason": "This sentence describes the oil moving from the oil filter cover due to the action of 'weeping,' which, analogously to examples like 'gulped it from the bottle,' indicates that the direct object (oil) is moved from the prepositional object (cover).", "label": "true"}
+```

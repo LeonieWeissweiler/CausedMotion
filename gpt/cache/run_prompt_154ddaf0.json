@@ -1,0 +1,5 @@
+0.00399135
+0.0079827
+```
+{"id": 496, "sentence": "They staggered it over 3 years.", "reason": "The prepositional phrase 'over 3 years' indicates a span of time rather than a spatial location. Since the construction requires that the direct object is being moved toward a specific location in space, this sentence does not depict a literal caused-motion construction.", "label": "false"}
+```

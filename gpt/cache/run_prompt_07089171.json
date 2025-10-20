@@ -1,0 +1,5 @@
+0.004868600000000001
+0.009737200000000001
+```json
+{"id": 41, "sentence": "And one PM chatted themselves into the operations area and cut me off on way from the bathroom to the datacenter.", "reason": "This is a negative example because the verb 'chat' does not describe a physical action that causes literal movement. The use of 'chatted themselves into' is metaphorical and does not imply that a physical object is being moved through space.", "label": "false"}
+```

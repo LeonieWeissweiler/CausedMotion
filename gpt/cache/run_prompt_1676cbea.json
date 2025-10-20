@@ -1,0 +1,4 @@
+0.00028852500000000003
+```jsonl
+{"id": 343, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'divorcing from reality' describes a disconnect rather than a physical movement to a location, so there is no literal motion involved.", "label": "false"}
+```

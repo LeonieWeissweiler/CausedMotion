@@ -1,0 +1,5 @@
+0.00032744999999999996
+0.0006548999999999999
+```jsonl
+{"id": 420, "sentence": "I snooze it in my sleep .", "reason": "This is a negative example because the act of snoozing does not cause 'it' to move to a specific location; instead, it implies a state of being asleep while the direct object remains stationary.", "label": false}
+```

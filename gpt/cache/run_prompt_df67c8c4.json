@@ -1,0 +1,5 @@
+0.0035563
+0.0071126
+```
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'apologizes' does not cause any literal physical movement of the direct object towards a physical destination; 'to death' here is metaphorical, indicating a state rather than a spatial movement.", "label": "false"}
+```

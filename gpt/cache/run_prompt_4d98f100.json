@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because while bricks may be falling off the wall, the sentence describes the process of crumbling, which does not entail the bricks moving to a specific destination; rather, it indicates a change in state of the wall itself.", "label": "false"}
+```

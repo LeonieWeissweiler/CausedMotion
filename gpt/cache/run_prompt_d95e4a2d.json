@@ -1,0 +1,5 @@
+0.000329925
+0.00065985
+```jsonl
+{"id": 51, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack .", "reason": "This is a negative example because foraging describes the act of collecting apples rather than causing them to move from the orchard; the apples themselves are not moving to a new location.", "label": "false"}
+```

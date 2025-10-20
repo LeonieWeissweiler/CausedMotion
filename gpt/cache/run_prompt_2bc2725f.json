@@ -1,0 +1,4 @@
+0.000323325
+```jsonl
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2.", "reason": "This is a positive example because the act of wiring caused the money to move out of the account to another bank.", "label": "true"}
+```

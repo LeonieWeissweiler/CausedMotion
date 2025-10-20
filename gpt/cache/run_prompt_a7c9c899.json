@@ -1,0 +1,4 @@
+0.00032895
+```jsonl
+{"id": 44, "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "This is a negative example because while air may pass through, it is not causing air to move to a specific destination; rather, it indicates a process rather than a motion towards a location.", "label": "false"}
+```

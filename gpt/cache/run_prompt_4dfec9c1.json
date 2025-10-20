@@ -1,0 +1,5 @@
+0.00033164999999999996
+0.0006632999999999999
+```jsonl
+{"id": 176, "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a negative example because while the act of crumbling suggests a change in form, it does not involve the direct object (they) physically moving into the bowl; instead, the crumbling is a process occurring within the bowl, not motion towards it.", "label": "false"}
+```

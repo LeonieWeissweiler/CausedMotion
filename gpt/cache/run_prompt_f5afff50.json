@@ -1,0 +1,5 @@
+0.004788850000000001
+0.009577700000000001
+```json
+{"id": 392, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "The sentence indicates that the action of drooling causes the drool (direct object 'it') to move onto the keyboard. Even though the cause is indirectly triggered by something on reddit, the construction shows a literal movement of the direct object in the direction specified, which fits the caused-motion construction.", "label": "true"}
+```

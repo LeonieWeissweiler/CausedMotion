@@ -1,0 +1,5 @@
+0.004996200000000001
+0.009992400000000002
+```
+{"id": 82, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "This sentence instructs an agent to cause the bike to move in a literal direction (up the hill). Despite 'squat' being an unusual verb for moving an object, the construction follows the pattern of a caused-motion construction where the action directs the bike to a new location.", "label": "true"}
+```

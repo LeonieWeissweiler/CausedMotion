@@ -1,0 +1,5 @@
+0.000325425
+0.00065085
+```jsonl
+{"id": 332, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'divorced from reality' is a metaphorical expression, meaning a detachment or disconnection from reality, rather than a literal physical movement.", "label": "false"}
+```

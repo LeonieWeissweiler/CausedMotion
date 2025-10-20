@@ -1,0 +1,4 @@
+0.000328275
+```jsonl
+{"id": 443, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because while the act of wiring money suggests a transfer, the sentence does not describe the literal movement of money to a physical location; it refers to a banking process or transaction.", "label": "false"}
+```

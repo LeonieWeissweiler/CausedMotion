@@ -1,0 +1,5 @@
+0.0064339
+0.0128678
+```
+{"id": "1657", "sentence": "If you let the Phyrexian Dreadnought get buried , you can scavenge it to Varolz for just { 1 } and swing him plus the mighty Mimic !", "reason": "The sentence has a clear caused-motion structure: 'you' (the agent) cause the movement of 'it' (the direct object) with the verb 'scavenge' directing the object to move 'to Varolz'. In this game context, 'scavenge' denotes an action that moves the object from one zone to another in a literal way, satisfying the criteria for the caused-motion construction.", "label": "true"}
+```

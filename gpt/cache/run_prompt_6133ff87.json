@@ -1,0 +1,10 @@
+0.00315535
+0.0063107
+```json
+{
+  "id": 420,
+  "sentence": "I snooze it in my sleep .",
+  "reason": "The verb 'snooze' does not indicate causing the direct object to move; rather, it typically means to sleep lightly or take a nap. The phrase 'in my sleep' describes a state rather than a destination of movement.",
+  "label": "false"
+}
+```

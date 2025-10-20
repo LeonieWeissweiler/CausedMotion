@@ -1,0 +1,4 @@
+0.00033652499999999995
+```jsonl
+{"id": 167, "sentence": "I was planning whether to confront them , or just escape when I realized I had huddled myself into a ball , was breathing shallow and had my eyes closed , getting very agitated and upset .", "reason": "This is a positive example because the act of huddling causes the speaker to move themselves into a ball shape, indicating a literal motion into a specific position.", "label": "true"}
+```

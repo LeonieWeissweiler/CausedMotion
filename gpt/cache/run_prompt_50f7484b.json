@@ -1,0 +1,5 @@
+0.00032865
+0.0006573
+```jsonl
+{"id": 174, "sentence": "God uses the tough times to conform us to His image .", "reason": "This is a negative example because the act of conforming refers to changing or adapting to a state or quality, rather than moving to a physical location. The sentence does not describe physical motion towards the image.", "label": "false"}
+```

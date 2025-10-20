@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 388, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "This is a negative example because while blood may be moving onto the shirt, the act of drooling does not constitute a literal movement to or from a specific physical destination, as it describes a state rather than a motion.", "label": "false"}
+```

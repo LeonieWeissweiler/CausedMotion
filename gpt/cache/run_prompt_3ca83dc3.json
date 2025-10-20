@@ -1,0 +1,5 @@
+0.0037103
+0.0074206
+```
+{"id": 342, "sentence": "I strongly suggest you to audition them in person .", "reason": "The verb 'audition' in this sentence does not denote causing the object to move to a new location. 'In person' indicates the manner in which the audition is expected to be conducted, not a physical destination where the object is moved.", "label": "false"}
+```

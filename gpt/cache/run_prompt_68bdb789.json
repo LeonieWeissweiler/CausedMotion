@@ -1,0 +1,5 @@
+0.00313225
+0.0062645
+```
+{"id": 209, "sentence": "It captivated me from the start.", "reason": "The verb 'captivated' in this sentence describes winning over someone's attention or interest rather than causing literal physical movement of an object. The phrase 'from the start' is temporal rather than spatial, so there is no directed physical motion.", "label": "false"}
+```

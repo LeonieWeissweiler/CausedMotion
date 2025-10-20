@@ -1,0 +1,54 @@
+0.021294350000000004
+0.04258870000000001
+```
+{"id": "361", "label": "false", "justification": "The verb 'chock' here is used in an unusual, metaphorical manner and does not clearly indicate moving the object 'issue' in a literal spatial direction."}
+{"id": "985", "label": "false", "justification": "Although the construction looks like a motion description, 'backfire' isn’t used to physically move the object 'it' out of a goal in a literal, caused-motion sense."}
+{"id": "554", "label": "false", "justification": "The verb 'thrive' is not a causative motion verb; it does not cause the object 'theft' to physically move from the 'budget'."}
+{"id": "1689", "label": "false", "justification": "While 'genuflected their way' describes movement, the direct object 'way' is more like a path rather than an object being moved by the agent in a caused-motion construction."}
+{"id": "2025", "label": "false", "justification": "The verb 'worded' concerns phrasing or expressing something rather than causing the object 'it' to move in any literal sense."}
+{"id": "2628", "label": "false", "justification": "Though it involves clicking and 'looting', the action targets transferring an item into an inventory (a digital context) and does not involve literal, physical movement."}
+{"id": "3020", "label": "false", "justification": "The verb 'brag' does not involve causing physical motion; it is about boasting rather than moving an object."}
+{"id": "2475", "label": "false", "justification": "The verb 'reinterpret' is metaphorical, referring to reanalyzing meaning rather than causing the object 'it' to physically move out of its original context."}
+{"id": "140", "label": "false", "justification": "Here 'cope' (likely meaning 'copy') is a data transfer operation rather than a literal physical movement of files over a connection."}
+{"id": "81", "label": "false", "justification": "The verb 'abide' does not indicate causing any physical movement; it expresses enduring or tolerating without moving an object."}
+{"id": "2379", "label": "false", "justification": "The construction 'conniving Washington politics games at work' is metaphorical; 'connive' does not cause physical motion of the game."}
+{"id": "1102", "label": "true", "justification": "The sentence 'gunned it out of the parking lot' uses 'gun' to imply that the agent caused the object 'it' to move out of the parking lot in a literal, physical manner."}
+{"id": "1875", "label": "false", "justification": "The verb 'subdivide' indicates a separation of areas rather than causing the direct object 'Monica' to physically move from 'Brentwood'."}
+{"id": "2359", "label": "false", "justification": "The verb 'rage' in this context does not denote moving the object; it is used in a non-motion, metaphorical sense."}
+{"id": "3906", "label": "true", "justification": "The octopus is literally causing its tentacles to move in a specific direction ('up' into the pipe), which is a natural caused-motion construction."}
+{"id": "2770", "label": "false", "justification": "Although the structure involves a prepositional phrase, 'disenfranchise' refers to taking away rights, not causing a literal physical movement of voters."}
+{"id": "0", "label": "false", "justification": "The verb 'channel' here is used metaphorically to mean directing energy or attention, not moving a physical object into a physical space."}
+{"id": "2104", "label": "false", "justification": "While 'misplaced' implies an error of putting money in the wrong account, it does not represent an agent deliberately causing a physical motion of dollars."}
+{"id": "3174", "label": "false", "justification": "The verb 'calendaring' is about scheduling events, not causing the direct object 'everything' to physically move on a calendar."}
+{"id": "3700", "label": "false", "justification": "The verb 'delude' is used in a metaphorical sense related to misleading oneself, without any implication of causing a physical movement."}
+{"id": "3247", "label": "false", "justification": "Although 'skyrocketing' implies rapid increase, in this context it’s used metaphorically regarding rates rather than the literal physical movement of an object."}
+{"id": "3642", "label": "false", "justification": "The verb 'sponser' (sponsor) here is about providing support rather than causing the object 'it' to physically move toward the teams."}
+{"id": "1544", "label": "false", "justification": "The verb 'fortify' does not involve moving the object; it means to strengthen a position rather than causing something to move on the hills."}
+{"id": "3044", "label": "true", "justification": "The sentence 'exhaust air into the case' shows an agent causing the air to move into a specified location, matching the literal caused-motion construction."}
+{"id": "2943", "label": "false", "justification": "The verb 'hum' refers to producing a sound rather than moving the object 'it' in any literal spatial direction."}
+{"id": "2895", "label": "false", "justification": "The verb 'befuddle' is used to describe confusing students, not to cause any literal physical movement of the direct object."}
+{"id": "3197", "label": "false", "justification": "While 'stink bombs under their chairs' sets a location, the verb 'stink' does not cause the bombs to move; it simply describes where they are situated."}
+{"id": "3761", "label": "false", "justification": "The verb 'undervalue' is about misjudging worth, not about causing physical movement in a literal, spatial sense."}
+{"id": "2089", "label": "true", "justification": "The sentence 'sputtering blood out of my mouth' clearly involves the subject causing the blood to come out in a literal, physical motion."}
+{"id": "1430", "label": "false", "justification": "The verb 'neighbour' here indicates a spatial relationship (being adjacent) rather than causing an object to physically move."}
+{"id": "289", "label": "false", "justification": "The verb 'hunker' in this sentence refers to getting into a crouched position and does not convey causing the object 'everything' to move to the ground."}
+{"id": "3323", "label": "false", "justification": "Though 'breach' can imply breaking through, in this case it refers to surpassing a threshold rather than causing an object's movement."}
+{"id": "426", "label": "false", "justification": "The verb 'blood' in this context is slang for initiating someone, not causing a literal physical movement of new players."}
+{"id": "2530", "label": "true", "justification": "Here the speaker describes forcing the disliked substance 'it' to move down their throat, which fits the literal caused-motion pattern."}
+{"id": "520", "label": "false", "justification": "The verb 'reuse' does not involve moving the object 'they'; it refers to employing items again in different ways without literal motion."}
+{"id": "2469", "label": "false", "justification": "The verb 'reinterpret' again is used in a conceptual sense, not to cause the object 'it' to physically move into another space."}
+{"id": "2096", "label": "false", "justification": "The verb 'determined' here is about establishing a quality (color) rather than causing the object to physically move to a pixel location."}
+{"id": "434", "label": "false", "justification": "The verb 'marvel' describes being impressed and does not involve causing the object 'you' to move toward any physical location."}
+{"id": "3145", "label": "false", "justification": "The verb 'excel' here is used metaphorically to mean performing well rather than causing a literal movement through a 'playoff birth'."}
+{"id": "3392", "label": "false", "justification": "The verb 'mandate' means to require and does not involve causing the object 'it' to physically move 'across the board'."}
+{"id": "2517", "label": "false", "justification": "The verb 'stag' is used in a non-standard, figurative sense and does not indicate a literal physical motion of the direct object."}
+{"id": "762", "label": "false", "justification": "Although the structure 'frost his face onto a cake' resembles a spatial transfer, 'frost' here pertains to applying a substance and is not a standard caused-motion construction."}
+{"id": "3118", "label": "false", "justification": "The verb 'deregulate' concerns policy changes and does not describe a physical movement of the object 'bank'."}
+{"id": "2834", "label": "false", "justification": "The verb 'grumble' is about speaking in a low tone and does not denote causing the object 'something' to move under 'breath'."}
+{"id": "3222", "label": "false", "justification": "The verb 'lobby' here is used in a political sense, not in a literal way that causes the direct object to move toward a location."}
+{"id": "3056", "label": "true", "justification": "Despite the unconventional usage, 'golf someone from Earthen Peak all the way up to the Iron Keep' implies an agent causing the object 'someone' to move along a spatial trajectory."}
+{"id": "357", "label": "false", "justification": "The use of 'chock' (likely intended as 'choke') here does not establish a literal caused-motion construction but rather implies an act of suffocation without directional movement."}
+{"id": "1830", "label": "false", "justification": "The verb 'stunt' in this context is metaphorical, referring to hindering growth rather than causing a literal movement of an object."}
+{"id": "325", "label": "false", "justification": "The verb 'circulate' here means to distribute or pass around, which is not indicative of causing a direct, physical motion of the object 'it'."}
+{"id": "3616", "label": "false", "justification": "Although 'jumble' indicates mixing, in this sentence it is used to describe grouping albums together conceptually rather than causing literal physical movement."}
+```

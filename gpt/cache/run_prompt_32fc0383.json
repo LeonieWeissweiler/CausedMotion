@@ -1,0 +1,5 @@
+0.00346445
+0.0069289
+```
+{"id": "299", "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because 'presume' here does not trigger a literal movement of the direct object 'guilt'. 'Guilt' is an abstract concept, and 'in all cases' does not denote a physical destination, so the construction does not involve caused motion.", "label": "false"}
+```

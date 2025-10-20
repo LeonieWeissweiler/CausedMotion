@@ -1,0 +1,4 @@
+0.000294675
+```jsonl
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because 'budge' implies some degree of movement, but in this context, it indicates that there has been no movement at all, hence it does not satisfy the criteria of caused-motion construction.", "label": "false"}
+```

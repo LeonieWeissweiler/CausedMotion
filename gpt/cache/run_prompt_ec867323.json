@@ -1,0 +1,4 @@
+0.00032752499999999995
+```jsonl
+{"id": 89, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a negative example because while the toxins are leaving the body, the sentence describes a physiological process rather than a literal motion caused by an agent in a specific direction towards a physical destination.", "label": "false"}
+```

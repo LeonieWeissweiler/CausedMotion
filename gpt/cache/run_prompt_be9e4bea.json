@@ -1,0 +1,5 @@
+0.0034122
+0.0068244
+```json
+{"id": 73, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "This sentence is a positive example because it depicts an agent causing the bike (direct object) to move up the hill (prepositional phrase), fulfilling the criteria of a caused-motion construction.", "label": "true"}
+```

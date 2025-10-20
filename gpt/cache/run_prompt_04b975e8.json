@@ -1,0 +1,54 @@
+0.0210474
+0.0420948
+```
+{"id": 564, "label": "false", "justification": "The verb 'side' here means taking a stance or supporting a party, which is metaphorical and not causing a literal physical motion of an object."}
+{"id": 518, "label": "false", "justification": "The verb 'underdevelop' does not cause the direct object to move; it describes a lack of development rather than a physical relocation."}
+{"id": 756, "label": "false", "justification": "Although 'upraise' sounds like it might indicate upward movement, in this context it means to improve or elevate humans metaphorically, not to physically move them."}
+{"id": 550, "label": "false", "justification": "The verb 'connive' involves scheming or manipulating someone into a group (Root) but does not involve causing literal physical motion."}
+{"id": 75, "label": "false", "justification": "The verb 'roast' refers to cooking rather than causing the direct object to physically move along the specified prepositional phrase."}
+{"id": 102, "label": "false", "justification": "The verb 'marvel' here means to astonish or amaze people; it does not create a physical motion of the object 'people' to a location."}
+{"id": 787, "label": "false", "justification": "The verb 'glean' means to extract or obtain information, which is not a literal motion causing the object to move."}
+{"id": 9, "label": "true", "justification": "The verb 'reput' (a variant of 'put') causes the object 'console' to be moved to a new location ('in a box'), fitting the caused-motion construction."}
+{"id": 74, "label": "false", "justification": "Although the structure is similar to sentence 75, 'roast' here is about cooking and does not physically move the object."}
+{"id": 599, "label": "false", "justification": "The verb 'crown' refers to bestowing a title or honor, not the physical movement of an object, despite the spatial prepositional phrase."}
+{"id": 468, "label": "false", "justification": "The verb 'word' means to phrase or express, and does not involve causing the direct object to move."}
+{"id": 307, "label": "false", "justification": "The verb 'balk' indicates refusal or hesitation and does not involve making the object physically move in a certain direction."}
+{"id": 134, "label": "false", "justification": "The verb 'thrive' here describes a mode of operation for games on OSX and does not involve causing a literal movement."}
+{"id": 789, "label": "false", "justification": "The verb 'mesh' means to combine or integrate features; it does not result in the literal movement of the direct object into the game."}
+{"id": 885, "label": "false", "justification": "While 'canning' might imply placing something in jars, in this context it refers to preserving rather than a physical relocation by a cause-motion construction."}
+{"id": 244, "label": "true", "justification": "Despite its crude nature, 'waffle' here implies that Gree is causing his dick (the direct object) to move into your face (the prepositional phrase), satisfying the caused-motion criteria."}
+{"id": 653, "label": "false", "justification": "The verb 'grumble' refers to speaking in a low voice and does not cause the object to move along the specified direction."}
+{"id": 209, "label": "false", "justification": "The verb 'procrastinate' describes delaying action; it does not involve any literal physical motion of the object."}
+{"id": 267, "label": "false", "justification": "The verb 'cc' (as in carbon copy) is used in electronic communication and does not physically move the direct object to 'death'."}
+{"id": 800, "label": "false", "justification": "The verb 'graze' here is about lightly touching, not causing the object 'it' to follow a specific physical path or direction."}
+{"id": 535, "label": "false", "justification": "The use of 'despair' is metaphorical (causing emotional despair) and does not result in a literal physical motion."}
+{"id": 888, "label": "true", "justification": "Both 'trot' and 'canter' describe moving a horse in specific ways; here, the agent causes the horse (the direct object) to move along a path (e.g., in a large circle)."}
+{"id": 83, "label": "false", "justification": "The verb 'glaze' in this context refers to applying a coating of color, not to move the colors from one place to another."}
+{"id": 40, "label": "false", "justification": "The verb 'categorize' sorts items or ideas and does not involve making the direct object physically move."}
+{"id": 783, "label": "false", "justification": "The verb 'officiate' relates to conducting a wedding, which does not include causing the wedding (or any object) to physically move."}
+{"id": 122, "label": "false", "justification": "The verb 'campaign' here means to run a political effort and does not result in a direct object physically moving out of a location."}
+{"id": 413, "label": "false", "justification": "The verb 'condense' involves making something more compact or summarizing it, not causing a literal physical motion."}
+{"id": 240, "label": "false", "justification": "While 'parse' involves breaking something down, it is an intellectual process rather than causing an object to move in space."}
+{"id": 827, "label": "false", "justification": "Even though 'quarter' might hint at placing soldiers into quarters, it is used in the sense of lodging and not as a literal cause-motion where an agent moves an object across space."}
+{"id": 810, "label": "false", "justification": "The verb 'localize' refers to adapting or focusing something to a local context, and does not involve causing physical movement of the object."}
+{"id": 190, "label": "false", "justification": "Though the structure 'flirt them into submission' mimics a cause-motion construction, the movement toward 'submission' is metaphorical rather than literal physical motion."}
+{"id": 82, "label": "false", "justification": "The verb 'glaze' here refers to applying a sauce, which does not force the direct object to physically move into a new location."}
+{"id": 520, "label": "false", "justification": "The verb 'farm' in this context means to accumulate resources or experience and does not involve causing a physical movement of an object."}
+{"id": 589, "label": "false", "justification": "The verb 'conflict' is used figuratively here regarding life and does not result in the direct object physically moving."}
+{"id": 739, "label": "false", "justification": "The verb 'reword' involves changing the wording and does not involve any literal movement of the object."}
+{"id": 720, "label": "false", "justification": "The verb 'excel' here means to perform exceptionally well and does not cause a physical relocation of the object 'game'."}
+{"id": 514, "label": "false", "justification": "The verb 'afflict' describes affecting or troubling something (in this case a city) and does not involve any literal physical motion."}
+{"id": 488, "label": "true", "justification": "The verb 'misplace' implies that the object ('it') has been moved to an unintended location ('in his house'), thereby fulfilling the cause-motion construction."}
+{"id": 619, "label": "false", "justification": "The verb 'proliferate' means to multiply or increase rapidly rather than causing a movement of the object along a spatial direction."}
+{"id": 58, "label": "false", "justification": "The verb 'concentrate' here means to gather or focus wealth, but wealth is abstract and does not undergo literal physical motion."}
+{"id": 321, "label": "false", "justification": "The verb 'elide' means to omit or leave out, and does not involve causing an object to move in a physical direction."}
+{"id": 638, "label": "false", "justification": "The verb 'disenfranchise' refers to depriving someone of rights and does not cause any literal physical movement."}
+{"id": 555, "label": "false", "justification": "The verb 'serialize' means to arrange or sequence something and does not imply causing the object to physically move into a location."}
+{"id": 710, "label": "false", "justification": "The verb 'plane' in this context means to smooth or prepare, not to cause an object to move across space."}
+{"id": 222, "label": "true", "justification": "In this sentence, 'fluff' involves arranging or moving the blankets so that they end up 'on top of her', which fits the criteria of causing a literal physical repositioning."}
+{"id": 303, "label": "false", "justification": "The verb 'knuck' appears to be used idiomatically (suggesting, for instance, bailing or coping) and does not denote a literal physical movement of the object."}
+{"id": 632, "label": "false", "justification": "The verb 'patronize' means to treat someone condescendingly and does not involve any literal physical motion."}
+{"id": 158, "label": "false", "justification": "The verb 'intrude' is used in an abstract, figurative sense regarding politics rather than causing a literal physical movement."}
+{"id": 498, "label": "false", "justification": "The verb 'overrate' refers to assessing value or quality and does not result in the physical movement of the object."}
+{"id": 569, "label": "false", "justification": "The verb 'hail' in this context means to call for a cab rather than physically moving the cab through a directed motion by the agent."}
+```

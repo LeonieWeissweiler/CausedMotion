@@ -1,0 +1,54 @@
+0.019545350000000003
+0.039090700000000006
+```
+{"id": 364, "label": "false", "reason": "The sentence 'Peeing your pants on purpose' does not involve causing an object to move along a spatial path; 'on purpose' is an adverbial modifier of intent rather than a directional physical movement."}
+{"id": 2537, "label": "false", "reason": "Although the verb 'rape' is violent, 'into submission' is a metaphorical result rather than a literal physical motion of an object along a spatial path."}
+{"id": 502, "label": "false", "reason": "Campaigning on Twitter does not physically move the direct object; it is a figurative or digital action rather than a literal caused-motion event."}
+{"id": 1111, "label": "false", "reason": "Wringing scripture through Hellenism uses a metaphorical sense of 'wringing' rather than causing a physical movement of an object through a space."}
+{"id": 802, "label": "false", "reason": "Flirting at the party is a social interaction and does not involve an agent physically moving an object in a literal spatial direction."}
+{"id": 2210, "label": "false", "reason": "Corrupting something 'from the inside' is an abstract action and does not cause a physical object to move along a path."}
+{"id": 1411, "label": "false", "reason": "Intermarrying 'people outside of the group' is about social relations and does not reflect a physical movement of an object in space."}
+{"id": 30, "label": "false", "reason": "The construction 'persevere the brain in another way to implant it' does not involve an agent causing an object to move along a literal spatial path."}
+{"id": 2177, "label": "false", "reason": "Outmaneuvering Obama 'over the \"Red Line\"' refers to strategic action rather than the physical movement of an object along a spatial route."}
+{"id": 3220, "label": "false", "reason": "Lobbying 'the shit out of your government' is a metaphorical political action, not one where an agent physically moves an object along the direction given by the preposition."}
+{"id": 2927, "label": "false", "reason": "Programming a layout onto something is a digital or abstract placement and does not involve moving an object in the literal, physical sense."}
+{"id": 1416, "label": "false", "reason": "Intertwining 'the 2 to the point' speaks to linking or combining rather than causing an object to move from one location to another."}
+{"id": 2027, "label": "false", "reason": "Worded 'it towards the end' describes how something is said and does not involve causing any literal physical motion."}
+{"id": 3955, "label": "false", "reason": "Although 'removed' appears, the context of spaying at 6 months is a veterinary procedure and not about causing a direct object to move along a spatial path."}
+{"id": 619, "label": "false", "reason": "Vying support to Palestine does not physically move a concrete object; it is a metaphorical competition for political backing."}
+{"id": 2919, "label": "false", "reason": "Programming 'it' into their game is an abstract insertion into a digital environment rather than causing literal physical motion."}
+{"id": 2466, "label": "false", "reason": "Hailing someone 'into court' is a legal compulsion and metaphorical in nature rather than an instance of moving a direct object along a spatial path."}
+{"id": 2295, "label": "false", "reason": "Irradiating 'the shit out of it' is used hyperbolically; the action does not involve physically moving an object along a directed spatial path."}
+{"id": 3784, "label": "true", "reason": "Encase 'it' within an acrylic box involves physically placing the object inside the box, clearly moving it into a new spatial location."}
+{"id": 2999, "label": "false", "reason": "Resorting 'them in alphabetical order' is about reordering items based on a criterion rather than causing literal physical motion along a spatial trajectory."}
+{"id": 3302, "label": "false", "reason": "Gentrifying an area is an abstract, sociological process and does not involve a literal physical movement of an object."}
+{"id": 3067, "label": "false", "reason": "Backpedaling oneself is used metaphorically here and does not meet the criteria of an agent causing a direct object to move along a spatial direction."}
+{"id": 1435, "label": "false", "reason": "Worsening behavior over time is an abstract change, not a physical displacement of an object along a spatial path."}
+{"id": 763, "label": "false", "reason": "Frosting an event ticket 'inside a layer cake' involves applying icing rather than moving the ticket from one spatial location to another."}
+{"id": 512, "label": "false", "reason": "Renovating a house is a process of construction and alteration, and does not involve an agent causing the physical movement of a direct object."}
+{"id": 1256, "label": "false", "reason": "Jailing users, especially in a digital or metaphorical context, does not involve literal physical movement of a direct object along a spatial path."}
+{"id": 2716, "label": "false", "reason": "Stalemating 'mephisto inside his realm' is a metaphorical game-related action and does not match the literal caused-motion construction."}
+{"id": 1257, "label": "false", "reason": "The expression 'you can’t jail your way out of a crime problem' is metaphorical and does not involve the physical movement of an object."}
+{"id": 809, "label": "false", "reason": "Wooing someone 'to his side' is a persuasive or social act rather than causing a physical object to move along a directional spatial path."}
+{"id": 143, "label": "false", "reason": "Acquiescing a point to someone is an abstract act of agreement and does not involve moving a direct object along a spatial trajectory."}
+{"id": 757, "label": "true", "reason": "The instruction 'Remove the cake from the springform pan' clearly involves causing the cake (the direct object) to change location, fulfilling the criteria for a caused-motion construction."}
+{"id": 1190, "label": "false", "reason": "Lecturing someone 'in front of them' is a verbal or social action that does not cause any physical displacement of an object."}
+{"id": 3081, "label": "false", "reason": "Dueling 'him to the death' is about engaging in combat; it does not involve moving a direct object along a spatial path through a caused-motion construction."}
+{"id": 929, "label": "false", "reason": "Although the verb 'throw' usually involves motion, in this context the action of 'throwing magic pixie dust' is used in a fantastical, non-literal way and does not clearly result in moving a concrete object along a specified spatial path."}
+{"id": 553, "label": "false", "reason": "The phrase 'thrive ppl into suicide' is metaphorical and does not imply the physical movement of an object along a spatial route."}
+{"id": 1959, "label": "false", "reason": "Adhering to the teachings 'from the Old Testament' is an abstract action and does not involve an agent physically moving an object."}
+{"id": 1551, "label": "false", "reason": "Fortifying 'Showerland' refers to strengthening an abstract entity and does not involve causing a direct object to move along a spatial path."}
+{"id": 1887, "label": "false", "reason": "Harking responsibility 'on the executive' is a figurative expression rather than a description of an agent causing an object to move."}
+{"id": 854, "label": "false", "reason": "Emboldening a teacher is an abstract influence and does not involve the literal, physical movement of a direct object."}
+{"id": 917, "label": "false", "reason": "Shortening 'it' into one word is a linguistic alteration and does not result in the physical relocation of an object."}
+{"id": 1358, "label": "false", "reason": "While 'bend me over' and 'rail me from behind' describe physical actions, they are sexual acts and do not reflect the standard caused-motion construction in which an agent causes a direct object to move along a directional path."}
+{"id": 2109, "label": "false", "reason": "Invalidating something is a conceptual action and does not involve physically moving an object from one location to another."}
+{"id": 3776, "label": "false", "reason": "Minting blocks refers to creating new items rather than moving an existing object along a spatial path as required for a caused-motion construction."}
+{"id": 2519, "label": "false", "reason": "Stagging 'it at a gay bar' does not involve causing the object to move in a literal, physical direction as described by the construction; it is used in a colloquial sense."}
+{"id": 78, "label": "false", "reason": "Abiding cruelty to animals describes tolerating behavior and does not involve an agent causing a direct object to move along a spatial path."}
+{"id": 3749, "label": "false", "reason": "Scoffing something 'under her breath' is a verbal expression and does not involve the physical movement of an object."}
+{"id": 1442, "label": "false", "reason": "Foretelling events in the future is an abstract, cognitive action rather than an instance of literal physical motion."}
+{"id": 729, "label": "true", "reason": "Sifting 'it into a bowl' clearly involves causing an object to move from one place into the bowl, which satisfies the literal caused-motion construction."}
+{"id": 3462, "label": "false", "reason": "Scrolling through comments is an interaction with digital content rather than causing a direct object to move along a literal spatial path."}
+{"id": 2555, "label": "false", "reason": "Conflicting 'the shit out of me' is a metaphorical expression and does not describe an agent causing a direct object to move in a literal, spatial manner."}
+```

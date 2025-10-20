@@ -1,0 +1,9 @@
+0.000425475
+0.00085095
+```jsonl
+{"id": 401, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front.", "reason": "This is a negative example because the rope is not moving to a destination across the front; it is being arranged in a spiral pattern, which does not entail motion in the literal sense.", "label": "false"}
+{"id": 291, "sentence": "I derive pleasure from it.", "reason": "This is a negative example because 'derive pleasure' does not involve physical movement or a direct object moving towards a location. The phrase refers to an abstract feeling, not a caused-motion event.", "label": "false"}
+{"id": 198, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge.", "reason": "This is a positive example because 'jettisoning her off the edge' implies that she is moving off the edge due to the causing action of the weapon's malfunction.", "label": "true"}
+{"id": 132, "sentence": "I stomped everything in my path.", "reason": "This is a negative example because while stomping is an action, the sentence indicates that everything is being stomped on (a location) rather than being caused to move to another physical location.", "label": "false"}
+{"id": 324, "sentence": "My friend had hinted it to me.", "reason": "This is a negative example because 'hinting' does not imply physical movement or cause the direct object to move towards the subject; it describes conveying information rather than an action of physical motion.", "label": "false"}
+```

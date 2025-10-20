@@ -1,0 +1,5 @@
+0.00354365
+0.0070873
+```
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This sentence does not represent a caused-motion construction because the direct object 'one inning' does not physically move. It represents a segment of the game rather than an object being moved from one location to another.", "label": "false"}
+```

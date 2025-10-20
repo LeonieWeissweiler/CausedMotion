@@ -1,0 +1,4 @@
+0.0002955
+```jsonl
+{"id": 279, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "This is a negative example because 'cheerleading us into war' describes attempting to rally support for a cause, but it does not involve the literal physical movement of 'us' into 'war'. The phrase suggests advocacy rather than actual motion.", "label": "false"}
+```

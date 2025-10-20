@@ -1,0 +1,5 @@
+0.0003228
+0.0006456
+```jsonl
+{"id": 488, "sentence": "Others forked it into another project .", "reason": "This is a positive example because the action of forking is causing the object to move into another project, indicating a literal motion.", "label": true}
+```

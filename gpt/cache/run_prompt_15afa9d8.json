@@ -1,0 +1,4 @@
+0.00029827499999999997
+```jsonl
+{"id": 429, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "This is a negative example because 'to square it across the field' describes orienting or positioning it rather than causing a physical motion or movement of the object to a specific location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because while 'flushing' suggests an action, in this context it implies a process of cleaning or testing the hydrants that does not involve the hydrants moving to or from a specific location. Therefore, it does not fit the caused-motion construction.", "label": "false"}
+```

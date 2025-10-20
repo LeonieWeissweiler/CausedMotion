@@ -1,0 +1,5 @@
+0.0052838500000000005
+0.010567700000000001
+```
+{"id": "187", "sentence": "I chop up the bacon and crumble it on top .", "reason": "Although 'crumble' typically means to break something into pieces, in this sentence the verb is used in a way that causes the bacon (direct object) to be shifted or displaced to a new location ('on top'). This indicates a literal movement of the object, fitting the caused-motion construction description.", "label": "true"}
+```

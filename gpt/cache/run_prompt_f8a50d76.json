@@ -1,0 +1,13 @@
+0.000309525
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life.", "reason": "This is a negative example because 'reacting' does not denote any literal movement of the direct object 'way' in relation to the 'game'.", "label": "false"}
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge.", "reason": "This is a positive example because 'jettisoning her off the edge' indicates that she is being caused to move off the edge.", "label": "true"}
+{"id": 370, "sentence": "We blast it into space.", "reason": "This is a positive example because 'blast' causes 'it' to move into 'space', indicating a literal motion.", "label": "true"}
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel.", "reason": "This is a negative example because 'germinate' does not imply any literal movement of the 'seed' to a location described by 'in a moist paper towel'.", "label": "false"}
+{"id": 218, "sentence": "You started abducting little kids into your army to defeat the reapers?", "reason": "This is a positive example because 'abducting kids into your army' suggests that the kids are being caused to move into the army.", "label": "true"}
+{"id": 93, "sentence": "I plan on flushing it within a day and having no results to show for it.", "reason": "This is a negative example because 'flushing it within a day' does not indicate a specific destination for 'it' but rather a time frame, thus lacking caused motion.", "label": "false"}
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air.", "reason": "This is a positive example because 'leap' indicates Jordan causes his body to move literally into the air.", "label": "true"}
+{"id": 426, "sentence": "Look at Ramsey, if Gnarby squares the ball into the box it is an easy tap in for Ramsey.", "reason": "This is a negative example as 'squares the ball into the box' describes positioning, not a literal motion of the ball to a destination.", "label": "false"}
+{"id": 74, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds.", "reason": "This is a negative example because 'garnish' in this context refers to withholding wages, not causing them to physically move to a location.", "label": "false"}
+{"id": 277, "sentence": "They usually bloom it in water before adding.", "reason": "This is a negative example because 'blooming it in water' does not imply literal movement of 'it' to a location described by 'in water'.", "label": "false"}
+```

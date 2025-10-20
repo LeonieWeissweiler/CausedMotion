@@ -1,0 +1,54 @@
+0.0164505
+0.032901
+```
+{"id": 0, "sentence": "I remember him from old days .", "reason": "The verb 'remember' does not involve causing the direct object to physically move; it is a mental action.", "label": "false"}
+{"id": 318, "sentence": "It 'd be interesting to trip balls in such a way .", "reason": "Although 'trip' can mean causing someone to stumble, here 'trip balls' is used idiomatically and does not involve literal physical motion of the direct object along a spatial path.", "label": "false"}
+{"id": 587, "sentence": "Paint him in a bad light .", "reason": "The phrase is metaphorical (portraying someone negatively) rather than physically moving the object.", "label": "false"}
+{"id": 246, "sentence": "Jerk it in the shower .", "reason": "Even though 'jerk' might imply a sudden movement, in this context it is not clearly causing the object to move along a direction in a literal sense; the prepositional phrase only denotes a location.", "label": "false"}
+{"id": 8, "sentence": "Register it in his name .", "reason": "The verb 'register' is used in an abstract sense (assigning ownership) and does not cause any physical motion of the object.", "label": "false"}
+{"id": 74, "sentence": "So sad I ca n't ascend it to Y2 levels :(", "reason": "The verb 'ascend' here is used in a non-literal, metaphorical way and does not involve causing a physical object to move.", "label": "false"}
+{"id": 77, "sentence": "Why is he deciding who buckles him in the car seat ?", "reason": "Although 'buckle' refers to fastening, it does not indicate causing an object to move along a spatial path; it is more about securing someone.", "label": "false"}
+{"id": 234, "sentence": "I posit this to you all .", "reason": "The verb 'posit' is abstract and does not involve any literal motion of an object.", "label": "false"}
+{"id": 432, "sentence": "Text me in the morning .", "reason": "The verb 'text' is related to communication and does not involve causing physical movement of an object.", "label": "false"}
+{"id": 514, "sentence": "Modified it to my liking .", "reason": "The action 'modify' refers to altering or changing an object, not causing it to physically move.", "label": "false"}
+{"id": 552, "sentence": "I prefer it to the US one .", "reason": "The verb 'prefer' expresses a choice or opinion, and does not involve a physical motion of the object.", "label": "false"}
+{"id": 232, "sentence": "and I activated it in response .", "reason": "The verb 'activate' involves initiating a function or process and does not imply physically moving the object.", "label": "false"}
+{"id": 597, "sentence": "I mention it in my post", "reason": "The action 'mention' is about speaking or writing about something and does not cause literal physical motion.", "label": "false"}
+{"id": 443, "sentence": "Memorized it in 7th grade .", "reason": "Memorizing is a cognitive process rather than a physical relocation of an object.", "label": "false"}
+{"id": 391, "sentence": "Cheering you on every step of the way .", "reason": "Although there is a spatial phrase, 'cheer' is about offering support rather than causing an object to move literally.", "label": "false"}
+{"id": 270, "sentence": "They adjust it in many different ways .", "reason": "The verb 'adjust' implies alteration in state or arrangement, not causing the object to move along a directed path.", "label": "false"}
+{"id": 80, "sentence": "Smearing shit on walls", "reason": "While 'smear' suggests spreading a substance, it does not involve causing the object itself to move from one place to another in the sense required by a caused-motion construction.", "label": "false"}
+{"id": 345, "sentence": "Limit it to 50 people .", "reason": "The verb 'limit' restricts quantity or scope and does not involve literal movement of the object.", "label": "false"}
+{"id": 252, "sentence": "Plus I like to overly complicate things to a point .", "reason": "The verb 'complicate' pertains to making something more difficult conceptually and does not involve a physical displacement.", "label": "false"}
+{"id": 208, "sentence": "Or dust it on top .", "reason": "While 'dust' involves an action with dust, in this command it does not clearly cause the direct object to move along a literal spatial path.", "label": "false"}
+{"id": 63, "sentence": "I annotated the lyrics on Genius .", "reason": "Annotating is an intellectual action involving marking up text, not causing physical movement.", "label": "false"}
+{"id": 51, "sentence": "I hope you resume work on it !", "reason": "The verb 'resume' means to continue or restart an activity, rather than causing an object to move to a new location.", "label": "false"}
+{"id": 294, "sentence": "... and a lab to process it into something usable .", "reason": "Processing transforms or converts something but does not involve a literal spatial relocation of the object.", "label": "false"}
+{"id": 192, "sentence": "They leak it on purpose .", "reason": "The verb 'leak' suggests an unintended escape or emission rather than deliberately causing an object to move along a directed path.", "label": "false"}
+{"id": 204, "sentence": "I thought for sure they were gon na blog him to death .", "reason": "The verb 'blog' is used figuratively here and does not involve physically moving the direct object.", "label": "false"}
+{"id": 555, "sentence": "Damage it in any way .", "reason": "The verb 'damage' means to harm or impair, not to cause a physical relocation of an object.", "label": "false"}
+{"id": 484, "sentence": "Link it in comments", "reason": "The action of linking refers to creating a connection (often digital) rather than causing the direct object to move along a path.", "label": "false"}
+{"id": 518, "sentence": "I can double that on a good day .", "reason": "Doubling something implies increasing its amount or size, not causing its physical movement to a new location.", "label": "false"}
+{"id": 9, "sentence": "Register it on EVGA website .", "reason": "Much like the earlier registration sentence, 'register' here refers to assigning or recording information rather than moving an object.", "label": "false"}
+{"id": 419, "sentence": "Bid farewell to your friends !", "reason": "Though the phrase uses a directional preposition, 'bid farewell' is a metaphorical expression of saying goodbye, not physically moving the object.", "label": "false"}
+{"id": 452, "sentence": "Why would Jay implicate himself to police without a deal ?", "reason": "The verb 'implicate' refers to involving someone legally or morally and does not cause a literal physical motion.", "label": "false"}
+{"id": 5, "sentence": "Wakes me in the middle of night .", "reason": "The verb 'wake' involves causing someone to become alert, not causing any physical displacement or movement of an object.", "label": "false"}
+{"id": 400, "sentence": "Sue them over it .", "reason": "To 'sue' is to initiate legal proceedings and does not involve any literal spatial movement of an object.", "label": "false"}
+{"id": 11, "sentence": "Designed it from scratch", "reason": "The verb 'design' involves planning or creating something and does not involve causing an object to move along a spatial path.", "label": "false"}
+{"id": 482, "sentence": "It 's not as if subsidies exclude them in any way .", "reason": "The verb 'exclude' means to leave out or deny, rather than causing physical movement of an object.", "label": "false"}
+{"id": 308, "sentence": "They accompany me on every trip i take", "reason": "While 'accompany' implies going with someone, it does not involve the agent causing the direct object to move along a directed spatial path.", "label": "false"}
+{"id": 154, "sentence": "I can personalize it in any way .", "reason": "Personalizing refers to modifying or customizing something and does not involve causing it to move.", "label": "false"}
+{"id": 588, "sentence": "Paint it on walls .", "reason": "Much like the earlier 'paint him in a bad light', here 'paint' is used in the sense of applying a substance rather than moving an object across space.", "label": "false"}
+{"id": 358, "sentence": "who 's tying themselves into knots ?", "reason": "The phrase 'tying themselves into knots' is idiomatic for becoming confused or overly stressed and does not indicate a literal spatial motion.", "label": "false"}
+{"id": 1, "sentence": "Remember this in a year .", "reason": "As before, 'remember' deals with memory rather than causing an object to physically change location.", "label": "false"}
+{"id": 39, "sentence": "Three people staffed it at a time , including my manager .", "reason": "Staffing refers to supplying personnel and does not involve causing the direct object to move from one location to another.", "label": "false"}
+{"id": 596, "sentence": "It melts me into a puddle !", "reason": "The use of 'melt' here is metaphorical and describes an emotional or figurative change, not a literal movement of an object.", "label": "false"}
+{"id": 30, "sentence": "Withdraw money from my account", "reason": "Even though 'withdraw' suggests removal, in this context it refers to a financial transaction rather than the physical relocation of a tangible object.", "label": "false"}
+{"id": 304, "sentence": "They benefit themselves at the expense of others .", "reason": "The verb 'benefit' describes gaining an advantage and does not involve any literal movement of an object.", "label": "false"}
+{"id": 551, "sentence": "Or prefer one over other ?", "reason": "The verb 'prefer' expresses a choice and does not involve causing any physical motion.", "label": "false"}
+{"id": 535, "sentence": "Cat greets me at door .", "reason": "While the sentence involves a location ('at door'), the verb 'greet' is about behavior and does not cause the object (or subject) to move along a spatial path.", "label": "false"}
+{"id": 349, "sentence": "I did approve it in the first place ...", "reason": "The verb 'approve' denotes acceptance and does not cause an object to physically move.", "label": "false"}
+{"id": 637, "sentence": "Store it in the fridge", "reason": "The verb 'store' in this command instructs the agent to physically place or move the object 'it' into a specific location (the fridge), which qualifies as a caused-motion construction.", "label": "true"}
+{"id": 337, "sentence": "Learn something from it", "reason": "Learning is a cognitive process and does not involve causing an object to move in a literal, physical sense.", "label": "false"}
+{"id": 256, "sentence": "I think they discontinued work on it several updates ago .", "reason": "The verb 'discontinue' means to stop an activity and does not imply causing the object 'work' to move physically.", "label": "false"}
+```

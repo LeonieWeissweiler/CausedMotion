@@ -1,0 +1,4 @@
+0.00029085000000000005
+```jsonl
+{"id": 41, "sentence": "And one PM chatted themselves into the operations area and cut me off on way from the bathroom to the datacenter .", "reason": "This is a positive example because the act of chatting caused the subject to move themselves into the operations area.", "label": "true"}
+```

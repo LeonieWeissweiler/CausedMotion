@@ -1,0 +1,5 @@
+0.00032925
+0.0006585
+```jsonl
+{"id": 263, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while the action of hopping is described, the fence does not move in relation to the yard; it remains stationary and the subject is not moving the fence itself.", "label": "false"}
+```

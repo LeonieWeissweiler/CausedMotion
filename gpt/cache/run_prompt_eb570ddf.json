@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because 'pitched' in this context refers to proposing an idea, which does not involve literal movement to or on the Tank; rather, it is about delivering the idea.", "label": "false"}
+```

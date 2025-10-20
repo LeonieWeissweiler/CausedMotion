@@ -1,0 +1,54 @@
+0.01718875
+0.0343775
+```jsonl
+{"id": 300, "label": false, "reason": "Liking is a state, not a location, so nothing is physically moving."}
+{"id": 124, "label": true, "reason": "The baseball is physically moving towards the leg as a result of being wailed."}
+{"id": 307, "label": false, "reason": "Replicating something from scratch is a process of creation, not motion, so nothing is moving in a literal sense."}
+{"id": 42, "label": false, "reason": "Chatting the ears off is metaphorical and does not involve literal movement of the ears."}
+{"id": 60, "label": false, "reason": "Conditions are an abstract concept and do not involve physical movement."}
+{"id": 192, "label": false, "reason": "The brick is breaking apart, but there is no agent causing it to move in a direction specified by the prepositional phrase."}
+{"id": 432, "label": false, "reason": "Factoring something into a decision is metaphorical and does not involve physical motion."}
+{"id": 268, "label": false, "reason": "Pooping pants is metaphorical and does not involve physical movement of the pants."}
+{"id": 392, "label": true, "reason": "The act of dribbling causes the object (it) to move into the net."}
+{"id": 386, "label": true, "reason": "The act of burping moves alcohol into the mouth."}
+{"id": 499, "label": true, "reason": "The ball is physically moving over the subject as a result of being nipped."}
+{"id": 369, "label": false, "reason": "Blasting music into an ear is metaphorical, as the music is not literally moving."}
+{"id": 497, "label": true, "reason": "The fins are physically moving off of the betta, meeting the requirements of caused motion."}
+{"id": 251, "label": false, "reason": "Specializing yourself in an area is a metaphorical action, not a physical movement."}
+{"id": 113, "label": false, "reason": "Craning a neck at the right angle involves rotation but not literal motion in a specific direction."}
+{"id": 19, "label": true, "reason": "The act of embarking causes the units to move onto the ships."}
+{"id": 226, "label": true, "reason": "Raining hell onto the enemy involves a physical motion of something (e.g., bombs) being dropped onto the enemy."}
+{"id": 118, "label": true, "reason": "Dangling moves the object (it) physically into the mouth."}
+{"id": 474, "label": true, "reason": "Jettisoning causes the crew members to move out of the airlock."}
+{"id": 453, "label": false, "reason": "The ass is wandering by itself, so it does not involve an agent causing movement."}
+{"id": 291, "label": false, "reason": "Hassling someone off the ball is metaphorical and does not involve literal movement of the person."}
+{"id": 428, "label": false, "reason": "Squaring shoulders to a target involves alignment, not literal caused motion of shoulders."}
+{"id": 495, "label": true, "reason": "The action of nipping causes the burning ash to move off the tip."}
+{"id": 380, "label": false, "reason": "Hospitalizing through drinking is metaphorical and does not involve physical motion of the direct object."}
+{"id": 249, "label": false, "reason": "Discriminating good from evil is a cognitive action, not physical movement."}
+{"id": 448, "label": true, "reason": "The water is physically moving down the wall as a result of trickling."}
+{"id": 437, "label": true, "reason": "Sliding it into her pocket involves physical motion of the object into a location."}
+{"id": 27, "label": true, "reason": "Disappearing people off the streets involves physical movement of people being taken away."}
+{"id": 220, "label": false, "reason": "Abducting children under false pretenses describes the manner of abduction, not literal motion under a location."}
+{"id": 361, "label": false, "reason": "Weeping blood in Gethsemane describes secretion, not physical motion of blood in a specific direction."}
+{"id": 86, "label": false, "reason": "Glancing into a mirror describes an action of looking, not physical motion of the subject."}
+{"id": 340, "label": false, "reason": "Baptizing into a church is metaphorical, describing a membership change, not physical motion into a building."}
+{"id": 103, "label": true, "reason": "Marching them to boats involves causing people to move towards boats."}
+{"id": 483, "label": false, "reason": "Struggling oneself out of bed refers to self-movement, not caused motion."}
+{"id": 25, "label": true, "reason": "Disappearing people on a regular basis involves physical movement of people being taken away."}
+{"id": 478, "label": true, "reason": "Hassling someone out of bed involves causing the person to move out of the bed."}
+{"id": 167, "label": true, "reason": "Huddling oneself into a ball involves physically moving the body into the position of a ball."}
+{"id": 452, "label": true, "reason": "The blood is physically moving onto the floor as a result of trickling."}
+{"id": 477, "label": true, "reason": "Clubbing a bird out of the sky involves moving the bird out of a location through a physical action."}
+{"id": 461, "label": false, "reason": "Rotting the flesh off of bones is a biological process, not caused motion."}
+{"id": 221, "label": true, "reason": "Abducting humans through windows involves causing physical movement of the humans."}
+{"id": 418, "label": true, "reason": "The ball is physically moving into the hole as a result of chipping."}
+{"id": 105, "label": true, "reason": "Stumbling oneself into bed involves physically moving into the bed."}
+{"id": 389, "label": false, "reason": "Burping over the shoulder doesn’t involve physical movement into the shoulder."}
+{"id": 90, "label": false, "reason": "Flushing them at home involves a location, but the flushing is an action related to plumbing, not caused motion."}
+{"id": 454, "label": false, "reason": "Staying out of it does not involve physical motion, as 'stay' implies staying in place."}
+{"id": 168, "label": true, "reason": "Huddling oneself into a ball involves physically moving into the position of a ball."}
+{"id": 479, "label": false, "reason": "Hassling people outside of a shop implies bothering them, not causing physical motion."}
+{"id": 351, "label": false, "reason": "Ordaining women to the priesthood is metaphorical and does not involve literal motion."}
+{"id": 48, "label": false, "reason": "Bubbling someone from a distance does not involve physical motion towards a specific location."}
+```

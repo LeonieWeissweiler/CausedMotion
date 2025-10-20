@@ -1,0 +1,5 @@
+0.004170650000000001
+0.008341300000000001
+```
+{"id": 408, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "Although the sentence contains a prepositional phrase 'into tiny pieces', the verb 'chip' is used to indicate breaking the tooth into parts rather than causing a literal spatial movement of the object. The tooth is being altered in its state rather than moved from one location to another.", "label": "false"}
+```

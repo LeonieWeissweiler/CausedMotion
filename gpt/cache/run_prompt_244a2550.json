@@ -1,0 +1,9 @@
+0.0004148249999999999
+0.0008296499999999998
+```jsonl
+{"id": 343, "sentence": "It will struggle itself to death .", "reason": "This is a negative example because death is a state, not a physical location where something can move.", "label": "false"}
+{"id": 107, "sentence": "If you 're constantly looking tired , bored or lazy , it primes people towards that thought .", "reason": "This is a negative example because 'towards that thought' does not indicate a physical movement of the direct object, as it is more about a mental inclination.", "label": "false"}
+{"id": 181, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "This is a positive example because the action of crumbling causes the material (it) to move onto the tobacco.", "label": "true"}
+{"id": 189, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a positive example because the action of dotting involves the direct object moving across the face.", "label": "true"}
+{"id": 83, "sentence": "Also flushing the toilet on an airplane .", "reason": "This is a negative example because the toilet itself is not moving; rather, the action refers to the act of using a toilet, which does not involve physical motion in relation to the prepositional object.", "label": "false"}
+```

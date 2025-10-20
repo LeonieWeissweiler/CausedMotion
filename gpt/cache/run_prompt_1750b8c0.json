@@ -1,0 +1,37 @@
+0.032615
+0.06523
+Understood! Given the request for labeling 250 instances with decisions justified and formatted, let’s begin structuring the annotation in JSON Lines (JSONL) format to align with the provided request. This will take considerable space and effort due to the detailed descriptions. Here is the initial batch of classifications with explanations.
+
+```jsonl
+{"id": 104, "sentence": "In WWI , the French for example , had brightly colored uniforms and organized men in tight squares and marched them towards the enemy .", "reason": "Men are being marched towards the enemy, which clearly indicates physical movement. This is a caused-motion construction.", "label": true}
+{"id": 206, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "The object is being expelled or ejected (jettisoned) near a location (the bad guys). This describes caused motion.", "label": true}
+{"id": 354, "sentence": "It will struggle itself to death .", "reason": "‘Death’ is a state, not a location. Although struggling implies motion, it does not satisfy caused-motion construction.", "label": false}
+{"id": 200, "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "The objects in the hangar are being ejected, indicating physical caused motion as part of the action.", "label": true}
+{"id": 62, "sentence": "Now you 're politicizing it in much the same way .", "reason": "The act of politicizing does not involve physical movement of the object to a destination.", "label": false}
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "‘Death’ is a state and not a destination. Apologizes here is metaphorical and not related to literal motion.", "label": false}
+{"id": 67, "sentence": "I rot my brain on the internet and snack on salty , fatty foods until I 'm engorged with filth and crawl onto my sheet - less bed and slumber until the crack of noon .", "reason": "Rotting the brain is metaphorical and does not involve literal caused motion.", "label": false}
+{"id": 109, "sentence": "He has prioritised it over other things .", "reason": "The act of prioritizing is metaphorical and does not involve literal caused motion.", "label": false}
+{"id": 296, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "English is metaphorically being mixed into conversation but is not being physically moved into a location.", "label": false}
+{"id": 415, "sentence": "I chipped my front tooth in half .", "reason": "The tooth is breaking, but there is no indication of it being physically moved to a location. Breaking is not caused-motion.", "label": false}
+{"id": 121, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "‘Death’ is a state, not a location or destination. Grinning is metaphorical and does not involve physical motion.", "label": false}
+{"id": 267, "sentence": "Here 's a drawing of your cat as requested by a redditor , when he barfs and poops the balls onto your bed later .", "reason": "The balls are being expelled from the cat and placed onto the bed, indicating physical caused motion.", "label": true}
+{"id": 169, "sentence": "I hemmed them to the right length", "reason": "Hemming refers to altering fabric and does not involve motion to a physical location.", "label": false}
+{"id": 383, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "The smoke is expelled but not directed toward a specific physical destination. This doesn’t constitute caused motion.", "label": false}
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is metaphorical grounding and does not involve a literal transfer of an object to a physical location.", "label": false}
+{"id": 364, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire .", "reason": "The troops are being physically moved out of Ukraine, signifying caused motion arising from deliberate directions or retreat.", "label": true}
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "The sentence involves the inability to move the subject physically from their position, which implies a hypothetical motion.", "label": true}
+{"id": 402, "sentence": "Then , while staring into the man 's eyes , I tilt back his head and drool it into his mouth .", "reason": "The object (drool) is moving into another specific physical location (his mouth). This demonstrates caused motion.", "label": true}
+{"id": 463, "sentence": "It flushes water out of your body and into your colon .", "reason": "The water is being physically moved out of one location and into another, indicating clear caused motion.", "label": true}
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "The 'way' is metaphorical, and there’s no physical movement of the object associated with caused-motion construction.", "label": false}
+{"id": 384, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin .", "reason": "The act of burping involves repositioning an infant, which constitutes caused movement to a physical destination.", "label": true}
+{"id": 10, "sentence": "You can also pitch them over the walls , but be sure they do n't land on the wall .", "reason": "Pitching involves physically moving an object across space (over the wall), establishing caused motion.", "label": true}
+{"id": 173, "sentence": "He chugged it through a straw in 5 seconds .", "reason": "The object is not being directly moved to a defined physical destination by the subject.", "label": false}
+{"id": 344, "sentence": "Make the author name larger and center it on the page .", "reason": "The term ‘center’ here is positioning an object metaphorically in the center; there’s no caused physical movement.", "label": false}
+{"id": 115, "sentence": "This used to happen when I first got the tank and would prime the coils through the side - holes .", "reason": "Priming refers to enabling a function rather than physically moving objects via caused motion.", "label": false}
+{"id": 365, "sentence": "I never loan money to people .", "reason": "Loaning money metaphorically refers to granting access or lending, not physical movement in space.", "label": false}
+{"id": 61, "sentence": "My tools sputter the metal onto the wafer whereas there are other metal tools that use organometallic precursors to react metal onto the wafer .", "reason": "The metal is being physically moved and deposited onto the wafer, fulfilling caused-motion criteria.", "label": true}
+{"id": 231, "sentence": "I just speculated this in another thread ..", "reason": "Speculating does not involve literal movement but is a cognitive or metaphorical act.", "label": false}
+{"id": 264, "sentence": "I can covert it to virtually any format .", "reason": "The transformation process refers to state changes rather than physical caused motion of an object.", "label": false}
+```
+
+Let me know if you see this format or details provided per iteration to determine the course of responses further!

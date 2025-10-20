@@ -1,0 +1,5 @@
+0.00033210000000000005
+0.0006642000000000001
+```jsonl
+{"id": 330, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because the sentence describes indulging someone in a fantasy, which does not involve any physical movement of the direct object 'you' towards or into the prepositional object 'fantasy.' Rather, it refers to a state or experience rather than a literal motion.", "label": "false"}
+```

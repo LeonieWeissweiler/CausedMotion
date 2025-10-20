@@ -1,0 +1,10 @@
+0.0036261500000000003
+0.007252300000000001
+```json
+{
+  "id": 186,
+  "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .",
+  "reason": "The verb 'dot' here does not imply causing the direct object to move in a literal spatial direction; it means marking or placing dots, and the prepositional phrase 'in sight' indicates a spatial area rather than a destination. Hence, the sentence does not describe a caused-motion construction.",
+  "label": "false"
+}
+```

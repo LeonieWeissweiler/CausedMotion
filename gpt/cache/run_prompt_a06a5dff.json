@@ -1,0 +1,4 @@
+0.00033397499999999997
+```jsonl
+{"id": 479, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night .", "reason": "This is a negative example because although the drunken assholes are hassling people, the action does not represent a movement of the direct object 'people' into a destination; instead, it describes a state of disturbance rather than a physical movement.", "label": "false"}
+```

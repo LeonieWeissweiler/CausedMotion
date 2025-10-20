@@ -1,0 +1,4 @@
+0.00033397499999999997
+```jsonl
+{"id": 449, "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them .", "reason": "This is a negative example because the water is not moving over them; rather, it is being trickled onto them while they are stationary. The preposition 'over' does not indicate movement in this context.", "label": "false"}
+```

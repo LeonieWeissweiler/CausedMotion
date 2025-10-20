@@ -1,0 +1,5 @@
+0.00032377500000000005
+0.0006475500000000001
+```jsonl
+{"id": 73, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "This is a positive example because the action of squatting the bike implies causing the bike to move up the hill.", "label": "true"}
+```

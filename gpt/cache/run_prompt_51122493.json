@@ -1,0 +1,4 @@
+0.000333
+```jsonl
+{"id": 325, "sentence": "You do know that in MGS1 the Codec is described as just vibrating small bones inside your ear , right ... ?", "reason": "This is a negative example because the vibrating bones are not moving to a different location; rather, they are only described as vibrating within the ear, which is a state, not a direction of motion.", "label": "false"}
+```

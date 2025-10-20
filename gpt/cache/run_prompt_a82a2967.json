@@ -1,0 +1,5 @@
+0.00033067499999999995
+0.0006613499999999999
+```jsonl
+{"id": 52, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This is a negative example because the sentence discusses foraging as a concept and food being foraged is not an indication of the food physically moving in a specific direction within Alabama.", "label": "false"}
+```

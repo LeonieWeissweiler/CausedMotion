@@ -1,0 +1,5 @@
+0.000333525
+0.00066705
+```jsonl
+{"id": 66, "sentence": "Tried to squat 100 kg in the gym without any help or spotter .", "reason": "This is a negative example because 'squat' in this context describes an action of lifting rather than causing the kg to move to or from a specific location. The 'kg' does not physically move; it is a weight being lifted in a stationary position.", "label": false}
+```

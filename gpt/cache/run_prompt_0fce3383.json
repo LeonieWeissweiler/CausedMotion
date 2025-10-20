@@ -1,0 +1,5 @@
+0.00033329999999999997
+0.0006665999999999999
+```jsonl
+{"id": 57, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because the 'way' does not refer to a physical object that can move, and the prepositional phrase 'in the game' indicates the context of action rather than a destination for motion. No literal movement is described.", "label": "false"}
+```

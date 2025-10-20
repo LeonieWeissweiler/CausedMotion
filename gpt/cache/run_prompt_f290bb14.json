@@ -1,0 +1,5 @@
+0.00033134999999999995
+0.0006626999999999999
+```jsonl
+{"id": 108, "sentence": "You dangled it in front of me .", "reason": "This is a negative example because while 'you dangled it' suggests movement, the prepositional phrase 'in front of me' does not indicate a destination; rather, it indicates a position relative to 'me' without suggesting motion to a discrete location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000337875
+```jsonl
+{"id": 330, "sentence": "It 'd also be nice to have another player apart from Ramsey and Özil ( Elneny when he plays ) actually show for the ball to progress it up the pitch .", "reason": "This is a negative example because while 'progress' suggests a movement of the ball, 'up the pitch' is indicating a direction rather than a destination of physical movement, making it a non-literal situation.", "label": "false"}
+```

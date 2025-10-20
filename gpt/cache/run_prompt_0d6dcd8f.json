@@ -1,0 +1,4 @@
+0.0003264
+```jsonl
+{"id": 178, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because the sentence is about progress in a metaphorical sense, and 'funeral' is not a literal object being moved to a physical destination at 'time'.", "label": "false"}
+```

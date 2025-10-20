@@ -1,0 +1,8 @@
+0.00041129999999999997
+```jsonl
+{"id": 316, "sentence": "When Ibn Sina pioneered many advances in medicine in the 11th century , they were not from the Qur'an and Sunnah .", "reason": "This is a negative example because 'pioneered' refers to making advancements or innovations, but it does not imply physical movement of the direct object 'advances'; hence, there is no caused motion.", "label": "false"}
+{"id": 321, "sentence": "This causes bubbles to float up through the stone when vibrating it into place .", "reason": "This is a positive example because the action of 'vibrating' is causing 'bubbles' to move upwards through the stone, indicating a literal motion directed by the verb.", "label": "true"}
+{"id": 424, "sentence": "Cop said he had to inventory everything in my car before he had it towed because I was driving an unregistered vehicle without a license .", "reason": "This is a negative example because 'inventory' describes the act of taking stock of items, but does not involve any movement of the direct object 'everything'; no caused motion is implied.", "label": "false"}
+{"id": 150, "sentence": "I peer my head down the stairs and see the man .", "reason": "This is a negative example because 'peer' refers to the action of looking and does not imply any physical movement of 'head' down the stairs; thus, no caused motion is present.", "label": "false"}
+{"id": 282, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "This is a negative example because 'rust' refers to a process or state that affects the car, but does not indicate literal motion of the car to the 'bone'; hence, it does not satisfy the caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.000407625
+```jsonl
+{"id": 162, "sentence": "No control is fucking necessarry , you EVACUATE the building THATS standard procedure in most places , not huddle everyone in a fucking corner like there 's a gunman on the loose , ABSOLUTELY absurd .", "reason": "This is a negative example because 'huddle' does not indicate motion towards a specific location; rather, it describes a positioning of people together in a specific area (the corner), which does not imply movement.", "label": "false"}
+{"id": 319, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because 'vibrate' does not indicate a movement of the eyes to a location; it describes a motion that is not directed towards a destination.", "label": "false"}
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because while 'wander' indicates movement, there is no direct object mentioned and thus does not fit the definition of the caused-motion construction.", "label": "false"}
+{"id": 450, "sentence": "Use one of these pumps to trickle water from the main tank into the flask - probably would be enough to turn it over slowly , and keep the water fresh .", "reason": "This is a positive example because the verb 'trickle' conveys that water is being moved from one place (the tank) to another (the flask), indicating a literal motion.", "label": "true"}
+{"id": 20, "sentence": "This has now embarked me on a journey to cover my arm in jewelry .", "reason": "This is a negative example because 'embark' refers to starting a journey and does not cause any literal movement of an object to a location.", "label": "false"}
+```

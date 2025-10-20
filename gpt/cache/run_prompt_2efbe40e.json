@@ -1,0 +1,5 @@
+0.000329025
+0.00065805
+```jsonl
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' does not denote a physical motion caused by an agent. Rather, it implies a state or change of existence without a specified destination, which disqualifies it from being a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032722499999999994
+```jsonl
+{"id": 365, "sentence": "I never loan money to people .", "reason": "This is a negative example because while money is being loaned, it does not indicate any physical movement of the money to the people. It describes a transaction that does not involve literal motion in the physical sense.", "label": false}
+```

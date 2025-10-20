@@ -1,0 +1,5 @@
+0.0036014000000000007
+0.007202800000000001
+```jsonl
+{"id": 443, "sentence": "You stay the hell out of it .", "reason": "This sentence is not a caused-motion construction because the verb 'stay' does not cause the direct object to move in the direction specified by the prepositional phrase. Instead, it indicates remaining in a static position. Additionally, 'the hell' is used as an intensifier rather than a literal object to be moved.", "label": "false"}
+```

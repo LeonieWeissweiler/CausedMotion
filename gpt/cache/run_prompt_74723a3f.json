@@ -1,0 +1,5 @@
+0.004660150000000001
+0.009320300000000002
+```
+{"id": 480, "sentence": "The prices are propped up by huge cartels ( DeBeers is the largest company ) that buy up every rock that sees the light of day and they trickle them out to the public to keep supply down.", "reason": "This sentence describes cartels causing the rocks (direct object) to move 'out to the public' (direction provided by the prepositional phrase). The verb 'trickle' indicates a physical, controlled movement of the rocks, fitting the criteria of a caused-motion construction.", "label": "true"}
+```

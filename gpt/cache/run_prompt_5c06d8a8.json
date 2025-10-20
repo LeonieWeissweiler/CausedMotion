@@ -1,0 +1,4 @@
+0.00032790000000000006
+```jsonl
+{"id": 372, "sentence": "  he blasted his horn at me !", "reason": "This is a negative example because while the horn may be producing sound, it does not represent physical movement towards the speaker, and 'at' does not indicate a destination of movement for the direct object 'horn'.", "label": false}
+```

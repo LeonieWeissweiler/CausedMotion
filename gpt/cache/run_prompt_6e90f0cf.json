@@ -1,0 +1,5 @@
+0.000326175
+0.00065235
+```jsonl
+{"id": 43, "sentence": "Why would you bubble it in the first place ?", "reason": "This is a negative example because the act of bubbling does not indicate movement into a physical location; 'in the first place' describes a context rather than a destination for movement.", "label": "false"}
+```

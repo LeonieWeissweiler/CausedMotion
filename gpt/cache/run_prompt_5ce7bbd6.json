@@ -1,0 +1,9 @@
+0.0004107
+0.0008214
+```jsonl
+{"id": 425, "sentence": "Did you tether it to the ground ?", "reason": "This is a positive example because the action of tethering involves securing 'it' to the ground, indicating a movement towards the ground.", "label": "true"}
+{"id": 345, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'way' does not indicate a physical movement; it refers to a manner of proceeding, not a literal destination.", "label": "false"}
+{"id": 89, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because 'march' indicates a movement of 'us' into the context of war, suggesting a literal directional movement.", "label": "true"}
+{"id": 426, "sentence": "She slides it into her own pocket .", "reason": "This is a positive example because 'slide' denotes the physical movement of 'it' towards the pocket, thereby indicating an action that causes movement.", "label": "true"}
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' does not represent a physical movement; rather, it implies a state change and does not convey motion to a location.", "label": "false"}
+```

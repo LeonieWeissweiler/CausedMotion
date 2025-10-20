@@ -1,0 +1,5 @@
+0.00032392499999999997
+0.0006478499999999999
+```jsonl
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because grounding in reality refers to establishing a basis or context, which does not involve any physical movement of the direct object 'it.'", "label": false}
+```

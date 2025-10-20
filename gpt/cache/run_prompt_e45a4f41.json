@@ -1,0 +1,4 @@
+0.000351975
+```jsonl
+{"id": 241, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned .", "reason": "This is a negative example because while the verb 'stall' indicates a form of delay or blockage, it does not imply a literal motion of the direct object 'Parliament' in the direction indicated by 'over'. Rather, 'over' refers to the issue of demonetisation, which does not constitute a physical location or movement. Therefore, it does not fit the criteria for a caused-motion construction.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00029317499999999996
+```jsonl
+{"id": 372, "sentence": "  he blasted his horn at me !", "reason": "This is a negative example because blasting a horn does not cause the horn itself to move to a physical location; instead, it's an action that produces sound directed towards the speaker, but not a literal motion of the direct object to a destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 487, "sentence": "My father and I were pitch forking hay onto a back of a truck and at the right moment , I looked up at the exact thing you described .", "reason": "This is a positive example because the action of pitchforking causes the hay to move onto the back of the truck.", "label": true}
+```

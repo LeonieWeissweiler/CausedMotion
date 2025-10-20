@@ -1,0 +1,5 @@
+0.0003342
+0.0006684
+```jsonl
+{"id": 408, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because chipping refers to breaking or fragmenting something into smaller parts, which does not involve physical movement of the object 'it' in a directed manner toward 'pieces'. Instead, it describes a process where the state of the object changes.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000324225
+0.00064845
+```jsonl
+{"id": 446, "sentence": "I forage bagels out of the dumpster at Einstein 's on 1500 East .", "reason": "This is a positive example because foraging causes the bagels to move out of the dumpster.", "label": true}
+```

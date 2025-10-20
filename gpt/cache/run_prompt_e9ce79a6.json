@@ -1,0 +1,5 @@
+0.0031405000000000005
+0.006281000000000001
+```
+{"id": 322, "sentence": "You generalized it to everyone .", "reason": "The verb 'generalize' in this sentence does not cause a literal physical movement of the object 'it' in the direction indicated by 'to everyone'. Instead, it conveys the act of making an abstract or conceptual generalization, not a physical motion.", "label": "false"}
+```

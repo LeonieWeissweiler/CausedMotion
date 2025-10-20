@@ -1,0 +1,5 @@
+0.00313445
+0.0062689
+```jsonl
+{"id": 10, "sentence": "You can also pitch them over the walls , but be sure they do n't land on the wall .", "reason": "This is a positive example because 'pitch' implies throwing, which causes the objects to move over the walls, fulfilling the criteria for literal caused motion.", "label": "true"}
+```

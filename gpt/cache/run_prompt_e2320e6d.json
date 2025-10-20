@@ -1,0 +1,4 @@
+0.00034140000000000006
+```jsonl
+{"id": 470, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a negative example because 'curb stomping' refers to a violent action but doesn't actually imply that the 'dude' is moving to a physical location outside of the bar. The action describes a process of causing harm rather than a direct movement of the object to a destination.", "label": "false"}
+```

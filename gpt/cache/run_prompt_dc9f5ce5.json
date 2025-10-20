@@ -1,0 +1,5 @@
+0.00354915
+0.0070983
+```
+{"id": 84, "sentence": "Nearly startled me off my bike , cunt .", "reason": "The verb 'startle' is used in a way that causes the direct object 'me' to move 'off my bike', indicating a literal movement caused by the startling, hence fitting the caused-motion construction.", "label": "true"}
+```

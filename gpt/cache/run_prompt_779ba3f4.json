@@ -1,0 +1,4 @@
+0.00033165
+```jsonl
+{"id": 285, "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes .", "reason": "This is a negative example because the logos are being embroidered onto the shirt, but they are not moving to the shirt; rather, they are being applied or created on its surface.", "label": "false"}
+```

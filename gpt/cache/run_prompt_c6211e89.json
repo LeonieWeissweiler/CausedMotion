@@ -1,0 +1,54 @@
+0.00035767499999999995
+```csv
+id,label,reason
+303,False,The sentence discusses a hypothesis about commuting tools, not literal motion.
+103,True,The verb "marching" implies causing the direct object "them" to move to "boats."
+60,False,The sentence involves a chemical reaction, not literal motion of an object.
+172,True,"Chug" indicates causing the direct object "it" to move on the spot."
+507,False,"Giggling" does not indicate literal movement of an object.
+361,False,"Wept" refers to an emotional state, not literal motion.
+17,False,The phrase "wander the streets" describes an event without a specific directed motion of an object.
+257,True,"Unleashed" implies causing "hell" to move towards "them."
+20,False,"Embarked" in this context does not indicate causing an object to move.
+130,False,The sentence describes testing without literal motion of an object.
+217,True,"Kidnap" and "abduct" suggest causing children to move to another country.
+339,False,"Worked on" and "debut" do not indicate causing specific movement of an object.
+435,False,"Supersede" does not refer to literal motion.
+384,False,Spit-up is not a literal cause-movement situation.
+462,False,"Startles" describes an emotional response, not motion.
+149,False,"Stomp" here doesn't imply causing the cleat (object) to move literally.
+12,False,"Pitch" does not indicate causing an object to move in a literal sense.
+319,False,"Vibrate" does not describe a literal motion of an object through an action.
+370,True,"Blast" implies causing something to move "into space."
+362,False,"Cauterized" refers to a medical procedure, not a literal motion.
+247,True,"Club" indicates causing a direct object (her) to move across the face.
+447,False,This sentence does not involve literal motion causing an object to move.
+188,False,"Crumble" suggests an action but lacks directional motion involving a clear object.
+478,True,"Hassle" indicates causing you (object) to move out of bed.
+14,True,"Pitched" indicates causing the cake to receive an object from the cream ale.
+489,False,"Spiral" is metaphorical and does not indicate caused motion of an object.
+75,False,This describes an attempt at weightlifting without direct caused motion.
+444,False,"Wire" indicates an action but does not imply motion of an object in context.
+39,False,"Accustom" lacks direct movement and is metaphorical.
+253,False,The sentence discusses contamination which involves neither direct objects nor motion.
+508,False,"Giggling" does not indicate literal movement of a direct object.
+409,False,"Spirals" lacks a clear subject causing motion of an object.
+265,False,"Poop" does not indicate direct movement of an object in context.
+279,True,"Cheerleading" implies causing the media to move (metaphorically) into "war."
+187,False,"Chop" does not indicate a motion with direction involving an object.
+178,False,"Occurs" describes an event rather than a caused motion.
+455,True,"Budge" indicates causing the crates to move out of the way.
+418,True,"Skulled" and "chipped" describe actions causing the ball to move into a hole.
+480,False,"Thinned" does not indicate literal movement.
+240,False,"Train" here lacks direct object movement in a literal sense.
+200,True,"Jettison" implies causing everything in the hangar to move away.
+237,False,"Reverted" does not suggest literal motion in context.
+291,True,"Hassle" implies causing movement "off the ball."
+99,True,"March" indicates a movement of "it" down the field.
+351,False,"Ordain" does not refer to motion but to a process.
+375,False,"Cooled" does not involve movement of a physical object.
+42,False,"Chats" does not indicate caused motion.]
+15,False,"Wander" lacks a clear direct object causing motion.
+317,False,"Partnered" does not imply literal motion of a direct object.
+323,False,"Vibrating" does not refer to an object moving in a clear direction.
+```

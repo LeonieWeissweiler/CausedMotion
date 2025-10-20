@@ -1,0 +1,4 @@
+0.00033705000000000003
+```jsonl
+{"id": 250, "sentence": "If you time yourself in the shower and force yourself to develop order you do everything in , it 's hard to break the habit once it 's formed .", "reason": "This is a negative example because 'in the shower' is a location, but 'time yourself' does not imply any movement; it describes a state rather than an action involving moving an object to a destination.", "label": "false"}
+```

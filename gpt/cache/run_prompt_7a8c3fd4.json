@@ -1,0 +1,5 @@
+0.0003303
+0.0006606
+```jsonl
+{"id": 354, "sentence": "I never loan money to people .", "reason": "This is a negative example because the verb 'loan' does not indicate a physical movement of the direct object 'money' in the direction of the prepositional object 'people'; instead, it refers to the act of giving or allowing someone to use money temporarily.", "label": "false"}
+```

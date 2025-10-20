@@ -1,0 +1,5 @@
+0.00469425
+0.0093885
+```
+{"id": 443, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This sentence describes a financial transaction rather than a literal physical movement of money through a location. The action of wiring money does not cause the money to physically move from one place to another in the spatial sense required by the caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000330975
+0.00066195
+```jsonl
+{"id": 318, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "This is a negative example because 'progresses you towards your goals' refers to a figurative sense of advancement and does not indicate literal movement to a physical location. The direct object 'you' is not moving in a physical sense.", "label": "false"}
+```

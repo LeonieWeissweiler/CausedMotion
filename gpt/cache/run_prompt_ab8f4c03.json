@@ -1,0 +1,7 @@
+0.000156675
+0.00031335
+```jsonl
+{"id": 475, "sentence": "Probably something like \" You should drool the beer out of your mouth onto your shirt bro \"", "reason": "This is a positive example because the act of drooling causes the beer to move from the mouth onto the shirt, which describes a literal motion.", "label": "true"}
+{"id": 219, "sentence": "\" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss \"", "reason": "This is a positive example because the verb 'rain' suggests that the acid moves down into the throat, indicating a literal motion.", "label": "true"}
+{"id": 456, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?\"", "reason": "This is a negative example because 'nod' does not cause the agreement to move; it indicates acknowledgment rather than physical motion.", "label": "false"}
+```

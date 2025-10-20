@@ -1,0 +1,5 @@
+0.000333525
+0.00066705
+```jsonl
+{"id": 498, "sentence": "Funny idea , but they overdid the hell out of it .", "reason": "This is a negative example because 'hell' is not a physical object that can move in a literal sense; rather, it refers to a state of intensity or extent in this context, and the phrase 'out of it' does not indicate a physical motion or destination.", "label": "false"}
+```

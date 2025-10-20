@@ -1,0 +1,4 @@
+0.00033015
+```jsonl
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because 'in paper towels' is not a location where the direct object (they) is moving; it describes the method or condition under which they are sprouting, rather than indicating physical movement.", "label": "false"}
+```

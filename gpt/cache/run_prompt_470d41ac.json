@@ -1,0 +1,4 @@
+0.000296325
+```jsonl
+{"id": 295, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because tanning refers to a process that transforms the state of the hides into leather, but does not involve literal movement from one location to another. The hides are not moving into leather; rather, they are being changed into a different material.", "label": "false"}
+```

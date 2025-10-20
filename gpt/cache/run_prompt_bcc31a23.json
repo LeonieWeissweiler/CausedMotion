@@ -1,0 +1,5 @@
+0.0037268
+0.0074536
+```
+{"id": 280, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "The sentence describes a chemical process (rusting) rather than a literal physical movement of the direct object 'it'. The phrase 'from the inside out' indicates the manner in which rust forms rather than representing a spatial trajectory caused by an agent.", "label": "false"}
+```

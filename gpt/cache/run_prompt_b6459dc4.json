@@ -1,0 +1,4 @@
+0.000324375
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a positive example because the verb 'dribble' implies that the air is being caused to move out of the ball.", "label": "true"}
+```

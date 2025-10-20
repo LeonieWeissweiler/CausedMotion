@@ -1,0 +1,5 @@
+0.00032760000000000005
+0.0006552000000000001
+```jsonl
+{"id": 248, "sentence": "I unleashed hell on them .", "reason": "This is a negative example because 'unleashing hell' does not imply a physical movement of the direct object 'hell' towards the prepositional object 'them', but rather a metaphorical action or effect.", "label": "false"}
+```

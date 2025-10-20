@@ -1,0 +1,5 @@
+0.0032851500000000006
+0.006570300000000001
+```
+{"id": 190, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "This is a positive instance because the agent is causing the hash (it) to move onto the tobacco by applying the action 'crumble' in the direction indicated by 'onto'.", "label": "true"}
+```

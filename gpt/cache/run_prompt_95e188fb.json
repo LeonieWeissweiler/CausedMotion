@@ -1,0 +1,8 @@
+0.00040192499999999997
+```jsonl
+{"id": 176, "sentence": "My standard trans Ranger could chug itself up a hill on its own with no throttle applied if you gently released the clutch .", "reason": "This is a positive example because the verb 'chug' suggests that the subject (itself) is causing motion up the hill.", "label": true}
+{"id": 433, "sentence": "This is why we adjudicate cases in independent courts , not in the court of public opinion , or god forbid Reddit .", "reason": "This is a negative example because the verb 'adjudicate' does not imply physical movement of the direct object (cases) to a location (court); it refers to a process or action that does not involve actual motion.", "label": false}
+{"id": 183, "sentence": "God uses the tough times to conform us to His image .", "reason": "This is a negative example because the verb 'conform' does not involve any physical movement; it refers to a process of change rather than a literal movement towards a location.", "label": false}
+{"id": 49, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because 'bubble' does not imply moving the direct object (it) to a location; it refers to a state of mixing or interacting with the liquid, not a literal motion.", "label": false}
+{"id": 194, "sentence": "And then I dot foundation on my face and blend it out .", "reason": "This is a negative example because 'dot' does not cause foundation to move to a location; instead, it describes applying foundation onto the face without implying motion.", "label": false}
+```

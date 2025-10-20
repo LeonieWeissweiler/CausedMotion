@@ -1,0 +1,5 @@
+0.00033465
+0.0006693
+```jsonl
+{"id": 439, "sentence": "Use one of these pumps to trickle water from the main tank into the flask - probably would be enough to turn it over slowly , and keep the water fresh .", "reason": "This is a negative example because while water is trickling from the tank, it does not involve literal motion where an agent causes the water to physically move into the flask.", "label": false}
+```

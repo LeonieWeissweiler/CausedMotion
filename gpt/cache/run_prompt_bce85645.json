@@ -1,0 +1,5 @@
+0.003135
+0.00627
+```
+{"id": 218, "sentence": "The resulting explosion would rain radioactive debris over a wide area.", "reason": "This sentence presents the explosion as causing the movement of radioactive debris (the direct object) in the direction expressed by the prepositional phrase 'over a wide area', fulfilling the criteria for a caused-motion construction.", "label": "true"}
+```

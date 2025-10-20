@@ -1,0 +1,14 @@
+0.0005368500000000001
+0.0010737000000000001
+```jsonl
+{"id": 129, "sentence": "I nodded my face onto my keyboard .", "reason": "This is a positive example because the action of nodding causes the face to move onto the keyboard.", "label": "true"}
+{"id": 162, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This is a negative example because the action of chugging affects the beer but does not denote physical motion of the beer away from the bottle.", "label": "false"}
+{"id": 223, "sentence": "You can quite literally party yourself to death .", "reason": "This is a negative example because 'to death' indicates a state rather than a physical movement destination for 'yourself'.", "label": "false"}
+{"id": 41, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because 'chats the ears off' is an idiomatic expression meaning to talk excessively, not implying any literal motion.", "label": "false"}
+{"id": 278, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because 'hassling' does not involve a literal motion or movement of the direct object, which is 'me'.", "label": "false"}
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because 'appeal it' does not indicate a physical motion of the direct object towards the court, but rather a legal process.", "label": "false"}
+{"id": 434, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "This is a positive example because the water is literally moving into his mouth.", "label": "true"}
+{"id": 68, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because while 'squat' indicates an action by the subject, it does not imply that the direct object 'pounds' is moving anywhere literally.", "label": "false"}
+{"id": 227, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because 'profiling' does not imply any physical movement of the direct object 'Muslims' within or towards 'airports'.", "label": "false"}
+{"id": 151, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "This is a negative example because 'lounges' indicates a state of being and does not denote movement of 'himself' toward 'bed.'", "label": "false"}
+```

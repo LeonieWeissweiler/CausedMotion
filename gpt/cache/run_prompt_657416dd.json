@@ -1,0 +1,4 @@
+0.000334125
+```jsonl
+{"id": 154, "sentence": "He gasps and blushes a small smile on his face .", "reason": "This is a negative example because 'blush' in this context describes an emotional reaction that results in a smile appearing on his face, rather than causing the smile to move to a different location. The smile itself is not moving; it's simply a change of state on the face.", "label": "false"}
+```

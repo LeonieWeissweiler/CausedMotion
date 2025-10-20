@@ -1,0 +1,10 @@
+0.0036872000000000007
+0.0073744000000000014
+```
+{
+  "id": 277,
+  "sentence": "3 ) To size the image to the size of the screenshot , you have to do lame shit like first set the blank image 's size to 1x1 and then paste .",
+  "reason": "The verb 'size' here is used in the sense of adjusting or setting dimensions, not causing the image to physically move to a new location. The prepositional phrase 'to the size of the screenshot' denotes a target dimension rather than a spatial destination. Thus, this does not match the caused-motion construction.",
+  "label": "false"
+}
+```

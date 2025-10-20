@@ -1,0 +1,4 @@
+0.00032347500000000004
+```jsonl
+{"id": 199, "sentence": "He picked up the tree and jettisoned it into space .", "reason": "This is a positive example because the action of jettisoning causes the object to move into space.", "label": "true"}
+```

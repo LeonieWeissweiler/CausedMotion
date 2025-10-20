@@ -1,0 +1,5 @@
+0.000334275
+0.00066855
+```jsonl
+{"id": 138, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because 'within 15 minutes' indicates a time frame and does not refer to a physical location; therefore, the teams are not being moved to a specific place.", "label": "false"}
+```

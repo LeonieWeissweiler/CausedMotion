@@ -1,0 +1,5 @@
+0.00032805000000000003
+0.0006561000000000001
+```jsonl
+{"id": 162, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This is a negative example because chugging implies consumption rather than causing movement; the beer is not moving away from the bottle in a physical or directional sense, it is being drunk.", "label": "false"}
+```

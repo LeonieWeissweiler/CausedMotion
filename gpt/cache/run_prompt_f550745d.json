@@ -1,0 +1,5 @@
+0.00032445
+0.0006489
+```jsonl
+{"id": 223, "sentence": "You can quite literally party yourself to death .", "reason": "This is a negative example because death is a state, not a destination of physical movement, so the subject did not move but rather changed state.", "label": "false"}
+```

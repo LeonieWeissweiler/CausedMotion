@@ -1,0 +1,5 @@
+0.0035772000000000004
+0.007154400000000001
+```
+{"id": 120, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "The sentence describes 'glowed orange' as a state of emitting light or color rather than causing an object to physically move towards somewhere. The verb glow is not a motion-inducing action, so it does not fulfill the criteria for a caused-motion construction.", "label": "false"}
+```

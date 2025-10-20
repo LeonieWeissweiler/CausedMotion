@@ -1,0 +1,4 @@
+0.000294075
+```jsonl
+{"id": 434, "sentence": "He premises the question on the assumption that it is ecologically feasible.", "reason": "This is a negative example because the verb 'premise' does not indicate any physical motion of the direct object (question). Instead, it describes a relation based on an assumption, which does not involve movement or direction.", "label": "false"}
+```

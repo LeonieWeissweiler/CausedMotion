@@ -1,0 +1,5 @@
+0.0003309
+0.0006618
+```jsonl
+{"id": 144, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because blushing is a change of state (color) and does not involve the literal movement of the direct object (red) in a physical or spatial sense. The sentence describes an emotional reaction rather than motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000335625
+0.00067125
+```jsonl
+{"id": 457, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a positive example because the act of curb stomping indicates that the football team is causing the dude to move (or fall) outside of the bar, reflecting a literal motion.", "label": "true"}
+```

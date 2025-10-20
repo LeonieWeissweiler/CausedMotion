@@ -1,0 +1,5 @@
+0.004369200000000001
+0.008738400000000002
+```
+{"id": "176", "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a positive example because the action of crumbling causes the objects to move into the bowl, thus satisfying the caused-motion construction.", "label": "true"}
+```

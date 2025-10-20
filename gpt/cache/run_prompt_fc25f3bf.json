@@ -1,0 +1,5 @@
+0.000326325
+0.00065265
+```jsonl
+{"id": 79, "sentence": "I flush the toilet in public restrooms.", "reason": "This is a negative example because the toilet is not moving, it stays in place while being flushed, and 'in public restrooms' specifies the location rather than a direction of movement.", "label": false}
+```

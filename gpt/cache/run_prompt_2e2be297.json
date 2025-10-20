@@ -1,0 +1,4 @@
+0.0002982
+```jsonl
+{"id": 221, "sentence": "I 'd secretly abduct humans through their bedroom windows and perform sexual acts on them when they are half conscious while showing them a picture of an owl .", "reason": "This is a positive example because the verb 'abduct' implies that the agent is causing the humans to move from their location (inside the bedroom) through the window to another location.", "label": "true"}
+```

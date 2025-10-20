@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor.", "reason": "This is a negative example because while blood is described as moving onto the floor, the action of 'weeping' is metaphorical and not a literal movement caused by an agent; thus, it does not fit the caused-motion construction.", "label": "false"}
+```

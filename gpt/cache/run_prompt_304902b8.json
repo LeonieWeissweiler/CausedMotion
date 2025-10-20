@@ -1,0 +1,5 @@
+0.00032572499999999996
+0.0006514499999999999
+```jsonl
+{"id": 203, "sentence": "They fine you on the spot .", "reason": "This is a negative example because being fined is not a physical movement to a location, but rather a legal or financial action, implying a change of state rather than a literal movement.", "label": "false"}
+```

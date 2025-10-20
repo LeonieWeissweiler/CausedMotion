@@ -1,0 +1,6 @@
+0.004213
+0.008426
+```
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "Although the verb 'revolve' typically suggests physical rotation, in this sentence it is used metaphorically to indicate thinking or contemplating about the Wheel in one's mind. The movement implied here is not literal physical motion.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "In this sentence, 'progress' is used abstractly to mean advancing a situation (dating), rather than causing a literal physical movement of an object in a spatial direction. The motion is metaphorical.", "label": "false"}
+```

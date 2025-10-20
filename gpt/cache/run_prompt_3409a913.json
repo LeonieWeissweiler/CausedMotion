@@ -1,0 +1,5 @@
+0.0003315
+0.000663
+```jsonl
+{"id": 392, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "This is a positive example because the act of drooling causes the drink to move onto the keyboard.", "label": "true"}
+```

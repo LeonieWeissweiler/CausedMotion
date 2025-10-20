@@ -1,0 +1,4 @@
+0.00032752499999999995
+```jsonl
+{"id": 371, "sentence": "I want to blast them into oblivion.", "reason": "This is a positive example because the act of blasting suggests causing them to move into a state of oblivion, which can be interpreted as a destination, even if more figurative or hyperbolic.", "label": "true"}
+```

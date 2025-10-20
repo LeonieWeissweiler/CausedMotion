@@ -1,0 +1,4 @@
+0.000326925
+```jsonl
+{"id": 129, "sentence": "I reel back and wail you across the face with my staff in an attempt to knock you out", "reason": "This is a positive example because the action of wailing involves causing the direct object 'you' to move across the face.", "label": "true"}
+```

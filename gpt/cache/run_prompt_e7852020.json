@@ -1,0 +1,5 @@
+0.00302335
+0.0060467
+```
+{"id": 450, "sentence": "It flushes water out of your body and into your colon .", "reason": "The verb 'flush' causes the water (the direct object) to physically move out of the body, as indicated by the preposition 'out of', and into the colon. This satisfies the caused-motion construction since an agent is causing a literal, directional movement.", "label": "true"}
+```

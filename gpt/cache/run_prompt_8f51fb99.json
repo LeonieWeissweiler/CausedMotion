@@ -1,0 +1,10 @@
+0.00537185
+0.0107437
+```
+{
+  "id": 67,
+  "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .",
+  "reason": "This sentence describes a hypothetical physical action where the subject (the big guy) is implied to cause the direct object ('you') to move to a new location ('over his head'). Despite the violent overtones, the construction fits the criteria for a caused-motion construction since it involves literal physical movement induced by the verb 'squat'.",
+  "label": "true"
+}
+```

@@ -1,0 +1,5 @@
+0.0038797000000000002
+0.0077594000000000005
+```
+{"id": 179, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "The sentence describes an agent causing the cookies (direct object) to crumble, resulting in fragments moving over the ice cream (prepositional phrase), which establishes a literal caused-motion construction.", "label": "true"}
+```

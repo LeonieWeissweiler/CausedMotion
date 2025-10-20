@@ -1,0 +1,5 @@
+0.00484055
+0.0096811
+```
+{"id": 92, "sentence": "Also flushing the toilet on an airplane.", "reason": "This sentence does not describe a caused-motion construction because the act of flushing does not cause the toilet itself to move from one location to another. The prepositional phrase 'on an airplane' simply indicates the location of the toilet rather than a destination towards which it is moved.", "label": "false"}
+```

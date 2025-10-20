@@ -1,0 +1,4 @@
+0.0003576
+```jsonl
+{"id": 37, "sentence": "[ ... ] the effect bewitched audiences in the era before widespread recorded sound — after the initial 1918 run - through , Holst 's daughter Imogen ( in addition to watching the charwomen dancing in the aisles during \" Jupiter \" ) remarked that the ending was \" unforgettable , with its hidden chorus of women 's voices growing fainter and fainter ... until the imagination knew no difference between sound and silence \" .", "reason": "This is a negative example because 'bewitched' refers to a state of being enchanted or entranced, and 'in the era' is not a physical location indicating movement. Therefore, no literal motion is occurring.", "label": "false"}
+```

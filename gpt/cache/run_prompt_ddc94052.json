@@ -1,0 +1,5 @@
+0.00033375
+0.0006675
+```jsonl
+{"id": 285, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "This is a negative example because interspersing is not about physically moving English into the conversation; it refers to mixing or alternating elements within a conversation, which does not involve literal motion.", "label": "false"}
+```

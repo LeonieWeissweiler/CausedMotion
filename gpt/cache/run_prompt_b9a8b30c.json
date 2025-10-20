@@ -1,0 +1,5 @@
+0.00033622499999999995
+0.0006724499999999999
+```jsonl
+{"id": 304, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "This is a negative example because 'towards the end' describes a time reference rather than a physical location, so the subject is not moving to a specific destination but is instead describing a state of being shocked.", "label": "false"}
+```

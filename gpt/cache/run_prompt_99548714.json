@@ -1,0 +1,4 @@
+0.00032707499999999997
+```jsonl
+{"id": 321, "sentence": "This causes bubbles to float up through the stone when vibrating it into place .", "reason": "This is a positive example because the verb 'vibrate' implies moving the object into a new position, thus causing the bubbles to move up through the stone.", "label": "true"}
+```

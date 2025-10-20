@@ -1,0 +1,4 @@
+0.000300375
+```jsonl
+{"id": 132, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "This is a negative example because she is moving into a state of frenzy as a result of shuddering, but the frenzy itself is not a physical location where she moves to, rather it is a state of agitation or excitement.", "label": "false"}
+```

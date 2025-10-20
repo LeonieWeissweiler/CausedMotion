@@ -1,0 +1,4 @@
+0.000289875
+```jsonl
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because 'staring you' does not imply any movement of the direct object, 'you', towards a location; instead, it describes a state of being observed.", "label": "false"}
+```

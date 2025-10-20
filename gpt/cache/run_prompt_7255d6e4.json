@@ -1,0 +1,4 @@
+0.000334425
+```jsonl
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because while 'segmenting' implies dividing or separating, it does not involve a literal movement of the direct object into the prepositional object's location. The parts are not physically moving into individual parts; rather, the object is being divided conceptually.", "label": "false"}
+```

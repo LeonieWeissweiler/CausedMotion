@@ -1,0 +1,54 @@
+0.02037365
+0.0407473
+```
+{"id": 313, "label": "false", "reason": "The verb 'sizzle' describes a cooking process and does not cause the bacon to move into the pan."}
+{"id": 3246, "label": "false", "reason": "Although 'skyrocketed' implies rapid upward movement, it is used metaphorically for career advancement rather than a literal caused-motion."}
+{"id": 1910, "label": "false", "reason": "The verb 'snorkel' does not cause the beach to move; it describes an activity performed at the beach."}
+{"id": 1702, "label": "false", "reason": "The verb 'perfume' here is used in an unconventional or metaphorical sense and does not involve causing literal physical motion."}
+{"id": 3408, "label": "false", "reason": "The verb 'repent' refers to a change of heart or behavior at church, not a literal movement of sins."}
+{"id": 2983, "label": "false", "reason": "The verb 'sanction' is used in the sense of approving or authorizing, not to cause the object to move through space."}
+{"id": 2972, "label": "true", "reason": "The sentence 'he skied it into the stands' shows the agent causing the object ('it') to move into a specified location (the stands)."}
+{"id": 264, "label": "false", "reason": "The verb 'deviate' here describes a permitted variation in position but does not imply that an agent is causing the object to move along a directed path."}
+{"id": 3288, "label": "true", "reason": "Swiper 'canoes them into Rape Mountain', which clearly presents an agent causing an object to move into a specific location."}
+{"id": 3894, "label": "true", "reason": "The construction 'Cantering my horse through a field' indicates that the agent is causing the horse (the object) to move through the field."}
+{"id": 1203, "label": "false", "reason": "Brew in this context refers to transforming a substance into tea rather than causing the object to physically move into it."}
+{"id": 1310, "label": "true", "reason": "The phrase 'bucking her hips into Rainbow's face' describes an action where the agent causes the hips (the object) to move in the direction of the face."}
+{"id": 3774, "label": "false", "reason": "Minting coins refers to manufacturing and does not imply causing the coins to move from one place to another."}
+{"id": 3193, "label": "false", "reason": "The verb 'stink' here relates to emitting odor and, despite the odd phrasing, does not denote a literal caused-motion of the toy car."}
+{"id": 3294, "label": "true", "reason": "The sentence 'I paddled my canoe across that lake' clearly shows the agent causing the canoe (the object) to move across the lake."}
+{"id": 3741, "label": "false", "reason": "The verb 'scoff' in this context means to eat quickly rather than to cause the cone to move through space."}
+{"id": 705, "label": "false", "reason": "Here 'bolted' is used in the sense of fastening or securing, not in causing the case to physically move over something."}
+{"id": 1059, "label": "false", "reason": "In this sentence, 'fuming them out of the house' is used figuratively to express anger, not a literal physical motion of the housemates."}
+{"id": 2727, "label": "false", "reason": "The verb 'surface' is used metaphorically to mean 'bring forth' rather than to physically move an artist along a path."}
+{"id": 2462, "label": "false", "reason": "The verb 'hail' here means to praise or acclaim, rather than causing Nvidia to physically move toward the heavens."}
+{"id": 1822, "label": "false", "reason": "The verb 'ritualise' relates to formalizing a practice and does not describe physically moving an object."}
+{"id": 1725, "label": "false", "reason": "The verb 'weave' in this context refers to constructing a narrative over time, not causing the object to move."}
+{"id": 2805, "label": "true", "reason": "The phrase 'flopped wieners in his face' implies that the agent caused the wieners (the objects) to move, in this case, onto his face."}
+{"id": 649, "label": "false", "reason": "The verb 'contend' is used in a metaphorical sense regarding placement within time, not in causing physical movement."}
+{"id": 256, "label": "false", "reason": "The verb 'tower' is used metaphorically to describe an impressive transformation, not the literal movement of 'it' into a place."}
+{"id": 2245, "label": "false", "reason": "Farming XP is an abstract process of accumulation and does not involve a literal caused-motion of experience points."}
+{"id": 2015, "label": "false", "reason": "The verb 'oblige' here means to accede or yield, and the prepositional phrase relates to time—not to physically moving 'I'."}
+{"id": 2800, "label": "false", "reason": "Aggravating England 'into a war' is a metaphorical use and does not describe a literal caused-motion of England."}
+{"id": 838, "label": "false", "reason": "Distilling is a process of extraction or transformation rather than causing a physical movement of 'it'."}
+{"id": 3066, "label": "false", "reason": "Backpedaling one's tone is a figurative expression regarding one's position or arguments, not causing literal motion."}
+{"id": 841, "label": "false", "reason": "Distilling gold out of sea water is a metaphor for profiting from an unlikely source, not a literal caused-motion."}
+{"id": 3874, "label": "false", "reason": "The verb 'flatten' here describes changing the state or shape rather than causing the objects to move from one location to another."}
+{"id": 2434, "label": "false", "reason": "The expression 'side b from ledge' appears to be slang and does not indicate an agent causing the object to move."}
+{"id": 1472, "label": "false", "reason": "To 'enroll them into the state school' is about registration or placement, without implying a literal movement of the students."}
+{"id": 3572, "label": "false", "reason": "The verb 'stump' here is used figuratively (to baffle or confound) and does not cause physical motion."}
+{"id": 3427, "label": "false", "reason": "The verb 'mesh' refers to blending or integrating elements, not to causing the object to move along a trajectory."}
+{"id": 2596, "label": "false", "reason": "The verb 'bate' in this context appears to be slang and does not clearly describe a literal caused-motion of the shnackbox."}
+{"id": 3807, "label": "false", "reason": "To 'excerpt this into ELI5' means to extract or adapt content, not to cause a physical movement of the object."}
+{"id": 176, "label": "false", "reason": "The verb 'wit' (if intended as a slang) does not express a causative movement of the object towards death."}
+{"id": 2114, "label": "false", "reason": "Invalidating oneself refers to self-discredit and does not denote physical movement caused by an agent."}
+{"id": 265, "label": "false", "reason": "The verb 'deviate' here is used in a metaphorical sense regarding arguments, not describing literal movement."}
+{"id": 1129, "label": "false", "reason": "The verb 'regress' in this context is metaphorical, relating to a state change rather than a literal spatial movement."}
+{"id": 2419, "label": "false", "reason": "Wed is used to denote marriage; it does not involve causing the direct object to move along a physical path."}
+{"id": 2528, "label": "false", "reason": "Garbled stories from the Bible refers to distorting narratives, not to causing stories to move in a physical space."}
+{"id": 2936, "label": "false", "reason": "Compartmentalizing everyone under one roof is a metaphor for organizing, not for physically moving people under a roof."}
+{"id": 2659, "label": "false", "reason": "To 'defang it over time' is figurative and does not involve literally causing the object to move along a path."}
+{"id": 2921, "label": "false", "reason": "Programming 'it' to a car refers to setting configurations, not causing the object to move."}
+{"id": 739, "label": "false", "reason": "Curdling milk describes a chemical transformation rather than causing the milk to physically move on contact."}
+{"id": 1806, "label": "false", "reason": "The verb 'swelter' describes the state of extreme heat and does not involve an agent causing the object to move across America."}
+{"id": 1011, "label": "false", "reason": "Although it resembles 'conquer', the verb 'concur' is used here in a non-literal sense and does not indicate causing the galaxy to move into an empire."}
+```

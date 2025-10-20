@@ -1,0 +1,4 @@
+0.00033210000000000005
+```jsonl
+{"id": 224, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because while arrows appear to come from the sky, they are not physically moving towards a destination specified by the prepositional phrase in a literal sense; rather, it describes an event of rain that does not imply movement in a caused-motion construction.", "label": "false"}
+```

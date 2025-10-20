@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 32, "sentence": "That title belongs to Data Squad , and it 'll be hard to budge me on that .", "reason": "This is a negative example because 'budge' does not refer to a physical movement towards a direction specified by the preposition. Rather, it indicates a change in position or opinion that doesn't involve literal motion.", "label": "false"}
+```

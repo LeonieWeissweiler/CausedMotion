@@ -1,0 +1,5 @@
+0.00032805000000000003
+0.0006561000000000001
+```jsonl
+{"id": 149, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because gossiping does not involve physical movement of 'it' to 'others', but rather refers to the act of talking about something, which does not constitute a caused-motion construction.", "label": "false"}
+```

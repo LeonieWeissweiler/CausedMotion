@@ -1,0 +1,8 @@
+0.00039502499999999997
+```jsonl
+{"id": 355, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This is a positive example because the verb 'struggle' indicates that the subject is causing the direct object (he) to move to the ground, which is a physical location.", "label": "true"}
+{"id": 371, "sentence": "I want to blast them into oblivion .", "reason": "This is a negative example because while 'blast' suggests causing an action, 'oblivion' is not a physical location to which they are moved; it's an abstract state.", "label": "false"}
+{"id": 85, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because 'startle' refers to an emotional reaction rather than a physical movement to a location; nothing is literally moving.", "label": "false"}
+{"id": 400, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example because 'drool' in this context describes an action related to admiration rather than a physical movement, and 'praise' cannot physically move.", "label": "false"}
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because 'segment' implies dividing something into parts, but does not involve physical motion of a direct object to a location.", "label": "false"}
+```

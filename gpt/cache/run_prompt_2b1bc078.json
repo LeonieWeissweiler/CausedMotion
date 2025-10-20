@@ -1,0 +1,56 @@
+0.021671100000000002
+0.043342200000000004
+```
+{"id": "2443", "label": "false", "reason": "Baptising people from Northern Africa is a religious act, not a case where the verb causes the physical motion of an object in a literal directional way."}
+{"id": "444", "label": "false", "reason": "Publicize does not involve moving an object through space; the prepositional phrase ‘at the time’ specifies a temporal reference rather than a spatial direction."}
+{"id": "156", "label": "false", "reason": "Categorizing people on the basis of race is an abstract categorization; there is no literal physical motion of the direct object."}
+{"id": "3576", "label": "false", "reason": "Puking here describes an involuntary bodily function rather than an agent deliberately causing an object to move in a specified direction."}
+{"id": "2378", "label": "false", "reason": "Conniving from the US does not indicate causing physical motion of an object; it is used in a figurative sense."}
+{"id": "3817", "label": "false", "reason": "Budgeting ‘the shit’ out of something is a figurative expression and does not describe a literal physical movement."}
+{"id": "1069", "label": "false", "reason": "Sinning over someone is an abstract, moral action rather than causing a literal, physical displacement."}
+{"id": "3531", "label": "false", "reason": "Decomposing a story to its core elements is conceptual and does not involve a literal physical motion."}
+{"id": "113", "label": "false", "reason": "‘Joke their way out’ uses joke in an idiomatic sense and does not indicate physically moving the object through space."}
+{"id": "1356", "label": "false", "reason": "‘Railed her over the counter’ is likely used idiomatically for a verbal attack, not to cause literal motion of her over a spatial barrier."}
+{"id": "3870", "label": "false", "reason": "Flattening someone to the ground describes a state change (being crushed) rather than a clear instance of causing an object to move toward a location."}
+{"id": "2783", "label": "false", "reason": "Gloating over Jewish demise is metaphorical and does not involve physically moving an object from one place to another."}
+{"id": "1637", "label": "false", "reason": "Amounting cash through charities is an abstract financial operation, not a literal spatial movement of the object."}
+{"id": "2086", "label": "true", "reason": "The sentence instructs to ‘sputter it on top of vitrified regolith,’ which involves physically displacing the semiconductor/dopant onto a surface, a literal caused-motion process."}
+{"id": "2627", "label": "false", "reason": "Looting boxes through a prison cell wall implies theft but not the act of moving the object in a literal, spatial directed way."}
+{"id": "1438", "label": "false", "reason": "Worsening ICP through the restriction of venous drainage is a physiological effect and not about causing literal motion."}
+{"id": "1143", "label": "false", "reason": "Purporting oneself under the guise of something is figurative; the prepositional phrase indicates manner, not physical displacement."}
+{"id": "3167", "label": "false", "reason": "Transacting value over the internet is a metaphorical movement of digital value, not a literal physical motion."}
+{"id": "3953", "label": "false", "reason": "Conning money over time refers to swindling, with the prepositional phrase describing duration rather than spatial movement."}
+{"id": "1141", "label": "false", "reason": "Purporting words into someone’s mouth is an idiomatic expression and does not involve the literal, physical movement of the words into a mouth."}
+{"id": "1344", "label": "false", "reason": "Hardened him at the same time relates to a change of state rather than causing a physical movement in a directional manner."}
+{"id": "1632", "label": "false", "reason": "‘Amounts the penalty from Autos’ uses amount in an abstract sense and does not indicate a physical motion of the penalty."}
+{"id": "791", "label": "false", "reason": "Panic him out of it is metaphorical; though it uses a prepositional phrase, it does not describe literal motion of an object."}
+{"id": "2703", "label": "false", "reason": "Funneling money out of a country describes an abstract transfer of funds rather than a literal physical displacement."}
+{"id": "96", "label": "false", "reason": "Renege their offer is about withdrawing a proposal; the prepositional phrase ‘to Asik’ is not about moving a physical object."}
+{"id": "913", "label": "false", "reason": "Shortening something to a duration (2 minutes) does not involve causing the direct object to physically move."}
+{"id": "932", "label": "false", "reason": "Blindfolding oneself over a brand is a figurative expression and does not involve literal physical motion."}
+{"id": "3257", "label": "false", "reason": "Procreating a tenancy towards devices is abstract and does not involve moving a direct object in a literal spatial manner."}
+{"id": "3360", "label": "false", "reason": "Basking one’s way to a Clipper is a figurative expression; the movement is metaphorical rather than a physical relocation of an object."}
+{"id": "1250", "label": "false", "reason": "Jailing people over something refers to incarceration, which is more of a state assignment than a direct physical movement as defined."}
+{"id": "1432", "label": "false", "reason": "Worsening it in the long run is an abstract process indicating deterioration over time, not a physical motion."}
+{"id": "1885", "label": "false", "reason": "Pedestrianizing access refers to urban planning and does not literally cause the object to move in a directed physical manner."}
+{"id": "3344", "label": "false", "reason": "Apologising one’s way through upvotes is a figurative construction and does not involve moving an object in a literal spatial direction."}
+{"id": "817", "label": "false", "reason": "Gushing blood from his nose and mouth describes a bodily reaction; while blood moves, it is not caused-motion in the construction’s sense of an agent deliberately moving an object."}
+{"id": "911", "label": "false", "reason": "Deflating the balls refers to reducing pressure, and the prepositional phrase ‘under the legal limit’ is about measurement rather than physical movement."}
+{"id": "1927", "label": "false", "reason": "Embellishing stories from time to time is a figurative use of language and does not refer to literal physical motion."}
+{"id": "158", "label": "false", "reason": "Categorizing transactions from a bank account is an abstract organizational process, not an act of physically moving an object."}
+{"id": "1566", "label": "false", "reason": "Legalising weed at a federal level is a policy change; the spatial preposition here does not indicate a literal movement."}
+{"id": "442", "label": "false", "reason": "Publicizing something to the world is metaphorical; the use of ‘to’ here is directional in a non-physical sense."}
+{"id": "4004", "label": "false", "reason": "Slicing something in half is about dividing an object rather than moving it from one place to another."}
+{"id": "3225", "label": "false", "reason": "Lobbying the government through channels is a figurative use of ‘through’ and does not involve physically relocating the government as an object."}
+{"id": "652", "label": "false", "reason": "Contending seats outside of a region refers to competition for election rather than causing the physical motion of an object."}
+{"id": "3833", "label": "false", "reason": "Expulsing people in France describes forced removal, but the prepositional phrase ‘in France’ does not specify a literal directional movement in the required sense."}
+{"id": "1016", "label": "true", "reason": "Despite the annotation confusion, the sentence clearly conveys that Kuvira ‘puts people … in concentration camps,’ which is a literal act of forcibly relocating people."}
+{"id": "3456", "label": "true", "reason": "The sentence ‘space bar scrolls a page at a time’ describes a literal interface action where the space bar causes a physical movement (scrolling) of the page."}
+{"id": "3010", "label": "false", "reason": "Retrofit is about installing or attaching a component rather than causing the object to move through space."}
+{"id": "3580", "label": "false", "reason": "Puking words onto the page is used metaphorically for writing hastily, and does not describe a literal physical movement."
+
+}
+{"id": "3285", "label": "false", "reason": "Canoeing 45 miles refers to traveling by canoe, but the direct object is a measure of distance rather than the physical object being moved in the construction’s intended sense."}
+{"id": "1686", "label": "false", "reason": "Pounding something through skulls is most likely a metaphor for forcefully conveying an idea, not a literal caused-motion of an object."}
+{"id": "3204", "label": "false", "reason": "Rewording ‘the shit out of it’ is a figurative expression about editing language, not causing the physical motion of an object."}
+```

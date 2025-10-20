@@ -1,0 +1,5 @@
+0.0057134
+0.0114268
+```
+{"id": 471, "sentence": "Asriel blushes himself out of the room.", "reason": "The verb 'blush' typically refers to a physiological change (turning red) rather than causing a physical movement of the direct object. Although the prepositional phrase 'out of the room' suggests a direction, 'blush' does not inherently indicate that Asriel is moving himself in a literal, physical way.", "label": "false"}
+```

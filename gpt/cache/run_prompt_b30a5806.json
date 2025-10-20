@@ -1,0 +1,4 @@
+0.00033577499999999996
+```jsonl
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while hopping describes an action, the use of 'in my back yard' does not indicate any physical movement of the fence itself; the hopping is about getting over the fence and does not focus on the direct object (the fence) moving to a different location.", "label": "false"}
+```

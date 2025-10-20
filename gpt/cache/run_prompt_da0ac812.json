@@ -1,0 +1,9 @@
+0.000431625
+0.00086325
+```jsonl
+{"id": 438, "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them .", "reason": "This is a negative example because the water is simply being trickled over the cats but it does not imply that the cats or the water are moving to a specific destination.", "label": "false"}
+{"id": 273, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "This is a negative example because rust is a process that changes the state of the car, not a literal movement to a location, and 'bone' is not a physical destination.", "label": "false"}
+{"id": 87, "sentence": "He marched me to the principals office and left .", "reason": "This is a positive example because the action of marching implies the subject is physically causing the direct object (me) to move to the location specified (the principals office).", "label": "true"}
+{"id": 411, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because the action of chipping causes the object (it) to move onto a specified location (the green).", "label": "true"}
+{"id": 311, "sentence": "The vibratto : Keyblade that penetrates victims and vibrates them into submission", "reason": "This is a negative example because 'vibrates them into submission' does not involve a physical movement to a literal location, rather it describes a state of being.", "label": "false"}
+```

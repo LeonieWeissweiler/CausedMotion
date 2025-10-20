@@ -1,0 +1,4 @@
+0.000334875
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a negative example because while 'blast' implies an action, the direct object 'it' is not moving from orbit; rather, it is being affected by the blast. The prepositional phrase does not indicate a motion occurring towards a physical destination.", "label": "false"}
+```

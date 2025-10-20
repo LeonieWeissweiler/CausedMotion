@@ -1,0 +1,4 @@
+0.00032460000000000003
+```jsonl
+{"id": 436, "sentence": "Did you tether it to the ground ?", "reason": "This is a negative example because tethering is about securing something in place rather than causing it to move towards a destination, so there is no literal motion occurring.", "label": "false"}
+```

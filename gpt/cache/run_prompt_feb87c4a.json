@@ -1,0 +1,4 @@
+0.00029805
+```jsonl
+{"id": 166, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This is a negative example because huddling is a state where the subject is curling up into a ball, but it does not imply motion away from or towards a specific location; rather, it describes a position or shape.", "label": "false"}
+```

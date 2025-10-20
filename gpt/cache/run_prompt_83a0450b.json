@@ -1,0 +1,53 @@
+0.0008316749999999999
+```jsonl
+{"id": 59, "sentence": "Reacting way in game", "reason": "The sentence doesn't contain a clear agent causing motion of an object. No literal movement is described.", "label": "false"}
+{"id": 207, "sentence": "jettisoning her off edge", "reason": "The verb 'jettisoning' indicates causing a direct object ('her') to move off an edge, which qualifies as caused-motion construction.", "label": "true"}
+{"id": 370, "sentence": "blast it into space", "reason": "The verb 'blast' clearly indicates causing the object ('it') to move to a new location ('into space').", "label": "true"}
+{"id": 180, "sentence": "germinate seeds in towel", "reason": "The wording does not reflect an agent causing movement of the seeds; 'germinate' refers to growth rather than physical motion.", "label": "false"}
+{"id": 218, "sentence": "abducting kids into army", "reason": "The verb 'abducting' signifies causing kids (the direct object) to move to the army, which is a clear instance of caused motion.", "label": "true"}
+{"id": 93, "sentence": "flushing it within day", "reason": "The sentence does not denote clear physical motion of the object; 'flushing' is not causing a directed movement.", "label": "false"}
+{"id": 155, "sentence": "leap feet into air", "reason": "The sentence lacks a clear agent causing motion, and the phrase does not express an actionable motion of 'feet'.", "label": "false"}
+{"id": 426, "sentence": "squares ball into box", "reason": "The verb 'squares' implies causing the ball to move into a box, satisfying the caused-motion construction criteria.", "label": "true"}
+{"id": 74, "sentence": "garnish wages from job", "reason": "The verb 'garnish' does not imply physical movement of an object; it suggests a legal action rather than a literal motion.", "label": "false"}
+{"id": 277, "sentence": "bloom it in water", "reason": "The verb 'bloom' refers to growth or development rather than causing the object to move to a different location.", "label": "false"}
+{"id": 170, "sentence": "chug beer in seconds", "reason": "The sentence describes the action of quickly consuming beer without indicating any physical motion involved in a caused-motion construction.", "label": "false"}
+{"id": 397, "sentence": "dribble basketball near location", "reason": "The verb 'dribble' implies a motion involving the basketball (the object), indicating it is being moved near a location, qualifying it as caused-motion.", "label": "true"}
+{"id": 385, "sentence": "burp him at night", "reason": "The verb 'burp' does not imply causing physical motion of 'him'; it refers to a bodily action rather than a motion of an object.", "label": "false"}
+{"id": 154, "sentence": "blushes smile on face", "reason": "The action described does not involve causing an object to move; 'blushes' refers to a feeling rather than a physical action.", "label": "false"}
+{"id": 292, "sentence": "hassling kid outside school", "reason": "This involves an action but not physical movement of the kid. There is no literal motion being caused.", "label": "false"}
+{"id": 245, "sentence": "club them into submission", "reason": "The verb 'club' suggests an action that causes the direct object (them) to move into a submissive state, which is still indicative of motion.", "label": "true"}
+{"id": 303, "sentence": "hypothesize increase in bicycles", "reason": "The verb 'hypothesize' does not deal with physical motion of an object; it relates more to ideas or assumptions.", "label": "false"}
+{"id": 247, "sentence": "club her across face", "reason": "The action described here leads to a literal motion of 'her' being caused across the face, fitting the caused-motion construction.", "label": "true"}
+{"id": 92, "sentence": "flushing toilet on airplane", "reason": "This describes a mechanism but does not indicate causing a physical object to move. It's an act rather than caused motion.", "label": "false"}
+{"id": 190, "sentence": "crumble it onto tobacco", "reason": "The verb 'crumble' suggests causing the object to move to a new location (onto tobacco), fitting the caused-motion criteria.", "label": "true"}
+{"id": 132, "sentence": "shudders herself into frenzy", "reason": "The verb 'shudders' refers to an involuntary action and does not describe the movement of an object, failing to represent caused-motion.", "label": "false"}
+{"id": 417, "sentence": "chipped tooth on urinal", "reason": "The sentence does not convey an action that causes movement; rather, it describes a state or condition without motion.", "label": "false"}
+{"id": 37, "sentence": "bewitched audiences in era", "reason": "The verb 'bewitched' refers to a psychological effect rather than a physical action causing motion.", "label": "false"}
+{"id": 68, "sentence": "rot enamel off teeth", "reason": "Here, 'rot' suggests a process rather than physical movement of a direct object. It does not represent caused-motion.", "label": "false"}
+{"id": 353, "sentence": "audition them in person", "reason": "The verb doesn't imply causing an object to literally move; it's more about a social interaction without motion.", "label": "false"}
+{"id": 7, "sentence": "pitched it on ground", "reason": "The verb 'pitched' clearly indicates an agent causing an object ('it') to move to the ground, which qualifies as caused-motion.", "label": "true"}
+{"id": 94, "sentence": "flushing hydrants near house", "reason": "This doesn't describe a physical motion of an object; 'flushing' is an operational act rather than literal movement.", "label": "false"}
+{"id": 467, "sentence": "shuddered myself out of seat", "reason": "While there is a movement, it does not involve an object causing movement directed towards a specific new location.", "label": "false"}
+{"id": 280, "sentence": "rust it from inside", "reason": "The sentence indicates decay rather than causing physical movement of an object; it does not qualify.", "label": "false"}
+{"id": 481, "sentence": "vibrate itself out of place", "reason": "The phrase indicates self-caused motion rather than agent-caused motion of an object, thus not fitting the caused-motion criteria perfectly.", "label": "false"}
+{"id": 237, "sentence": "reverted it to state", "reason": "The verb 'reverted' does not imply physical movement of the object; rather, it's about change or return in state.", "label": "false"}
+{"id": 409, "sentence": "spirals us into debt", "reason": "The phrase suggests a metaphorical motion (into debt) rather than a literal physical motion, thus not fitting.", "label": "false"}
+{"id": 41, "sentence": "chatted themselves into area", "reason": "This involves conversational interaction but does not describe an act of causing physical motion of an object literally.", "label": "false"}
+{"id": 212, "sentence": "fine you on spot", "reason": "The verb 'fine' does not imply literal movement of the direct object; it’s a legal action rather than a motion.", "label": "false"}
+{"id": 225, "sentence": "raining bullets at them", "reason": "This presents an action but not in terms of a physical motion of an object directed to another location.", "label": "false"}
+{"id": 396, "sentence": "dribbled ball through legs", "reason": "The verb 'dribbled' indicates causing the ball (the direct object) to move through a specific area, qualifying as caused motion.", "label": "true"}
+{"id": 21, "sentence": "appeal it to court", "reason": "The verb 'appeal' does not convey causing physical motion of an object; it reflects a legal process, not movement.", "label": "false"}
+{"id": 394, "sentence": "dribble ball in basketball", "reason": "The action of dribbling indicates a movement of the ball; it fits the criteria of caused-motion construction.", "label": "true"}
+{"id": 334, "sentence": "wane myself off medication", "reason": "The verb 'wane' does not denote physical motion of an object but rather a gradual decrease or reduction.", "label": "false"}
+{"id": 45, "sentence": "bubble it in place", "reason": "The verb 'bubble' does not indicate movement of an object to a specified location; it suggests a state rather than motion.", "label": "false"}
+{"id": 88, "sentence": "flush toilet in restrooms", "reason": "The action described does not involve causing a physical object to move to another location; it’s a mechanical act, not motion.", "label": "false"}
+{"id": 153, "sentence": "blushed red at compliment", "reason": "The verb 'blushed' does not imply physical movement of an object; it describes a response rather than an action of motion.", "label": "false"}
+{"id": 72, "sentence": "rot wood within season", "reason": "The wording conveys a process of decay rather than an action that causes physical movement of the wood.", "label": "false"}
+{"id": 257, "sentence": "unleashed hell on them", "reason": "The verb 'unleashed' implies causing an event or effect towards 'them', suggesting a metaphorical interpretation rather than direct motion.", "label": "false"}
+{"id": 182, "sentence": "branch story in directions", "reason": "The verb 'branch' does not imply physical motion of 'story'; instead, it discusses spreading or extending ideas, lacking literal movement.", "label": "false"}
+{"id": 89, "sentence": "flush toxins from body", "reason": "The action here involves removing or purging; however, it does not imply a directed physical motion of a tangible object as required.", "label": "false"}
+{"id": 455, "sentence": "budge them out of way", "reason": "The phrase describes a physical action of moving someone ('them') to a new position, marking it as a caused-motion construction.", "label": "true"}
+{"id": 53, "sentence": "forage apples from orchard", "reason": "The verb 'forage' indicates gathering rather than causing direct motion of the apples towards a location; it does not qualify.", "label": "false"}
+{"id": 313, "sentence": "shocked everyone in room", "reason": "While this involves a reaction, the verb 'shocked' does not imply causing physical motion of an object, thus not fitting the construction.", "label": "false"}
+{"id": 464, "sentence": "flushes it out to sea", "reason": "The verb 'flushes' indicates causing the direct object ('it') to move to the sea, obviously fitting the criteria of a caused-motion construction.", "label": "true"}
+```

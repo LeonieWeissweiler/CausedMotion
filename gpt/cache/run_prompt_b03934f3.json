@@ -1,0 +1,5 @@
+0.000335925
+0.00067185
+```jsonl
+{"id": 485, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a positive example because the act of nipping causes their faces to move through the bars, indicating a literal motion involving the direct object.", "label": true}
+```

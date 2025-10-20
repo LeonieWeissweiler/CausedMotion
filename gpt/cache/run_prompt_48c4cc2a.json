@@ -1,0 +1,5 @@
+0.005578649999999999
+0.011157299999999998
+```
+{"id": 238, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This sentence is not a caused-motion construction because 'club' here is used as a violent action where the direct object 'her' is struck, and the prepositional phrase 'across the face' indicates the location of impact rather than a destination resulting from moving her.", "label": "false"}
+```

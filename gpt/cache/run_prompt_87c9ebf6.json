@@ -1,0 +1,56 @@
+0.018942550000000002
+0.037885100000000005
+```
+{"id": 280, "label": "false", "reason": "The phrase 'to death' describes a state rather than a spatial destination; the verb 'beam' does not cause a literal physical motion of an object."}
+{"id": 207, "label": "false", "reason": "The sentence describes a reminder of a character, not causing an object to move spatially."}
+{"id": 154, "label": "false", "reason": "The verb 'enrage' refers to causing an emotional state rather than a literal movement."}
+{"id": 544, "label": "false", "reason": "The use of 'resurfaced' here is metaphorical, referring to an emotional state rather than a physical motion of an object."}
+{"id": 315, "label": "false", "reason": "Although it involves making her 'go camping', the phrase 'railing her on your couch' is not a literal movement of an object to a spatial location."}
+{"id": 905, "label": "false", "reason": "The verb 'skill' in this context is not about causing physical motion but is used in a non-literal sense."}
+{"id": 843, "label": "false", "reason": "Admonishing does not involve causing any physical movement of an object."}
+{"id": 596, "label": "false", "reason": "Declaiming poetry and addressing someone with it does not set an object into physical motion."}
+{"id": 703, "label": "false", "reason": "Invoicing someone 'on paypal' is a financial action, not a literal spatial movement."}
+{"id": 530, "label": "false", "reason": "The verb 'infest' does not produce a literal movement of the direct object; it describes a state of presence."}
+{"id": 571, "label": "false", "reason": "Reinterpretation does not involve causing an object to move in a spatial sense."}
+{"id": 495, "label": "false", "reason": "Banking money in an account is a financial placement, not a physical relocation of an object."}
+{"id": 582, "label": "false", "reason": "The term 'stag' here is used in a non-literal, transactional sense rather than describing physical motion."}
+{"id": 151, "label": "false", "reason": "Eavesdropping is an act of listening rather than physically moving an object."}
+{"id": 356, "label": "false", "reason": "Refurbishing transforms something rather than causing it to move through space."}
+{"id": 206, "label": "true", "reason": "The command 'Stash him on your bench' directs an agent to cause the object ('him') to be physically moved to the bench."}
+{"id": 815, "label": "false", "reason": "The use of 'revolt' here is metaphorical, referring to an emotional response rather than literal movement."}
+{"id": 674, "label": "false", "reason": "Programming something into a game is about incorporating content, not physically moving the object."}
+{"id": 481, "label": "false", "reason": "Buttoning in this context does not involve a literal spatial movement; it is used idiomatically."}
+{"id": 775, "label": "false", "reason": "Basking in glory is metaphorical and does not involve the physical movement of the object."}
+{"id": 259, "label": "false", "reason": "Leaving the film in the car refers to placement or omission rather than causing the film to move along a spatial path."}
+{"id": 153, "label": "false", "reason": "The construction 'Enraged me to no end' solely refers to an emotional state rather than a literal movement."}
+{"id": 386, "label": "false", "reason": "Munching the bagel 'on the way' describes eating while moving, but does not involve causing the bagel to move directionally."}
+{"id": 63, "label": "false", "reason": "Elapsing attention from shadows is metaphorical and does not represent a physical motion of an object."}
+{"id": 339, "label": "false", "reason": "Idealizing something does not cause the object to physically move; 'to the point' is a metaphorical usage."}
+{"id": 542, "label": "false", "reason": "Depraving it from oxygen is about removal of a substance rather than moving an object in space."}
+{"id": 689, "label": "false", "reason": "Resorting to modifications is a treatment process, not a construction that causes physical movement of the object."}
+{"id": 880, "label": "false", "reason": "Ventilating the alcohol from the room involves air circulation; it is not about an agent moving an object along a specified path."}
+{"id": 340, "label": "false", "reason": "Enrolling someone in art school is an abstract, educational placement, not a literal physical movement."}
+{"id": 425, "label": "true", "reason": "Wrestling him 'to the ground' clearly directs an agent to cause the object ('him') to move to a specific spatial location."}
+{"id": 496, "label": "false", "reason": "The verb 'unsettle' in this context evokes an emotional impact, not a literal movement of an object."}
+{"id": 611, "label": "false", "reason": "Defanging is a transformation of state, not a process of moving an object from one location to another."}
+{"id": 620, "label": "false", "reason": "Proliferating refers to multiplication or spreading abstractly rather than causing directed physical movement."}
+{"id": 343, "label": "false", "reason": "Animating things on a screen is a digital effect and does not involve the literal physical movement of tangible objects."}
+{"id": 824, "label": "false", "reason": "Alternating in this context does not cause an object to move spatially; it implies modifying or switching states."}
+{"id": 830, "label": "false", "reason": "Jumbling quotes refers to mixing or reordering and does not trigger a physical movement of an object."}
+{"id": 368, "label": "false", "reason": "Disgruntling players is an emotional or psychological effect, rather than a literal relocation of anyone."}
+{"id": 683, "label": "false", "reason": "Skiing Bohemia is unusual phrasing; typically skiing involves the agent moving rather than causing the object to move."
+
+}
+{"id": 275, "label": "false", "reason": "Handcrafting artwork is a creative process and does not involve causing physical movement of the artwork via a directional prepositional phrase."}
+{"id": 266, "label": "false", "reason": "CC-ing someone on an email is an electronic action without any physical motion of an object."}
+{"id": 719, "label": "false", "reason": "Excelling does not involve causing an object to move; it is a performance evaluation."}
+{"id": 401, "label": "false", "reason": "Plodding one's way through something describes the agent's movement, not causing a separate object to move."}
+{"id": 644, "label": "false", "reason": "Aggravation is an emotional state and does not involve literal spatial motion of an object."}
+{"id": 22, "label": "false", "reason": "Quashing information is about suppression and does not involve moving an object along a path in physical space."}
+{"id": 130, "label": "true", "reason": "Relocating people directly involves causing the people (object) to move from one area to another."}
+{"id": 97, "label": "false", "reason": "Jogging a mile on the treadmill describes the agent’s physical activity; the object ('mile') is a measure and is not physically moved by the agent."}
+{"id": 295, "label": "false", "reason": "Undercooking them is about altering the cooking process, not causing a literal spatial motion of an object."}
+{"id": 197, "label": "false", "reason": "Bathing in cold water is about immersion and treatment, not about moving an object through space in a directional manner."}
+{"id": 414, "label": "false", "reason": "Condensing something to one page is about reducing size or density, not physically relocating an object."}
+{"id": 261, "label": "false", "reason": "Regressing someone to an emotional state is metaphorical and does not entail literal motion as per the caused-motion construction."}
+```

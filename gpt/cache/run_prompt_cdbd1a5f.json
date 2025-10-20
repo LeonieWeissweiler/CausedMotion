@@ -1,0 +1,5 @@
+0.000325425
+0.00065085
+```jsonl
+{"id": 260, "sentence": "Maybe they could recycle it into something useful .", "reason": "This is a negative example because recycling implies processing rather than a physical movement of the direct object 'it' into 'something useful', which is not a literal physical destination.", "label": "false"}
+```

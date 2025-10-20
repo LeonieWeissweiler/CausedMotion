@@ -1,0 +1,4 @@
+0.00033997499999999996
+```jsonl
+{"id": 31, "sentence": "Many drivers will try to scare you or budge you off the bike and floor it if they are annoyed with you .", "reason": "This is a negative example because while the verb 'budge' suggests movement, the direct object 'you' does not physically move off the bike; it implies a forceful action without literal motion. 'Off the bike' is more about getting you away from the bike rather than moving you as an object.", "label": "false"}
+```

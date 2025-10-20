@@ -1,0 +1,5 @@
+0.0036965500000000003
+0.0073931000000000005
+```json
+{"id": 162, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This sentence is a positive example because the act of chugging causes the beer to move from the bottle, intentionally transferring it from one location (inside the bottle) to the drinker's mouth.", "label": "true"}
+```

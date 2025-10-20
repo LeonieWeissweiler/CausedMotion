@@ -1,0 +1,4 @@
+0.0003322499999999999
+```jsonl
+{"id": 262, "sentence": "They will box it inside another box usually.", "reason": "This is a negative example because while 'boxing' implies enclosing, 'inside' does not signify motion towards a destination. The direct object 'it' is being placed inside another box, but it does not convey movement to or from a specific physical location, as it is already being contained.", "label": "false"}
+```

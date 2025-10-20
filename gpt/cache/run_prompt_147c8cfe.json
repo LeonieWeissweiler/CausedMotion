@@ -1,0 +1,54 @@
+0.020087650000000002
+0.040175300000000004
+```
+{"id": 2765, "label": "false", "reason": "The sentence is about comparing policies and does not involve an agent causing an object to move in a literal spatial direction."}
+{"id": 278, "label": "true", "reason": "The sentence uses 'grapple ... out of' indicating that the agent is causing the object ('you') to be moved out of a location."}
+{"id": 2437, "label": "false", "reason": "Although it has the required elements, 'side B onto stage' does not clearly indicate an agent causing a literal physical movement of an object."}
+{"id": 280, "label": "true", "reason": "The verb 'grapple' is used to indicate that the agent causes cows to be moved onto a helicopter—a clear instance of caused-motion."}
+{"id": 761, "label": "false", "reason": "The verb 'frost' in this context does not involve an agent causing the frame to move from a location in a literal, spatial sense."}
+{"id": 3487, "label": "false", "reason": "The usage of 'ruminate it to bits' is metaphorical and does not involve an agent physically causing the object to move."}
+{"id": 328, "label": "false", "reason": "Although 'circulate money into the economy' involves movement, it refers to an economic process (a metaphorical circulation) rather than a literal physical movement."}
+{"id": 2080, "label": "false", "reason": "The verb 'button' here is used in a gaming context that does not clearly indicate causing physical movement along a spatial path."}
+{"id": 232, "label": "false", "reason": "The verb 'warp' is used in a figurative sense about changing reality on a cosmic scale, not causing a literal physical motion."}
+{"id": 644, "label": "false", "reason": "The sentence's use of 'contend ... on that point' is about debating or arguing, not causing motion."}
+{"id": 2175, "label": "false", "reason": "The term 'outmaneuver' here is used in a strategic game context and does not denote causing actual physical movement."}
+{"id": 3492, "label": "true", "reason": "The sentence explicitly describes an agent 'caging' an animal into a box, which fits the caused-motion construction."}
+{"id": 2059, "label": "false", "reason": "The verb 'advert' (or its intended meaning) is used in a non-motion context regarding alleviating pressure, not causing an object to move."}
+{"id": 1952, "label": "false", "reason": "The legal use of 'sentence' pertains to judgment rather than causing physical movement of an object."}
+{"id": 2392, "label": "false", "reason": "While 'wrangle it under control' suggests handling, 'under control' is a figurative spatial phrase rather than describing literal caused motion."}
+{"id": 205, "label": "false", "reason": "The sentence describes weaving cloth on looms, which is a production process, not an act of moving an object from one location to another."}
+{"id": 234, "label": "true", "reason": "The verb 'warp' here is used to indicate moving oneself from gate to gate, fulfilling the literal caused-motion construction."}
+{"id": 1284, "label": "false", "reason": "Here 'clog' is used in the sense of blocking (a portal) rather than causing a physical movement of an object in a literal spatial sense."}
+{"id": 3063, "label": "false", "reason": "The phrase 'backpedal itself off a cliff' is metaphoric, describing a retreat rather than a literal movement initiated by an agent."}
+{"id": 249, "label": "false", "reason": "The verb 'tower' describes a state of height, not an act of causing someone to move along a spatial path."}
+{"id": 2220, "label": "false", "reason": "The verb 'afflict' is used in a non-spatial, figurative sense and does not describe a literal caused-motion."}
+{"id": 3013, "label": "false", "reason": "The verb 'retrofit' refers to modifying or installing parts and does not imply causing a literal physical displacement."}
+{"id": 2372, "label": "false", "reason": "Although the structure is similar, 'booby trap the shit out of it' is an idiomatic expression and does not clearly indicate causing literal motion."}
+{"id": 239, "label": "false", "reason": "The sentence about concentrating wealth is figurative and does not involve an agent causing a physical movement."}
+{"id": 891, "label": "false", "reason": "Procrastinating an essay over break refers to delaying work, without an agent causing the essay to move."}
+{"id": 1215, "label": "true", "reason": "The verb 'beam' is used in a literal, sci-fi context where the agent causes individuals to be moved ('beamed') onto the Klingons' ship."}
+{"id": 777, "label": "false", "reason": "The verb 'caw' (likely a non-standard usage) does not clearly denote causing physical motion."}
+{"id": 634, "label": "false", "reason": "The expression 'enrages me in the worst way' does not involve any literal spatial movement of an object."}
+{"id": 1993, "label": "false", "reason": "Although 'moor' involves securing something, in this context it is about relocating them to salt water rather than causing a directed physical movement."}
+{"id": 2942, "label": "false", "reason": "The verb 'hum' here refers to producing sound rather than causing a physical motion into a location."}
+{"id": 2711, "label": "false", "reason": "The use of 'stalemate' does not imply causing the lane to physically move; it is a figurative expression within a gaming context."}
+{"id": 2276, "label": "false", "reason": "While the sentence mentions being 'dragged into the fight' in an earlier clause, the provided construction (verb 'debilitate' through 'battle') is metaphorical and not a literal caused-motion instance."}
+{"id": 3208, "label": "false", "reason": "The verb 'prepay' is used in a financial context and does not indicate causing any physical motion."}
+{"id": 2992, "label": "false", "reason": "The verb 'confiscate' here is about seizing property under legal authority, not causing its physical movement along a spatial path."}
+{"id": 2853, "label": "false", "reason": "The sentence describes 'frothing blood from her mouth,' which is a bodily reaction and not an agent causing an object to move deliberately."}
+{"id": 1732, "label": "false", "reason": "Although it involves transforming entrails into rope, 'plait' in this context is about construction rather than causing literal movement along a spatial gradient."}
+{"id": 1168, "label": "false", "reason": "The verb 'twinkle' is not used in a way that suggests moving the direct object along a physical path; it is a non-standard, likely playful usage."}
+{"id": 1863, "label": "false", "reason": "The verb 'appertain' relates to belonging and does not indicate an action that moves the direct object physically."}
+{"id": 3215, "label": "false", "reason": "Though the structure is present, 'prepaid' here describes a financial transaction with no literal physical movement."}
+{"id": 3211, "label": "false", "reason": "The sentence describes a financial action ('prepay') without any literal, spatial movement of an object."}
+{"id": 1086, "label": "false", "reason": "The idiomatic 'foil the hell out of me' is figurative and does not describe an agent causing a physical movement."}
+{"id": 1599, "label": "false", "reason": "The verb 'vest' in this context implies conferring something (or a style) rather than moving the direct object in space."}
+{"id": 8, "label": "true", "reason": "The verb 'channel' is used in a context that suggests directing an entity ('EnM') onto a target, fulfilling the caused-motion structure."}
+{"id": 1552, "label": "false", "reason": "The verb 'fortify' is used figuratively regarding strengthening hierarchies, not causing an object to physically move."}
+{"id": 674, "label": "false", "reason": "The phrase 'mature the fuck out of you' is an idiomatic expression and does not denote a literal movement of the direct object."}
+{"id": 240, "label": "false", "reason": "The verb 'concentrate' here is used figuratively (referring to focusing) without involving a literal caused-motion."}
+{"id": 1642, "label": "false", "reason": "The verb 'necessitate' does not involve a physical movement of an object; it denotes a requirement."}
+{"id": 3541, "label": "false", "reason": "The verb 'vow' does not involve causing motion, even though it is paired with a prepositional phrase; it is not a caused-motion construction."}
+{"id": 875, "label": "true", "reason": "The command 'stash it out of sight' directs an agent to move the object ('it') to a location ('out of sight'), fitting the caused-motion pattern."}
+{"id": 1971, "label": "false", "reason": "The verb 'corroborate' refers to verifying or confirming information rather than causing an object to move along a spatial path."}
+```

@@ -1,0 +1,54 @@
+0.02088295
+0.0417659
+```
+{"id": 694, "label": "false", "justification": "The verb 'evaporate' does not indicate that an agent is causing the moisture to physically move in a spatial direction; it describes a chemical process rather than a literal caused motion."}
+{"id": 3422, "label": "false", "justification": "The verb 'glean' means to extract or obtain information and does not involve causing the object to move along a spatial path."}
+{"id": 1832, "label": "false", "justification": "The use of 'stunt' here is metaphorical (social stunting) and does not involve literal, spatial movement of an object by an agent."}
+{"id": 900, "label": "false", "justification": "Although the sentence includes all required elements, 'daydream' does not cause a literal physical movement of the direct object; it refers to a mental process."}
+{"id": 1522, "label": "false", "justification": "The verb 'cowrite' is about creating content, not causing an object to physically move in a specified direction."}
+{"id": 819, "label": "false", "justification": "While 'gushing' describes the flow of blood, it is a description of a bodily process rather than an agent intentionally causing an object to move."}
+{"id": 2490, "label": "false", "justification": "The phrase 'patent the shit out of it' is idiomatic and does not indicate a literal caused motion where an agent moves an object along a spatial path."}
+{"id": 894, "label": "false", "justification": "Here, 'daydream myself into some fantastical situation' is a metaphorical or imaginative process rather than a literal physical movement of the direct object."}
+{"id": 753, "label": "false", "justification": "The action 'brown it into a pan' refers to a cooking process and does not describe causing an object to move through space as required by the construction."}
+{"id": 3412, "label": "false", "justification": "The verb 'repent' does not involve moving the direct object through space; it is a figurative, internal process."}
+{"id": 254, "label": "false", "justification": "The sentence uses 'tower' in an idiomatic sense to imply dominance rather than causing the direct object to physically move out of a location."}
+{"id": 3428, "label": "false", "justification": "The verb 'mesh' here is used in a figurative construction (attaching a feature) and does not indicate literal caused motion of the direct object."}
+{"id": 3088, "label": "false", "justification": "The verb 'detract' does not involve causing literal movement; it speaks to diminishing value rather than moving an object."}
+{"id": 1342, "label": "false", "justification": "The verb 'harden' does not cause the direct object to physically move; it describes a change of state rather than a spatial motion."}
+{"id": 1773, "label": "false", "justification": "Although 'strut' normally involves moving, in this sentence it is used idiomatically ('strut their shit') and does not clearly indicate that an agent is physically moving the direct object along the prepositional direction."}
+{"id": 2032, "label": "false", "justification": "The verb 'widen' describes a change in appearance (eyes opening) rather than an agent causing physical movement of a direct object."}
+{"id": 3641, "label": "false", "justification": "The verb 'sponser' (sponsor) does not involve causing an object to move; it indicates providing support or funding without any literal spatial movement."}
+{"id": 3699, "label": "false", "justification": "The verb 'delude' involves deceiving oneself and does not imply that an agent is causing the direct object to move in a physical direction."}
+{"id": 1977, "label": "false", "justification": "The verb 'object' in this sentence means to oppose and does not involve causing any literal spatial motion of the object."}
+{"id": 3881, "label": "false", "justification": "Here 'can' is used figuratively (as in firing or dismissing) and does not describe the agent causing the direct object to move along a physical path."}
+{"id": 391, "label": "false", "justification": "The verb 'lag' refers to performance delay and does not indicate an action that causes the direct object (a person) to move toward a spatial direction."}
+{"id": 2789, "label": "false", "justification": "The verb 'testify' involves stating or bearing witness to something, not causing the direct object to move in a spatial direction."}
+{"id": 2144, "label": "false", "justification": "The verb 'unsettle' here means to disturb emotionally, not to physically move the direct object along the specified direction."}
+{"id": 3873, "label": "false", "justification": "Although 'flatten' might imply a change in shape, it does not indicate the agent causing the direct object to move through space in the given direction."}
+{"id": 2980, "label": "false", "justification": "The verb 'sanction' in this context means to formally approve or impose a penalty, not to physically move the direct object toward death."}
+{"id": 3459, "label": "true", "justification": "The verb 'scroll' causes the direct object ('it') to move across the screen, with the prepositional phrase 'across the screen' clearly indicating the direction—a literal spatial movement."}
+{"id": 3229, "label": "false", "justification": "Although 'spike' involves physically hitting the ball, the phrase 'on 4th down' refers to the game situation rather than the spatial direction of motion."}
+{"id": 3214, "label": "false", "justification": "The verb 'prepay' does not involve an action that causes the direct object to move spatially; it pertains to a financial transaction, not a physical motion."}
+{"id": 2604, "label": "false", "justification": "The verb 'crown' is used in a ceremonial sense, assigning a title rather than causing an object to move along a spatial path."}
+{"id": 2016, "label": "false", "justification": "The verb 'oblige' here means to accommodate or do as requested, not to physically move the direct object into the prepositional phrase's location."}
+{"id": 635, "label": "false", "justification": "The verb 'enrage' denotes causing anger, not causing a literal spatial movement of the direct object."}
+{"id": 1911, "label": "false", "justification": "The phrase 'snorkel your way through that powder' uses 'snorkel' figuratively, and the direct object ('way') does not refer to an object being physically moved by the agent."}
+{"id": 3550, "label": "false", "justification": "The verb 'revolt' here expresses a feeling or emotional reaction rather than an action causing a literal physical movement of the direct object."}
+{"id": 2990, "label": "false", "justification": "The verb 'confiscate' means to seize or take away, but it does not clearly express a caused-motion construction where the object is moved along a specified direction."}
+{"id": 2307, "label": "false", "justification": "The verb 'despair' in 'despair yourself in the sand' is used metaphorically and does not denote that the agent causes the object to move through space."}
+{"id": 2685, "label": "false", "justification": "The verb 'weary' means to tire and does not involve the agent causing the direct object to move in a spatial manner."}
+{"id": 3886, "label": "false", "justification": "The use of 'can' in 'can it off my desk' is idiomatic for discarding something; although 'off' is directional, the construction is not a clear literal caused-motion construction."}
+{"id": 3238, "label": "false", "justification": "While 'skyrocket' implies rapid upward movement, in this context it is used metaphorically to indicate a change in ranking, not a literal physical motion."}
+{"id": 412, "label": "false", "justification": "The verb 'jog' describes a physical activity of running, but here the direct object 'direction' does not denote an object being moved by the agent—the phrasing is nonstandard for a caused-motion construction."}
+{"id": 600, "label": "false", "justification": "The verb 'intersect' describes a crossing or meeting point rather than causing the direct object to move in a spatial direction."}
+{"id": 75, "label": "false", "justification": "The verb 'indenture' means to bind into servitude; it does not pertain to physically moving the direct object through space along the direction indicated."}
+{"id": 3488, "label": "false", "justification": "The verb 'ruminate' is used in the sense of reflecting or pondering; it does not involve causing the direct object to move spatially."}
+{"id": 1932, "label": "false", "justification": "The verb 'embellish' is used for adding decorative details and does not involve the movement of the direct object in a spatial direction."}
+{"id": 2277, "label": "false", "justification": "The verb 'debilitate' describes weakening or incapacitating and does not involve causing a literal spatial movement of the direct object."}
+{"id": 1466, "label": "false", "justification": "The verb 'idealize' involves forming a conception or admiration and does not cause the direct object to move through space in a literal manner."}
+{"id": 129, "label": "false", "justification": "The verb 'situate' means to place or locate and does not strongly conform to the caused-motion construction since it does not emphasize the process of moving the direct object along a path."}
+{"id": 3727, "label": "false", "justification": "The verb 'seethe' in this context is used metaphorically to indicate overwhelming anger leading to elimination, not to cause literal spatial motion of the object."}
+{"id": 1661, "label": "false", "justification": "The verb 'fatigue' means to tire or exhaust and does not imply causing the direct object to move in a spatial direction, even though the prepositional phrase might suggest a transition of state."}
+{"id": 2377, "label": "false", "justification": "The phrase 'contriving and conniving your way through life' uses 'connive' figuratively to denote scheming, not causing a physical movement of the direct object."}
+{"id": 1293, "label": "true", "justification": "In this technical context, 'slate it into cards' implies physically placing or inserting the object ('it') into the cards, with 'into' clearly providing the spatial direction for the movement."}
+```

@@ -1,0 +1,8 @@
+0.00039157499999999996
+```jsonl
+{"id": 448, "sentence": "At the top of the wall was a thin pipe , which trickled water down the wall .", "reason": "This is a positive example because the water is moving down the wall as it trickles from the pipe, indicating literal motion.", "label": "true"}
+{"id": 437, "sentence": "She slides it into her own pocket .", "reason": "This is a positive example because the action of sliding causes the object 'it' to move into her pocket, which indicates a literal motion.", "label": "true"}
+{"id": 27, "sentence": "I screwed my courage up to tell people and that 's when the Govt started disappearing people off the streets .", "reason": "This is a negative example because 'disappear' does not indicate a literal motion where 'people' move to a different location; rather, it describes their removal from visibility or existence.", "label": "false"}
+{"id": 220, "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity .", "reason": "This is a positive example because 'abducted' indicates a literal movement of children from one location to another, thus fitting the caused-motion construction.", "label": "true"}
+{"id": 361, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "This is a negative example because 'weep' describes an emotional expression and does not refer to the physical motion of 'blood' moving to a different location.", "label": "false"}
+```

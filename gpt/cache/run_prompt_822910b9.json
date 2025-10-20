@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 351, "sentence": "They also ordain women to the priesthood .", "reason": "This is a negative example because 'ordain' in this context refers to the act of elevating someone to a religious office or position, which is not a physical movement of the direct object towards a physical destination.", "label": "false"}
+```

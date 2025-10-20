@@ -1,0 +1,5 @@
+0.0031206999999999997
+0.006241399999999999
+```
+{"id": 144, "sentence": "Daiyu blushed an even deeper red at the compliment.", "reason": "This is not a caused-motion instance because 'blush' here indicates a change in complexion rather than an agent causing an object to move in a literal, physical direction.", "label": "false"}
+```

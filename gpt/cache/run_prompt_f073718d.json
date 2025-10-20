@@ -1,0 +1,5 @@
+0.0037939000000000007
+0.007587800000000001
+```
+{"id": 195, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "The prepositional phrase 'at the most inopportune time' denotes a temporal point rather than a spatial destination. While the verb 'jettison' implies discarding, it does not cause the object to move in a literal, spatial direction, making this a negative example for the caused-motion construction.", "label": "false"}
+```

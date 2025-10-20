@@ -1,0 +1,5 @@
+0.000324825
+0.00064965
+```jsonl
+{"id": 496, "sentence": "They staggered it over 3 years .", "reason": "This is a negative example because the sentence describes the distribution of something (it) over a time period (3 years), not moving to a specific physical location.", "label": "false"}
+```

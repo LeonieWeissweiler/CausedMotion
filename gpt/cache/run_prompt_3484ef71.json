@@ -1,0 +1,4 @@
+0.000289575
+```jsonl
+{"id": 219, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "This is a positive example because the act of abducting is causing the people to move off the street, which is a literal motion.", "label": "true"}
+```

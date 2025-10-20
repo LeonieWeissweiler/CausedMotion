@@ -1,0 +1,4 @@
+0.00030615000000000004
+```jsonl
+{"id": 241, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned .", "reason": "This is a negative example because 'stalling' Parliament refers to preventing it from moving forward or functioning but does not involve actual physical movement of the Parliament itself, nor does it suggest any literal motion in the direction indicated by the prepositional phrase.", "label": false}
+```

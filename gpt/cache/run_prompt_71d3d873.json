@@ -1,0 +1,4 @@
+0.000321975
+```jsonl
+{"id": 437, "sentence": "She slides it into her own pocket .", "reason": "This is a positive example because 'it' is moving into her pocket as a result of the sliding action.", "label": "true"}
+```

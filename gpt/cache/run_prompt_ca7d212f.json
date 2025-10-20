@@ -1,0 +1,4 @@
+0.00029519999999999997
+```jsonl
+{"id": 297, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because the action of tending crops does not involve any motion of the crops themselves; it describes a static activity in a location without any movement caused by the subject.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.003025
+0.00605
+```json
+{"id": 490, "sentence": "Have you thought about using your enormous wealth and your status as an international man of letters to mediate the conflict in Ukraine ?", "reason": "This sentence is not a caused-motion construction because 'mediate' does not involve physically moving the conflict in a literal sense; it means to help resolve or reconcile, not to cause a literal motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033015
+0.0006603
+```jsonl
+{"id": 246, "sentence": "He escalates that to extreme levels .", "reason": "This is a negative example because the act of escalating does not indicate a physical movement of the direct object 'that' to a specific location labeled as 'levels.' Instead, it refers to increasing intensity or degree, which is not a literal motion.", "label": "false"}
+```

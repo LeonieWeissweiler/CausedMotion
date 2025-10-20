@@ -1,0 +1,9 @@
+0.00043214999999999996
+0.0008642999999999999
+```jsonl
+{"id": 427, "sentence": "Man , I used to sleepwalk so much as a kid my mom would deadbolt the doors from the inside of the house .", "reason": "This is a negative example because deadbolting a door is an action that does not involve the door moving from a specific location; instead, it refers to the locking mechanism being applied.", "label": "false"}
+{"id": 204, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a positive example because the act of abducting indicates that the subject, 'her', is being caused to move away from her home, which is a physical location.", "label": "true"}
+{"id": 298, "sentence": "Only because it thins your deck to 56 cards", "reason": "This is a negative example because thinning a deck refers to a change in quantity rather than physical movement; the deck itself does not move to 56 cards.", "label": "false"}
+{"id": 219, "sentence": "" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss "", "reason": "This is a negative example because while 'rain' suggests movement, it refers to the action of the acid being poured or falling, not an actual movement of the acid to a separate location.", "label": "false"}
+{"id": 299, "sentence": "We thin the weak from the herd .", "reason": "This is a positive example because thinning the weak implies that the weak are being separated, which involves the movement of those individuals away from the herd.", "label": "true"}
+```

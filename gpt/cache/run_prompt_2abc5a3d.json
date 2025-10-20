@@ -1,0 +1,54 @@
+0.021187099999999997
+0.042374199999999994
+```
+{"id": 340, "label": "false", "reason": "The verb 'glaze' here means to coat rather than to cause a physical movement of the object 'it' along a spatial path."}
+{"id": 2061, "label": "false", "reason": "The verb 'advert' is used in a non-spatial, metaphorical sense and does not cause a literal movement of 'entanglement' into 'WW II'."}
+{"id": 1426, "label": "false", "reason": "The construction compares two locations (Yuanlin over Changhua City) without any literal physical motion caused by an agent."}
+{"id": 3094, "label": "false", "reason": "The verb 'detract' does not denote causing an object to physically move; it is used abstractly regarding the 'conversation'."}
+{"id": 2353, "label": "false", "reason": "The phrase 'raged quit' is an idiom describing a state of anger and leaving, not a literal caused-motion construction."}
+{"id": 821, "label": "false", "reason": "Although 'gushes nectar into my mouth' describes movement, it is a natural reaction rather than an agent causing the object to move."}
+{"id": 2407, "label": "false", "reason": "The verb 'reset' with 'it' and 'from boot menu' implies a change of state rather than causing a literal spatial motion."}
+{"id": 2588, "label": "false", "reason": "The verb 'declaim' here does not indicate causing the direct object 'anything' to move in a literal spatial direction."}
+{"id": 1006, "label": "false", "reason": "The verb 'concur' does not denote a literal movement of 'I' onto '6p'; it is used in a figurative sense."}
+{"id": 3903, "label": "false", "reason": "Even though the phrase 'slither their way out of it' uses a motion verb, the direct object 'way' is idiomatic and does not imply an externally caused movement."}
+{"id": 1607, "label": "true", "reason": "The sentence shows an agent (John) actively moving 'people' out of the 'way', which is a clear instance of a caused-motion construction."}
+{"id": 1056, "label": "false", "reason": "Although 'fume themselves to death' involves an action upon themselves, it is metaphorical and does not involve physical displacement in a spatial path."}
+{"id": 3032, "label": "false", "reason": "The verb 'nab' here is used in a figurative sense and does not indicate causing a literal spatial movement of 'he' off 'waivers'."}
+{"id": 2337, "label": "false", "reason": "The verb 'deprave' is used non-literally with 'themselves' and 'to birdsong'; no literal physical motion is being caused."}
+{"id": 257, "label": "false", "reason": "The verb 'tower' in this context is metaphorical and does not involve causing the walls to physically move onto the roof."}
+{"id": 3622, "label": "false", "reason": "The verb 'jumble' here is used in the sense of mixing or arranging elements, not causing a literal physical movement onto a destination."}
+{"id": 1907, "label": "false", "reason": "The idiomatic phrase 'snorkel the hell out of that place' does not denote an agent causing physical motion of the object."}
+{"id": 1612, "label": "false", "reason": "The verb 'trounce' means to defeat and does not involve causing physical movement of 'them' at 'home'."}
+{"id": 893, "label": "false", "reason": "The use of 'procrastinate' with 'this move onto you' is metaphorical and does not describe a literal caused-motion action."}
+{"id": 3495, "label": "false", "reason": "The verb 'cage' here is used in a non-literal sense referring to restricting ads, not physically moving them."}
+{"id": 1446, "label": "false", "reason": "The verb 'foretell' does not involve causing a physical movement; it's about predicting, even if the sentence includes a spatial preposition."}
+{"id": 445, "label": "false", "reason": "The construction 'publicize it through official/unofficial channels' involves communication, not the literal motion of an object."}
+{"id": 3477, "label": "false", "reason": "Although the tongue is moved 'across her lip', this is simply descriptive of a physical sensation rather than an agent causing an independent object's movement."}
+{"id": 1199, "label": "false", "reason": "The verb 'brew' involves the process of making tea and does not denote causing an object to move in a spatial direction."}
+{"id": 3991, "label": "false", "reason": "The verb 'bond' is used in the sense of connecting abstractly rather than causing a literal physical motion."}
+{"id": 1790, "label": "false", "reason": "The verb 'dissipate' refers to the spreading out of heat and is not an instance of an agent causing object motion along a spatial path."}
+{"id": 987, "label": "false", "reason": "The phrase 'backfired him to the death' is a figurative construction and does not indicate a literal movement caused by an agent."}
+{"id": 2219, "label": "false", "reason": "The verb 'afflict' relates to causing suffering, not causing a physical, spatial displacement."}
+{"id": 275, "label": "false", "reason": "Although 'grapple him into submission' seems physical, 'submission' is a state rather than a spatial destination, making it non-literal for caused-motion."}
+{"id": 142, "label": "false", "reason": "The phrase 'coping my way through it' is metaphorical, referring to managing a situation rather than causing an object to move."}
+{"id": 2845, "label": "false", "reason": "The verb 'buddy' in this context means to add as a friend or connect online, not to cause a literal physical movement."}
+{"id": 1273, "label": "false", "reason": "The phrase 'undercook the shit out of some premade dough' is an idiomatic intensifier and does not denote causing spatial motion."}
+{"id": 2150, "label": "false", "reason": "The verb 'overrate' expresses an evaluative judgment rather than any physical motion."}
+{"id": 2950, "label": "false", "reason": "The verb 'dismember' here is used metaphorically in a political context rather than to describe physically moving parts away."}
+{"id": 1796, "label": "false", "reason": "The verb 'condense' involves compressing content, without implying a literal movement of 'it' toward a physical 'page'."}
+{"id": 1567, "label": "false", "reason": "The verb 'legalise' refers to establishing a legal status, not to cause physical motion."}
+{"id": 3160, "label": "false", "reason": "The verb 'apprise' is about informing oneself and does not indicate causing a physical object to move."}
+{"id": 3891, "label": "false", "reason": "While 'cantering' denotes movement, here the direct object ('she' referring to the mare) is what is moving on its own rather than being forced along a path by an agent."}
+{"id": 3966, "label": "false", "reason": "The verb 'skill' in this gaming context refers to using abilities on levels, not causing physical movement."}
+{"id": 2655, "label": "false", "reason": "The verb 'defang' metaphorically disables someone and does not involve causing the object to move along a spatial path."}
+{"id": 2575, "label": "true", "reason": "The phrase 'sprang him out of jail' clearly indicates that the agent caused 'him' to move out of 'jail', satisfying the literal caused-motion construction."}
+{"id": 2180, "label": "false", "reason": "The verb 'felt' here refers to the process of matting fibers (felting), not to displacing an object through space."}
+{"id": 2553, "label": "false", "reason": "The verb 'conflict' is used in a non-spatial sense, where 'Libido' is not physically moved to an 'extent'."}
+{"id": 2610, "label": "false", "reason": "The verb 'overhear' pertains to auditory perception and does not indicate causing spatial motion of the object."}
+{"id": 2707, "label": "false", "reason": "Although 'funnel' can imply directing flow, in this sentence it is used in a figurative and game-related context rather than to denote literal caused movement."}
+{"id": 3351, "label": "false", "reason": "The verb 'plummet' here describes a drop in value or cost rather than describing an agent-caused physical movement."}
+{"id": 1966, "label": "false", "reason": "The verb 'corroborate' means to support with evidence and does not involve any literal spatial movement."}
+{"id": 1347, "label": "false", "reason": "The verb 'harden' describes a change of state (to make iron hard) and does not involve causing an object to move from one location to another."}
+{"id": 1216, "label": "true", "reason": "The verb 'beam' used here implies transmitting or moving 'it' through the 'air', which fits the caused-motion construction where the object is moved along a spatial path."}
+{"id": 567, "label": "false", "reason": "The verb 'prearrange' refers to organizing in advance and does not involve causing physical displacement of 'this' through 'way'."}
+```

@@ -1,0 +1,5 @@
+0.0041162
+0.0082324
+```
+{"id": 417, "sentence": "I chipped my tooth on a urinal after my dad told this joke.", "reason": "The verb 'chip' here refers to damaging or breaking the tooth rather than causing it to move towards the urinal. The construction does not indicate that the tooth is being physically moved.", "label": "false"}
+```

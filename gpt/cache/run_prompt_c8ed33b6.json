@@ -1,0 +1,9 @@
+0.0004422
+0.0008844
+```jsonl
+{"id": 76, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because while 'startling' may elicit a response, it does not involve any physical movement of the subject to a location. The direct object 'myself' does not move to a new place.", "label": "false"}
+{"id": 253, "sentence": "They will box it inside another box usually .", "reason": "This is a positive example because the act of boxing implies that 'it' is being placed or moved into another box, indicating a literal motion towards the location, which is 'inside another box'.", "label": "true"}
+{"id": 314, "sentence": "You do know that in MGS1 the Codec is described as just vibrating small bones inside your ear , right ... ?", "reason": "This is a negative example because although vibrations may suggest movement, the 'small bones' are not moving to a new location; they are simply vibrating in place within the confines of the ear.", "label": "false"}
+{"id": 351, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because while 'blood' might flow, the act of weeping itself does not denote physical movement of the blood to a destination; rather, it refers to an action related to the state of the wounds.", "label": "false"}
+{"id": 471, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because 'opting out' is an action related to decision-making rather than a physical movement of the children to a different location; 'state tests' is not a physical place.", "label": "false"}
+```

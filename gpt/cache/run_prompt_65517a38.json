@@ -1,0 +1,5 @@
+0.00349195
+0.0069839
+```
+{"id": 317, "sentence": "The only way you can progress the ball down the field in Rugby is if you pass it backwards and run it down the field , or if you dropkick it forward .", "reason": "This sentence describes causing the ball to move (progressing it) in a literal spatial direction (down the field) through actions like passing, running, or dropkicking. Therefore, it qualifies as an instance of the caused-motion construction.", "label": "true"}
+```

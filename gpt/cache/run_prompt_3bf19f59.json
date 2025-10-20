@@ -1,0 +1,54 @@
+0.01800875
+0.0360175
+```jsonl
+{"id": 122, "label": false, "reason": "Death is a state, not a physical location, so the motion described is metaphorical and does not meet the caused-motion criteria."}
+{"id": 157, "label": true, "reason": "The act of huddling causes the person to move themselves into the position of the tiniest ball, meeting the literal caused-motion criteria."}
+{"id": 355, "label": false, "reason": "A trance is a state, not a physical location, so this example is metaphorical and does not describe caused motion."}
+{"id": 330, "label": false, "reason": "Indulging someone in a fantasy is metaphorical and does not involve literal motion or spatial movement."}
+{"id": 9, "label": false, "reason": "Ideas cannot physically move, so this is a metaphorical description and does not meet the caused-motion criteria."}
+{"id": 250, "label": false, "reason": "Boxing people into categories is metaphorical and does not involve the literal movement of people."}
+{"id": 165, "label": false, "reason": "The act of chugging beers describes drinking, not physical caused motion from one location to another."}
+{"id": 306, "label": true, "reason": "The act of emigrating caused the literal movement of people (Jews) to a new location (Palestine), meeting the caused-motion criteria."}
+{"id": 0, "label": false, "reason": "Depending on something is neither literal motion nor caused by an agent; it is metaphorical."}
+{"id": 271, "label": false, "reason": "Rusting from the inside out describes a transformation or change, not the literal movement of the direct object."}
+{"id": 276, "label": false, "reason": "Embroidering involves stitching, not causing the literal movement of a flower over something."}
+{"id": 82, "label": true, "reason": "Flushing involves causing the movement of the object (it) into the sewers, meeting the caused-motion criteria."}
+{"id": 191, "label": false, "reason": "Jettisoning here affects everything in the hangar, but 'in the hangar' describes a location, not movement initiated by jettisoning."}
+{"id": 347, "label": false, "reason": "The oil is leaking or weeping from the cover, but no agent is causing its motion."}
+{"id": 473, "label": true, "reason": "Burping causes the beer to physically move out of the nose, meeting the caused-motion criteria."}
+{"id": 399, "label": false, "reason": "Spiraling sauce here refers to a pattern or shape rather than caused, directional motion to a destination."}
+{"id": 319, "label": false, "reason": "Progressing the ball up the pitch describes an action overall, but it does not specify caused motion of the ball explicitly in this instance."}
+{"id": 152, "label": true, "reason": "Lounging herself across his lap involves the literal movement of her body caused by her, meeting the criteria."}
+{"id": 54, "label": true, "reason": "Foraging causes the movement of the hay off the ground, which matches the caused-motion criteria."}
+{"id": 259, "label": false, "reason": "Pooping pants over something is metaphorical and does not involve literal movement or causation related to pants."}
+{"id": 91, "label": true, "reason": "Marching the streets involves causing literal motion through a location (the streets), meeting the criteria."}
+{"id": 256, "label": false, "reason": "Pooping pants on purpose is metaphorical and does not involve the physical motion of the pants caused by pooping."}
+{"id": 430, "label": true, "reason": "Wiring something into a car results in the movement of the object into the car, meeting the caused-motion criteria."}
+{"id": 1, "label": false, "reason": "Captioning something in English is metaphorical and does not describe physical motion."}
+{"id": 459, "label": false, "reason": "Gossiping someone out of town is metaphorical and does not involve literal motion or caused movement."}
+{"id": 80, "label": true, "reason": "Flushing toxins from the body involves literal movement caused by the organs, meeting the criteria."}
+{"id": 222, "label": false, "reason": "Speculating in a thread is metaphorical and does not involve physical motion."}
+{"id": 431, "label": false, "reason": "Wiring through the holes involves placement, not motion caused by an agent."}
+{"id": 498, "label": false, "reason": "Overdoing something out of something is metaphorical and does not involve caused physical motion."}
+{"id": 455, "label": false, "reason": "Nodding a head out of respect is metaphorical, and the head does not move to a location."}
+{"id": 328, "label": false, "reason": "Debuting something to a crowd is metaphorical and does not involve physical motion of the direct object."}
+{"id": 404, "label": false, "reason": "Chipping a tooth in half describes breaking the tooth, not motion to a location."}
+{"id": 436, "label": true, "reason": "Trickling information to someone involves literal motion of information caused by an agent, meeting the criteria."}
+{"id": 58, "label": false, "reason": "Reacting a molecule under conditions is metaphorical and does not involve movement caused by an agent."}
+{"id": 5, "label": false, "reason": "Pitching an idea to someone is metaphorical and does not involve physical movement of the idea."}
+{"id": 283, "label": false, "reason": "Botching calls in games is metaphorical and does not involve literal physical motion."}
+{"id": 128, "label": true, "reason": "Nodding the ball into the net involves literal movement of the ball into the net caused by the nodding action, meeting the criteria."}
+{"id": 270, "label": false, "reason": "Cheerleading someone into war is metaphorical and does not involve literal motion."}
+{"id": 239, "label": true, "reason": "Clubbing something down the wall involves causing physical movement of the object (it), meeting the criteria."}
+{"id": 405, "label": true, "reason": "Chipping ice off a windshield involves causing movement of the ice off the windshield, meeting the criteria."}
+{"id": 195, "label": false, "reason": "Jettisoning at a time is temporal, not spatial, and does not describe physical motion caused by an agent."}
+{"id": 197, "label": true, "reason": "Jettisoning something near the bad guys involves caused motion to a location, meeting the criteria."}
+{"id": 32, "label": false, "reason": "Budge me on that is metaphorical and does not involve physical triggered motion."}
+{"id": 305, "label": false, "reason": "Pioneering advances in medicine is metaphorical and does not involve caused physical motion of the advances."}
+{"id": 487, "label": true, "reason": "Pitch forking hay onto the back of a truck involves causing the hay to move onto the truck, meeting the criteria."}
+{"id": 458, "label": false, "reason": "Blushing oneself out of the room is metaphorical and does not involve literal movement caused by the blushing."}
+{"id": 429, "label": false, "reason": "Wiring them in parallel describes an arrangement, not causing motion to a destination."}
+{"id": 78, "label": true, "reason": "Flushing it down the toilet involves causing movement of the object (it) to the toilet, meeting the criteria."}
+{"id": 56, "label": true, "reason": "Reacting the face into the path of the ball involves causing physical movement of the face to a location, meeting the criteria."}
+{"id": 24, "label": true, "reason": "Disappearing people into camps involves causing physical movement of people to the camps, meeting the criteria."}
+```

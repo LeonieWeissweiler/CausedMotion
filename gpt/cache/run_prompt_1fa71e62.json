@@ -1,0 +1,5 @@
+0.00481965
+0.0096393
+```
+{"id": 364, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire.", "reason": "This sentence fits the caused-motion construction because Russia is causing the physical withdrawal or movement of its troops from Ukraine, which is a literal, physical relocation of the troops.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.000343575
+0.00068715
+```jsonl
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a negative example because the blood is described as 'trickling', which indicates a flow or presence on the surface but does not suggest that the blood is actively moving to the floor as part of a caused-motion construction; it is rather a state of what is occurring with the blood.", "label": "false"}
+```

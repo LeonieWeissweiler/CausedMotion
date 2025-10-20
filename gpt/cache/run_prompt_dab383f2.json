@@ -1,0 +1,4 @@
+0.000328725
+```jsonl
+{"id": 154, "sentence": "He gasps and blushes a small smile on his face .", "reason": "This is a negative example because 'blushes a small smile' does not involve physical movement of the smile; it describes the appearance or emotional state rather than causing motion to a location.", "label": "false"}
+```

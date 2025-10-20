@@ -1,0 +1,5 @@
+0.0052107
+0.0104214
+```
+{"id": 470, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "The sentence describes a violent act in which the football team stomps a dude; however, the prepositional phrase 'outside of a bar' only provides the location and does not indicate the object being moved from one location to another. The construction does not force the direct object to change its location in a literal sense.", "label": "false"}
+```

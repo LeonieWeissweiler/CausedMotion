@@ -1,0 +1,5 @@
+0.000329475
+0.00065895
+```jsonl
+{"id": 177, "sentence": "You can crumble it in your hands .", "reason": "This is a negative example because while the act of crumbling suggests some form of breaking apart, it does not indicate that 'it' is moving into a location; rather, it is staying in the person's hands while being crumbled.", "label": "false"}
+```

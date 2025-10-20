@@ -1,0 +1,5 @@
+0.00034274999999999996
+0.0006854999999999999
+```jsonl
+{"id": 158, "sentence": "I was planning whether to confront them , or just escape when I realized I had huddled myself into a ball , was breathing shallow and had my eyes closed , getting very agitated and upset .", "reason": "This is a negative example because while 'huddling' suggests a physical configuration, it does not represent a literal movement of 'myself' into 'a ball'. Instead, it describes a position or state rather than an active motion to a destination.", "label": "false"}
+```

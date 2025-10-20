@@ -1,0 +1,5 @@
+0.00032639999999999996
+0.0006527999999999999
+```jsonl
+{"id": 297, "sentence": "They coded them into the game .", "reason": "This is a negative example because coding involves the creation or incorporation of elements into a system, and does not imply the physical movement of the direct object 'them' into the game as a literal motion.", "label": "false"}
+```

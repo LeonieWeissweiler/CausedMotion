@@ -1,0 +1,8 @@
+0.000399225
+```jsonl
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This is a negative example because 'wander Chicago' suggests moving in Chicago rather than moving Chicago itself, meaning there is no motion of the direct object.", "label": "false"}
+{"id": 143, "sentence": "They stomped it to death .", "reason": "This is a positive example because the action of stomping directly causes 'it' (the direct object) to experience motion, presumably to a position of being incapacitated, as specified by 'to death'.", "label": "true"}
+{"id": 265, "sentence": "Sometimes we poop our pants on purpose .", "reason": "This is a negative example because 'poop our pants' does not involve moving something to a location; rather, it describes an act that results in a state, thus no literal motion of the direct object occurs.", "label": "false"}
+{"id": 76, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .", "reason": "This is a negative example because 'squat you over his head' implies the ability to lift you rather than transferring or causing you to move to a destination in a physical sense.", "label": "false"}
+{"id": 490, "sentence": "I used to chip ice out of a grocery store freezer and change broken fan blades .", "reason": "This is a positive example because the act of 'chipping ice' causes the ice to move out of the grocery store freezer, indicating a literal motion of the direct object.", "label": "true"}
+```

@@ -1,0 +1,13 @@
+0.000509475
+```jsonl
+{"id": 439, "sentence": "I wired it to you .", "reason": "This is a negative example because wiring something does not involve literal motion of 'it' to 'you'.", "label": "false"}
+{"id": 11, "sentence": "It has pitched me into this depression .", "reason": "This is a negative example because 'depression' is a state, not a physical location to which 'me' is being moved.", "label": "false"}
+{"id": 6, "sentence": "I pitch them in the trash .", "reason": "This is a positive example because 'them' is being physically moved into the trash.", "label": "true"}
+{"id": 398, "sentence": "Dribbling the ball towards the basket , he gives her a slight shrug before shooting the ball from past the arc and watching it bounce off the backboard to go in .", "reason": "This is a positive example because the ball is being dribbled, which involves moving it towards the basket.", "label": "true"}
+{"id": 254, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because 'contaminating' does not imply literal motion of the food to a different location.", "label": "false"}
+{"id": 293, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because 'hassling' does not cause a literal motion of 'I' down the boardwalk; it's more about the interaction rather than movement.", "label": "false"}
+{"id": 100, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This is a negative example because while 'marching' indicates movement, it is in a general sense without specific directed movement of a direct object.", "label": "false"}
+{"id": 347, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a negative example because 'centering itself' refers to the contact lens adjusting rather than being moved by the subject.", "label": "false"}
+{"id": 399, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "This is a negative example because 'drooling' does not entail any literal motion of 'blood' to the 'shirt', as it is a spill and doesn't involve a direct motion towards the shirt.", "label": "false"}
+{"id": 322, "sentence": "The vibratto : Keyblade that penetrates victims and vibrates them into submission", "reason": "This is a negative example because 'vibrating them into submission' seems metaphorical; there's no actual literal motion occurring.", "label": "false"}
+```

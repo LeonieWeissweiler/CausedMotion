@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 69, "sentence": "water finds its way into tiny cracks and will soak into the wood and rot it over time .", "reason": "This is a negative example because 'rot' refers to a state of decay and change rather than a physical movement to a location. There is no agent causing 'it' to move somewhere as a result of the verb.", "label": "false"}
+```

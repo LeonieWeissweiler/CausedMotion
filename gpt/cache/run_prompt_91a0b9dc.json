@@ -1,0 +1,5 @@
+0.00033509999999999996
+0.0006701999999999999
+```jsonl
+{"id": 56, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because although the face is moving into the path of the ball, the action of 'reacting' does not describe a physical movement that is caused by the subject; the face is not an independent object that is being moved intentionally.", "label": "false"}
+```

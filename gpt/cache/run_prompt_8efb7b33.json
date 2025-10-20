@@ -1,0 +1,5 @@
+0.000328125
+0.00065625
+```jsonl
+{"id": 255, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because the sentence describes changing the format of something, not causing the direct object to physically move to a new location. The verb 'covert' does not imply literal motion in the context provided.", "label": false}
+```

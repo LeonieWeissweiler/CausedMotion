@@ -1,0 +1,5 @@
+0.0034661
+0.0069322
+```
+{"id": 106, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers.", "reason": "This is a negative example because 'interaction' is an abstract state rather than a physical destination. The caused-motion construction requires the direct object to physically move in the direction specified, but here 'stumble yourself into interaction' is used metaphorically.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.000436575
+0.00087315
+```jsonl
+{"id": 495, "sentence": "I just do n't think Wizards should reprint them into oblivion .", "reason": "This is a negative example because 'oblivion' is not a physical location but rather a state of being, so there is no actual movement of the direct object into a location.", "label": "false"}
+{"id": 113, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because 'in the trade thread' refers to a location where the item is posted, not where it is physically moving to; the direct object 'this' is not moving into the thread.", "label": "false"}
+{"id": 19, "sentence": "Supposedly 'Fixed units getting stuck if you embark them on ships.'", "reason": "This is a negative example because 'on ships' is a location where the units are placed, not a movement towards the ships; they are not moving onto the ships but becoming located there.", "label": "false"}
+{"id": 218, "sentence": "The resulting explosion would rain radioactive debris over a wide area.", "reason": "This is a negative example because 'over a wide area' suggests the fallout of the explosion but does not indicate that the debris is moving to a physical location; it is rather describing the dispersion of debris without specific directional movement.", "label": "false"}
+{"id": 118, "sentence": "And some mainline Christians find that annoying, especially when they go about wailing it to everyone else.", "reason": "This is a negative example because 'to everyone else' describes who they are wailing to, not where the direct object 'it' is moving; there is no literal physical movement of 'it' towards anyone.", "label": "false"}
+```

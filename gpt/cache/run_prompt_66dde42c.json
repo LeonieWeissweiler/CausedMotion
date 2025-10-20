@@ -1,0 +1,10 @@
+0.0035849000000000002
+0.0071698000000000005
+```
+{
+  "id": 501,
+  "sentence": "Sharpen the handle , serrate the bowl on the edges .",
+  "reason": "The sentence does not involve causing the bowl to move. Instead, 'serrate' here indicates altering the bowl's edge by cutting it, not moving the bowl into a location. Hence, it does not match the caused-motion construction.",
+  "label": "false"
+}
+```

@@ -1,0 +1,54 @@
+0.0192885
+0.038577
+```
+{"id": 87, "sentence": "They infected people on purpose .", "reason": "The verb 'infect' does not describe causing a literal physical movement of the direct object; it describes causing an illness.", "label": "false"}
+{"id": 23, "sentence": "But I learned to disguise it from most people and just go with it .", "reason": "Disguising is about altering appearance rather than moving an object in a literal spatial direction.", "label": "false"}
+{"id": 261, "sentence": "Even if I flutter my eyelashes at you ?", "reason": "Although 'flutter' involves movement, the eyelashes are a body part and the prepositional phrase 'at you' serves as a target rather than a destination for literal motion.", "label": "false"}
+{"id": 186, "sentence": "Yes , TED curates content on the site .", "reason": "Curating content is an organizational or selection process and does not involve physically moving an object.", "label": "false"}
+{"id": 251, "sentence": "Why complicate things in this way ?", "reason": "The verb 'complicate' does not indicate any literal spatial movement of the direct object.", "label": "false"}
+{"id": 245, "sentence": "I jerk it to porn .", "reason": "Even though 'jerk' can suggest a quick motion, the phrase 'to porn' does not denote a literal spatial destination; it is used metaphorically.", "label": "false"}
+{"id": 201, "sentence": "I ca nt hack it in your world .", "reason": "The verb 'hack' here is used figuratively and does not imply causing literal physical movement.", "label": "false"}
+{"id": 340, "sentence": "So I fear judgement from people to this day .", "reason": "Fearing judgement is an emotional state and does not involve causing a physical movement of the object.", "label": "false"}
+{"id": 513, "sentence": "Modify it in many ways .", "reason": "To modify something implies changing its form or structure rather than moving it through space.", "label": "false"}
+{"id": 116, "sentence": "They curve spacetime in exactly the same way as everything else .", "reason": "Curving spacetime is a metaphorical or scientific description of geometric deformation, not a literal physical motion of an object.", "label": "false"}
+{"id": 482, "sentence": "It 's not as if subsidies exclude them in any way .", "reason": "The verb 'exclude' does not imply moving an object; it denotes leaving someone out.", "label": "false"}
+{"id": 554, "sentence": "Who would administer it in a proper way ?", "reason": "Administering refers to managing or dispensing, not physically moving the direct object.", "label": "false"}
+{"id": 162, "sentence": "I envisage an article on The Journal tomorrow about the different type of House Spiders in Ireland .", "reason": "Envisaging is about imagining or planning and does not involve a literal spatial movement of the article.", "label": "false"}
+{"id": 72, "sentence": "Shelter them from the real world .", "reason": "Sheltering means to protect or shield rather than to cause a physical movement from one location to another.", "label": "false"}
+{"id": 326, "sentence": "We 're experiencing massive losses of of biodiversity because of our failure to coordinate action on a social scale .", "reason": "To coordinate action does not imply physically moving the action or its object along a spatial path.", "label": "false"}
+{"id": 14, "sentence": "Ride a bike in a city .", "reason": "Although riding a bike involves movement, the construction here does not represent an agent deliberately causing its direct object to move along a specified direction.", "label": "false"}
+{"id": 331, "sentence": "GLaDOS could n't repair it in time .", "reason": "Repairing is about fixing something rather than causing it to move in a literal spatial direction.", "label": "false"}
+{"id": 192, "sentence": "They leak it on purpose .", "reason": "Leaking in this context refers to releasing information or substances and does not clearly correspond to causing spatial motion of the object.", "label": "false"}
+{"id": 180, "sentence": "\" State Rep. Mike Jacobs , the Brookhaven Republican who chairs the MARTA oversight committee in the state House , says he has n’t heard complaints about the fee increase . \"", "reason": "The verb 'chair' here means to preside over a committee and does not denote causing physical motion.", "label": "false"}
+{"id": 404, "sentence": "The only Cord hack I know of is intercepting thunder and lightning data from the server .", "reason": "Intercepting data is an abstract action and does not involve the physical movement of the direct object.", "label": "false"}
+{"id": 119, "sentence": "It distorts it in a different way .", "reason": "Distorting refers to changing shape or form, not causing an object to move along a specified spatial path.", "label": "false"}
+{"id": 606, "sentence": "They seized power in coups .", "reason": "Seizing power is a metaphorical usage implying taking control rather than moving a physical object.", "label": "false"}
+{"id": 12, "sentence": "filter it through a coffee filter .", "reason": "Filtering involves passing a substance through a medium, but this is more a process of separation rather than an instance of deliberately moving an object along a spatial trajectory.", "label": "false"}
+{"id": 172, "sentence": "Can you paraphrase it in another way ?", "reason": "Paraphrasing means to restate in other words; it does not involve causing physical motion of the object.", "label": "false"}
+{"id": 630, "sentence": "To teach it to kids .", "reason": "Teaching is an educational process and does not involve moving the direct object in a literal physical manner.", "label": "false"}
+{"id": 195, "sentence": "not obligate you to anything ?", "reason": "Obligating someone is about imposing a requirement rather than causing physical movement.", "label": "false"}
+{"id": 253, "sentence": "The VA proscribed it to me in a fairly high dose .", "reason": "Proscribing in this context means prescribing or declaring a rule/dose, not causing the object to move physically.", "label": "false"}
+{"id": 265, "sentence": "I marry her in the first place .", "reason": "Marrying is a social or legal act and does not involve causing physical movement of the direct object.", "label": "false"}
+{"id": 571, "sentence": "Charging interest on loans", "reason": "Charging in this context refers to applying a fee or cost, not to causing a physical movement.", "label": "false"}
+{"id": 535, "sentence": "Cat greets me at door .", "reason": "Greeting is a social interaction and does not involve the physical displacement of the direct object.", "label": "false"}
+{"id": 328, "sentence": "Is n't it amazing how 5 of the magnificent 7 have now departed the club in 3 years .", "reason": "Departing indicates that the subjects themselves are moving away, not that the agent is causing an object to be moved along a specified direction.", "label": "false"}
+{"id": 421, "sentence": "Forgive me in advance", "reason": "Forgiving is an act of mercy or pardon and does not involve causing literal movement.", "label": "false"}
+{"id": 219, "sentence": "but it 'll only prolong the trip rather than intensify it in any way", "reason": "Intensifying here refers to increasing degree or extent, not causing physical motion.", "label": "false"}
+{"id": 357, "sentence": "Tie him to a chair", "reason": "The verb 'tie' explicitly causes the object (him) to be affixed to a location (the chair), thereby implying a movement or placement into that position.", "label": "true"}
+{"id": 485, "sentence": "I ca nt reproduce it in any way .", "reason": "Reproducing means to duplicate or copy, which does not involve causing an object to move along a spatial trajectory.", "label": "false"}
+{"id": 474, "sentence": "Communicate it in other ways .", "reason": "Communicating involves conveying information rather than physically moving an object.", "label": "false"}
+{"id": 489, "sentence": "Does it involve them in any way ?", "reason": "Involving is about engagement or inclusion and does not denote a literal physical motion of the object.", "label": "false"}
+{"id": 477, "sentence": "I recall one Beta canon instance in which this question came up .", "reason": "Recalling is a mental action with no element of literal physical movement directed by the verb.", "label": "false"}
+{"id": 360, "sentence": "We funded it on our own early .", "reason": "Funding is a financial action and does not cause the direct object to move physically.", "label": "false"}
+{"id": 532, "sentence": "Translate it to English .", "reason": "Translating involves changing language, not physically moving an object in space.", "label": "false"}
+{"id": 329, "sentence": "Tap me on the shoulder ?", "reason": "Tapping involves a light touch and does not clearly indicate causing the object to move along a spatial path.", "label": "false"}
+{"id": 140, "sentence": "AND upgrade it in the future .", "reason": "Upgrading refers to improving or enhancing and does not involve a literal motion of the object.", "label": "false"}
+{"id": 433, "sentence": "dip it in water ...", "reason": "Dipping involves submerging the object into water, which is a literal movement of the object into a different spatial region.", "label": "true"}
+{"id": 620, "sentence": "God reveals himself in many ways .", "reason": "Revealing in this context is abstract and does not entail the physical displacement of the direct object.", "label": "false"}
+{"id": 605, "sentence": "Meaning they can only seize property from poor people .", "reason": "Seizing property here is used in a metaphorical or legal sense rather than describing a literal physical movement of an object.", "label": "false"}
+{"id": 422, "sentence": "forgive my ignorance on this .", "reason": "Forgiving is an abstract action and does not involve causing any physical movement.", "label": "false"}
+{"id": 52, "sentence": "Abused it in some way ?", "reason": "Abusing in this instance is used figuratively and does not entail causing literal spatial movement of the object.", "label": "false"}
+{"id": 441, "sentence": "Just pile it on top .", "reason": "Piling involves physically stacking objects, thereby moving the direct object to a new location specified by the prepositional phrase.", "label": "true"}
+{"id": 509, "sentence": "Priced themselves out of the market .", "reason": "Pricing in this context is a financial action and does not involve the literal movement of an object.", "label": "false"}
+{"id": 268, "sentence": "Stretching the arms over the head !", "reason": "Stretching in this sentence involves deliberately moving the arms over the head, which fits the pattern of causing a literal physical movement.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00033217499999999993
+```jsonl
+{"id": 196, "sentence": "I dot it under my eyes and on my cheekbones / browbone to add some light without shimmer .", "reason": "This is a negative example because while the action of dotting is taking place, the object 'it' is not actually moving to a different location; it is being applied in place on the face.", "label": "false"}
+```

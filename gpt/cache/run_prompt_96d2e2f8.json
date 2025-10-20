@@ -1,0 +1,54 @@
+0.0205425
+0.041085
+```
+{"id": "2358", "label": "false", "justification": "The verb 'rage' expresses an emotion rather than causing a literal physical motion of an object, so it is not a caused-motion construction."}
+{"id": "3135", "label": "false", "justification": "The verb 'reprioritise' refers to reordering or reprioritizing targets, not to moving a physical object in space."}
+{"id": "80", "label": "false", "justification": "The construction with 'abide exclusion' is metaphorical and does not indicate causing a literal motion."}
+{"id": "2848", "label": "false", "justification": "The verb 'buddy' in this context is used in a non-literal, idiomatic sense and does not cause a literal movement."}
+{"id": "3712", "label": "false", "justification": "Although 'convulse' implies movement, here it describes an involuntary physical reaction rather than an agent causing the object's directed movement."}
+{"id": "3153", "label": "false", "justification": "Memorializing someone does not involve causing a direct object to move; it is metaphorical."}
+{"id": "1595", "label": "false", "justification": "The verb 'vest' here refers to granting rights or benefits rather than causing a physical motion."}
+{"id": "1720", "label": "false", "justification": "The verb 'wove' indicates creating something from materials (chest hair) rather than moving an object from one place to another."}
+{"id": "847", "label": "false", "justification": "The verb 'embolden' expresses an increase in confidence rather than producing a literal physical motion."}
+{"id": "255", "label": "false", "justification": "While the phrase 'towers me to death' is figurative and part of a game-related metaphor, it does not convey a literal caused motion in the physical sense."}
+{"id": "1703", "label": "false", "justification": "The verb 'perfume' is used poetically here to describe scenting rather than moving the direct object in a physical direction."}
+{"id": "1908", "label": "false", "justification": "The sentence uses 'snorkels the river' nontraditionally; it does not indicate that the subject causes the river to move."}
+{"id": "2222", "label": "false", "justification": "The verb 'afflict' refers to causing problems or harm, not causing a literal physical movement."}
+{"id": "1355", "label": "false", "justification": "The verb 'rail' is used figuratively to mean 'criticize' rather than to physically move an object."}
+{"id": "1669", "label": "false", "justification": "'Munched' refers to eating and does not cause the bagel to move in a literal direction specified by the prepositional phrase."}
+{"id": "1699", "label": "false", "justification": "Here, 'perfume' is used to mean to scent something; it does not result in moving the object because of the action."}
+{"id": "263", "label": "false", "justification": "The verb 'deviate' in 'deviate you from your true path' is metaphorical rather than causing a literal physical motion from one place to another."}
+{"id": "876", "label": "false", "justification": "The verb 'stash' means to hide or store and does not involve moving an object along a spatial trajectory."}
+{"id": "2893", "label": "false", "justification": "The verb 'befuddle' expresses confusing or muddling someone rather than causing a literal physical displacement."}
+{"id": "625", "label": "false", "justification": "The verb 'eavesdrop' indicates listening, not causing the device to move in a literal spatial direction."}
+{"id": "2842", "label": "false", "justification": "While 'grumbled my way out of bed' implies a kind of movement, the motion is self-propelled by the subject and is not a caused-motion of an object by an agent."}
+{"id": "1568", "label": "false", "justification": "The verb 'legalise' refers to making something legal, not moving an object physically."}
+{"id": "947", "label": "false", "justification": "The verb 'fluff' here refers to making a mistake or messing up, not to causing a literal object to move to 'the end'."}
+{"id": "617", "label": "false", "justification": "The verb 'vie' means to compete and does not involve causing any physical movement along a direction."}
+{"id": "3865", "label": "false", "justification": "The verb 'linger' in 'linger project into the future' does not indicate that an object is being caused to move literally."}
+{"id": "330", "label": "false", "justification": "Although 'circulate' might imply movement in some contexts, here it metaphorically refers to money moving within an economy rather than a literal physical motion by an agent."}
+{"id": "2212", "label": "false", "justification": "The verb 'corrupt' denotes an influence rather than causing a literal physical displacement of the object."}
+{"id": "1309", "label": "true", "justification": "The verb 'buck' in 'buck you off the bike' is used in a literal sense that describes causing an object (you) to be moved off the bike."}
+{"id": "1375", "label": "false", "justification": "The verb 'accentuate' describes highlighting a feature rather than causing the bags to physically move under the eyes."}
+{"id": "1112", "label": "false", "justification": "The verb 'wring' here is metaphorical (and idiomatic) with 'wringing your hands' on Reddit, with no literal physical displacement."}
+{"id": "960", "label": "false", "justification": "Although 'skittling' might imply movement, the defenders are moving themselves rather than being caused to move by an external agent."}
+{"id": "1170", "label": "false", "justification": "The verb 'twinkle' in this context is used metaphorically to denote an action with magical qualities, not literal propulsion of snow."}
+{"id": "2922", "label": "false", "justification": "The verb 'program' refers to creating code (or instructing a computer) and does not entail causing a physical movement."}
+{"id": "317", "label": "false", "justification": "Despite the colorful imagery ('panties just shot off'), the verb 'sizzle' here is used metaphorically and the movement is not the result of an agent causing literal motion."}
+{"id": "1801", "label": "false", "justification": "The verb 'condense' is used in the sense of compressing information onto one page, not moving an object through space."}
+{"id": "1124", "label": "false", "justification": "The verb 'left' in this context indicates placement rather than an active caused-motion where the object is moved along a trajectory."}
+{"id": "979", "label": "false", "justification": "The verb 'morph' refers to transforming appearance in Photoshop, not causing a literal physical movement out of a particular location."}
+{"id": "2567", "label": "false", "justification": "The verb 'stylize' means to apply a style or appearance and does not cause an object to move from one location to another."}
+{"id": "1984", "label": "false", "justification": "Though 'moor' can denote a physical anchoring action, here it is used in a metaphorical sense ('moors you to the past'), so it does not indicate literal physical motion."}
+{"id": "2135", "label": "false", "justification": "The verb 'bank' in this sense means to deposit or store money; it does not result in a physical, directional movement of an object."}
+{"id": "3185", "label": "false", "justification": "The verb 'subside' here means to diminish or reduce and does not involve causing a literal physical motion along a specified direction."}
+{"id": "3772", "label": "false", "justification": "The verb 'mint' is used to mean creating coins, which is a transformation rather than a physical movement of an object in space."}
+{"id": "1135", "label": "false", "justification": "The verb 'blackline' refers to marking or obscuring part of the passport number and does not cause any physical motion."}
+{"id": "2611", "label": "false", "justification": "The verb 'overhear' is about perceiving sound, not about causing a physical displacement of the conversation."}
+{"id": "1012", "label": "false", "justification": "The verb 'concur', used in this sentence, means to agree (though used incorrectly here) and does not result in a literal movement of the object."}
+{"id": "3568", "label": "false", "justification": "The verb 'stump' in 'stumped me' is used metaphorically to indicate confusion rather than causing literal motion."}
+{"id": "1061", "label": "false", "justification": "The verb 'sin' as used in 'sinning movies in my head' is figurative and does not involve a physical motion of the object."}
+{"id": "1843", "label": "true", "justification": "The verb 'wrestle' in 'wrestle him to the ground' clearly indicates that the agent causes the object (him) to move toward the ground."}
+{"id": "1944", "label": "false", "justification": "Even though the sentence involves grabbing and repositioning, the use of 'rose' here is nonstandard and does not clearly indicate a literal caused-motion construction."}
+{"id": "3046", "label": "false", "justification": "The verb 'exhaust' expresses causing tiredness rather than moving the object (you) over time in a literal spatial sense."}
+```

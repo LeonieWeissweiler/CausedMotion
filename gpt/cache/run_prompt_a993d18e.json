@@ -1,0 +1,4 @@
+0.00029084999999999994
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because 'wander' does not specify an object being moved by an agent into a specified location; it describes an action without a direct movement of an object to a destination.", "label": "false"}
+```

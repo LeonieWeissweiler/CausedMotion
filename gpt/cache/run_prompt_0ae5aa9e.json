@@ -1,0 +1,5 @@
+0.0036047000000000006
+0.007209400000000001
+```
+{"id": 427, "sentence": "Man , I used to sleepwalk so much as a kid my mom would deadbolt the doors from the inside of the house .", "reason": "This sentence is a negative example because the verb 'deadbolt' does not cause the door to move along a directional path. Instead, it indicates locking the door, which is a change of state rather than a literal movement.", "label": "false"}
+```

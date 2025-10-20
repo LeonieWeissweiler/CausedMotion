@@ -1,0 +1,4 @@
+0.000330975
+```jsonl
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because pleading is not a physical action causing the direct object 'fifth' to move towards the prepositional object 'questions'; instead, it refers to invoking the Fifth Amendment in response to questions, which is not a motion-related scenario.", "label": "false"}
+```

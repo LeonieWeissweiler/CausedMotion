@@ -1,0 +1,4 @@
+0.000331125
+```jsonl
+{"id": 254, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because while the boy caused a change to the food, it does not involve the food moving to a different location specified by the prepositional phrase; 'at the Halloween party' does not indicate a motion but rather a location.", "label": "false"}
+```

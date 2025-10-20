@@ -1,0 +1,4 @@
+0.000326325
+```jsonl
+{"id": 298, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because 'recollect' refers to retrieving or remembering memories, which is cognitive and does not involve physical movement of the direct object 'memories'.", "label": false}
+```

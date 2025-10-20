@@ -1,0 +1,5 @@
+0.0031025500000000004
+0.006205100000000001
+```
+{"id": 232, "sentence": "You can quite literally party yourself to death.", "reason": "This is a negative example because the phrase 'to death' in this context is metaphorical and represents a state rather than a literal physical location where motion occurs.", "label": "false"}
+```

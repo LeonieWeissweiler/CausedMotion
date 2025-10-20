@@ -1,0 +1,4 @@
+0.0002901
+```jsonl
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because contaminating does not involve physical movement of the object 'everything', it's about affecting its state, not moving it to a location.", "label": "false"}
+```

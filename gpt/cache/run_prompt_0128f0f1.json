@@ -1,0 +1,5 @@
+0.000324825
+0.00064965
+```jsonl
+{"id": 208, "sentence": "The DPR wants to kidnap children and abduct them to another country .", "reason": "This is a positive example because the action of abducting implies that the children are being caused to move to another country.", "label": "true"}
+```

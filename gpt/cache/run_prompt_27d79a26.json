@@ -1,0 +1,4 @@
+0.000328875
+```jsonl
+{"id": 157, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because frowning does not cause the eyebrows to move to or from a specific physical location, as 'in concern' is not a destination.", "label": "false"}
+```

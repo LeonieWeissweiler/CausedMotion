@@ -1,0 +1,5 @@
+0.00033247500000000004
+0.0006649500000000001
+```jsonl
+{"id": 474, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a negative example because while the air is being dribbled out, it is not a literal motion of the air moving to a destination; instead, it refers to a process affecting the ball without the air being a physical object that moves in a spatial direction.", "label": false}
+```

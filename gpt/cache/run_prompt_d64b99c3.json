@@ -1,0 +1,13 @@
+0.0005007
+```jsonl
+{"id": 297, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because 'tending crops' describes an activity that does not cause the crops to move to a different location, rather it's just describing the act of caring for them.", "label": "false"}
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' does not imply a physical movement of people to a different location, it's more about their absence.", "label": "false"}
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because 'squatting' refers to a physical exercise and does not describe the movement of the weights to a different location; it is simply being lifted and returned to a position.", "label": "false"}
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example as 'plead' indicates a legal stance or expression of right rather than causing something to physically move to a location.", "label": "false"}
+{"id": 278, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because 'cater' in this context means to provide according to needs, not causing the stuff to move to a different location.", "label": "false"}
+{"id": 215, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a positive example because 'abduct' implies that they are physically moving her from one place to another against her will, which is a literal action of motion.", "label": "true"}
+{"id": 372, "sentence": "he blasted his horn at me !", "reason": "This is a negative example because 'blast' here refers to the act of making a loud noise with the horn, not causing the horn to move in a spatial sense.", "label": "false"}
+{"id": 95, "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This is a negative example because 'sleep' indicates a state of rest, not a movement of any object to a destination.", "label": "false"}
+{"id": 198, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a negative example because 'dot it' is describing an action applied to the face but does not indicate the movement of the object itself to a different location.", "label": "false"}
+{"id": 209, "sentence": "It captivated me from the start .", "reason": "This is a negative example because 'captivated' is a state of emotional engagement and does not involve physical motion of any object to any location.", "label": "false"}
+```

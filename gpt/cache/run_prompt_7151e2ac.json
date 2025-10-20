@@ -1,0 +1,5 @@
+0.00032595
+0.0006519
+```jsonl
+{"id": 483, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because 'to death' is a state rather than a physical destination, implying that the action does not involve literal movement toward a specific location.", "label": "false"}
+```

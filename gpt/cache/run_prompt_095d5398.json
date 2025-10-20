@@ -1,0 +1,4 @@
+0.000294
+```jsonl
+{"id": 177, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because 'under 3 seconds' does not specify a destination for the movement of the beer. Instead, it describes the time taken to complete the action but does not indicate that the beer is moving to a specific location.", "label": false}
+```

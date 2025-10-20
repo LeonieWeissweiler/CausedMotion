@@ -1,0 +1,5 @@
+0.0059213
+0.0118426
+```
+{"id": 457, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This sentence describes an act of violence (curb stomping) occurring outside of a bar. However, the prepositional phrase 'outside of a bar' merely provides the location of the event rather than indicating that the football team is causing the dude to move toward that location, so it does not fit the caused-motion construction.", "label": "false"}
+```

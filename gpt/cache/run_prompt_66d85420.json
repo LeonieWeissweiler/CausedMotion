@@ -1,0 +1,5 @@
+0.00033449999999999994
+0.0006689999999999999
+```jsonl
+{"id": 468, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because while the sentence describes the potential for the object to vibrate, 'out of place' does not refer to a physical location to which 'itself' is moving; rather, 'place' is a spatial concept rather than a physical destination.", "label": "false"}
+```

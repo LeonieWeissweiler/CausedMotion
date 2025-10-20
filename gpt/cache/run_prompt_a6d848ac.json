@@ -1,0 +1,5 @@
+0.0032813
+0.0065626
+```
+{"id": 273, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "This is a negative example because 'rust' describes a process of decay or corrosion rather than causing the car to literally move from one place to another.", "label": "false"}
+```

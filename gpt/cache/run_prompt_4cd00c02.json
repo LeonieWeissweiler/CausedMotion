@@ -1,0 +1,5 @@
+0.00414425
+0.0082885
+```json
+{"id": "229", "sentence": "I had a dream that it was raining goldfish inside a shopping centre.", "reason": "In this sentence, there is no agent intentionally causing the goldfish to move. The verb 'rain' describes a natural phenomenon (even in a dream) rather than an agent causing a literal movement of the direct object into a designated location.", "label": "false"}
+```

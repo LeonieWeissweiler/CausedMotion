@@ -1,0 +1,4 @@
+0.000330375
+```jsonl
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because 'hassling' implies an action of bothering or harassing, but it does not indicate any physical movement of the direct object (the kid) to a location outside the school.", "label": "false"}
+```

@@ -1,0 +1,14 @@
+0.00052575
+0.0010515
+```jsonl
+{"id": 322, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because 'everyone' is not a physical location, and thus no literal motion is occurring.", "label": "false"}
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because 'the face' is not a location to which 'you' are being moved, rather 'staring' is a static action.", "label": "false"}
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This is a negative example because 'Chicago' is a location but the phrase 'over the Thanksgiving weekend' does not specify movement into or towards a location.", "label": "false"}
+{"id": 488, "sentence": "Others forked it into another project .", "reason": "This is a positive example because 'it' is literally being moved into another project, indicating a change of position.", "label": "true"}
+{"id": 263, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a positive example as 'hop' involves moving the subject over the fence, indicating literal motion.", "label": "true"}
+{"id": 76, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because 'on multiple occasions' is not a physical location nor does it indicate any movement of the direct object.", "label": "false"}
+{"id": 253, "sentence": "They will box it inside another box usually .", "reason": "This is a positive example because 'it' is being placed inside another box, indicating a movement towards a location.", "label": "true"}
+{"id": 314, "sentence": "You do know that in MGS1 the Codec is described as just vibrating small bones inside your ear , right ... ?", "reason": "This is a negative example as 'vibrate' does not imply moving the bones to another location, just describes their action in place.", "label": "false"}
+{"id": 351, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because 'weep' refers to blood emerging from wounds, but does not indicate a literal motion of the blood towards the floor.", "label": "false"}
+{"id": 471, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because 'out of state tests' does not refer to a physical movement to a location, but rather a decision.", "label": "false"}
+```

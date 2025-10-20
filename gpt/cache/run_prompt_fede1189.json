@@ -1,0 +1,5 @@
+0.0037356000000000004
+0.007471200000000001
+```
+{"id": "119", "sentence": "Mad, I picked up this high tech hunk of junk and wailed it across the room, putting a hole in my wall.", "reason": "This sentence is a positive instance because the verb 'wail' is used in a causative manner to move the object ('it') across the room, clearly specifying a physical movement of the object.", "label": "true"}
+```

@@ -1,0 +1,10 @@
+0.0048631
+0.0097262
+```
+{
+  "id": 230,
+  "sentence": "It stalls you in mid air.",
+  "reason": "The verb 'stall' in this sentence implies causing a cessation of movement or holding someone in place, rather than causing the direct object to move in a particular direction. Since 'you' is not being moved but rather prevented from moving, it does not meet the criteria of a literal caused-motion construction.",
+  "label": "false"
+}
+```

@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a negative example because 'captain' in this context refers to leading or guiding without physical movement of the direct object 'we' towards the title; it describes an achievement rather than a motion to a location.", "label": "false"}
+```

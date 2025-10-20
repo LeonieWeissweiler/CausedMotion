@@ -1,0 +1,9 @@
+0.0004266
+0.0008532
+```jsonl
+{"id": 290, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because 'constrain' in this context does not indicate physical movement, but rather a restriction or limitation to a state of being.", "label": "false"}
+{"id": 108, "sentence": "You dangled it in front of me .", "reason": "This is a positive example because 'dangled' indicates that the object is being held in a position where it can move or swing in front of the subject.", "label": "true"}
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because 'budged' implies an absence of physical movement; it explicitly states that movement has not occurred.", "label": "false"}
+{"id": 137, "sentence": "He stomped his foot through the guy 's face .", "reason": "This is a positive example because 'stomped' indicates a forceful movement of the foot directed towards the face, causing the foot to move through that space.", "label": "true"}
+{"id": 205, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "This is a negative example because 'abduct' here refers to the act of taking, but it does not describe the physical movement of the direct object in a specified direction at this moment, instead, it describes an action associated with an intent.", "label": "false"}
+```

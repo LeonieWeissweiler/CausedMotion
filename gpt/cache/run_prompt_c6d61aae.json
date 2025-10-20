@@ -1,0 +1,4 @@
+0.00034064999999999996
+```jsonl
+{"id": 246, "sentence": "I believe its somewhere mentioned that Bullroarer Took invented golf by clubbing the head off a goblin , which landed in a rabbit hole", "reason": "This is a negative example because while the head is removed, it does not indicate a physical direction where the head is being moved; 'off' in this context does not specify a destination but rather indicates the action of separating from the goblin without implying that the head moves to a new location.", "label": "false"}
+```

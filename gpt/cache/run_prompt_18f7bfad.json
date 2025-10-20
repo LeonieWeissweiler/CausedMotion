@@ -1,0 +1,9 @@
+0.000433275
+0.00086655
+```jsonl
+{"id": 129, "sentence": "I nodded my face onto my keyboard .", "reason": "This is a negative example because 'nodding' refers to a movement of the head, but the direct object 'face' is not something that can move in a spatial manner, and 'onto' does not indicate a physical movement of the face towards the keyboard.", "label": "false"}
+{"id": 162, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This is a negative example because 'from a bottle' indicates where the beer is being consumed, not a movement of the beer itself; thus, it does not represent a literal motion of an object.", "label": "false"}
+{"id": 223, "sentence": "You can quite literally party yourself to death .", "reason": "This is a negative example because 'to death' represents a state rather than a movement towards a physical location, indicating that no physical movement of 'yourself' is implied.", "label": "false"}
+{"id": 41, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because 'chats the ears off' is an idiomatic expression; it suggests an exhaustive conversation rather than any physical movement of the 'ears' out from the 'guys'.", "label": "false"}
+{"id": 278, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because 'over it' does not indicate a physical movement towards a destination, and 'hassling' does not imply causing a movement of the direct object 'me'.", "label": "false"}
+```

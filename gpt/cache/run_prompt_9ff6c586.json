@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while hopping describes an action, the prepositional phrase 'in my back yard' indicates the location of the fence itself rather than the motion of leaving the yard.", "label": "false"}
+```

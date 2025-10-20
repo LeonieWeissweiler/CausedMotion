@@ -1,0 +1,4 @@
+0.000338625
+```jsonl
+{"id": 49, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because 'bubble' in this context refers to the formation of bubbles in a substance rather than causing an object to move; the bubbles themselves are not being caused to move 'under' the liquid itself, but rather are forming in place. Thus, there is no literal motion involved.", "label": false}
+```

@@ -1,0 +1,10 @@
+0.005127100000000001
+0.010254200000000002
+```json
+{
+  "id": "369",
+  "sentence": "And they blast music in your ear the entire time.",
+  "reason": "The sentence does not present a literal physical movement of the object. 'Blast music' here means to play it loudly rather than physically moving the music into the ear. Therefore, it does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

@@ -1,0 +1,4 @@
+0.000335775
+```jsonl
+{"id": 24, "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "This is a negative example because 'disappearing' people refers to making them vanish or go missing, which is a change of state rather than a literal movement of the direct object 'people' into a physical location. Therefore, the sentence does not describe a caused-motion construction.", "label": "false"}
+```

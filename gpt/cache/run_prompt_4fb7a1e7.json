@@ -1,0 +1,4 @@
+0.000295425
+```jsonl
+{"id": 158, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because 'gossiping' refers to the act of talking about something rather than causing a physical object to move to a location. The direct object 'it' cannot physically move 'to others' in the same way that a tangible object could.", "label": "false"}
+```

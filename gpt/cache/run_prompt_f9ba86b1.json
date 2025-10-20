@@ -1,0 +1,4 @@
+0.0003393
+```jsonl
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because the verb 'chip' refers to the action or result of damaging the tooth, but it does not describe the tooth moving to a specific destination; instead, it is a state of being chipped. The preposition 'at' does not indicate movement towards a location, but rather where the action took place.", "label": false}
+```

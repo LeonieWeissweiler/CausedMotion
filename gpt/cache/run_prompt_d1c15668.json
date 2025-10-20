@@ -1,0 +1,4 @@
+0.00033
+```jsonl
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because while 'staring' implies a focus, it does not involve any physical motion of the direct object 'you' towards the location specified by 'in the face', which refers to a static position, not a movement.", "label": "false"}
+```

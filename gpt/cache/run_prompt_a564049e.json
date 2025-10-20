@@ -1,0 +1,54 @@
+0.017210600000000003
+0.034421200000000006
+```
+{"id": 246, "label": "false", "justification": "The verb 'concentrate' is used metaphorically to describe wealth accumulating at the top, not causing literal motion."}
+{"id": 2543, "label": "false", "justification": "The verb 'mar' is used to degrade the image, not to cause literal motion of the image in space."}
+{"id": 2329, "label": "false", "justification": "The verb 'titillate' expresses a feeling rather than an agent-induced physical movement of an object."}
+{"id": 3429, "label": "false", "justification": "The verb 'mesh' refers to combining or interweaving (chakra) and does not entail causing an object to move in a spatial direction."}
+{"id": 1756, "label": "true", "justification": "The verb 'dismounts' implies an action that causes someone to be moved (or thrown) into the air, fulfilling the caused-motion requirement."}
+{"id": 3735, "label": "false", "justification": "Modernizing Shakespeare is a metaphorical transformation, not a literal act of moving Shakespeare from one place to another."}
+{"id": 1217, "label": "true", "justification": "The verb 'beam' in a context like teleportation implies causing a person to move from one location to another."}
+{"id": 1813, "label": "false", "justification": "Despite the violent language, 'ravage' here does not involve physically moving the object in a particular direction."}
+{"id": 1845, "label": "true", "justification": "In 'wrestle it from him', the agent is trying to physically remove an object from someone, which constitutes a literal motion."}
+{"id": 3199, "label": "false", "justification": "The verb 'reword' pertains to changing a phrase, not causing a physical movement of an object."}
+{"id": 2140, "label": "false", "justification": "The verb 'unsettled' describes an emotional state that led to awakening, not a literal movement of an object."}
+{"id": 924, "label": "false", "justification": "The verb 'blindfold' involves covering someone’s eyes, not causing the object (you) to move spatially."}
+{"id": 3960, "label": "false", "justification": "The sentence uses 'spay' in a violent metaphor, without indicating a literal movement in a spatial direction."}
+{"id": 3026, "label": "false", "justification": "The verb 'brag' is used figuratively here, and the prepositional phrase does not indicate the literal movement of an object."}
+{"id": 3393, "label": "false", "justification": "The verb 'mandate' concerns imposing rules rather than physically moving an object."}
+{"id": 1704, "label": "false", "justification": "The verb 'perfume' means to apply a scent; it does not involve causing the hair to move from one location to another."}
+{"id": 2285, "label": "false", "justification": "The verb 'infest' refers to spreading or permeating, not causing a literal movement in space."}
+{"id": 485, "label": "false", "justification": "The verb 'renown' does not involve any physical movement of the object 'factor' into a spatial location."}
+{"id": 3443, "label": "true", "justification": "The verb 'thaw' used with 'off' implies causing the frost to move away (be removed) from the person, which is a literal spatial change."}
+{"id": 348, "label": "false", "justification": "The verb 'part' here means to divide, not to cause an object to physically move along a spatial path."}
+{"id": 3339, "label": "true", "justification": "The action 'submerged me from the neck down in oil' describes a literal motion where the speaker is moved into a new state (under the oil)."}
+{"id": 2305, "label": "false", "justification": "Despite the odd use of 'despair', the sentence does not involve causing the cash to physically move into the accounts."}
+{"id": 611, "label": "false", "justification": "The verb 'plat' (likely meaning to achieve a game milestone) does not refer to causing DS1 to move in space."}
+{"id": 621, "label": "false", "justification": "The verb 'vie' means to compete and does not cause the object to move in a literal spatial manner."}
+{"id": 219, "label": "false", "justification": "While 'colonize' involves moving people, here it is a plan for settlement rather than an immediate, literal movement of Mars."}
+{"id": 2811, "label": "true", "justification": "The verb 'flop' describes a physical movement, where someone's hand is being thrown or moved at a target."}
+{"id": 2578, "label": "true", "justification": "The verb 'spring' is used to denote a sudden movement, as it implies causing something to move onto people."}
+{"id": 2363, "label": "false", "justification": "The verb 'trap' implies confining someone rather than causing a physical movement in a spatial direction."}
+{"id": 303, "label": "false", "justification": "The verb 'roast' refers to cooking and does not result in the object moving in a literal directional sense."}
+{"id": 2014, "label": "false", "justification": "The verb 'oblige' means to accommodate or assist; it does not cause the object to experience literal motion."}
+{"id": 1641, "label": "false", "justification": "The verb 'necessitate' refers to causing a change in state, not moving an object along a spatial path."}
+{"id": 267, "label": "false", "justification": "The verb 'deviate' here describes a metaphorical change in meaning rather than inducing literal motion."}
+{"id": 467, "label": "true", "justification": "The verb 'park' implies positioning an object (commonly a vehicle) into a specific spot, thus involving a literal spatial relocation."}
+{"id": 1956, "label": "false", "justification": "The verb 'adhere' is used to mean 'stick to' and does not indicate the object being moved from one place to another."}
+{"id": 1034, "label": "false", "justification": "The verb 'dupe' refers to tricking or deceiving and does not involve causing an object to move."}
+{"id": 210, "label": "false", "justification": "The verb 'flourish' here pertains to cultural development and not to any physical motion."}
+{"id": 755, "label": "false", "justification": "The verb 'brown' describes a change in color, not a movement of the object toward a location."}
+{"id": 1395, "label": "false", "justification": "The verb 'poise' is about balance or composure, not causing the direct object to move spatially."}
+{"id": 1804, "label": "false", "justification": "The verb 'condense' refers to shortening or summarizing and does not involve moving an object in space."}
+{"id": 1960, "label": "false", "justification": "The verb 'adhere' is again used in the sense of sticking, not of moving the paint to a new position."}
+{"id": 1922, "label": "false", "justification": "The verb 'sidetrack' is figurative, meaning to distract and does not cause a physical movement of the object."}
+{"id": 1164, "label": "false", "justification": "The verb 'orphan' is used metaphorically (losing data/files), not to denote a physical relocation of 'stuff'."}
+{"id": 2351, "label": "false", "justification": "The verb 'resurface' in this context means to renew or repair a road, not to physically move I35 over the boulevard."}
+{"id": 50, "label": "false", "justification": "The verb 'labor' in this sentence refers to working hard and does not involve causing a physical movement with respect to income."}
+{"id": 420, "label": "false", "justification": "The verb 'steep' means to soak; it does not cause the object to move from one location to another."}
+{"id": 3008, "label": "false", "justification": "The verb 'retrofit' involves installing or upgrading a component, not causing it to move into a spatial position."}
+{"id": 2612, "label": "false", "justification": "The verb 'overhear' describes perceiving sound, without implying any movement of the object."}
+{"id": 3122, "label": "false", "justification": "The verb 'deregulate' is about removing regulations and does not involve causing literal movement."}
+{"id": 2856, "label": "false", "justification": "The verb 'froth' here is used metaphorically to suggest generating outrage, not to indicate physical movement."}
+{"id": 1196, "label": "false", "justification": "The verb 'lecture' indicates an act of speaking or instructing rather than causing the listener to physically move."}
+```

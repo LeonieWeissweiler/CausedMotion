@@ -1,0 +1,4 @@
+0.00032865000000000005
+```jsonl
+{"id": 226, "sentence": "They began strafing and bombing the KOF artillery , raining hell onto the enemy below .", "reason": "This is a negative example because while hell is described as raining onto the enemy, it is metaphorical and does not represent a literal movement of a physical object.", "label": "false"}
+```

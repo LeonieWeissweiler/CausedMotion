@@ -1,0 +1,4 @@
+0.00032565
+```jsonl
+{"id": 150, "sentence": "I peer my head down the stairs and see the man .", "reason": "This is a negative example because while the speaker's head is directed down the stairs, it does not indicate any actual movement of the head in that direction.", "label": "false"}
+```

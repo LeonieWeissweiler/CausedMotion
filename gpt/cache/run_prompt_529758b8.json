@@ -1,0 +1,4 @@
+0.00033577499999999996
+```jsonl
+{"id": 147, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because the prepositional phrase 'within 15 minutes' does not indicate a physical direction or destination for the teams to move towards. Rather, it suggests a timeframe in which the action occurs.", "label": false}
+```

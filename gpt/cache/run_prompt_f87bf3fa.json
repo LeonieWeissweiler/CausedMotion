@@ -1,0 +1,10 @@
+0.004935149999999999
+0.009870299999999999
+```json
+{
+  "id": 373,
+  "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin.",
+  "reason": "The prepositional phrase 'on my shoulder' functions as the location where the burping occurs rather than indicating that the verb 'burp' causes the direct object to move to that location. The sentence does not show the agent actively moving 'him' into the location, so it is not a caused-motion construction.",
+  "label": "false"
+}
+```

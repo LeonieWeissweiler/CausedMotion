@@ -1,0 +1,8 @@
+0.000401025
+```jsonl
+{"id": 442, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a negative example because the act of wiring does not indicate that 'it' is moving to a new location; instead, it involves connecting or placing wire without involving movement through a spatial destination.", "label": "false"}
+{"id": 311, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because 'polarizing' people does not involve them physically moving to a location; it describes a categorization, not an actual motion.", "label": "false"}
+{"id": 36, "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This is a negative example because while bewitching suggests an influence or state change, it does not describe a literal movement of the subject into the bed.", "label": "false"}
+{"id": 331, "sentence": "If lack of meditation prevents progress , then meditation must be the only thing progressing you on the path .", "reason": "This is a negative example because while it mentions 'progressing you', it refers to moving along a conceptual path rather than a literal motion to a physical location.", "label": "false"}
+{"id": 349, "sentence": "While I do n't pass to specific players I absolutly attempt to center the ball towards the net and away from the corners .", "reason": "This is a positive example because centering the ball towards the net involves the physical motion of the ball being directed to a specific location, which constitutes a caused-motion construction.", "label": "true"}
+```

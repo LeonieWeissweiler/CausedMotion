@@ -1,0 +1,4 @@
+0.00032805000000000003
+```jsonl
+{"id": 231, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because 'in another thread' is not a physical location where 'this' is moving; rather, it refers to the context of a discussion, and no physical movement is occurring.", "label": "false"}
+```

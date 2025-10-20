@@ -1,0 +1,10 @@
+0.0035898500000000003
+0.007179700000000001
+```
+{
+  "id": 178,
+  "sentence": "Progress occurs one funeral at a time",
+  "reason": "This sentence is not an instance of the caused-motion construction because the verb 'occurs' does not imply causing a physical motion of the direct object. Instead, the sentence is using a metaphorical expression to describe gradual progress, not the movement of a funeral from one location to another.",
+  "label": "false"
+}
+```

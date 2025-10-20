@@ -1,0 +1,5 @@
+0.000326925
+0.00065385
+```
+{"id": 69, "sentence": "Do not squat the bar off the ground .", "reason": "This is a negative example because squatting the bar does not cause the bar itself to move off the ground; it describes an action performed on the bar rather than a movement of the bar away from the ground.", "label": false}
+```

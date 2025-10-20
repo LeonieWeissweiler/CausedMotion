@@ -1,0 +1,56 @@
+0.01732445
+0.0346489
+```
+{"id": 84, "label": "false", "reason": "The verb 'part' here means to separate or divide in a non-literal way rather than causing physical movement in a specific direction."}
+{"id": 381, "label": "false", "reason": "‘Scavenge’ does not indicate that an agent is causing the object to move, but rather refers to retrieving items."}
+{"id": 581, "label": "false", "reason": "The verb 'stag' is used in an unusual or idiomatic sense and does not denote causing a literal physical motion."}
+{"id": 870, "label": "false", "reason": "‘Excerpting’ a work for a review is not a caused-motion action; it does not involve moving the object in a literal spatial direction."}
+{"id": 392, "label": "false", "reason": "The verb 'festoon' means to decorate; it does not involve causing an object to physically move along the prepositional phrase’s direction."}
+{"id": 184, "label": "false", "reason": "‘Caw’ here is used in a non-standard way and does not indicate causing an object to move physically."}
+{"id": 463, "label": "false", "reason": "Although water is moving, 'transpire' describes a natural process rather than an intentional, agent-caused motion."}
+{"id": 713, "label": "false", "reason": "Deregulating banks is an administrative act, not causing a literal physical motion of an object along a spatial path."}
+{"id": 193, "label": "false", "reason": "The verb 'woo' refers to courting someone emotionally, not to causing a physical movement."}
+{"id": 634, "label": "false", "reason": "‘Misname’ simply means to name incorrectly and does not involve any literal movement."}
+{"id": 861, "label": "false", "reason": "‘Undervalue’ is a figurative evaluation rather than a construction where the agent causes the object to physically move."}
+{"id": 299, "label": "false", "reason": "‘Slate’ in this context means to criticize or plan an action (posting online), not to cause an object to move in space."}
+{"id": 476, "label": "false", "reason": "The verb 'advert' here is used in a non-standard sense and does not denote directing any physical motion."}
+{"id": 316, "label": "false", "reason": "‘Pencil into my schedule’ is a metaphorical expression for scheduling and does not involve literal motion."}
+{"id": 731, "label": "false", "reason": "‘Calendaring’ is a metaphor for planning events and does not describe a physical object being moved."}
+{"id": 539, "label": "false", "reason": "‘Pale’ here is used figuratively to denote inferiority; it does not imply an agent-caused movement of the object."}
+{"id": 485, "label": "true", "reason": "In sputtering the semiconductor/dopant 'on top of' vitrified regolith, the agent is causing the material to be deposited and thereby moved onto a specific surface."
+
+}
+{"id": 532, "label": "false", "reason": "‘Irradiate them to death’ involves altering the state through radiation, not moving them in space."}
+{"id": 608, "label": "false", "reason": "The verbs here describe bodily functions and closing eyes, not the literal, directed motion of an object."}
+{"id": 860, "label": "false", "reason": "‘Liquefying’ changes the state of the asset but does not involve a literal spatial movement in the sense required."}
+{"id": 92, "label": "false", "reason": "‘Lag’ does not denote causing an object to move toward a particular location; it describes delay or slowness."}
+{"id": 472, "label": "false", "reason": "‘Finding’ things in games is about discovery, not causing a physical movement along a spatial direction."}
+{"id": 694, "label": "false", "reason": "‘Brag’ does not indicate any physical motion; it is merely about expressing pride."}
+{"id": 249, "label": "false", "reason": "‘Refrain’ indicates withholding an action and does not denote causing physical movement."}
+{"id": 24, "label": "false", "reason": "‘Renege’ means to go back on a promise and does not involve moving an object in a directional, literal sense."}
+{"id": 702, "label": "false", "reason": "Although 'backpedal' suggests a backward movement, in this context it is used figuratively (as in retracting a statement) rather than causing literal motion."}
+{"id": 293, "label": "false", "reason": "The verb 'scent' here pertains to smelling, not to causing the object (cake) to physically move along the wind."}
+{"id": 892, "label": "false", "reason": "While 'slither' denotes movement, the construction 'slither their way out of it' is idiomatic; the direct object ('way') is not being physically moved by an agent."}
+{"id": 707, "label": "false", "reason": "‘Detract’ means to reduce the value or quality and does not involve physical motion of an object."}
+{"id": 776, "label": "false", "reason": "Even though the heat lamp is aimed, the action (basking) doesn’t cause the basking spot to move physically along the branch."}
+{"id": 360, "label": "false", "reason": "‘Demolish’ in this context refers to the act of defeating or destroying, not to causing a directional, literal movement of the object."}
+{"id": 436, "label": "false", "reason": "‘Harkens a return’ is a figurative expression indicating a resemblance or recall, not literal movement toward an 'age'."}
+{"id": 33, "label": "false", "reason": "‘Coping the data’ is a metaphorical use of technology terms and does not involve causing physical movement."}
+{"id": 727, "label": "false", "reason": "‘Apprise’ means to inform; it does not cause the object (yourself) to move in a literal, spatial direction."}
+{"id": 411, "label": "false", "reason": "Although 'dissipate' involves the spreading of heat, it is not a case of an agent causing a directed physical movement of an object."}
+{"id": 503, "label": "false", "reason": "‘Outmaneuvering’ is about strategic advantage and does not indicate causing a literal physical motion."}
+{"id": 320, "label": "false", "reason": "‘Elide’ here means to omit or leave out and does not involve moving an object in space."}
+{"id": 325, "label": "false", "reason": "‘Deceasing’ damage in this context refers to reducing a numeric value and is not about physical motion."}
+{"id": 366, "label": "false", "reason": "‘Reemerging into ignorance’ is a metaphorical expression and does not describe a literal, spatial movement caused by an agent."}
+{"id": 907, "label": "false", "reason": "‘Crossbred’ refers to breeding crops and does not involve an agent causing a direct, literal motion of the crop."}
+{"id": 333, "label": "false", "reason": "‘Worsen’ does not describe moving an object in space; it refers to deteriorating quality or conditions."}
+{"id": 767, "label": "false", "reason": "‘Breached’ in this sentence means to violate or break, not to cause an object to move in a literal spatial direction."}
+{"id": 85, "label": "false", "reason": "While the verb 'part' might seem suggestive of separation, in the phrase 'part it on the side' it functions idiomatically (as in setting something aside) rather than as an agent causing literal motion."}
+{"id": 232, "label": "false", "reason": "‘Sympathise’ involves attributing feelings rather than causing a physical movement of an object."}
+{"id": 662, "label": "false", "reason": "‘Inverted’ indicates a reversal of orientation but does not involve moving the object along a directional path described by the prepositional phrase."}
+{"id": 375, "label": "false", "reason": "‘Inflict’ involves causing pain, which is not a literal physical movement of an object in a specified direction."}
+{"id": 202, "label": "false", "reason": "‘Emboldened’ relates to instilling confidence and does not cause an object to move physically."}
+{"id": 624, "label": "false", "reason": "‘Stalemated’ refers to a state of deadlock and does not imply causing Galactus to move in a literal, directed way."}
+{"id": 385, "label": "false", "reason": "‘Munching’ relates to eating and does not involve causing physical motion along a spatial direction."}
+{"id": 751, "label": "false", "reason": "‘Segue’ means to transition smoothly and does not involve causing the direct object to physically move into the prepositional phrase’s location."}
+```

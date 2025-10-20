@@ -1,0 +1,9 @@
+0.000424125
+0.00084825
+```jsonl
+{"id": 225, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is a negative example because 'designate a spot' does not involve any physical movement of the spot; it refers to the act of identifying or assigning a location.", "label": "false"}
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example since 'factor into' does not imply physical movement of 'that' into the decision; it describes an action related to decision-making rather than movement.", "label": "false"}
+{"id": 484, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a positive example because the tiger barbs are causing the fins to move off the betta, indicating physical motion.", "label": "true"}
+{"id": 491, "sentence": "You will be able to continue to expire air from your lungs long after you took your last breath .", "reason": "This is a negative example because 'expire air' does not represent movement of the air; it's more about the act of breathing rather than physical motion to a location.", "label": "false"}
+{"id": 451, "sentence": "All that wonderful clean water and he flushes it out to sea .", "reason": "This is a positive example because 'flushes it out' indicates that the water is being moved from one location to another, specifically to the sea.", "label": "true"}
+```

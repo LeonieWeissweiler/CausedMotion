@@ -1,0 +1,5 @@
+0.00296395
+0.0059279
+```json
+{"id": "381", "sentence": "He dribbled it into the net.", "reason": "The sentence describes a direct motion where dribbling causes the object (likely a ball) to move into the net, clearly fitting the caused-motion construction.", "label": "true"}
+```

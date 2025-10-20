@@ -1,0 +1,4 @@
+0.000332775
+```jsonl
+{"id": 25, "sentence": "; Considering the government regularly disappears people on a regular basis as we speak , why is this hard to believe ?", "reason": "This is a negative example because 'disappear' does not refer to a physical movement of people to a location; rather, it implies a loss of presence or state, which does not fit the caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032925
+0.0006585
+```jsonl
+{"id": 186, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because 'in sight' refers to a state of visibility rather than a physical location where something is moving, thus nothing is actually moving in this construction.", "label": "false"}
+```

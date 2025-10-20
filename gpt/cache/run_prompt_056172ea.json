@@ -1,0 +1,5 @@
+0.000334875
+0.00066975
+```jsonl
+{"id": 386, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because although 'dribbling' implies movement, the preposition 'near' does not indicate a destination where the basketball is being caused to move towards. Instead, it describes a proximity to a location without indicating any actual movement.", "label": "false"}
+```

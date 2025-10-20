@@ -1,0 +1,54 @@
+0.02010305
+0.0402061
+```jsonl
+{"id": 616, "label": "true", "justification": "The sentence describes laughing someone 'out of the room' where the 'room' is a literal location. The agent is causing the direct object (you) to move out of the room."}
+{"id": 1018, "label": "false", "justification": "Although the sentence involves an explosion 'on some fuckers face', it does not cause a physical displacement of the direct object in a literal spatial sense."}
+{"id": 802, "label": "false", "justification": "\"Embedded itself in the wall\" does not involve an agent causing movement; it describes something becoming fixed rather than being moved intentionally."}
+{"id": 1214, "label": "false", "justification": "Appointing people to positions is metaphorical for assigning roles, not a literal caused-motion where an object is moved."}
+{"id": 100, "label": "false", "justification": "Mustering a shot on goal does not involve causing the shot to move along a spatial trajectory; it’s about gathering an attempt."}
+{"id": 132, "label": "false", "justification": "Snapping something in half involves breaking it rather than moving it from one place to another."}
+{"id": 55, "label": "false", "justification": "Wintering items in garages refers to storing items seasonally, not causing them to move in a literal, directional manner."}
+{"id": 413, "label": "false", "justification": "Certificating oneself in CCNA and CEH is about acquiring qualifications and is not a literal movement of an object from one place to another."}
+{"id": 668, "label": "false", "justification": "Working something 'into conversation' is a metaphorical use of spatial language and does not describe a physical caused-motion."}
+{"id": 395, "label": "false", "justification": "While sprinting is a physical activity, the phrase 'sprint yourself to death' uses 'to death' metaphorically rather than indicating a literal destination."}
+{"id": 531, "label": "false", "justification": "Being 'sculpted into something' is a metaphor for transformation rather than a literal physical displacement of the direct object."}
+{"id": 107, "label": "false", "justification": "The construction 'rave mosh enemies to death' uses 'to death' metaphorically; death is an abstract state, not a literal, spatial destination."}
+{"id": 22, "label": "false", "justification": "Neutering him at 9 months describes a surgical procedure, not a movement of the object in space."}
+{"id": 591, "label": "false", "justification": "‘Lie us into war’ is metaphorical, indicating causing someone to enter a state (war) rather than a literal movement."}
+{"id": 143, "label": "false", "justification": "‘Hood Terriotry in Sunni areas’ does not involve causing a physical movement; it refers to control or influence in a region."}
+{"id": 15, "label": "false", "justification": "Clawing you 'to death' is used metaphorically for a violent action; death is not a literal location."}
+{"id": 763, "label": "false", "justification": "Claiming something 'in his name' is an abstract or legal action, not a literal spatial motion of an object."}
+{"id": 580, "label": "false", "justification": "The phrase 'happened 2 games in a row' does not denote causing a physical movement; it merely indicates occurrence."}
+{"id": 1258, "label": "false", "justification": "Landing someone in jail is idiomatic for causing incarceration and does not represent a literal physical movement into a spatial destination."}
+{"id": 557, "label": "false", "justification": "The action on a thread is abstract and does not involve physically moving the direct object from one place to another."}
+{"id": 1243, "label": "false", "justification": "Mutters something 'to himself' describes a speech action rather than causing physical movement of an object."}
+{"id": 396, "label": "false", "justification": "Sprinting 200 m in less than 23 seconds is a performance description; the direct object isn’t being caused to move by an external agent in a directional manner."}
+{"id": 1096, "label": "false", "justification": "Tuning something 'to your liking' is about adjustment of settings or style, not a physical motion of an object."}
+{"id": 1030, "label": "false", "justification": "Associating it 'in some odd way' involves abstract conceptual linking, not causing a direct physical displacement."}
+{"id": 908, "label": "false", "justification": "Bowing one’s head in shame is a gesture expressing emotion and is not an instance of causing a physical object to move due to an external agent."}
+{"id": 1294, "label": "false", "justification": "Recovering data from a hard drive is about retrieving information, not about moving a physical object along a literal path."}
+{"id": 838, "label": "false", "justification": "Pairing a device 'to your phone' is about establishing a connection rather than physically moving the object."}
+{"id": 586, "label": "false", "justification": "Caring to keep something in the same pocket is about placement or storage, not a literal caused-motion where an object is moved intentionally."}
+{"id": 829, "label": "false", "justification": "Shopping a Santa hat 'on him' is an idiomatic expression about dressing someone, not about causing a literal physical displacement of the hat."}
+{"id": 588, "label": "false", "justification": "The command 'remain you in it with ignominy' is about a state of being, not about causing movement to a different location."}
+{"id": 220, "label": "false", "justification": "Seeping anger 'from every pore' is a metaphorical description of an emotion leaking out and does not denote a literal caused-motion of an object."}
+{"id": 90, "label": "false", "justification": "Elevating someone 'in my eyes' is a figurative expression meaning to hold in high regard, not a literal displacement in space."}
+{"id": 57, "label": "false", "justification": "Piping things 'into it' relates to establishing a connection or transfer, not the literal movement of a tangible object along a spatial path."}
+{"id": 1142, "label": "false", "justification": "Enriching themselves 'at our expense' is an economic or abstract action, not involving literal physical displacement."}
+{"id": 894, "label": "true", "justification": "Shipping something 'to you' clearly involves causing an object to move from one location to another along a literal spatial trajectory."}
+{"id": 463, "label": "false", "justification": "Jeopardizing something 'in any way' does not involve moving an object through space; it refers to creating risk or harm."}
+{"id": 729, "label": "false", "justification": "Blinking someone 'out of existence' is an idiom for erasing or dismissing them, not a literal motion taking them from one place to another."}
+{"id": 1061, "label": "false", "justification": "Composing music 'in my head' is a mental activity rather than one involving the physical movement of a direct object."}
+{"id": 1165, "label": "false", "justification": "Minding ads 'on the side' is a metaphorical statement about attention and does not describe a physical displacement."}
+{"id": 296, "label": "false", "justification": "Tooting one's own horn is an idiom for self-promotion and does not involve actually moving a horn through space."}
+{"id": 21, "label": "false", "justification": "Neutering something 'in every way imaginable' is a figurative description of limiting potential, not about causing physical movement."}
+{"id": 807, "label": "false", "justification": "Harmonizing the major scale 'into triads' is a musical process and does not involve a literal spatial movement of an object."}
+{"id": 986, "label": "false", "justification": "Instructing someone 'in your ways' is about imparting knowledge rather than causing a physical object to move."}
+{"id": 970, "label": "false", "justification": "Merging things 'in any way' describes abstract consolidation rather than a literal movement of objects along a spatial path."}
+{"id": 1263, "label": "false", "justification": "Dividing something 'in half' refers to splitting it into parts, not causing it to move in a direction."}
+{"id": 303, "label": "false", "justification": "Blundering 'us into civil war' is a metaphor for causing conflict; 'civil war' is an abstract state, not a literal spatial destination."}
+{"id": 222, "label": "false", "justification": "Gesturing someone 'towards him' indicates direction but does not cause the direct object to move physically."}
+{"id": 1220, "label": "false", "justification": "Proposing a solution 'to the problem' is an abstract suggestion rather than a literal caused-motion."}
+{"id": 1256, "label": "false", "justification": "Surrendering someone 'to a shelter' is a figurative way of transferring custody without necessarily involving physical movement."}
+{"id": 1286, "label": "false", "justification": "Breaking something 'to you' is an idiom for delivering bad news rather than an act of physically moving the object."}
+```

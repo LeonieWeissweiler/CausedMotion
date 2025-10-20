@@ -1,0 +1,10 @@
+0.0037565000000000003
+0.007513000000000001
+```
+{
+  "id": 40,
+  "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...",
+  "reason": "The sentence uses 'coupling' in a metaphorical sense to connect ideas rather than to cause a literal physical motion of 'this' towards 'fact'. There is no actual movement of an object in a physical space, so it does not qualify as a caused-motion construction.",
+  "label": "false"
+}
+```

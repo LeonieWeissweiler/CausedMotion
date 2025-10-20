@@ -1,0 +1,5 @@
+0.0028347000000000003
+0.005669400000000001
+```
+{"id": 301, "sentence": "I inferred that from your comment.", "reason": "This is a negative example because the verb 'infer' does not denote any causation of physical movement. The sentence refers to a mental process rather than moving the direct object in a literal spatial direction.", "label": "false"}
+```

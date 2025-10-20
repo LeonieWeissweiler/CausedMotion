@@ -1,0 +1,5 @@
+0.00033022499999999996
+0.0006604499999999999
+```jsonl
+{"id": 250, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "This is a negative example because the action of boxing in this context does not refer to a literal movement of people into categories; it refers to categorizing or labeling people, which is metaphorical and not a physical motion.", "label": "false"}
+```

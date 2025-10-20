@@ -1,0 +1,54 @@
+0.024474450000000005
+0.04894890000000001
+```
+{"id": "172", "reason": "The verb 'externalize' here is used in an abstract sense (externalizing costs) rather than causing a physical object to move toward a location.", "label": "false"}
+{"id": "390", "reason": "While 'drooling' does imply a movement of liquid, 'drooling himself into dehydration' uses 'dehydration' as a state rather than a literal spatial destination.", "label": "false"}
+{"id": "110", "reason": "'Dangling it on a string' does not clearly indicate that the agent is causing the object to move to a new location; it is more about suspending the object.", "label": "false"}
+{"id": "79", "reason": "Flushing a toilet in a restroom refers to an action on a stationary object (the toilet), not causing it to move through space.", "label": "false"}
+{"id": "464", "reason": "The verb 'club' causes the bird (direct object) to be moved from the sky, which fits the caused‐motion construction with a clear spatial destination.", "label": "true"}
+{"id": "174", "reason": "The verb 'conform' here is used metaphorically (becoming like His image), not to cause a literal physical movement of 'us' toward a spatial location.", "label": "false"}
+{"id": "483", "reason": "'Nip them to death' uses 'to death' as an idiomatic result rather than a literal destination; death is a state rather than a spatial location.", "label": "false"}
+{"id": "357", "reason": "‘Predestines some to salvation’ is a metaphorical, abstract usage rather than causing literal spatial movement.", "label": "false"}
+{"id": "81", "reason": "Not flushing 'them' at home does not involve causing an object to physically move from one place to another; the prepositional phrase indicates location, not motion.", "label": "false"}
+{"id": "412", "reason": "Magnifying 'it' 'to the size of a galaxy' alters its scale rather than literally moving the object to a new spatial location.", "label": "false"}
+{"id": "388", "reason": "The sentence describes drooling blood onto a shirt, which means the blood (the direct object) is being moved onto the shirt.", "label": "true"}
+{"id": "3", "reason": "Staring ‘me down a street’ does not cause the direct object to physically move; it describes a manner of looking.", "label": "false"}
+{"id": "445", "reason": "Bubbling CO2 out of the airlock causes the CO2 to move from inside the beer container to outside, fulfilling the criteria for caused motion.", "label": "true"}
+{"id": "414", "reason": "Cataloging something 'in their minds' is a mental, not a physical, operation; no literal movement is involved.", "label": "false"}
+{"id": "142", "reason": "When he 'peers his head from the bush', he is moving his head out from the bush, thus causing his head (the direct object) to change location.", "label": "true"}
+{"id": "301", "reason": "Inferring 'that from your comment' involves abstract reasoning rather than physically moving an object.", "label": "false"}
+{"id": "229", "reason": "To 'defer that to someone else' is an abstract transfer of decision-making, not a literal spatial movement of an object.", "label": "false"}
+{"id": "112", "reason": "‘Grinned themselves to death’ is an idiomatic expression where the prepositional phrase refers to a state (death) not a physical destination.", "label": "false"}
+{"id": "214", "reason": "Raining 'hell on them' is a metaphorical phrase; 'hell' is not a tangible location where an object is physically moved.", "label": "false"}
+{"id": "486", "reason": "Nipping the ball over someone causes the ball to move over the person as a result of the force, fitting the caused‐motion pattern.", "label": "true"}
+{"id": "359", "reason": "Blasting 'it into space' clearly indicates that the object is being caused to move into the location 'space'.", "label": "true"}
+{"id": "332", "reason": "Divorcing oneself 'from reality' is metaphorical and does not involve causing a physical object to move.", "label": "false"}
+{"id": "366", "reason": "Blasting people 'off ledges' suggests that the direct object (people) is being physically moved away from the ledge.", "label": "true"}
+{"id": "101", "reason": "Flouting the law 'in unprecedented ways' is an abstract concept and does not involve literal movement of the law.", "label": "false"}
+{"id": "287", "reason": "Recollecting memories 'from your past' deals with mental retrieval rather than moving an object spatially.", "label": "false"}
+{"id": "13", "reason": "Pitching 'it off a cliff' clearly causes the object to move off the cliff, fulfilling the literal motion criteria.", "label": "true"}
+{"id": "308", "reason": "Vibrating one's eye 'at will' describes a physical tremble but does not imply that the eye is being moved from one location to another.", "label": "false"}
+{"id": "258", "reason": "Pooping the balls 'onto your bed' causes the direct object (the balls) to be moved onto the bed, which meets the criteria.", "label": "true"}
+{"id": "119", "reason": "Wailing 'it across the room' is used here to mean forcibly moving the object (a piece of junk) across space.", "label": "true"}
+{"id": "111", "reason": "Glowing orange in the dark describes a change in emitted light/color rather than causing an object to move to a new spatial location.", "label": "false"}
+{"id": "47", "reason": "Although 'bubble' can imply movement, 'bubble it under the liquid' here does not clearly denote that the object is being moved from one location to another.", "label": "false"}
+{"id": "15", "reason": "Wandering the city streets describes the movement of the people themselves, not the movement of the direct object (street) by an external agent.", "label": "false"}
+{"id": "16", "reason": "Wandering 'your butt into a vault' is a figurative but literal description of moving oneself (or one's butt) into a different physical location.", "label": "true"}
+{"id": "216", "reason": "Here, 'raining bullets at them' describes physical bullets being propelled toward them, satisfying the literal movement of a physical object.", "label": "true"}
+{"id": "302", "reason": "Shocking everyone in the room affects emotions rather than causing a physical movement of the direct object (everyone).", "label": "false"}
+{"id": "44", "reason": "Bubbling H2S gas 'into sulfuric acid' clearly causes the gas to move into the acid, fulfilling the literal caused‐motion criteria.", "label": "true"}
+{"id": "279", "reason": "Hassling people in the street is about bothering them and does not involve causing them to physically move from one location to another.", "label": "false"}
+{"id": "456", "reason": "Nodding one's agreement over 'the spirit' of a quote is metaphorical; the agreement is not a tangible object being moved.", "label": "false"}
+{"id": "496", "reason": "Staggering 'it over 3 years' uses a temporal phrase rather than indicating a spatial destination, so no literal movement is involved.", "label": "false"}
+{"id": "346", "reason": "Partnering in defense does not involve causing the direct object to move; it's a cooperative or supportive role rather than a spatial motion.", "label": "false"}
+{"id": "52", "reason": "Foraging food 'in Alabama' is describing where food is gathered and does not imply that the food is being moved into Alabama by an agent.", "label": "false"}
+{"id": "377", "reason": "Burping coke 'through my nose' implies that the coke is being forced to move from inside the body and exit through the nose.", "label": "true"}
+{"id": "71", "reason": "Squatting the bar 'onto the hooks' indicates that the bar is being moved (or positioned) onto the hooks, fulfilling the caused‐motion requirement.", "label": "true"}
+{"id": "114", "reason": "While the sentence shows marching and 'wailing him in the face', the prepositional phrase 'in the face' does not serve as a literal spatial destination for the direct object’s movement.", "label": "false"}
+{"id": "125", "reason": "Nodding your head 'in agreement' uses the prepositional phrase idiomatically rather than as a literal spatial destination for the movement of the head.", "label": "false"}
+{"id": "140", "reason": "Stomping his cleat 'onto someone's face' clearly causes the cleat (the direct object) to move to a specific physical location.", "label": "true"}
+{"id": "379", "reason": "The verb 'witch' in this context is used in a non-standard, likely metaphorical way; it does not clearly indicate a literal spatial movement of the direct object.", "label": "false"}
+{"id": "12", "reason": "Pitching 'it from that angle' describes the manner of the throw rather than indicating a destination into which the object is moved.", "label": "false"}
+{"id": "57", "reason": "Reacting 'in the game' does not cause the direct object (way) to move; it is about responding in a context rather than physically moving an object.", "label": "false"}
+{"id": "327", "reason": "Persecuting Christians 'in America' is a metaphorical/political action rather than causing the Christians to literally move through space.", "label": "false"}
+```

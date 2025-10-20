@@ -1,0 +1,8 @@
+0.000399225
+```jsonl
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "This is a negative example because the rotting of a hole is a process causing damage rather than a physical motion involving an object moving in a specified direction.", "label": "false"}
+{"id": 462, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because 'out of sleep' describes a change of state rather than a movement of the direct object (I) to a physical location.", "label": "false"}
+{"id": 429, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "This is a positive example because 'square it across the field' indicates that the ball is being passed and moved across the field.", "label": "true"}
+{"id": 204, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "This is a negative example because 'at the most inopportune time' specifies a moment rather than a physical destination for the object being jettisoned.", "label": "false"}
+{"id": 298, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because 'from your past' indicates the source of the memories rather than a destination, and recollecting is not causing any object to move.", "label": "false"}
+```

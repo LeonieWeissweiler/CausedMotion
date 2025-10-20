@@ -1,0 +1,4 @@
+0.0003312
+```jsonl
+{"id": 372, "sentence": "  he blasted his horn at me !", "reason": "This is a negative example because while 'blasting' the horn suggests a sound being made, it does not involve the literal motion of the horn in a specified direction; 'at me' describes the direction of the sound, not a movement of the horn itself.", "label": "false"}
+```

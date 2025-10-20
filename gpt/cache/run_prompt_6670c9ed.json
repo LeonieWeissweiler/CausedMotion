@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 342, "sentence": "I strongly suggest you to audition them in person .", "reason": "This is a negative example because the action of auditioning does not involve a physical moving of the direct object 'they' in a literal sense; 'in person' describes the manner of the audition, not a location where something is being moved.", "label": "false"}
+```

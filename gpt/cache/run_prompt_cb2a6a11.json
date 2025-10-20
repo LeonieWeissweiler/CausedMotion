@@ -1,0 +1,9 @@
+0.000169875
+0.00033975
+```jsonl
+{"id": 37, "sentence": "[ ... ] the effect bewitched audiences in the era before widespread recorded sound — after the initial 1918 run - through , Holst 's daughter Imogen ( in addition to watching the charwomen dancing in the aisles during \" Jupiter \" ) remarked that the ending was \" unforgettable , with its hidden chorus of women 's voices growing fainter and fainter ... until the imagination knew no difference between sound and silence \".", "reason": "The sentence discusses how the effect bewitched audiences but does not actually express a motion of an object caused by an agent in a literal sense.", "label": "false"}
+{"id": 19, "sentence": "Supposedly \" Fixed units getting stuck if you embark them on ships . \"", "reason": "The verb 'embark' suggests a movement to ships, and 'them' refers to units which are being caused to move, indicating a literal caused-motion construction.", "label": "true"}
+{"id": 475, "sentence": "Probably something like \" You should drool the beer out of your mouth onto your shirt bro \", "reason": "The verb 'drool' implies causing the beer to move from the mouth to the shirt, which signifies actual physical motion.", "label": "true"}
+{"id": 219, "sentence": "\" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss \"", "reason": "The verb 'rain' is metaphorical and does not involve a literal agent causing a physical object to move; it describes a harmful effect rather than a literal motion.", "label": "false"}
+{"id": 456, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?\"", "reason": "The sentence describes a gesture ('nods his agreement') but does not involve any actual movement of an object caused by an agent; it describes a physical action rather than a caused motion construction.", "label": "false"}
+```

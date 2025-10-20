@@ -1,0 +1,54 @@
+0.01972685
+0.0394537
+```
+{"id": 732, "label": "true", "reason": "The verb 'plunge' here indicates that the agent causes an object to move along a spatial path (through her heart), fulfilling the caused-motion construction in a literal sense."}
+{"id": 374, "label": "false", "reason": "Although 'collapse it into a black hole' implies transformation, it does not clearly describe an agent causing an object to physically move along a spatial path."}
+{"id": 573, "label": "false", "reason": "The verb 'inform' does not describe causing the object to move; it pertains to providing information, not physical motion."}
+{"id": 490, "label": "false", "reason": "The construction 'referring himself in third person' is idiomatic and does not involve causing any literal motion."}
+{"id": 647, "label": "true", "reason": "Dispatching ships on new Naval Missions implies that the agent is causing the ships (objects) to move along a specific course or direction, meeting the criteria."}
+{"id": 531, "label": "false", "reason": "The verb 'line' in this context refers to placing or covering a surface rather than causing the object to move along a spatial path."}
+{"id": 358, "label": "false", "reason": "Depositing 'it' to an account is a financial transfer that does not involve a literal physical motion of an object."}
+{"id": 649, "label": "true", "reason": "Here, 'dispatch' is used to cause the objects to move toward a specified location ('at range'), which qualifies as a caused-motion construction."}
+{"id": 450, "label": "false", "reason": "The term 'conceive children' is a biological process and not a case of causing an object to move in a literal spatial way."}
+{"id": 773, "label": "true", "reason": "The phrase 'buzz people into your building' indicates that the agent causes the movement of people (objects) into the building, fitting the construction."}
+{"id": 495, "label": "false", "reason": "Observing from a distance describes a perception of location rather than the agent causing an object to move."}
+{"id": 644, "label": "false", "reason": "The unusual construction 'gasp it into my ear' does not clearly indicate that the agent is causing the object to move along a spatial path."}
+{"id": 788, "label": "false", "reason": "Commencing a fight is initiating an event rather than causing a physical, literal movement of an object."}
+{"id": 337, "label": "false", "reason": "Declining something on a basis is a decision process and does not involve causing physical motion."}
+{"id": 24, "label": "false", "reason": "Dreaming of solutions is metaphorical and does not involve an agent moving an object in space."}
+{"id": 791, "label": "false", "reason": "The phrase 'bear that in mind' is idiomatic, referring to remembering rather than causing literal motion."}
+{"id": 177, "label": "false", "reason": "Migrating 'Steam' here (a proper noun) is used metaphorically rather than indicating literal physical movement."}
+{"id": 378, "label": "false", "reason": "Collapsing 'it' from the inside implies a structural failure or transformation, not a clear movement along a spatial trajectory caused by an agent."}
+{"id": 340, "label": "false", "reason": "The verb 'root' in this context means to anchor or fix in place, not to cause movement."}
+{"id": 105, "label": "false", "reason": "The exclamatory phrase is idiomatic and does not describe an agent causing a literal moving of an object."}
+{"id": 398, "label": "false", "reason": "Revising something at a specific point refers to a temporal or conceptual change, not a physical, spatial movement."}
+{"id": 88, "label": "false", "reason": "Experimenting in a game does not involve physically moving the object; it is a cognitive or procedural action."}
+{"id": 615, "label": "false", "reason": "Hatching an egg inside a cave describes an emergence rather than the agent causing the object to move along a literal spatial path."}
+{"id": 421, "label": "false", "reason": "Dissolving something on contact refers to a chemical reaction, not a spatial movement initiated by an agent."}
+{"id": 200, "label": "false", "reason": "Succeeding someone is about succession or replacement in position, not about causing physical movement."}
+{"id": 201, "label": "false", "reason": "Success on the throne is metaphorical for the transfer of power and does not involve physical movement of an object."}
+{"id": 489, "label": "false", "reason": "Referring someone to another does not involve causing an object to move; it is an act of recommendation."}
+{"id": 231, "label": "false", "reason": "Wounding each other implies causing injury rather than causing an object to move along a spatial path."}
+{"id": 239, "label": "false", "reason": "Concluding something from 'it' is abstract and does not involve any literal spatial movement of an object."}
+{"id": 376, "label": "true", "reason": "The phrase 'collapse it on top of you' indicates that the agent causes an object to move in a particular spatial direction (onto you), fitting the caused-motion construction."}
+{"id": 64, "label": "false", "reason": "Orienting oneself toward goals is metaphorical; the 'goals' are abstract and do not represent a literal spatial location."}
+{"id": 734, "label": "true", "reason": "To 'plunge it down their throat' describes an agent causing an object to move along a literal spatial trajectory (down the throat)."}
+{"id": 730, "label": "false", "reason": "Plunging 'us into a war' is metaphorical and does not describe a literal physical motion."}
+{"id": 229, "label": "false", "reason": "Wounding someone is about causing harm, not about causing an object to move in space."}
+{"id": 544, "label": "false", "reason": "Tasting something in one’s mouth is a sensory activity and does not involve any caused physical motion."}
+{"id": 612, "label": "false", "reason": "'Hatched it on his game' does not clearly indicate an agent causing literal motion; it is an unconventional use of 'hatch'."}
+{"id": 510, "label": "false", "reason": "Folding something into an L shape describes a transformation of state rather than causing it to move along a spatial path."}
+{"id": 236, "label": "false", "reason": "Cooling something to a temperature is about changing a state or condition, not about moving it through space."}
+{"id": 631, "label": "false", "reason": "Imprisoning people on charges is a legal action and does not involve literally moving an object along a spatial path."}
+{"id": 679, "label": "false", "reason": "Although 'dispose' typically involves discarding, the prepositional phrase 'at the end' here serves a temporal role rather than specifying a literal spatial direction of movement."}
+{"id": 221, "label": "false", "reason": "Stating something to an effect involves communication rather than causing any object to move."}
+{"id": 444, "label": "false", "reason": "Reassuring someone 'in the same way' is about conveying comfort and does not involve literal spatial motion."}
+{"id": 499, "label": "true", "reason": "Hanging something on a wall is a classic example of a caused-motion construction where the agent causes the object to move to and be positioned on a specific location (the wall)."}
+{"id": 731, "label": "true", "reason": "Plunging them in ice water explicitly describes an action where the agent causes the objects to move into ice water, which is a literal spatial direction."}
+{"id": 329, "label": "false", "reason": "Postponing something to another day is a temporal re-scheduling, not an instruction to physically move the object."}
+{"id": 280, "label": "false", "reason": "Pausing something on a frame refers to a moment in time (or a location in media) rather than causing literal spatial movement."}
+{"id": 302, "label": "false", "reason": "Settling something out of court refers to resolving an issue legally, not causing an object to move through space."}
+{"id": 191, "label": "false", "reason": "Being 'intrigued at the time' involves emotional or intellectual impact rather than any literal movement."}
+{"id": 401, "label": "false", "reason": "Boiling something 'to death' describes a chemical or thermal transformation, not the physical, spatial movement of an object."}
+{"id": 316, "label": "false", "reason": "Embedding something on a website is a digital or conceptual insertion rather than causing any literal physical movement."}
+```

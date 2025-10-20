@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 58, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions.", "reason": "This is a negative example because 'under basic conditions' refers to the state or environment in which the reaction occurs, rather than a physical location where the molecule is moved to.", "label": "false"}
+```

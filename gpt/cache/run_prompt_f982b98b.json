@@ -1,0 +1,4 @@
+0.000347775
+```jsonl
+{"id": 137, "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "This is a negative example because the action of nodding it into the net refers to the ball being directed in a particular way, but 'nod' does not imply physical movement caused by the subject, as it is more about positioning.", "label": "false"}
+```

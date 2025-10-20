@@ -1,0 +1,9 @@
+0.00043664999999999996
+0.0008732999999999999
+```jsonl
+{"id": 44, "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "This is a negative example because the gas is not moving into the acid; rather, it indicates a process of mixing rather than a literal movement toward a location.", "label": "false"}
+{"id": 279, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because the action of hassling does not involve a physical movement of the people into or out of the street, it is more of an interaction without a directional physical motion.", "label": "false"}
+{"id": 456, "sentence": "" Just so , " he nods his agreement over the spirit of the quote , yet remains contentious of its usage , " But this- what 're the chances ?", "reason": "This is a negative example because the nodding does not involve moving the agreement to a different location; it is simply an affirmation that does not cause motion.", "label": "false"}
+{"id": 496, "sentence": "They staggered it over 3 years .", "reason": "This is a negative example because the staggering refers to spreading something out over time rather than causing it to literally move from one place to another.", "label": "false"}
+{"id": 346, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because the partnering does not involve any literal movement of 'he' or 'the beast'; it refers to a role in defense, not physical motion.", "label": "false"}
+```

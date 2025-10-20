@@ -1,0 +1,5 @@
+0.0032791000000000005
+0.006558200000000001
+```
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because Gonzo uses the act of chipping to move the object 'it' (likely a ball) onto the green, which fits the definition of a caused-motion construction.", "label": "true"}
+```

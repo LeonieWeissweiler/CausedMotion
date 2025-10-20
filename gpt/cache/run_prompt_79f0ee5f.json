@@ -1,0 +1,4 @@
+0.000335175
+```jsonl
+{"id": 211, "sentence": "The best part of this new era is that we all know Trump and Putin are going to clash heads on certain issues.", "reason": "This is a negative example because 'clash' refers to a conflict or confrontation rather than a physical movement of the direct object 'head' in the direction specified by the prepositional phrase. There is no literal motion involved here.", "label": "false"}
+```

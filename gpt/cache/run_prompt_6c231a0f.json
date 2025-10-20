@@ -1,0 +1,5 @@
+0.00033577499999999996
+0.0006715499999999999
+```jsonl
+{"id": 78, "sentence": "One guy literally said if we did n't take his red tail shark he was gon na flush it down the , now he 's my red tail shark .", "reason": "This is a positive example because the verb 'flush' indicates that the subject is causing the direct object 'it' (the red tail shark) to move down into the toilet, which is a physical location.", "label": true}
+```

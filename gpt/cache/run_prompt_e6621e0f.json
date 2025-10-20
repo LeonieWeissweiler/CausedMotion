@@ -1,0 +1,8 @@
+0.000394275
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a positive example because the act of dribbling is causing the air to move out of the ball.", "label": "true"}
+{"id": 241, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned.", "reason": "This is a negative example because stalling Parliament does not involve physical movement of Parliament, but rather a state of being delayed.", "label": "false"}
+{"id": 139, "sentence": "The man behind the counter paused for only a brief second before nodding Pate down the stairs, grabbing the rat and throwing it onto a pile of other rodents.", "reason": "This is a positive example because the action of nodding is causing Pate to move down the stairs.", "label": "true"}
+{"id": 141, "sentence": "I stomped everything in my path.", "reason": "This is a negative example because while 'stomping' can cause something to be affected, it doesn't indicate a motion of the direct object 'everything' in a specified direction or location.", "label": "false"}
+{"id": 129, "sentence": "I reel back and wail you across the face with my staff in an attempt to knock you out", "reason": "This is a positive example because the action of wailing you across the face indicates a physical movement directed towards you.", "label": "true"}
+```

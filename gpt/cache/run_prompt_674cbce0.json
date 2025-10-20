@@ -1,0 +1,4 @@
+0.00032325
+```jsonl
+{"id": 416, "sentence": "It was 31 when I was chipping ice off my windshield this morning .", "reason": "This is a positive example because chipping involves causing the ice to move off the windshield.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00028995
+```jsonl
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a positive example because the act of hopping is causing the fence to be traversed, which indicates literal motion across a boundary.", "label": "true"}
+```

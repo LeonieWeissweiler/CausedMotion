@@ -1,0 +1,5 @@
+0.00314765
+0.0062953
+```
+{"id": 143, "sentence": "They stomped it to death.", "reason": "This is a negative example because 'to death' indicates a change of state rather than a literal movement to a physical location. The direct object 'it' is not being moved in space; instead, it undergoes a change (death) as a result of the action.", "label": "false"}
+```

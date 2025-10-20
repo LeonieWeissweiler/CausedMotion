@@ -1,0 +1,4 @@
+0.00029759999999999997
+```jsonl
+{"id": 49, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because 'bubble' does not describe a physical motion where 'it' moves to a specified location; instead, it refers to the formation of bubbles in liquid, which does not fit the caused-motion construction.", "label": false}
+```

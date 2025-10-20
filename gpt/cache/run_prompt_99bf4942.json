@@ -1,0 +1,4 @@
+0.000297825
+```jsonl
+{"id": 75, "sentence": "Tried to squat 100 kg in the gym without any help or spotter .", "reason": "This is a negative example because 'squat' refers to the action of lowering one's body and does not describe a motion of the kg itself. The kg is not moving towards or in any direction; it remains in place as the subject performs the squatting action.", "label": false}
+```

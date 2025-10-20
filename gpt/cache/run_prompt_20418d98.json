@@ -1,0 +1,5 @@
+0.000321225
+0.00064245
+```
+{"id": 381, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because the action of dribbling causes 'it' to move into the net.", "label": "true"}
+```

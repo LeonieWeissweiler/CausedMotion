@@ -1,0 +1,54 @@
+0.018657100000000003
+0.037314200000000006
+```
+{"id": 66, "label": "false", "reason": "The verb 'chirp' does not cause physical movement of the direct object; 'on twitter' indicates a platform, not a spatial trajectory."}
+{"id": 187, "label": "true", "reason": "The sentence describes the speaker causing his own body ('myself') to move through the crowd, which is a literal spatial motion."}
+{"id": 101, "label": "false", "reason": "The verb 'rejuvenate' is used metaphorically to mean restore vitality; it does not physically cause the human race to move along a spatial path."}
+{"id": 193, "label": "false", "reason": "The idiom 'tone the shit out of it' is used figuratively and does not involve causing any literal motion."}
+{"id": 111, "label": "false", "reason": "The use of 'apprenticed myself into this career field' is metaphorical; there is no literal movement of a physical object."}
+{"id": 121, "label": "false", "reason": "The verb 'atrophy' here is metaphorical, referring to decline rather than a literal displacement of Waze."}
+{"id": 13, "label": "false", "reason": "Although the sentence includes a spatial phrase ('into his headset'), the verb 'bark' here is not used to cause the physical movement of the direct object."}
+{"id": 2, "label": "false", "reason": "The verb 'pet' does not cause the object to move; the prepositional phrase 'at any other time' refers to a time frame, not a spatial destination."}
+{"id": 64, "label": "false", "reason": "The phrase 'beard the shit out of' is an idiomatic expression and does not involve literally causing the gap to move."}
+{"id": 44, "label": "false", "reason": "In 'hibernate it through Greenify,' the verb 'hibernate' is used in a technical, non-motion sense rather than causing physical movement."}
+{"id": 136, "label": "false", "reason": "Even though 'pipe' can mean force something through a channel, in this context it is an idiomatic usage referring to routing (often signal or sound) and does not indicate a literal spatial motion."}
+{"id": 170, "label": "false", "reason": "The verb 'sadden' is an emotional or abstract state and does not result in any physical movement."}
+{"id": 128, "label": "false", "reason": "The verb 'comprehend' is a mental action, and 'from their perspective' is an abstract point, so no literal movement of the object is involved."}
+{"id": 76, "label": "false", "reason": "Here 'screem' (likely a variant of 'scream') is used figuratively with 'decrimination'; it does not involve causing the object to move spatially."}
+{"id": 158, "label": "false", "reason": "The verb 'retract' in the sense of withdrawing consent is abstract and does not literally cause the object to move."}
+{"id": 167, "label": "false", "reason": "The verb 'refresh' does not imply a spatial movement; the phrase 'from time to time' is temporal."}
+{"id": 45, "label": "false", "reason": "The verb 'hibernate' is used in a technical (computer-related) sense and does not denote literal physical motion of the PC."}
+{"id": 130, "label": "false", "reason": "The verb 'winter' here means to expose or maintain a plant over winter rather than causing it to move; the spatial phrase 'on an enclosed, unheated porch' does not indicate caused motion."}
+{"id": 30, "label": "false", "reason": "Although 'claw the shit out of you' is a vivid expression, it is idiomatic and does not describe physically moving the direct object along a spatial path."}
+{"id": 3, "label": "false", "reason": "The use of 'pet' in this sentence is idiomatic and does not involve causing the dog to move along a directional path."}
+{"id": 159, "label": "false", "reason": "To 'sear' something in a pan is a cooking action without any implication of causing movement along a spatial trajectory."}
+{"id": 15, "label": "false", "reason": "The verb 'scold' involves verbal reprimand and the phrase 'in front of her family' is a locative description, not an indication of literal movement."}
+{"id": 42, "label": "false", "reason": "The verb 'hibernate' here is used in a computer-related sense for powering down, not to cause any physical motion."}
+{"id": 126, "label": "false", "reason": "The verb 'comprehend' is abstract and does not involve a physical displacement of the object."}
+{"id": 186, "label": "false", "reason": "Even though 'mingle' can imply mixing, in this context it does not denote causing a literal physical movement of 'canon' along a spatial path."}
+{"id": 162, "label": "false", "reason": "The verb 'sear' refers to cooking and does not indicate the movement of the object; 'at high heat' describes a condition, not a destination."}
+{"id": 47, "label": "false", "reason": "The verb 'neuter' describes a medical procedure and does not involve causing the object to move from one place to another."}
+{"id": 110, "label": "false", "reason": "The use of 'apprentice' is vocational/metaphorical and does not indicate causing someone to move along a spatial path."}
+{"id": 5, "label": "false", "reason": "The verb 'detach' used in the phrase 'detach yourself from reality' is metaphorical; it does not signal a literal movement along a spatial direction."}
+{"id": 194, "label": "false", "reason": "Although 'thrash' can be a physical act, in this context it is used in a competitive or gaming sense and does not involve the agent causing a physical displacement of the object."}
+{"id": 37, "label": "false", "reason": "The verb 'hunger' here is used in a non-causative, descriptive way and does not involve causing a physical motion."}
+{"id": 122, "label": "false", "reason": "The phrase 'atrophy it into something' is used metaphorically to describe a process of decline rather than causing literal motion in a spatial direction."}
+{"id": 12, "label": "false", "reason": "The verb 'bark' in this instance does not create or direct literal movement; it is used in an idiomatic sense."}
+{"id": 36, "label": "false", "reason": "The verb 'hunger' here is part of a compound idiomatic expression and does not describe causing literal motion of an object."}
+{"id": 153, "label": "false", "reason": "The verb 'source' refers to obtaining or providing but does not imply causing the object to physically move in a particular spatial direction."}
+{"id": 69, "label": "false", "reason": "The sentence uses 'chirp the living hell out of him' idiomatically; it does not describe an action that causes the direct object to move along a spatial path."}
+{"id": 61, "label": "false", "reason": "The use of 'beard' here is idiomatic and does not involve causing the lion to move within its den."}
+{"id": 195, "label": "false", "reason": "The verb 'thrash' in the context of dirt roads is used colloquially to describe an action (likely driving aggressively), but it does not explicitly involve causing an object to move along a defined directional path."}
+{"id": 32, "label": "false", "reason": "Even though 'clawed' is a physical action, it does not cause the object to move along a spatial path; it is an act of striking."}
+{"id": 172, "label": "false", "reason": "The verb 'sadden' is abstract and relates to emotion rather than causing literal spatial movement."}
+{"id": 171, "label": "false", "reason": "Similarly, 'sadden' does not result in any physical movement; the prepositional phrase 'at times' is temporal, not directional."}
+{"id": 60, "label": "false", "reason": "The verb 'counterattack' involves a response in combat; while it is an action, the phrase 'to death' is an outcome descriptor rather than a spatial trajectory for the direct object."}
+{"id": 10, "label": "false", "reason": "Here 'bark orders' is a metaphorical command; 'at me' indicates recipient, not a spatial direction in which the object moves."}
+{"id": 144, "label": "false", "reason": "The verb 'microwave' in this context refers to a method of heating and does not involve causing the object to move along a spatial path."}
+{"id": 160, "label": "false", "reason": "The verb 'sear' denotes cooking and does not indicate moving the object; 'on all sides' describes even exposure, not directional relocation."}
+{"id": 52, "label": "false", "reason": "Although 'strand' involves leaving someone in a location, it does not describe the act of moving the object along a directional path; rather, it denotes abandonment."}
+{"id": 125, "label": "false", "reason": "The verb 'comprehend' is cognitive, not physical; 'at the time' is a temporal modifier and does not express spatial movement."}
+{"id": 106, "label": "false", "reason": "The verb 'dock' here (likely referring to anchoring or placing in a UI context) does not imply causing the object to move along a literal spatial direction."}
+{"id": 73, "label": "false", "reason": "The sentence is figurative ('stop balding everything on hatred and bigotry') and does not involve an action that causes literal motion."}
+{"id": 113, "label": "false", "reason": "The verb 'apprenticed' is used in a vocational, metaphorical sense and does not denote causing physical movement of the direct object."}
+```

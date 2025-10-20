@@ -1,0 +1,4 @@
+0.00029655
+```jsonl
+{"id": 29, "sentence": "I can often go to another room and pretend interest in something I saw there.", "reason": "This is a negative example because 'pretend interest' does not involve the physical movement of the direct object 'interest'. The sentence describes a state of pretending rather than causing something to move towards or in a direction specified by a prepositional phrase.", "label": "false"}
+```

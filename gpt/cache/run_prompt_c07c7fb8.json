@@ -1,0 +1,5 @@
+0.0037317500000000003
+0.0074635000000000005
+```
+{"id": 64, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "The verb 'sprout' here refers to the process of growing rather than causing a physical movement from one location to another. Although the sentence follows the required structure, intentionally causing something to germinate in a medium is not a literal motion of moving an object in a specific direction.", "label": "false"}
+```

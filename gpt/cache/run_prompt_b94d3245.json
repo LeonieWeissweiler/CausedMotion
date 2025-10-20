@@ -1,0 +1,5 @@
+0.00032895
+0.0006579
+```jsonl
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a negative example because 'title' refers to a state or achievement and does not represent a physical destination that we are moving towards. The sentence implies leadership rather than physical motion.", "label": "false"}
+```

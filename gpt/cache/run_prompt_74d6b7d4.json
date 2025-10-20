@@ -1,0 +1,5 @@
+0.0038302
+0.0076604
+```
+{"id": "487", "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a positive example because the verb 'dribble' indicates that Mo is causing the air to move out of the ball, a literal physical movement as specified by the prepositional phrase.", "label": "true"}
+```

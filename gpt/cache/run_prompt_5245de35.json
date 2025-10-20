@@ -1,0 +1,5 @@
+0.0053894500000000005
+0.010778900000000001
+```
+{"id": "119", "sentence": "Try dangling it on a string inside the PC case .", "reason": "This is a positive example because the sentence instructs the listener to cause physical motion by making 'it' dangle on a string, which is a literal movement into a new position (suspended on the string).", "label": "true"}
+```

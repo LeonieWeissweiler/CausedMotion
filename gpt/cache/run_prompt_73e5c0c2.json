@@ -1,0 +1,5 @@
+0.0003381
+0.0006762
+```jsonl
+{"id": 279, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because the verb 'hassle' implies bothering or annoying, but does not involve any physical movement of the direct object 'people' towards a location. The prepositional phrase 'in the street' does not indicate a destination for movement, but rather the location of the action. Therefore, it does not qualify as a caused-motion construction.", "label": false}
+```

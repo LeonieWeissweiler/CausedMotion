@@ -1,0 +1,54 @@
+0.01629925
+0.0325985
+```
+{"id": 352, "label": "true", "reason": "The verb 'dash' explicitly causes the direct object 'them' to move into a location ('into a wall') in a literal physical manner."}
+{"id": 367, "label": "false", "reason": "The verb 'deem' is a judgment rather than a physical motion, so no literal movement of the direct object occurs."}
+{"id": 99, "label": "false", "reason": "Although the verb is 'hike', in this context it involves adjusting or transferring something (mail) rather than moving it physically in a spatial direction."}
+{"id": 389, "label": "false", "reason": "The verb 'felt' does not indicate causing any physical movement of the direct object."}
+{"id": 94, "label": "false", "reason": "The verb 'hiked' here refers to raising rates rather than causing a physical movement of an object."}
+{"id": 790, "label": "false", "reason": "The expression 'bore me to death' is metaphorical and does not involve any literal spatial motion of the direct object."}
+{"id": 344, "label": "false", "reason": "The phrase 'sink money into it' is an idiomatic expression for investing, not a literal motion where money is moved in space."}
+{"id": 220, "label": "false", "reason": "The verb 'stated' does not involve a physical movement of the direct object."}
+{"id": 159, "label": "false", "reason": "The verb 'advise' does not denote moving the direct object; it is a communication action."}
+{"id": 765, "label": "true", "reason": "When someone 'races' an object (like in a car race), the agent causes the object to move rapidly along a designated course."}
+{"id": 348, "label": "false", "reason": "Using 'sink hours' is idiomatic for spending time and does not involve a literal physical motion."}
+{"id": 784, "label": "false", "reason": "The verb 'omitted' relates to exclusion rather than causing any physical movement."}
+{"id": 714, "label": "false", "reason": "The verb 'contracted' in this context refers to acquiring an illness, not causing physical movement."}
+{"id": 163, "label": "false", "reason": "The verb 'advise' is used in the sense of giving advice and does not involve any motion of the direct object."}
+{"id": 6, "label": "false", "reason": "The verb 'vanish' relates to something disappearing rather than being moved by an agent in a spatial direction."}
+{"id": 284, "label": "false", "reason": "Although 'suck' can imply drawing in, in this context 'sucks the life out of you' is metaphorical and not a literal caused-motion construction."}
+{"id": 603, "label": "false", "reason": "The phrase 'diminishing returns' is abstract and does not involve causing a direct physical movement."}
+{"id": 459, "label": "false", "reason": "The use of 'sigh' here is an expression of emotion and does not convey physical motion of an object."}
+{"id": 225, "label": "false", "reason": "The verb 'search' in this instruction does not denote causing physical movement of the object within a spatial direction."}
+{"id": 429, "label": "true", "reason": "The verb 'swirl' causes the direct object 'it' to move within the glass in a circular and directed physical motion."}
+{"id": 787, "label": "false", "reason": "The verb 'commenced' pertains to starting operations and does not involve physically moving an object."}
+{"id": 718, "label": "false", "reason": "The verb 'obey' is about following rules, not about causing any literal physical movement."}
+{"id": 665, "label": "false", "reason": "In cooking, 'sweat' refers to gently cooking vegetables rather than causing a literal spatial movement."}
+{"id": 733, "label": "true", "reason": "The verb 'plunge' clearly indicates a forceful downward movement; here, the agent wants the elevator to cause 'me' to be moved in the direction 'to my death'."}
+{"id": 203, "label": "false", "reason": "The construction 'make a move to succeed secede' is used metaphorically regarding political action, not a literal physical movement."}
+{"id": 574, "label": "false", "reason": "Although 'bow' can imply a movement (lowering one’s head), the prepositional phrase 'in shame' describes an emotional state and not a literal spatial direction."}
+{"id": 27, "label": "false", "reason": "The verb 'vote' is non-motion related; it is a decision-making action rather than causing any physical movement."}
+{"id": 616, "label": "false", "reason": "The verb 'hatch' here does not denote causing a physical object to move in a spatial direction but is likely used in a different, non-motion sense."}
+{"id": 517, "label": "false", "reason": "The verb 'dedicate' is about committing time and does not involve moving the direct object."}
+{"id": 238, "label": "false", "reason": "The verb 'cool' is about reducing temperature, not about physically moving the object away from something."}
+{"id": 223, "label": "false", "reason": "The verb 'stated' is used for expressing ideas and does not cause any physical motion."}
+{"id": 95, "label": "false", "reason": "Even though 'hike' can refer to movement, in 'hike it at night' the intended meaning is not clearly a literal caused-motion of the direct object."}
+{"id": 30, "label": "false", "reason": "The verb 'vote' is not associated with causing physical motion; it is a political action."}
+{"id": 32, "label": "false", "reason": "The verb 'smile' is an expression and does not cause physical movement of an object."}
+{"id": 432, "label": "true", "reason": "The verb 'swirl' here clearly causes the object 'it' to move in a directed circular path over the head, fulfilling the caused-motion criterion."}
+{"id": 604, "label": "false", "reason": "The verb 'yell' does not involve moving an object; it is related to vocal expression."}
+{"id": 89, "label": "false", "reason": "The verb 'experiment' is about trying out ideas and does not entail moving the direct object in space."}
+{"id": 558, "label": "false", "reason": "The verb 'email' refers to sending messages electronically, not a literal physical motion of an object."}
+{"id": 758, "label": "false", "reason": "The verb 'instruct' does not cause a direct physical movement of the object; it is about giving directions."}
+{"id": 692, "label": "false", "reason": "The verb 'enlist' means to recruit and does not involve causing a physical motion of the direct object."}
+{"id": 104, "label": "false", "reason": "The verb 'dance' here is used idiomatically and does not denote causing the object 'it' to move in a spatially directed way."}
+{"id": 754, "label": "false", "reason": "The verb 'incurred' is used in a financial sense and does not involve physical motion."}
+{"id": 142, "label": "false", "reason": "The verb 'refuse' in this context means denying service and does not denote physical movement."}
+{"id": 228, "label": "false", "reason": "The verb 'search' here is about looking for something rather than physically moving it along a direction."}
+{"id": 250, "label": "false", "reason": "The verb 'believe' operates in the realm of thought, not physical movement."}
+{"id": 281, "label": "false", "reason": "The verb 'pause' indicates stopping an action rather than causing an object to move."}
+{"id": 759, "label": "false", "reason": "The verb 'instruct' describes giving guidance and does not involve causing literal motion."}
+{"id": 25, "label": "false", "reason": "The verb 'dreamed' is used in a mental or imaginative sense and does not pertain to physical motion."}
+{"id": 114, "label": "false", "reason": "The verb 'strive' in this context relates to pursuing complexity and does not involve moving the direct object."}
+{"id": 654, "label": "false", "reason": "The verb 'desires' expresses a want and does not imply causing the direct object to move physically."}
+```

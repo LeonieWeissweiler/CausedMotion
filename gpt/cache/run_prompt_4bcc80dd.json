@@ -1,0 +1,5 @@
+0.00033015
+0.0006603
+```jsonl
+{"id": 388, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "This is a negative example because drooling implies a state of liquids spilling or falling, and in this case, the blood is not moving towards the shirt; it is merely getting onto the shirt without suggesting directed motion.", "label": "false"}
+```

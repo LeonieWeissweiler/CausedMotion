@@ -1,0 +1,5 @@
+0.00539055
+0.0107811
+```json
+{"id": 252, "sentence": "Sadly , Cricket keeps boxing him in the face .", "reason": "The sentence describes an act of punching where 'boxing' does not cause 'him' to move to a new location; 'in the face' merely indicates the location where the punches land, not a destination for motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000336
+0.000672
+```jsonl
+{"id": 394, "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .", "reason": "This is a negative example because the act of drooling does not involve movement towards a location; rather, it describes the condition of drooling in a state of sleep, and 'in sleep' is not a physical destination where the buckets are moving.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 431, "sentence": "I snooze it in my sleep .", "reason": "This is a negative example because the act of snoozing does not cause 'it' to move to a specific location; 'in my sleep' describes the state in which the action occurs rather than a physical direction or movement.", "label": "false"}
+```

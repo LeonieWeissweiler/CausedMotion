@@ -1,0 +1,5 @@
+0.0051194000000000005
+0.010238800000000001
+```json
+{"id": "99", "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This sentence involves fragmenting, which is a process of breaking apart rather than moving the object from one location to another. The DNA is transformed into pieces rather than being caused to move along a path.", "label": "false"}
+```

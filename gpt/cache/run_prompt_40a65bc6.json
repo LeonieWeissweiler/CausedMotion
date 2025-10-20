@@ -1,0 +1,4 @@
+0.0003387
+```jsonl
+{"id": 54, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This is a negative example because while foraging food is mentioned, 'in Alabama' does not represent a direction of motion; it is context for location, not a physical movement towards something. The food is not moving into Alabama; it is simply referring to the act of foraging within that area.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003258
+```jsonl
+{"id": 488, "sentence": "Probably something like \" You should drool the beer out of your mouth onto your shirt bro \"", "reason": "This is a positive example because the act of drooling causes the beer to move out of the mouth.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00032835000000000004
+0.0006567000000000001
+```jsonl
+{"id": 64, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because the paper towels are not moving; instead, the action describes an attempt to grow or develop in the towels, which does not indicate physical motion to a location.", "label": "false"}
+```

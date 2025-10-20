@@ -1,0 +1,54 @@
+0.016742000000000003
+0.03348400000000001
+```
+{"id": "3448", "label": "false"}  // "meowed her into insanity" uses a figurative, non-literal movement (insanity isn't a physical location).
+{"id": "1350", "label": "false"}  // "railing her on your couch" is idiomatic and not about physically causing movement.
+{"id": "658", "label": "false"}  // The verb "intrude" here does not involve causing an object to move; it’s a descriptive act.
+{"id": "428", "label": "false"}  // "Blooding someone to death" is a violent expression but "to death" isn’t a literal spatial destination.
+{"id": "2744", "label": "false"}  // "Patronize me into submission" uses a metaphorical direction; submission is not a literal location.
+{"id": "1315", "label": "true"}  // "Buck me out of my seat" describes an action where the chains cause a physical displacement of the speaker.
+{"id": "1365", "label": "false"}  // "Penciled the shit out of their brows" is an idiom referring to applying makeup, not physically moving an object.
+{"id": "3359", "label": "false"}  // "Basking himself under the senate heat lamps" is about relaxing or enjoying warmth, not moving oneself.
+{"id": "1425", "label": "false"}  // "Neighbouring his on either side" describes spatial adjacency, not an induced motion.
+{"id": "1925", "label": "false"}  // "Embellish my animal cruelty experience on my resume" is metaphorical application, not physical movement.
+{"id": "373", "label": "false"}  // "Mesmerize me in a good way" conveys enchantment, not a literal cause-motion effect.
+{"id": "2929", "label": "false"}  // "Compartmentalize it in some way" arranges ideas, not moving an object from one location to another.
+{"id": "3924", "label": "false"}  // "Shinning a UV light on it" means to illuminate, not to cause the object to move in space.
+{"id": "3182", "label": "false"}  // "Subsiding those on low incomes with money" is an abstract usage, not the physical motion of an object.
+{"id": "2397", "label": "false"}  // "Serialize data from the start" is a technical process, not a literal movement.
+{"id": "743", "label": "false"}  // "Curdling milk over a few days" refers to a chemical process rather than moving the milk.
+{"id": "3146", "label": "false"}  // "Out-excel the shit out of anyone" is idiomatic, not involving literal physical displacement.
+{"id": "3328", "label": "false"}  // "Breach them over time" is metaphorical usage, not causing a literal spatial movement.
+{"id": "2668", "label": "false"}  // "Stutters himself into oblivion" is a figurative expression; oblivion isn’t a literal destination.
+{"id": "2125", "label": "false"}  // "Forego it out of fear" uses "forego" as to abstain, not spatially moving an object.
+{"id": "3435", "label": "false"}  // "Thawing it on the counter" describes a temperature change rather than causing an object to move.
+{"id": "717", "label": "false"}  // "Squawk 7600 in uncontrolled airspace" is about making noise, not about moving the object.
+{"id": "3131", "label": "false"}  // "Misstating the facts from one sentence to the next" is about incorrect reporting, not moving facts.
+{"id": "3710", "label": "false"}  // "Repressing his attraction towards men" deals with internal emotion rather than physically moving an object.
+{"id": "1103", "label": "true"}  // "Gunned it from a stop" clearly describes causing a vehicle (the car) to move from a stationary position.
+{"id": "2753", "label": "false"}  // "Misnaming stuff from the game" does not involve causing any physical movement.
+{"id": "84", "label": "false"}  // "Abiding disability under the law" refers to compliance and not to a physical displacement.
+{"id": "2404", "label": "false"}  // "Reset passwords on other accounts" deals with administrative actions, not literal motion.
+{"id": "2356", "label": "false"}  // "Rage them into the core" is metaphorical and does not describe literal movement.
+{"id": "2761", "label": "false"}  // "Contrast good and bad portrayals within the same video" is an abstract comparison, not physical motion.
+{"id": "3728", "label": "false"}  // "Seethe yourself into the category" is a metaphorical use of movement; the change is conceptual.
+{"id": "374", "label": "false"}  // "Mesmerize me to the point" is figurative and does not induce literal physical motion.
+{"id": "3102", "label": "false"}  // "Planing burglary" is a wordplay on planning rather than physically moving burglary.
+{"id": "1025", "label": "false"}  // "Parse it to an integer" refers to a data conversion, not a physical displacement.
+{"id": "3975", "label": "false"}  // "Crossbreed them from MB" is about breeding and does not imply moving an object in space.
+{"id": "3048", "label": "false"}  // "Golfed that course" means playing golf; the course itself isn’t being moved.
+{"id": "1769", "label": "false"}  // "Strut it at the top and bottom" in this technical context refers to positioning supports, not moving the object.
+{"id": "3473", "label": "false"}  // "Grazing his cattle on public land" describes where the cattle feed, not causing them to move as a result of the action.
+{"id": "2449", "label": "false"}  // "Preface my answer to this question" involves ordering ideas rather than physically moving the answer.
+{"id": "329", "label": "false"}  // "Circulates the air at the same time" describes air movement caused by a device, but "at the same time" is a temporal phrase not a directional prepositional phrase.
+{"id": "1793", "label": "false"}  // "Dissipate more energy across a larger area" is a dispersion process rather than a caused motion of an object.
+{"id": "2022", "label": "false"}  // "Word it to me" is about phrasing language, not causing physical movement.
+{"id": "2211", "label": "false"}  // "Corrupted me at a fundamental level" is metaphorical corruption, not moving the speaker.
+{"id": "2049", "label": "false"}  // "Segregate everyone who disagrees into a easily labelled category" is about classification, not causing literal movement.
+{"id": "3526", "label": "false"}  // "Localize it outside of Japan" refers to adapting or releasing in a new region, not physically moving an object.
+{"id": "3357", "label": "false"}  // "Basked themselves in glory" is a figurative expression referring to enjoying praise, not moving into a location.
+{"id": "1245", "label": "false"}  // "Revere the hell out of the First Amendment" is an expression of deep respect, not causing a physical displacement.
+{"id": "2820", "label": "false"}  // "Slacking it from Sony" employs slang without indicating physical motion.
+{"id": "1919", "label": "false"}  // "Sidetrack it towards some other softer meaning" uses "sidetrack" figuratively to indicate diversion of thought.
+{"id": "509", "label": "false"}  // "Renovating a room in my house" involves updating or remodeling, not physically moving the room.
+```

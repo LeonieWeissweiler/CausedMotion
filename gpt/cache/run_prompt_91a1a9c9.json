@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 489, "sentence": "Too bad some fans will spiral it out of control .", "reason": "This is a negative example because 'out of control' refers to a state or condition rather than a physical location, so the direct object 'it' is not being caused to move to or from a specific physical place.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032264999999999996
+0.0006452999999999999
+```jsonl
+{"id": 479, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "This is a positive example because the money is being moved out of the account to another bank.", "label": true}
+```

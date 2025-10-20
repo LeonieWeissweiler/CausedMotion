@@ -1,0 +1,4 @@
+0.0003312
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a negative example because although 'blast' may imply movement, in this context it refers to an action that originates from orbit rather than causing 'it' to physically move from orbit.", "label": "false"}
+```

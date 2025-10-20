@@ -1,0 +1,4 @@
+0.00032392499999999997
+```jsonl
+{"id": 333, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because 'everyone' is not a physical location, but rather a category or group of individuals, so there is no literal motion involved.", "label": false}
+```

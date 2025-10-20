@@ -1,0 +1,5 @@
+0.000329025
+0.00065805
+```jsonl
+{"id": 126, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a negative example because while she is nodding, the action does not physically move the direct object 'me' towards the door; it is a direction without a literal movement occurring.", "label": "false"}
+```

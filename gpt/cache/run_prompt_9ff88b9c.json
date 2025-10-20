@@ -1,0 +1,4 @@
+0.00032760000000000005
+```jsonl
+{"id": 335, "sentence": "My friend had hinted it to me .", "reason": "This is a negative example because 'hinting' does not involve the physical movement of the direct object 'it' to the prepositional object 'me', but rather a suggestion or idea being conveyed.", "label": "false"}
+```

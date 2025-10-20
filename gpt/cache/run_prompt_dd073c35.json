@@ -1,0 +1,56 @@
+0.0276287
+0.0552574
+```
+{"id": 300, "label": "false", "reason": "Calibrate in this context means to adjust settings, not to physically move 'it' to a literal location ('liking')."}
+{"id": 124, "label": "false", "reason": "The use of 'wail' here does not imply causing the baseball to physically move but is a non-standard usage that lacks the literal motion element."}
+{"id": 307, "label": "false", "reason": "Replicating something from scratch does not involve making the object physically move from one location to another."}
+{"id": 42, "label": "false", "reason": "To 'chat the ears off' is an idiomatic expression meaning to talk incessantly, not to physically cause someone's ears to be moved."}
+{"id": 60, "label": "false", "reason": "Reacting a molecule under conditions is a chemical reaction context and does not involve literal physical movement of the molecule to a destination."}
+{"id": 192, "label": "false", "reason": "Even though the wall is 'crumbling a brick at a time', 'at a time' is a rate expression, not a literal destination; the bricks aren’t being moved into a spatial location as required."}
+{"id": 432, "label": "false", "reason": "Factoring something into a decision is an abstract incorporation rather than causing a direct, physical movement."}
+{"id": 268, "label": "false", "reason": "Pooping one’s pants does not involve causing the direct object (the pants) to physically move to a new location in the literal sense."}
+{"id": 392, "label": "true", "reason": "Dribbling it into the net clearly indicates that the agent causes the object (likely a ball) to move into a specific location."}
+{"id": 386, "label": "true", "reason": "Burping alcohol 'into your mouth' implies that the act forces the alcohol to move along a path into a specific location (your mouth), satisfying the literal motion requirement."}
+{"id": 499, "label": "true", "reason": "Nipping the ball 'over me' causes the ball to be displaced in a specified direction, fitting the caused-motion construction."}
+{"id": 369, "label": "false", "reason": "Blasting music 'in your ear' describes transmitting sound rather than causing the physical movement of the music as an object."}
+{"id": 497, "label": "true", "reason": "Nipping the fins 'off of' your betta indicates that the fins are being removed/moved from the fish’s body in a literal, physical way."}
+{"id": 251, "label": "false", "reason": "Specializing oneself in an area of law is metaphorical and does not involve a literal physical displacement of the direct object."}
+{"id": 113, "label": "false", "reason": "Craning his neck 'at the right angle' describes changing posture rather than moving the neck from one location to another in a spatial sense."}
+{"id": 19, "label": "true", "reason": "Using 'embark' (even in a nonstandard transitive form) implies causing the object (fixed units) to move onto a ship, a literal motion."}
+{"id": 226, "label": "false", "reason": "Raining hell onto the enemy is a figurative, hyperbolic use that does not describe a literal physical movement of an object."}
+{"id": 118, "label": "true", "reason": "Dangling it 'into her mouth' involves moving the object along a path, fulfilling the conditions for a literal caused-motion construction."}
+{"id": 474, "label": "true", "reason": "Jettisoning them 'out of' an airlock clearly indicates that the agent is causing the object to be moved out from a specific location."}
+{"id": 453, "label": "false", "reason": "Wandering his ass out of the trench describes a self-propelled movement without an external agent causing the motion as required."}
+{"id": 291, "label": "true", "reason": "Hassling him 'off' the ball indicates that the agent’s actions force him to move away from the ball, satisfying the caused-motion criteria."}
+{"id": 428, "label": "false", "reason": "Squaring one's shoulders 'to' a target indicates alignment or orientation rather than physically moving the shoulders to a different location."}
+{"id": 495, "label": "true", "reason": "Nipping the burning ash 'off' the tip implies causing that small piece to be removed (and thus moved away) from the tip."}
+{"id": 380, "label": "false", "reason": "Hospitalizing themselves 'through drinking' describes a state or consequence rather than causing a literal physical motion of the direct object."}
+{"id": 249, "label": "false", "reason": "Discriminating good from evil is an abstract, evaluative action and does not involve any literal movement."}
+{"id": 448, "label": "true", "reason": "Trickling water 'down' the wall denotes a literal movement of water along a physical surface."}
+{"id": 437, "label": "true", "reason": "Sliding it 'into' her own pocket clearly shows that the object is being caused to move into a new location."}
+{"id": 27, "label": "true", "reason": "Using 'disappear' in the context of government actions implies forcibly making people vanish from the streets, which is interpreted as a literal removal/movement."}
+{"id": 220, "label": "false", "reason": "Abducting children 'under false pretenses' uses an abstract prepositional object (pretense) rather than specifying a physical destination."
+
+}
+{"id": 361, "label": "false", "reason": "Weeping blood in Gethsemane does not describe causing blood to move to that location; it simply states where the weeping occurs."}
+{"id": 86, "label": "false", "reason": "Glancing oneself 'in' a mirror is a reflective action and does not involve causing the direct object to move along a spatial path."}
+{"id": 340, "label": "false", "reason": "Baptizing people 'into' a church is a ritual process and does not involve physically moving a person from one location to another."}
+{"id": 103, "label": "true", "reason": "Marching them 'to' boats implies the agent is causing the movement of the people toward a specific destination."}
+{"id": 483, "label": "true", "reason": "Struggling oneself 'out of' bed indicates that the agent causes their own movement from the bed to another location."}
+{"id": 25, "label": "false", "reason": "Disappearing people 'on a regular basis' uses 'on a basis' to denote frequency rather than a physical destination, so it fails the literal spatial movement requirement."}
+{"id": 478, "label": "true", "reason": "Hassling you 'out of' bed clearly indicates that the action is intended to cause you to move away from the bed."}
+{"id": 167, "label": "true", "reason": "Huddling oneself 'into' a ball denotes a clear physical reconfiguration of one’s body into a new, compact form."}
+{"id": 452, "label": "true", "reason": "Trickling blood 'onto' the stone floor denotes a literal physical movement of blood from one location to another."}
+{"id": 477, "label": "true", "reason": "Clubbing a bird 'out of' the sky implies that the bird is being physically forced to leave its position in the sky."}
+{"id": 461, "label": "false", "reason": "Rotting flesh 'off of' his bones describes a process of decay rather than an active, externally caused movement."}
+{"id": 221, "label": "true", "reason": "Abducting humans 'through' their bedroom windows is a literal act of forcibly moving people from one location to another."}
+{"id": 418, "label": "true", "reason": "Chipping it 'into' the hole indicates that the action forces the object to move into a designated spatial location."}
+{"id": 105, "label": "true", "reason": "Stumbling oneself 'into' bed clearly qualifies as causing one’s body to move from one location (the hallway) to another (bed)."}
+{"id": 389, "label": "true", "reason": "Burping him 'over' the shoulder indicates the action forces him to move in a specific direction, fitting the caused-motion pattern."}
+{"id": 90, "label": "true", "reason": "Flushing them at home implies that the agent causes the objects (whatever 'them' refers to) to move out of the toilet system to a specific location, even though the plumbing is awful."}
+{"id": 454, "label": "false", "reason": "Staying 'the hell out of it' does not involve moving the direct object; rather, it commands avoidance and remaining stationary."}
+{"id": 168, "label": "true", "reason": "Huddling oneself 'into' a ball is a literal physical reconfiguration, matching the required pattern of a caused-motion event."}
+{"id": 479, "label": "false", "reason": "Hassling people 'outside of' a shop here describes harassment at a location but does not imply that the people are being caused to move along a path."}
+{"id": 351, "label": "false", "reason": "Ordaining women 'to' the priesthood is a metaphorical conferral of status rather than a physical displacement."}
+{"id": 48, "label": "false", "reason": "Bubbling her 'from' a distance in this context refers to providing a protective effect rather than causing physical movement of 'her' from one location to another."}
+```

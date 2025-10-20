@@ -1,0 +1,4 @@
+0.0003315
+```jsonl
+{"id": 153, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because blushing is a change of state (color) and does not involve a literal movement of the direct object (red) in relation to a physical location (compliment); thus, there is no caused-motion construction.", "label": "false"}
+```

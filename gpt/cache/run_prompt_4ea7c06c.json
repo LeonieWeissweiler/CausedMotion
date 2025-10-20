@@ -1,0 +1,10 @@
+0.003124
+0.006248
+```
+{
+  "id": 474,
+  "sentence": "Mo is dribbling the air out of the ball",
+  "reason": "This is a positive example because the sentence describes Mo causing the air to move out of the ball, thus meeting the criteria for the caused-motion construction.",
+  "label": "true"
+}
+```

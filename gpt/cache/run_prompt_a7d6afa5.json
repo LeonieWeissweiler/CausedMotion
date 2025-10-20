@@ -1,0 +1,5 @@
+0.0003378
+0.0006756
+```jsonl
+{"id": 457, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a positive example because the action of curb stomping directly causes the dude to be moved or affected in a literal physical sense, as it implies he is being stomped on and thus moves in relation to the stomping.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.004033150000000001
+0.008066300000000002
+```json
+{"id": 118, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "The sentence uses 'wail' with a direct object and a directional phrase, but this verb here describes vocal expression rather than causing a literal physical movement of 'it'. The action is figurative, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

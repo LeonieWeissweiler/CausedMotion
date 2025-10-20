@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 363, "sentence": "Use the laser rifle to blast them from a distance .", "reason": "This is a negative example because the phrase 'from a distance' implies that the action is occurring at a specific range rather than indicating movement to a specific location. The direct object 'they' is not actually being moved to a new location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032947499999999997
+0.0006589499999999999
+```jsonl
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a negative example because 'title' refers to an achievement or state rather than a physical location to which 'we' can move, thus not fulfilling the criteria for caused-motion construction.", "label": false}
+```

@@ -1,0 +1,14 @@
+0.00055815
+0.0011163
+```jsonl
+{"id": 159, "sentence": "I thought maybe if I sat down for a few minutes I 'd feel better , but I eventually ended up huddling myself into a ball on the ground until my friend told me I should go home .", "reason": "This is a positive example because the act of huddling is causing 'myself' to move into the shape of a ball on the ground.", "label": "true"}
+{"id": 102, "sentence": "I assume they just crane it into place .", "reason": "This is a positive example because the verb 'crane' suggests causing 'it' to move into a certain position, which is 'place'.", "label": "true"}
+{"id": 310, "sentence": "This causes bubbles to float up through the stone when vibrating it into place .", "reason": "This is a positive example because the action of vibrating 'it' causes the bubbles to move into a specific location, which is denoted by 'place'.", "label": "true"}
+{"id": 372, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This is a negative example because while smoke is being released, it does not involve a direct movement towards a specific destination; 'in class' does not indicate movement.", "label": "false"}
+{"id": 344, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This is a positive example because the action of 'struggling' is clearly stated to cause 'him' to move to the ground.", "label": "true"}
+{"id": 337, "sentence": "I would recommend you take some time to center yourself through meditation , prayer or reflection .", "reason": "This is a negative example because 'center yourself' does not imply literal physical movement to a location; it is more about mental state rather than motion.", "label": "false"}
+{"id": 365, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This is a positive example as the action implies the creation of a hole resulted from a forceful action causing movement through an existing structure.", "label": "true"}
+{"id": 84, "sentence": "I plan on flushing it within a day and having no results to show for it .", "reason": "This is a negative example because 'within a day' does not specify movement towards a destination; it is a time frame rather than a location.", "label": "false"}
+{"id": 281, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because while 'hassling' indicates interaction, it does not imply causing physical movement of the direct object 'kid' to a location.", "label": "false"}
+{"id": 243, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because 'contaminate' does not indicate literal movement of 'everything' into a specific location or direction; 'in sight' describes visibility, not a destination.", "label": "false"}
+```

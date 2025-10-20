@@ -1,0 +1,4 @@
+0.000328725
+```jsonl
+{"id": 289, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because while the doctors are hassling me, it does not involve causing me or anything specific to move in a physical direction; it describes an action that is more about interaction than motion.", "label": "false"}
+```

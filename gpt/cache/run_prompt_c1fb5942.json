@@ -1,0 +1,5 @@
+0.00032752500000000006
+0.0006550500000000001
+```jsonl
+{"id": 69, "sentence": "Do not squat the bar off the ground .", "reason": "This is a negative example because the sentence does not indicate that the bar is moving off the ground; instead, 'squat' describes an action that does not involve the bar moving away from a location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003333
+```jsonl
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because while 'you' may be the focus of staring, there is no actual physical movement of 'you' towards or in the 'face'; rather, it describes the position of the evidence relative to 'you' in a metaphorical sense, not indicating a literal caused motion.", "label": "false"}
+```

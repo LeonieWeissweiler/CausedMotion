@@ -1,0 +1,5 @@
+0.000326175
+0.00065235
+```jsonl
+{"id": 494, "sentence": "Did you injure him on purpose before ?", "reason": "This is a negative example because injuring someone does not imply literal movement in a physical direction; it describes a state or condition rather than an instance of caused motion to a specific location.", "label": false}
+```

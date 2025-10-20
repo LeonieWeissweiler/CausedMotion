@@ -1,0 +1,4 @@
+0.000331275
+```jsonl
+{"id": 95, "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This is a negative example because while koalas are described as doing an action (sleeping), the direct object 'hour' does not refer to a physical movement towards a destination; it describes a duration of time, not a location.", "label": "false"}
+```

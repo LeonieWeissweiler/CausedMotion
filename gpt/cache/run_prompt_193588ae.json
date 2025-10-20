@@ -1,0 +1,4 @@
+0.00032377500000000005
+```jsonl
+{"id": 364, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire .", "reason": "This is a positive example because the troops are being caused to move away from Ukraine.", "label": "true"}
+```

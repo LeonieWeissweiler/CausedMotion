@@ -1,0 +1,4 @@
+0.000329325
+```
+{"id": 117, "sentence": "You dangled it in front of me .", "reason": "This is a negative example because while 'it' may be visually represented as dangling, it does not indicate any physical movement of the direct object towards a specific location; 'in front of me' does not specify movement to or from a destination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0002931
+```jsonl
+{"id": 341, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because 'indulge' refers to participating in or allowing something, not causing movement of the direct object 'you' in any physical direction. Therefore, this construction does not meet the criteria for caused-motion.", "label": "false"}
+```

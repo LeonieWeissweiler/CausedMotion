@@ -1,0 +1,9 @@
+0.00042202499999999997
+0.0008440499999999999
+```jsonl
+{"id": 174, "sentence": "God uses the tough times to conform us to His image .", "reason": "This is a negative example because conforming to an image is not a physical movement; it describes a change in state or condition, not a literal motion.", "label": "false"}
+{"id": 483, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because death is a state, not a physical location, so while nipping implies action, it does not result in a physical movement towards a destination.", "label": "false"}
+{"id": 357, "sentence": "He then predestines some to salvation .", "reason": "This is a negative example because predestining is an abstract concept that indicates a decision rather than a literal movement of the direct object to a physical location.", "label": "false"}
+{"id": 81, "sentence": "I do n't flush them at home because my plumbing is awful .", "reason": "This is a negative example because although flushing involves action, it does not describe movement towards a specific destination; rather, it indicates an action on the objects without a clear physical movement.", "label": "false"}
+{"id": 412, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "This is a negative example because magnifying refers to changing the perception of the object rather than moving it to a spatial location; it does not convey a literal movement.", "label": "false"}
+```

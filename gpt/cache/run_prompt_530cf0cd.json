@@ -1,0 +1,54 @@
+0.0179475
+0.035895
+```jsonl
+{"id": 208, "reason": "This is a positive example because abducting the children to another country implies they are being physically moved.", "label": true}
+{"id": 145, "reason": "This is a negative example because blushing a smile on his face does not involve physical motion, but rather the change of appearance.", "label": false}
+{"id": 432, "reason": "This is a positive example because wiring money through a bank implies the money is metaphorically moved to another location as a transaction, not physically moved.", "label": false}
+{"id": 277, "reason": "This is a negative example because sizing the image to the size of the screenshot is a transformation, not a physical motion.", "label": false}
+{"id": 341, "reason": "This is a negative example because elaborating more on something does not involve physical motion but is instead discussing in more detail.", "label": false}
+{"id": 465, "reason": "This is a positive example because hassling someone out of bed implies the person is physically moved out of their current position.", "label": true}
+{"id": 317, "reason": "This is a positive example because progressing the ball down the field involves physically moving the ball in a specific direction.", "label": true}
+{"id": 17, "reason": "This is a negative example because wandering the streets does not involve an object being physically moved by an agent, just general movement.", "label": false}
+{"id": 448, "reason": "This is a negative example because politicizing themselves out of homes involves a metaphorical change of state, not physical motion.", "label": false}
+{"id": 20, "reason": "This is a negative example because embarking on a journey describes starting an activity, not physically moving an object.", "label": false}
+{"id": 130, "reason": "This is a positive example because nodding someone down the stairs suggests that the person is moved in a specific direction.", "label": true}
+{"id": 238, "reason": "This is a positive example because clubbing someone across the face involves physical motion in a specific direction.", "label": true}
+{"id": 296, "reason": "This is a negative example because replicating something does not involve physical movement, only reproduction of an object.", "label": false}
+{"id": 286, "reason": "This is a negative example because tending crops in a field indicates maintenance, not physical movement of the crops.", "label": false}
+{"id": 336, "reason": "This is a positive example because rolling the eye around causes the lens to center itself into position, involving motion.", "label": true}
+{"id": 300, "reason": "This is a negative example because polarizing people into camps is a metaphorical division, not physical motion.", "label": false}
+{"id": 149, "reason": "This is a negative example because gossiping something to others is a metaphorical spreading of information, not physical motion.", "label": false}
+{"id": 203, "reason": "This is a negative example because fining someone on the spot is not physical motion but rather the issuance of a fine.", "label": false}
+{"id": 387, "reason": "This is a positive example because dribbling the ball towards the basket involves physically moving the ball.", "label": true}
+{"id": 398, "reason": "This is a negative example because spiraling us into debt is metaphorical and does not involve physical motion.", "label": false}
+{"id": 190, "reason": "This is a positive example because jettisoning the tree into space involves physically moving it in a specific direction.", "label": true}
+{"id": 201, "reason": "This is a negative example because standardizing across the board involves consistency, not physical motion.", "label": false}
+{"id": 418, "reason": "This is a positive example because squaring the ball across the field involves physically moving the ball in a direction.", "label": true}
+{"id": 14, "reason": "This is a positive example because pitching something onto the cake involves physically moving it.", "label": true}
+{"id": 55, "reason": "This is a negative example because revolving something in your mind involves a mental process, not physical movement.", "label": false}
+{"id": 75, "reason": "This is a positive example because startling someone off their bike involves causing physical motion.", "label": true}
+{"id": 284, "reason": "This is a negative example because tanning something into leather involves a transformation, not physical motion.", "label": false}
+{"id": 39, "reason": "This is a negative example because accustoming yourself to something is a process of adaptation, not physical motion.", "label": false}
+{"id": 391, "reason": "This is a positive example because drooling something into a mouth involves physical motion of the drool.", "label": true}
+{"id": 460, "reason": "This is a negative example because chugging within a minute indicates the time taken to perform an action, not physical motion to a specific destination.", "label": false}
+{"id": 257, "reason": "This is a negative example because pooping yourself to death involves a change of state, not movement towards a destination.", "label": false}
+{"id": 178, "reason": "This is a positive example because crumbling it on top involves physical motion to a specific direction.", "label": true}
+{"id": 212, "reason": "This is a positive example because abducting humans through their windows involves physically moving them in a certain direction.", "label": true}
+{"id": 472, "reason": "This is a positive example because blasting something out of the sky involves physical movement of the object away from its current position.", "label": true}
+{"id": 420, "reason": "This is a negative example because snoozing something in sleep involves metaphorical timing, not physical motion.", "label": false}
+{"id": 67, "reason": "This is a negative example because squatting someone over your head suggests lifting, not causing motion to a directional location.", "label": false}
+{"id": 99, "reason": "This is a negative example because fragmenting something into pieces involves dividing it, not moving it physically.", "label": false}
+{"id": 476, "reason": "This is a negative example because spiraling out of control is metaphorical and does not involve physical motion.", "label": false}
+{"id": 97, "reason": "This is a positive example because stumbling yourself into interaction implies physical motion into a certain state.", "label": true}
+{"id": 196, "reason": "This is a negative example because jettisoning on command involves triggering an action, not specifying the physical destination of movement.", "label": false}
+{"id": 339, "reason": "This is a positive example because centering it inside the barrel implies physically moving it into position.", "label": true}
+{"id": 288, "reason": "This is a negative example because presuming guilt in cases involves a mental action, not physical motion.", "label": false}
+{"id": 318, "reason": "This is a negative example because progressing towards goals is metaphorical and does not involve physical movement.", "label": false}
+{"id": 457, "reason": "This is a positive example because curb stomping someone outside a bar involves physically moving them away from their initial location.", "label": true}
+{"id": 124, "reason": "This is a positive example because shuddering yourself off the toilet involves physical movement away from a location.", "label": true}
+{"id": 242, "reason": "This is a negative example because specializing yourself in an area is metaphorical expertise, not physical movement.", "label": false}
+{"id": 42, "reason": "This is a positive example because bubbling air through something involves causing physical motion of air.", "label": true}
+{"id": 60, "reason": "This is a negative example because politicizing things in a way is metaphorical, not physical motion.", "label": false}
+{"id": 192, "reason": "This is a positive example because jettisoning her in the air involves physically moving her to a different location.", "label": true}
+{"id": 422, "reason": "This is a negative example because adjudicating in court involves a legal process, not physical motion.", "label": false}
+```

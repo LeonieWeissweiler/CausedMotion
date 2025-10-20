@@ -1,0 +1,8 @@
+0.0003964499999999999
+```jsonl
+{"id": 365, "sentence": "I never loan money to people .", "reason": "This is a negative example because 'loan' in this context refers to giving money but does not imply that money is moving to a specific physical location or direction; it’s a stative action instead of a motion.", "label": "false"}
+{"id": 61, "sentence": "My tools sputter the metal onto the wafer whereas there are other metal tools that use organometallic precursors to react metal onto the wafer .", "reason": "This is a negative example because 'react' does not imply that the metal is being caused to move in a physical sense; it suggests a chemical process rather than a motion involving direction.", "label": "false"}
+{"id": 231, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because 'speculate' does not involve causing any physical movement of the direct object; it is a cognitive action, thus no literal motion occurs.", "label": "false"}
+{"id": 264, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because 'covert' in this context refers to changing formats without implying any literal movement of the object to a specific location; it's a transformation rather than motion.", "label": "false"}
+{"id": 224, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because even though arrows are described as falling from the sky, 'rain' in this context is metaphorical and does not convey a direct physical action where the arrows are being moved by an agent.", "label": "false"}
+```

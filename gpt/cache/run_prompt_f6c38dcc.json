@@ -1,0 +1,5 @@
+0.00033509999999999996
+0.0006701999999999999
+```jsonl
+{"id": 384, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because although the ball is being dribbled, it is not moving in a specified direction or to a specific location based on the prepositional phrase. 'At stupid speed' describes the manner of dribbling, not a physical movement towards a destination.", "label": "false"}
+```

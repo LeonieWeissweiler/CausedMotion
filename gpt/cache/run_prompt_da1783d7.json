@@ -1,0 +1,5 @@
+0.0003339
+0.0006678
+```jsonl
+{"id": 442, "sentence": "Second , just make a trench under him , dig under him so he falls into the trench , then close it up and let him wander his happy ass out of the trench you dug to get under him .", "reason": "This is a positive example because 'he' is moving out of the trench, which is a physical movement.", "label": "true"}
+```

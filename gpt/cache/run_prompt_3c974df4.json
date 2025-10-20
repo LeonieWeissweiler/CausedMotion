@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 105, "sentence": "I started by priming it in black .", "reason": "This is a negative example because the act of priming refers to applying paint or primer to an object, but it does not involve the object moving to a location. The object remains in place while being primed, thus not fulfilling the caused-motion construction criteria.", "label": "false"}
+```

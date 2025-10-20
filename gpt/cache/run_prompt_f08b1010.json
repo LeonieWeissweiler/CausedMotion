@@ -1,0 +1,9 @@
+0.00042975
+0.0008595
+```jsonl
+{"id": 173, "sentence": "Make the plot mysterious & amp ; require players to use clues to branch the story in different directions .", "reason": "This is a negative example because 'branching' the story refers to altering the narrative rather than causing the story to physically move in different directions.", "label": "false"}
+{"id": 342, "sentence": "I strongly suggest you to audition them in person .", "reason": "This is a negative example because 'auditioning' does not cause the direct object to physically move anywhere; it refers to performing in front of others.", "label": "false"}
+{"id": 115, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "'Wailing' a baseball is a positive example because the action implies the baseball is physically being thrown towards the leg, indicating motion.", "label": "true"}
+{"id": 363, "sentence": "Use the laser rifle to blast them from a distance .", "reason": "This is a positive example because 'blasting' them indicates that the action causes them to move; it implies motion resulting from the blast.", "label": "true"}
+{"id": 61, "sentence": "And we need to do all we can to make sure those roots go as deep as possible so that we can always politicize it at every opportunity .", "reason": "This is a negative example because 'politicizing' does not involve any physical movement of the direct object, rather it refers to a metaphorical action without a physical direction.", "label": "false"}
+```

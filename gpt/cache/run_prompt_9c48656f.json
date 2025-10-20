@@ -1,0 +1,5 @@
+0.0031779
+0.0063558
+```json
+{"id": 303, "sentence": "I fired one bullet which crit him , shocking him onto the ground where he flopped around until he was dead .", "reason": "This is a positive instance because the verb 'shock' is used in a way that causes 'he' to be moved onto the ground, which is a literal movement directed by the prepositional phrase 'onto the ground'.", "label": "true"}
+```

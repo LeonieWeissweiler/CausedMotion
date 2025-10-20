@@ -1,0 +1,4 @@
+0.00032355
+```jsonl
+{"id": 284, "sentence": "Lysol bowl cleaner will rust it within 30 minutes .", "reason": "This is a negative example because rusting is a chemical change in state rather than a physical motion of the object.", "label": "false"}
+```

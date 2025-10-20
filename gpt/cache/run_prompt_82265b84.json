@@ -1,0 +1,5 @@
+0.0034534500000000003
+0.0069069000000000005
+```
+{"id": 131, "sentence": "Dope , I was nodding my head within the first 10 seconds .", "reason": "Although the sentence describes a physical movement (nodding the head), the prepositional phrase 'within the first 10 seconds' specifies a time frame rather than a spatial destination or direction. Therefore, it does not meet the criteria for the caused-motion construction.", "label": "false"}
+```

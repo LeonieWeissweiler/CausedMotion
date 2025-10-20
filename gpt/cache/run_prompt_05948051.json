@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 386, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because while the basketball can dribble, it is not moving in relation to the prepositional phrase 'near a location'; the sentence does not describe a motion of the basketball towards a specific direction.", "label": false}
+```

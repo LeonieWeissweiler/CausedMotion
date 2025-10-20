@@ -1,0 +1,4 @@
+0.00032317500000000004
+```jsonl
+{"id": 354, "sentence": "It will struggle itself to death .", "reason": "This is a negative example because death is a state, not a destination of a physical movement, hence it does not represent literal motion.", "label": "false"}
+```

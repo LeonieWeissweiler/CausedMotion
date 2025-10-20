@@ -1,0 +1,13 @@
+0.0004875
+```jsonl
+{"id": 121, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "This is a negative example because 'to death' describes a state rather than a physical destination that involves motion.", "label": "false"}
+{"id": 267, "sentence": "Here 's a drawing of your cat as requested by a redditor , when he barfs and poops the balls onto your bed later .", "reason": "This is a positive example because 'poops' indicates that the balls are moving from the subject to the bed.", "label": "true"}
+{"id": 169, "sentence": "I hemmed them to the right length", "reason": "This is a negative example because 'to the right length' describes a state of being rather than a destination that involves motion.", "label": "false"}
+{"id": 383, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This is a negative example because 'in class' describes the location of the action rather than a physical motion.", "label": "false"}
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'in reality' describes a state and not a motion leading to a destination.", "label": "false"}
+{"id": 364, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire .", "reason": "This is a positive example because 'retreating' indicates that the troops are moving away from Ukraine.", "label": "true"}
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example because 'from that position' implies an inability to move rather than indicating a movement happening.", "label": "false"}
+{"id": 402, "sentence": "Then , while staring into the man 's eyes , I tilt back his head and drool it into his mouth .", "reason": "This is a positive example because 'into' specifies the movement of the drool into the man's mouth.", "label": "true"}
+{"id": 463, "sentence": "It flushes water out of your body and into your colon .", "reason": "This is a positive example because 'out of' and 'into' indicate the movement of water between two physical locations.", "label": "true"}
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'through middle school' refers to a period in time and does not indicate a physical motion towards a destination.", "label": "false"}
+```

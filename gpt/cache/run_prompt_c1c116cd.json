@@ -1,0 +1,54 @@
+0.0174075
+0.034815
+```jsonl
+{"id": 104, "label": true, "reason": "The French marched people (direct object) towards the enemy (preposition), which involves causing movement in a specified literal direction."}
+{"id": 206, "label": true, "reason": "Jettisoning means to cause something to move near a prepositioned location, so the object is moving near the bad guys."}
+{"id": 354, "label": false, "reason": "The phrase 'to death' indicates a state, not a physical location."}
+{"id": 200, "label": true, "reason": "By jettisoning everything, it causes objects to move from inside the hangar to elsewhere."}
+{"id": 62, "label": false, "reason": "'Politicize' describes an abstract process, not literal movement of the object into a physical location."}
+{"id": 242, "label": false, "reason": "The phrase 'to death' refers to a state, not a literal movement."}
+{"id": 67, "label": false, "reason": "The phrase 'rot my brain on the internet' is metaphorical, not describing literal movement."}
+{"id": 109, "label": false, "reason": "'Prioritise' refers to organization or hierarchy, not physical movement of an object."}
+{"id": 296, "label": false, "reason": "While interspersing suggests integration, English as a direct object is not physically moving."}
+{"id": 415, "label": false, "reason": "The sentence indicates a state of splitting the tooth, not physically moving it."}
+{"id": 121, "label": false, "reason": "'Grinned themselves to death' is metaphorical and describes a state, not literal movement."}
+{"id": 267, "label": true, "reason": "The balls are moved onto the bed by the act of pooping, indicating literal movement caused by the action."}
+{"id": 169, "label": false, "reason": "'Hemmed them to the right length' refers to altering the state of the object, not physical movement."}
+{"id": 383, "label": false, "reason": "'Burping smoke in class' does not involve a direction or location change of an object, as class is a setting, not a direction."}
+{"id": 34, "label": false, "reason": "'Grounds it in reality' is metaphorical, as it describes conceptual placement rather than physical movement."}
+{"id": 364, "label": true, "reason": "Retreating Russian troops involves a literal physical movement away from Ukraine."}
+{"id": 30, "label": true, "reason": "Budge me from that position involves physical movement caused by an external agent."}
+{"id": 402, "label": true, "reason": "Drooling clearly moves the object into the man's mouth, indicating physical movement."}
+{"id": 463, "label": true, "reason": "Flushing water moves it out of the body and into the colon, representing literal motion."}
+{"id": 356, "label": false, "reason": "'Struggled my way through middle school' is metaphorical, not describing movement of the direct object."}
+{"id": 384, "label": false, "reason": "When burping a baby on a shoulder, the baby (direct object) is not moving."}
+{"id": 10, "label": true, "reason": "Pitching them over the walls implies moving the direct object over a physical boundary."}
+{"id": 173, "label": false, "reason": "'Through a straw' describes the manner of chugging, not literal movement of the object in a directional sense."}
+{"id": 344, "label": false, "reason": "'Center it on the page' involves alignment, not actual movement of the object to the page."}
+{"id": 115, "label": false, "reason": "'Prime the coils through the side-holes' indicates preparation, not physical displacement of the coils."}
+{"id": 365, "label": false, "reason": "'Loan money to people' describes a transaction, not literal physical movement of money to a direction."}
+{"id": 61, "label": true, "reason": "Reacting metal onto the wafer describes the movement of metal particles onto the object."}
+{"id": 231, "label": false, "reason": "'Speculated this in another thread' is an abstract action, not related to literal movement."}
+{"id": 264, "label": false, "reason": "'Convert it to virtually any format' is a state change, not a physical relocation of the object."}
+{"id": 224, "label": true, "reason": "Rain described as arrows involves them physically falling from the sky, indicating motion."}
+{"id": 314, "label": true, "reason": "'Shocking him onto the ground' involves causing him to physically move to the ground."}
+{"id": 358, "label": false, "reason": "'Weeped oil from the oil filter cover' describes oozing or emission, not movement of oil into a new location."}
+{"id": 159, "label": false, "reason": "'Gossip love into existence' is metaphorical and does not describe literal movement."}
+{"id": 102, "label": true, "reason": "Marching an army on Rome involves causing the army to move towards a literal destination."}
+{"id": 312, "label": false, "reason": "'Inferred that from your comment' describes an abstract concept, not physical relocation."}
+{"id": 374, "label": false, "reason": "'Blast them from a distance' doesn't indicate literal physical movement, only metaphorical displacement."}
+{"id": 491, "label": false, "reason": "'Chip a piece off of the rock' refers to breaking apart the rock, not moving it directionally."}
+{"id": 339, "label": false, "reason": "'Debut it to the biggest crowd' describes presentation, not literal movement."}
+{"id": 376, "label": true, "reason": "Blasting a hole through the wall implies literal movement of material caused by the action."}
+{"id": 84, "label": true, "reason": "Startling someone off their bike involves them physically moving off the bike as a result of the action."}
+{"id": 281, "label": false, "reason": "'Rust itself into place' implies chemical action, not literal physical movement of the object."}
+{"id": 243, "label": false, "reason": "'Unsubscribe their channel into the ground' is metaphorical and does not indicate literal movement."}
+{"id": 65, "label": false, "reason": "'Wrong someone from Afghanistan' does not describe movement of the direct object."}
+{"id": 64, "label": false, "reason": "'Tormented me in middle school' describes an emotional state, not a literal movement."}
+{"id": 272, "label": false, "reason": "'Hop the fence in my yard' describes jumping the fence, but the fence itself (direct object) does not move."}
+{"id": 425, "label": false, "reason": "'Cataloging it in their minds' is abstract and does not involve physical movement."}
+{"id": 248, "label": false, "reason": "'Club it down the wall' does not imply that the object is moving along the wall in this context."}
+{"id": 43, "label": false, "reason": "'Chat you through it' is metaphorical and does not involve literal movement."}
+{"id": 419, "label": false, "reason": "'Chip it into pieces' refers to breaking apart an object, not moving it directionally."}
+{"id": 493, "label": true, "reason": "'Trickle them out to the public' describes a process of movement from one point to another."}
+```

@@ -1,0 +1,14 @@
+0.00053805
+0.0010761
+```jsonl
+{"id": 220, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "This is a negative example because 'raining goldfish' refers to a phenomenon and not a physical movement of goldfish to a location; they are not literally moving inside the shopping centre.", "label": "false"}
+{"id": 469, "sentence": "My old school nokia once vibrated itself off of a table ( and was undamaged from the fall . )", "reason": "This is a positive example because the nokia vibrated itself off the table, indicating it moved due to the action of vibrating.", "label": "true"}
+{"id": 86, "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This is a negative example because the koalas are not moving; sleeping does not involve motion towards a location.", "label": "false"}
+{"id": 361, "sentence": "he blasted his horn at me !", "reason": "This is a negative example because 'blasting his horn' does not indicate the physical movement of the horn itself; it describes making a sound, not any literal movement.", "label": "false"}
+{"id": 103, "sentence": "did people really crane grand pianos to upper floors ?", "reason": "This is a positive example because 'crane grand pianos to upper floors' indicates that the pianos are being physically moved to a higher location.", "label": "true"}
+{"id": 481, "sentence": "He nipped it in the bud", "reason": "This is a negative example because 'nipped in the bud' is an idiomatic expression that means to stop something before it develops, and it does not imply physical movement.", "label": "false"}
+{"id": 25, "sentence": "; Considering the government regularly disappears people on a regular basis as we speak , why is this hard to believe ?", "reason": "This is a negative example because 'disappears people' is metaphorical; it does not indicate physical movement to a location.", "label": "false"}
+{"id": 307, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "This is a positive example because the vehicle vibrates, suggesting that the parts of it could move in relation to each other to the point of breaking.", "label": "true"}
+{"id": 167, "sentence": "My standard trans Ranger could chug itself up a hill on its own with no throttle applied if you gently released the clutch .", "reason": "This is a positive example because the vehicle is moving 'up a hill', indicating a literal motion caused by the action of chugging.", "label": "true"}
+{"id": 450, "sentence": "It flushes water out of your body and into your colon .", "reason": "This is a positive example because the action of flushing indicates the literal movement of water from the body into the colon.", "label": "true"}
+```

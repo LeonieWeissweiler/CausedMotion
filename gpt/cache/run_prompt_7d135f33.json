@@ -1,0 +1,4 @@
+0.000337875
+```jsonl
+{"id": 166, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This is a negative example because while the subject is moving themselves, they are not causing the direct object 'myself' to move towards a physical location; instead, they are changing their shape into a ball, which does not represent a literal movement in the context of caused-motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0074096000000000006
+0.014819200000000001
+```
+{"id": "376", "sentence": "Iron Man blasted a hole through my wall.", "reason": "Although the sentence includes a prepositional phrase indicating a direction, the direct object 'hole' is not being physically moved from one location to another. Instead, Iron Man’s action creates a gap in the wall, which is a result of destruction rather than a literal motion of an object. Therefore, this does not qualify as a caused-motion construction.", "label": "false"}
+```

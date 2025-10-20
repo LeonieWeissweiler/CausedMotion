@@ -1,0 +1,4 @@
+0.000297225
+```jsonl
+{"id": 22, "sentence": "And the Chinese government disappears people in the middle of the night.", "reason": "This is a negative example because 'disappear' does not denote a literal movement of 'people' to a physical location, but rather a state of being not seen. The phrase 'in the middle of the night' also does not indicate a direction of movement but rather a time.", "label": false}
+```

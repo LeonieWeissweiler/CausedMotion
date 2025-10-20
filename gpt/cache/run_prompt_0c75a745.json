@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 438, "sentence": "Man , I used to sleepwalk so much as a kid my mom would deadbolt the doors from the inside of the house .", "reason": "This is a negative example because 'from the inside' indicates the position of the action (locking) and does not refer to a physical movement of the doors; the doors remain where they are and are simply being secured.", "label": "false"}
+```

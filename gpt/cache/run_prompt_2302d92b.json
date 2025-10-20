@@ -1,0 +1,5 @@
+0.00032385
+0.0006477
+```jsonl
+{"id": 332, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'reality' is a state, not a physical location, so the subject didn't move but rather changed state.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.00042367499999999993
+0.0008473499999999999
+```jsonl
+{"id": 443, "sentence": "You stay the hell out of it .", "reason": "This is a negative example because 'stay out of it' refers to remaining in a state or position rather than causing a physical movement.", "label": "false"}
+{"id": 320, "sentence": "If lack of meditation prevents progress , then meditation must be the only thing progressing you on the path .", "reason": "This is a negative example because 'progressing you on the path' involves an abstract concept of progress and does not refer to a literal motion of the direct object.", "label": "false"}
+{"id": 289, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because 'calibrate it to your liking' does not involve any physical motion; it refers to adjusting or setting rather than causing movement.", "label": "false"}
+{"id": 389, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example as 'drooling praise' is figurative and does not imply a literal movement of the direct object 'praise' in relation to 'Fidel Castro'.", "label": "false"}
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "This is a positive example because the action of pitching the flyer onto the ground involves causing it to move to a physical location, which is a clear instance of caused-motion construction.", "label": "true"}
+```

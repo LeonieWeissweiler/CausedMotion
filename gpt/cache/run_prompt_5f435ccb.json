@@ -1,0 +1,5 @@
+0.00300025
+0.0060005
+```
+{"id": 134, "sentence": "They stomped it to death.", "reason": "This is a negative example because 'to death' indicates a change of state rather than a literal movement to a physical destination. The construction does not involve physically moving 'it' to a location, hence it is not an instance of the caused-motion construction.", "label": "false"}
+```

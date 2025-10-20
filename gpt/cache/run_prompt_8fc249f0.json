@@ -1,0 +1,109 @@
+0.018978300000000004
+0.03795660000000001
+Below is the reasoning for each sentence and the final JSONL output:
+
+1. ID 1175 (“i want him on my team”): “want” expresses desire rather than causing any physical movement of “him” into a location. → false  
+2. ID 927 (“doubt it in that case”): “doubt” does not cause literal motion of “it” into “case.” → false  
+3. ID 1145 (“I drum my fingers on the table”): Although the fingers move, the construction isn’t about causing an independent object to move along a spatial path. → false  
+4. ID 500 (“This was just being on my feet … tidying room at home, shopping for food …”): Listing activities without causing an object to be moved toward a specified destination. → false  
+5. ID 517 (“what we need them to do is trend things in a better direction.”): “Trend things” is used metaphorically and does not entail literal movement. → false  
+6. ID 972 (“Then plunge them in ice water.”): “Plunge” involves an agent causing a concrete object (“them”) to be moved into ice water. → true  
+7. ID 873 (“He 's not referring himself in third person.”): “Referring” has no spatial movement of an object. → false  
+8. ID 649 (“Fear not though, for I do not intend harm to you.”): “Intend harm” does not involve causing physical motion of anything. → false  
+9. ID 703 (“Located it on the map.”): “Locate” means to find or mark a position, not to move “it” to that location. → false  
+10. ID 208 (“She should have tattoed something in Dutch… ”): Tattooing does not cause the object to physically move; it is about applying a mark. → false  
+11. ID 351 (“America wronged them and brutalized them in many ways.”): The verbs describe harm rather than spatial movement of the direct object. → false  
+12. ID 734 (“bet money on it”): “Bet” does not imply causing money to move in a literal, physical sense. → false  
+13. ID 215 (“Do you ever plan to remerge the servers at any point in the future ?”): “Remerger” is a technical or abstract process, not literal movement. → false  
+14. ID 619 (“It deals damage in an area.”): “Deals damage” is an effect, not about moving “damage” in a spatial way. → false  
+15. ID 288 (“... does he hanker his hands in his belt ...”): “Hanker” does not cause the hands to be moved along a path; it is not a typical physical causation. → false  
+16. ID 278 (“Do good without excepting anything in return.”): “Excepting” is not a motion verb. → false  
+17. ID 159 (“... percolating it through even more water.”): While “percolate” involves fluids moving through water, here it refers to processing rather than causing a directed physical movement. → false  
+18. ID 566 (“I agree you on this.”): “Agree” does not cause any physical movement. → false  
+19. ID 760 (“Attached his name to it ?”): “Attach” here means to join textually (or figuratively); it does not involve causing physical motion. → false  
+20. ID 109 (“Trying to bait me into an argument.”): “Bait… into an argument” is metaphorical, not literal physical movement. → false  
+21. ID 911 (“You cry racism at everything probably.”): “Cry” in this sense is figurative, not causing literal motion of “racism.” → false  
+22. ID 1152 (“Index it to inflation ?”): “Index” is an abstract operation, not moving “it” physically to “inflation.” → false  
+23. ID 1106 (“Enclose it in quotes .”): “Enclose” does not involve sending something along a spatial path; it’s about setting boundaries. → false  
+24. ID 137 (“Ingrain it into her head ?”): “Ingrain” is about instilling, not moving something spatially. → false  
+25. ID 899 (“Educate them in the old ways !”): “Educate” does not cause literal spatial movement. → false  
+26. ID 961 (“Well, I have reconsidered my position on this .”): “Reconsider” is abstract and “position” here is conceptual rather than a physical object being moved. → false  
+27. ID 106 (“She nestled her head into his shoulder .”): The subject causes her head (the direct object) to move and come into contact with his shoulder, a literal physical repositioning. → true  
+28. ID 679 (“You disappoint me on so many levels .”): “Disappoint” is an evaluative process, not a caused physical motion. → false  
+29. ID 954 (Long sentence about subjects and deprivation): Although “subject” appears, it means to impose an effect, not to cause literal movement. → false  
+30. ID 306 (“... to acquaint those in the /r/ BadHistory with the facts .”): “Acquaint” is about informing, not moving an object. → false  
+31. ID 567 (“... to sign him in 2015 .”): “Sign in” here is used in an abstract, contractual sense rather than to physically move him. → false  
+32. ID 836 (“boil it in water”): “Boil” is a cooking process and does not entail physically moving “it” into water. → false  
+33. ID 683 (“Vote him into office !”): Although it uses a directional preposition, “vote him into office” is metaphorical for awarding a position and does not denote literal physical motion. → false  
+34. ID 8 (“She scolded me in front of her family .”): “Scold” is communicative; there is no literal movement of “me” into a spatial location. → false  
+35. ID 1266 (“She drove me to hospital”): “Drove” clearly means causing the object “me” to move along a path to “hospital.” → true  
+36. ID 669 (“Work it in that way .”): “Work” here means to handle or process rather than to move “it” from one place to another. → false  
+37. ID 1035 (“He swore me to secrecy .”): “Swore” is a verbal promise and does not indicate causing any spatial motion. → false  
+38. ID 626 (“Sound it in your head .”): “Sound” is about perceiving an impression rather than moving something physically. → false  
+39. ID 309 (“One fidgets the precious in Mordor .”): While “fidgets” implies small movements, it is not clearly causing the precious to move along a directed spatial path; “in Mordor” here indicates a location rather than a destination. → false  
+40. ID 720 (Sentence about “strive complexity in areas”): “Strive” in this context is abstract and does not involve moving complexity in a literal way. → false  
+41. ID 556 (“... that will action documents in relevant ways ...”): “Action” used as a verb does not denote causing the documents to move literally. → false  
+42. ID 853 (“Rotate it on an axis , might work :)”): “Rotate” causes the object “it” to move (rotate) along a defined axis; this is a literal spatial motion. → true  
+43. ID 448 (“... would have deformed it into a javelin shape .”): “Deform” changes shape rather than moving the object from one location to another. → false  
+44. ID 1150 (“Wheel me into the procedure room .”): “Wheel” clearly means to cause “me” to be moved into the procedure room. → true  
+45. ID 291 (“It will be extremely watery if you do n't thicken it in some way .”): “Thicken” refers to changing consistency, not moving “it” through space. → false  
+46. ID 378 (“I perch myself in the corner , protecting my 6 .”): “Perch” here means to situate oneself in a particular spot, a literal repositioning. → true  
+47. ID 250 (“... if he had affronted Pearson on a personal level ...”): “Affront” is an insult and does not imply physical movement. → false  
+48. ID 900 (“emails it to you”): “Email” communicates data rather than attributing a literal motion to “it.” → false  
+49. ID 70 (“I keep refreshing this page in desperate hope .”): “Refreshing” is reloading a webpage, not moving the physical page. → false  
+50. ID 902 (“Try this on me .”): “Try on” in this context is not used in a literal spatial sense but figuratively. → false
+
+Below is the final JSONL output with each sentence’s ID and its label:
+
+```
+{"id": 1175, "label": "false"}
+{"id": 927, "label": "false"}
+{"id": 1145, "label": "false"}
+{"id": 500, "label": "false"}
+{"id": 517, "label": "false"}
+{"id": 972, "label": "true"}
+{"id": 873, "label": "false"}
+{"id": 649, "label": "false"}
+{"id": 703, "label": "false"}
+{"id": 208, "label": "false"}
+{"id": 351, "label": "false"}
+{"id": 734, "label": "false"}
+{"id": 215, "label": "false"}
+{"id": 619, "label": "false"}
+{"id": 288, "label": "false"}
+{"id": 278, "label": "false"}
+{"id": 159, "label": "false"}
+{"id": 566, "label": "false"}
+{"id": 760, "label": "false"}
+{"id": 109, "label": "false"}
+{"id": 911, "label": "false"}
+{"id": 1152, "label": "false"}
+{"id": 1106, "label": "false"}
+{"id": 137, "label": "false"}
+{"id": 899, "label": "false"}
+{"id": 961, "label": "false"}
+{"id": 106, "label": "true"}
+{"id": 679, "label": "false"}
+{"id": 954, "label": "false"}
+{"id": 306, "label": "false"}
+{"id": 567, "label": "false"}
+{"id": 836, "label": "false"}
+{"id": 683, "label": "false"}
+{"id": 8, "label": "false"}
+{"id": 1266, "label": "true"}
+{"id": 669, "label": "false"}
+{"id": 1035, "label": "false"}
+{"id": 626, "label": "false"}
+{"id": 309, "label": "false"}
+{"id": 720, "label": "false"}
+{"id": 556, "label": "false"}
+{"id": 853, "label": "true"}
+{"id": 448, "label": "false"}
+{"id": 1150, "label": "true"}
+{"id": 291, "label": "false"}
+{"id": 378, "label": "true"}
+{"id": 250, "label": "false"}
+{"id": 900, "label": "false"}
+{"id": 70, "label": "false"}
+{"id": 902, "label": "false"}
+```

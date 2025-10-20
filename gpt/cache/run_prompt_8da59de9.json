@@ -1,0 +1,4 @@
+0.00032722499999999994
+```jsonl
+{"id": 220, "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity.", "reason": "This is a positive example because abducting children implies that they are being taken away from a location against their will, which involves physical movement.", "label": "true"}
+```

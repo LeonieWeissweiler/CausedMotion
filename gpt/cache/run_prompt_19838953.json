@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 69, "sentence": "water finds its way into tiny cracks and will soak into the wood and rot it over time .", "reason": "This is a negative example because rot is a state of deterioration rather than a physical movement to a destination. The sentence does not describe any motion of 'it' into a new location, but rather a change in condition.", "label": "false"}
+```

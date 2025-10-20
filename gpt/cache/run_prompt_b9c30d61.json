@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 408, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because the sentence describes the act of changing the state of the tooth to tiny pieces, not a literal movement of the direct object 'it' (the tooth) into the location of 'pieces'.", "label": "false"}
+```

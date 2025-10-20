@@ -1,0 +1,4 @@
+0.000347325
+```jsonl
+{"id": 293, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because the sentence describes someone hassling the speaker, but it does not indicate that the speaker or anything else is physically moving down the boardwalk. The prepositional phrase does not represent literal motion.", "label": "false"}
+```

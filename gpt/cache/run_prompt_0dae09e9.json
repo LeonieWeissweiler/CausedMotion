@@ -1,0 +1,4 @@
+0.000330375
+```jsonl
+{"id": 187, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because while 'it' (the bacon) is crumbled, it is being placed on top rather than moving to a different location; the crumbling does not involve literal motion of the object to a specified destination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000328875
+```jsonl
+{"id": 388, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a negative example because, although coke is expelled through the nose, it does not represent a literal motion of the direct object in a spatial sense towards a destination; rather, it is a bodily function.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because while the speaker is exerting physical effort, the pounds are not moving to a different location; rather, it describes the amount being lifted at the gym, which is not a caused motion scenario.", "label": "false"}
+```

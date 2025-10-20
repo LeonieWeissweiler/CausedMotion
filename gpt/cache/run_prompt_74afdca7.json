@@ -1,0 +1,6 @@
+7.11e-05
+0.0001422
+```jsonl
+{"id": 228, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "reason": "The verb 'rain' implies causing the acid (direct object) to move down (prepositional phrase) into the throat. This shows a literal motion of the acid being caused to move by Satan, fitting the caused-motion construction.", "label": "true"}
+{"id": 198, "sentence": "I just dot it across my face and rub it in.", "reason": "The verb 'dot' does not entail causing a direct object to move in a literal sense, as it refers to applying something onto the face rather than causing motion. Hence, it does not fit the caused-motion construction.", "label": "false"}
+```

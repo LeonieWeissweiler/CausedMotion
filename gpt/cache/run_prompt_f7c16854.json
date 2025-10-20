@@ -1,0 +1,13 @@
+0.0005085
+```jsonl
+{"id": 368, "sentence": "He then predestines some to salvation.", "reason": "This is a negative example because 'salvation' is a state or condition rather than a physical location, thus no literal motion is occurring.", "label": "false"}
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd.", "reason": "This is a positive example because the act of chipping causes the object 'it' to move onto the green, which indicates literal motion.", "label": "true"}
+{"id": 323, "sentence": "I bet it was also vibrating the E string on the guitar next to it.", "reason": "This is a negative example because 'vibrating' does not signify movement to a different location; rather, it describes a function or action happening at the same location.", "label": "false"}
+{"id": 99, "sentence": "Let 's march it down the field.", "reason": "This is a positive example because the verb 'march' indicates that 'it' is being caused to move down the field, which is a literal motion.", "label": "true"}
+{"id": 310, "sentence": "We thin the weak from the herd.", "reason": "This is a negative example because 'thin' describes a change in quantity rather than a physical movement of the direct object 'weak' away from the 'herd'.", "label": "false"}
+{"id": 97, "sentence": "Germany annexed Austria and marched troops into the country.", "reason": "This is a positive example because 'marched' indicates that the troops are being caused to move into the country, representing a clear motion.", "label": "true"}
+{"id": 203, "sentence": "I jettisoned them from my life (really long story), and things improved markedly.", "reason": "This is a negative example because 'from my life' describes a conceptual removal rather than a physical motion to a location; 'life' is not a physical space.", "label": "false"}
+{"id": 233, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her's.", "reason": "This is a negative example because 'remark' is an act of communication that does not involve physical motion of the direct object 'this' to a physical location.", "label": "false"}
+{"id": 337, "sentence": "We shall erect statues in your honor.", "reason": "This is a negative example because 'in your honor' describes a purpose rather than a physical location; 'statues' are being created but not moved to a destination.", "label": "false"}
+{"id": 320, "sentence": "Which means that if you can't vibrate air through your nasal cavity (because of a stopped up nose), all that's left is the 'b' part of the sound.", "reason": "This is a negative example because 'vibrate air' is not causing the air to move to a physical location; it describes the movement of sound rather than literal motion.", "label": "false"}
+```

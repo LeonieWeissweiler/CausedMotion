@@ -1,0 +1,4 @@
+0.00029805
+```jsonl
+{"id": 417, "sentence": "I chipped my tooth on a urinal after my dad told this joke .", "reason": "This is a negative example because 'chipping a tooth' refers to the act of damaging it, not moving it to a different location. The tooth did not move to a urinal; rather, it was impacted by the urinal, which does not constitute caused motion.", "label": "false"}
+```

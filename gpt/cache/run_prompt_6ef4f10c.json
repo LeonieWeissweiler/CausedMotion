@@ -1,0 +1,5 @@
+0.000327975
+0.00065595
+```jsonl
+{"id": 391, "sentence": "Then , while staring into the man 's eyes , I tilt back his head and drool it into his mouth .", "reason": "This is a positive example because the drooling action is causing 'it' to move into the man's mouth.", "label": "true"}
+```

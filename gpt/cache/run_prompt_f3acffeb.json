@@ -1,0 +1,54 @@
+0.021216800000000004
+0.04243360000000001
+```
+{"id": 2609, "label": "false", "justification": "The verb 'overhear' denotes perceiving sound rather than causing any physical movement of the object."}
+{"id": 535, "label": "false", "justification": "Although 'drift' refers to moving, here it describes cars moving at full speed but does not indicate an agent causing the movement in a directional sense; 'at full speed' conveys manner, not a spatial trajectory."}
+{"id": 3158, "label": "false", "justification": "The verb 'memorialize' is used in a commemorative sense rather than causing literal motion of the object."}
+{"id": 1366, "label": "false", "justification": "Here 'pencilling' is metaphorical (evaluating/assigning) and does not involve causing the direct object to physically move."}
+{"id": 14, "label": "false", "justification": "The verb 'temper' means to moderate and does not cause literal movement of the object."}
+{"id": 180, "label": "false", "justification": "The construction with 'astonish' expresses an emotional reaction without any literal physical movement."}
+{"id": 1133, "label": "false", "justification": "Although 'stomps on' is literal, it does not cause the object to move along a directed path. 'Regress' here is figurative, not a literal motion."}
+{"id": 3962, "label": "false", "justification": "The verb 'spay' here (likely a misuse or pun on 'spray') does not clearly indicate that the blood is being moved along a specific spatial path as required by caused-motion."}
+{"id": 3697, "label": "false", "justification": "The verb 'delude' involves fooling oneself and does not imply any literal motion of the object."}
+{"id": 2598, "label": "true", "justification": "The sentence indicates that the agent is causing the 'telekinisis' to be moved onto low ground, satisfying the criteria for caused-motion."}
+{"id": 378, "label": "false", "justification": "Although 'mesmerize' is a strong effect, it does not involve causing literal physical movement of the object."}
+{"id": 208, "label": "false", "justification": "The verb 'wove' here describes a self-directed change in formation (the beard arranging itself) rather than an agent-caused motion."}
+{"id": 3465, "label": "false", "justification": "The verb 'exterminate' means to destroy rather than to move an object along a spatial path."}
+{"id": 1028, "label": "false", "justification": "The verb 'parse' is used in an abstract sense (analyzing) and does not involve causing an object to move."}
+{"id": 3793, "label": "true", "justification": "The verb 'lob' clearly indicates that the agent is causing the object ('it') to travel over the wall, fulfilling the caused-motion construction."}
+{"id": 2070, "label": "false", "justification": "The verb 'affiliate' in this context does not convey a literal movement of the direct object."}
+{"id": 1081, "label": "false", "justification": "The verb 'foil' in this context means to thwart and does not involve moving the object in any literal spatial direction."}
+{"id": 3493, "label": "false", "justification": "Although 'cage' might imply confining, here it is used metaphorically in a sports context and does not describe causing an object to move in the specified direction."}
+{"id": 2597, "label": "false", "justification": "While 'bate' might seem like a physical action, in the phrase 'bate them over the head' it is used idiomatically to imply hitting rather than causing intentional motion along a spatial trajectory."}
+{"id": 2815, "label": "false", "justification": "The verb 'slack' in this context is slang for underperforming and does not involve causing a direct object to move."}
+{"id": 833, "label": "false", "justification": "The act of bathing someone concerns cleansing and does not imply moving the object in a spatial, directional sense."}
+{"id": 1404, "label": "false", "justification": "The verb 'decease' (likely an erroneous usage) does not denote causing the travel (or the object) to move into the room."}
+{"id": 2939, "label": "false", "justification": "The verb 'hum' describes producing a sound and does not set an object into spatial motion."}
+{"id": 862, "label": "false", "justification": "The verb 'smudge' indicates altering appearance (smearing) without causing the object to move along a directed path."}
+{"id": 2477, "label": "false", "justification": "The verb 'reinterpret' involves reassigning meaning and does not result in any literal physical movement."}
+{"id": 1154, "label": "false", "justification": "In this gaming jargon, 'cc' (crowd control) does not indicate a literal spatial movement of the direct object."}
+{"id": 1115, "label": "false", "justification": "The use of 'left' here indicates the film's location rather than an agent causing it to move in a directional manner."}
+{"id": 3987, "label": "false", "justification": "The verb 'bond' expresses forming a connection without involving any literal physical motion."}
+{"id": 3843, "label": "false", "justification": "The verb 'overexpose' in photography refers to light exposure and does not portray causing motion of the object."}
+{"id": 3040, "label": "false", "justification": "The verb 'exhaust' means to tire out and is not used to indicate that the subject is causing a spatial movement of itself."}
+{"id": 438, "label": "false", "justification": "Although 'ascent' denotes upward movement, the sentence does not attribute the motion to an agent causing it in a directional manner."}
+{"id": 472, "label": "false", "justification": "The verb 'cluster' refers to grouping items and does not involve causing one object to move along a specified directional path."}
+{"id": 3974, "label": "false", "justification": "The verb 'crossbreed' refers to reproduction and does not denote causing physical movement of the direct object."}
+{"id": 550, "label": "false", "justification": "The verb 'thrive' in this context implies successful operation and does not indicate that the subject causes the game to move."}
+{"id": 424, "label": "false", "justification": "The unusual use of 'blood' as a verb here does not describe causing the object to move along a directional path."}
+{"id": 2717, "label": "false", "justification": "The verb 'stalemate' describes a deadlock situation and does not involve any literal caused motion of the direct object."}
+{"id": 1226, "label": "false", "justification": "The verb 'transition' refers to a change of state rather than causing the object to move in a specific, directional manner."}
+{"id": 2271, "label": "false", "justification": "Although 'massing' suggests assembling, it does not involve the agent causing the direct object to travel along a specified spatial direction."}
+{"id": 3346, "label": "false", "justification": "The verb 'apologise' indicates an act of contrition and does not imply any physical movement of the object."}
+{"id": 2735, "label": "false", "justification": "The verb 'unreport' refers to the removal of a record and does not involve initiating physical motion of an object."}
+{"id": 32, "label": "false", "justification": "The use of 'persevere' does not involve an agent causing the direct object to move; it is an abstract mental process."}
+{"id": 2166, "label": "false", "justification": "Even though 'boom' describes a loud sound, it does not involve causing any literal object to move along a directed spatial path."}
+{"id": 2678, "label": "false", "justification": "The slang use of 'rampage' here is about violent action but does not clearly describe the agent causing a distinct object to move in a directional trajectory."}
+{"id": 3973, "label": "false", "justification": "In this gaming expression, 'skill your pilot' refers to enhancing abilities rather than causing the pilot to physically move towards battleships."}
+{"id": 2505, "label": "false", "justification": "The verb 'attest' involves testifying or demonstrating and does not initiate a physical, directional motion of the object."}
+{"id": 1239, "label": "false", "justification": "The verb 'revere' signifies respect and admiration, not an action that causes physical motion."}
+{"id": 2881, "label": "false", "justification": "The verb 'hiss' here is used in relation to sound, not to indicate causing an object to move towards a direction."}
+{"id": 2225, "label": "false", "justification": "The verb 'afflict' means to cause suffering and does not imply causing an object to move along a specified path."}
+{"id": 3415, "label": "false", "justification": "The verb 'glean' refers to extracting information and does not cause any literal physical movement of the direct object."}
+{"id": 3748, "label": "false", "justification": "The verb 'scoff' in this context means to consume or disdain and does not involve causing the object to move along a spatial trajectory."}
+```

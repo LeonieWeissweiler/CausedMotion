@@ -1,0 +1,5 @@
+0.0032769000000000006
+0.006553800000000001
+```json
+{"id": "249", "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because the verb 'discriminate' does not convey a physical movement of the direct object. The relationship expressed by 'from evil' is abstract, relating to making distinctions rather than causing literal motion.", "label": "false"}
+```

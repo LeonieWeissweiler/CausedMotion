@@ -1,0 +1,5 @@
+0.0003255
+0.000651
+```jsonl
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factoring' does not involve a physical movement of the direct object 'that' into the destination 'decision', it is more about cognitive or abstract consideration.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00032445
+```jsonl
+{"id": 392, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because it indicates that the object (it) is moving into the net as a result of the dribbling action.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.005423
+0.010846
+```json
+{"id": 141, "sentence": "I peer my head down the stairs and see the man .", "reason": "The sentence indicates that the subject causes his head (a physical object) to move down the stairs. Even though 'peer' typically means to look intently, in this construction it implies an intentional movement of the head in the downwards direction, thus matching the caused-motion criteria.", "label": "true"}
+```

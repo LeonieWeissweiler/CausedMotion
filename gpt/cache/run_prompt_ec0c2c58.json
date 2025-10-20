@@ -1,0 +1,5 @@
+0.00033134999999999995
+0.0006626999999999999
+```jsonl
+{"id": 374, "sentence": "Does she burp him at night after nursing ?", "reason": "This is a negative example because while 'burping' is an action that involves a physical manipulation of the direct object, it does not cause him to move in a literal sense or to a specific physical location, as 'at night' is not a destination.", "label": "false"}
+```

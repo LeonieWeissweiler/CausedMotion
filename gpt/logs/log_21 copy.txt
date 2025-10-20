@@ -1,0 +1,8 @@
+Average Cost per true example: 1.1851851851851851 * HR$ + 0.012386095061728388$
+Precision: 0.84375, Recall: 0.8571428571428571, F1: 0.8503937007874015
+Predicted  True   False
+Actual                 
+True         162     27
+False         30    283
+Total GPT cost:2.0065473999999988
+Actual total cost:4.0130947999999975

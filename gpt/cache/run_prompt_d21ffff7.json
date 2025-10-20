@@ -1,0 +1,5 @@
+0.00033622499999999995
+0.0006724499999999999
+```jsonl
+{"id": 412, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "This is a negative example because 'magnify' means to enlarge or make something appear larger, but it does not involve the physical movement of the direct object 'it' to the specified location 'size'. The 'size' is a concept, not a physical place where 'it' is moving.", "label": "false"}
+```

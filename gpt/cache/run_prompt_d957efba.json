@@ -1,0 +1,9 @@
+0.00042202499999999997
+0.0008440499999999999
+```jsonl
+{"id": 475, "sentence": "Probably something like \" You should drool the beer out of your mouth onto your shirt bro \"", "reason": "This is a positive example because the act of drooling causes the beer to move from the mouth onto the shirt.", "label": "true"}
+{"id": 410, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a negative example because while the ball is chipped, it is not moving in the direction specified (down the middle) with respect to a direct object as it is not specified as a literal movement of an object.", "label": "false"}
+{"id": 221, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a positive example because the act of raining bullets suggests the bullets are moving towards an enemy.", "label": "true"}
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself, it is not a literal movement to a new location, but rather a change in orientation.", "label": "false"}
+{"id": 105, "sentence": "I started by priming it in black .", "reason": "This is a negative example because priming does not involve the direct object moving anywhere; it remains in the same place while being painted.", "label": "false"}
+```

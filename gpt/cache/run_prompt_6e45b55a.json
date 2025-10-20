@@ -1,0 +1,4 @@
+0.00033517499999999995
+```jsonl
+{"id": 497, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a negative example because although the verb 'nip' implies an action, the phrase 'off of' does not denote motion to a destination but rather a removal; the fins are not moving to a different location, just being separated from the betta.", "label": "false"}
+```

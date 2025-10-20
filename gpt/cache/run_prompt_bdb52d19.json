@@ -1,0 +1,5 @@
+0.00033285
+0.0006657
+```jsonl
+{"id": 177, "sentence": "You can crumble it in your hands .", "reason": "This is a negative example because while the object (it) may be reduced in size or changed, it does not physically move in any direction specified by the prepositional phrase (in your hands). The action describes the method of handling the object rather than causing it to move to a new location.", "label": "false"}
+```

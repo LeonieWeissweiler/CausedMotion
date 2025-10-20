@@ -1,0 +1,5 @@
+0.0034518
+0.0069036
+```json
+{"id": "66", "sentence": "Corruption rots a country from the inside", "reason": "This sentence uses 'rots' to indicate decay, which is a change of state rather than causing literal physical movement of the country. The prepositional phrase 'from the inside' does not denote a destination where the country is being moved, so this does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

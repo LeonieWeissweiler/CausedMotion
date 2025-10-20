@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 77, "sentence": "i second that , i almost look for them while glancing myself in the mirror", "reason": "This is a negative example because although the subject is glancing, the action does not involve movement to or from a destination; 'myself' is not physically moving in relation to 'mirror'.", "label": "false"}
+```

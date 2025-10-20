@@ -1,0 +1,4 @@
+0.0003258
+```jsonl
+{"id": 98, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because the sentence indicates that 'we' are caused to move into 'war' by the subject, which is 'Repubs'.", "label": "true"}
+```

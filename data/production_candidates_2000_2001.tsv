@@ -1,0 +1,400 @@
+sentence	verb	direct_object	preposition	prepositional_object	verb_i	direct_object_i	preposition_i	prepositional_object_i
+help you in many ways	help	you	in	way	0	1	[2]	4
+helps me through tuff times .	help	I	through	time	0	1	[2]	4
+Help you on your way .	help	you	on	way	0	1	[2]	4
+Helps him to his feet	help	he	to	foot	0	1	[2]	4
+God help you at that point .	help	you	at	point	1	2	[3]	5
+Shoot themselves in the foot	shoot	themselves	in	foot	0	1	[2]	4
+Or else he 'll shoot bees at you .	shoot	bee	at	you	4	5	[6]	7
+; shoot you on sight	shoot	you	on	sight	1	2	[3]	4
+Shooting guns out of a hand .	shoot	gun	out of	hand	0	1	[2, 3]	5
+shoots lasers from eyes	shoot	laser	from	eye	0	1	[2]	3
+Eat it in front of her	eat	it	in	front	0	1	[2]	3
+Eat more on lift days .	eat	more	on	day	0	1	[2]	4
+Eat it at half time	eat	it	at	time	0	1	[2]	4
+Eats you from the inside .	eat	you	from	inside	0	1	[2]	4
+Eat cereal out of it	eat	cereal	out of	it	0	1	[2, 3]	4
+Listed them in order	list	they	in	order	0	1	[2]	3
+I list it on my resume	list	it	on	resume	1	2	[3]	5
+List it at high price .	list	it	at	price	0	1	[2]	4
+And I was only listing albums from the past year .	list	album	from	year	4	5	[6]	9
+List it under Section 19 .	list	it	under	section	0	1	[2]	3
+Explain it to me	explain	it	to	I	0	1	[2]	3
+explain it in a new way .	explain	it	in	way	0	1	[2]	5
+Explain more on this ?	explain	more	on	this	0	1	[2]	3
+To explain it from her perspective .	explain	it	from	perspective	1	2	[3]	5
+he explains it at the end	explain	it	at	end	1	2	[3]	5
+pass you on the right .	pass	you	on	right	0	1	[2]	4
+Pass it to him	pass	it	to	he	0	1	[2]	3
+Passing me in my lane .	pass	I	in	lane	0	1	[2]	4
+I 'd pass a current through it .	pass	current	through	it	2	4	[5]	6
+I pass it onto you .	pass	it	onto	you	1	2	[3]	4
+Shit my pants in public	shit	pant	in	public	0	2	[3]	4
+I shit the bed on this one .	shit	bed	on	one	1	3	[4]	6
+I shit myself at the same time .	shit	myself	at	time	1	2	[3]	6
+Nobody shit themselves over it .	shit	themselves	over	it	1	2	[3]	4
+They shit themselves to death .	shit	themselves	to	death	1	2	[3]	4
+Recorded it in my studio .	record	it	in	studio	0	1	[2]	4
+Record it on my phone	record	it	on	phone	0	1	[2]	4
+I can record songs from the radio .	record	song	from	radio	2	3	[4]	6
+I recorded it at the time .	record	it	at	time	1	2	[3]	5
+Record it to a track .	record	it	to	track	0	1	[2]	4
+Confront him in a respectful way	confront	he	in	way	0	1	[2]	5
+confront him on it	confront	he	on	it	0	1	[2]	3
+But try to confront him at some point .	confront	he	at	point	3	4	[5]	7
+I 'd confront him over it .	confront	he	over	it	2	3	[4]	5
+confront him to his face	confront	he	to	face	0	1	[2]	4
+How did you divine that from my comments ?	divine	that	from	comment	3	4	[5]	7
+You divined it in entrails ? !	divine	it	in	entrail	1	2	[3]	4
+He bought one and divined it to nice rolls .	divine	it	to	roll	4	5	[6]	8
+Or did you just divine it out of thin air ?	divine	it	out of	air	4	5	[6, 7]	9
+I believe CRV and Ouija boards are just two different ways of divining information through non - physical and non - local means .	divine	information	through	mean	12	13	[14]	22
+I am dictating it to you .	dictate	it	to	you	2	3	[4]	5
+It dictates everything in my life .	dictate	everything	in	life	1	2	[3]	5
+Dictate life on your own terms .	dictate	life	on	term	0	1	[2]	5
+Freeing up space for Santi to dictate play from his deeper position .	dictate	play	from	position	6	7	[8]	11
+For me the subject dictates the speed at which I work .	dictate	speed	at	which	4	6	[7]	8
+Lure them into a trap	lure	they	into	trap	0	1	[2]	4
+Or lure people to their deaths .	lure	people	to	death	1	2	[3]	5
+Lure him out of hiding . ) )	lure	he	out of	hiding	0	1	[2, 3]	4
+You are luring them in a way .	lure	they	in	way	2	3	[4]	6
+Towers should only be able to lure troops from one side of the bridge .	lure	troop	from	side	6	7	[8]	10
+Suppress it in order to be monogamous ?	suppress	it	in	order	0	1	[2]	3
+Being able to suppress them on a per - subreddit basis is a good thing .	suppress	they	on	basis	3	4	[5]	10
+Or denying / suppressing it to the point of being walked on ?	suppress	it	to	point	3	4	[5]	7
+We suppressed it from our memories !	suppress	it	from	memory	1	2	[3]	5
+I can suppress it at times	suppress	it	at	time	2	3	[4]	5
+Why spoil it in the title	spoil	it	in	title	1	2	[3]	5
+Did he spoil it on purpose ?	spoil	it	on	purpose	2	3	[4]	5
+GW2 has definitely spoiled me to a point of no return .	spoil	I	to	point	3	4	[5]	7
+not spoiling anything from book 3 on .	spoil	anything	from	book	1	2	[3]	4
+Spoiled the shit out of me .	spoil	shit	out of	I	0	2	[3, 4]	5
+Arias sparing them from more pain .	spare	they	from	pain	1	2	[3]	5
+He said he will spare Harry 's life in exchange for Lily 's .	spare	life	in	exchange	4	7	[8]	9
+Spared him on my first run through .	spare	he	on	run	0	1	[2]	5
+So you spared him at the end ?	spare	he	at	end	2	3	[4]	6
+Anyone wanna spare one to me ?	spare	one	to	I	2	3	[4]	5
+They suffocate you in your sleep .	suffocate	you	in	sleep	1	2	[3]	5
+Suffocate them to death	suffocate	they	to	death	0	1	[2]	3
+Let 's suffocate them on defense	suffocate	they	on	defense	2	3	[4]	5
+You see , CO kills people by suffocating them from the inside .	suffocate	they	from	inside	7	8	[9]	11
+When he did sleep , sometimes he 'd suffocate me under a pillow .	suffocate	I	under	pillow	8	9	[10]	12
+He ushered me into another room .	usher	I	into	room	1	2	[3]	5
+Hospital staff ushered me to a private room .	usher	I	to	room	2	3	[4]	7
+My dad ushered me out of the room .	usher	I	out of	room	2	3	[4, 5]	7
+and ushers me through the door .	usher	I	through	door	1	2	[3]	5
+then she started ushering me towards the front door .	usher	I	towards	door	3	4	[5]	8
+Shuffle it into deck ?	shuffle	it	into	deck	0	1	[2]	3
+She shuffled cards in her hands .	shuffle	card	in	hand	1	2	[3]	5
+Shuffle it to the top .	shuffle	it	to	top	0	1	[2]	4
+It shuffles a card from your hand into the deck .	shuffle	card	from	hand	1	3	[4]	6
+Shuffling deck chairs on the Titanic .	shuffle	chair	on	Titanic	0	2	[3]	5
+Rip it out of their hands	rip	it	out of	hand	0	1	[2, 3]	5
+Rip it from his hand ?	rip	it	from	hand	0	1	[2]	4
+Rip it to shreds !	rip	it	to	shred	0	1	[2]	3
+Rip it in half !	rip	it	in	half	0	1	[2]	3
+rip it off the wall	rip	it	off	wall	0	1	[2]	4
+I request it from you	request	it	from	you	1	2	[3]	4
+Request it in this thread	request	it	in	thread	0	1	[2]	4
+She requested me on Facebook .	request	I	on	Facebook	1	2	[3]	4
+so just request access to it	request	access	to	it	2	3	[4]	5
+you can request it at any time .	request	it	at	time	2	3	[4]	6
+Fuse them into fodder units .	fuse	they	into	unit	0	1	[2]	4
+fuse them to your units	fuse	they	to	unit	0	1	[2]	4
+Too small to fuse Hydrogen in its core .	fuse	hydrogen	in	core	3	4	[5]	7
+Just fuse one at a time .	fuse	one	at	time	1	2	[3]	5
+Fusing him from scratch usually takes 3 - 4 weeks , and it 's worth the time .	fuse	he	from	scratch	0	1	[2]	3
+Why did he detonate it in mid air ?	detonate	it	in	air	3	4	[5]	7
+Why could n't they just detonate it on the ground ?	detonate	it	on	ground	5	6	[7]	9
+Me too:3 I loved detonating it at night time	detonate	it	at	time	4	5	[6]	8
+First , if one do n't know what the bomb is capable then why detonate it over A CITY ?	detonate	it	over	city	14	15	[16]	18
+I thought they detonate it from a distance	detonate	it	from	distance	3	4	[5]	7
+Were n't they going to stage an attack in order to have an excuse to attack Iran ?	stage	attack	in	order	5	7	[8]	9
+When has Hezbollah staged terror attacks on US soil ?	stage	attack	on	soil	3	5	[6]	8
+Stage them at the same time as the decouplers	stage	they	at	time	0	1	[2]	5
+It is an absolute fact that Hamas stages their attacks from civilian areas .	stage	attack	from	area	7	9	[10]	12
+We 'll stage a bearded fight to the death .	stage	fight	to	death	2	5	[6]	8
+Yes , but I doubt the Federation would n't formalize it in some way .	formalize	it	in	way	9	10	[11]	13
+That ’s why we formalize it into an axiomatic system in the first place .	formalize	it	into	system	4	5	[6]	9
+Try Sussman 's Theory and Interpretation of Classical Mechanics , which formalizes things to the point of constructing computer simulations .	formalize	thing	to	point	11	12	[13]	15
+"China is even worse - they have a "" social "" credit score which seems to formalize quasi - religious filial piety beliefs on the state level ."	formalize	belief	on	level	16	22	[23]	26
+If 2 people share their love and want to formalize it through marriage , go for it .	formalize	it	through	marriage	9	10	[11]	12
+Riot should downsize it to a normal team cup size .	downsize	it	to	size	2	3	[4]	9
+They had to downsize houses in order to pay for my university and I would gladly cheat again and again	downsize	house	in	order	3	4	[5]	6
+I downsized 2 sizes from my 43 street size .	downsize	size	from	size	1	3	[4]	8
+They state that photographers can only : Downsize photos on their longest side to 3500 pixels , when necessary .	downsize	photo	on	side	7	8	[9]	12
+I thought the republican neocons are closer to libertarians than classic conservatives , they are the ones who want to downsize the government into oblivion , if I understood their aims correctly .	downsize	government	into	oblivion	20	22	[23]	24
+I love max leveling characters in games .	level	character	in	game	3	4	[5]	6
+He level characters to 66 level in a day .	level	character	to	level	1	2	[3]	5
+Level all classes on the same character .	level	class	on	character	0	2	[3]	6
+Level them at the same time .	level	they	at	time	0	1	[2]	5
+I just leveled a character from scratch .	level	character	from	scratch	2	4	[5]	6
+Will clarify that in post .	clarify	that	in	post	1	2	[3]	4
+Let me clarify my position on this .	clarify	position	on	this	2	4	[5]	6
+Clarify this to me .	clarify	this	to	I	0	1	[2]	3
+Should have clarified that from the start .	clarify	that	from	start	2	3	[4]	6
+We can clarify it at some point .	clarify	it	at	point	2	3	[4]	6
+Mail it to you	mail	it	to	you	0	1	[2]	3
+Mail me in game	mail	I	in	game	0	1	[2]	3
+Why would i lie to them i am mailing them from my account ?	mail	they	from	account	8	9	[10]	12
+Mailing it on Monday .	mail	it	on	Monday	0	1	[2]	3
+Mail it out to you .	mail	it	out to	you	0	1	[2, 3]	4
+Would they aid you in any way ?	aid	you	in	way	2	3	[4]	6
+I will aid you on this quest !	aid	you	on	quest	2	3	[4]	6
+You act as if we fighting side by side with al - Qaeda , we have simply been aiding them to the extent it accomplishes a goal for us .	aid	they	to	extent	18	19	[20]	22
+So , the US is fighting terrorists and aiding them at the same time .	aid	they	at	time	8	9	[10]	13
+They will aid you through the citizen process .	aid	you	through	process	2	3	[4]	7
+outperformed it in every way .	outperform	it	in	way	0	1	[2]	4
+Why do Asians outperform whites on the same test ?	outperform	white	on	test	3	4	[5]	8
+Women outperform men at every level of education .	outperform	man	at	level	1	2	[3]	5
+I know Oil majors have outperformed the broad market over the last 40 + years .	outperform	market	over	year	5	8	[9]	14
+What he did do is outperform himself from last year ...	outperform	himself	from	year	5	6	[7]	9
+bans you from the subreddit	ban	you	from	subreddit	0	1	[2]	4
+Ban it in all the places !	ban	it	in	place	0	1	[2]	5
+It would also ban discrimination on the basis of race .	ban	discrimination	on	basis	3	4	[5]	7
+CCP can ban you at any time .	ban	you	at	time	2	3	[4]	6
+we should ban links to that site	ban	link	to	site	2	3	[4]	6
+Kind of phoned it in his junior year .	phone	it	in	year	2	3	[4]	7
+"Would nt it be simpler for Jay just to say "" Adnan phoned me on his cell phone ? """	phone	I	on	phone	12	13	[14]	17
+They phone me at work !	phone	I	at	work	1	2	[3]	4
+He might have phoned her from a different phone ?	phone	she	from	phone	3	4	[5]	8
+... ... was hoping my roommate could phone the code to me to PM to you	phone	code	to	I	7	9	[10]	11
+Clean it in the shower .	clean	it	in	shower	0	1	[2]	4
+Clean the shit out of it !	clean	shit	out of	it	0	2	[3, 4]	5
+Actually cleaning shit off a floor	clean	shit	off	floor	1	2	[3]	5
+I clean it on a regular basis	clean	it	on	basis	1	2	[3]	6
+Clean your house from top to bottom	clean	house	from	top	0	2	[3]	4
+Quantify it in another way .	quantify	it	in	way	0	1	[2]	4
+You can quantify it to some degree .	quantify	it	to	degree	2	3	[4]	6
+It 's too hard to quantify it on a linear number scale .	quantify	it	on	scale	5	6	[7]	11
+I ca n't quantify that into a number , like you asked	quantify	that	into	number	3	4	[5]	7
+How do you quantify emotion from these data ?	quantify	emotion	from	datum	3	4	[5]	7
+Inject yourself into their conversation .	inject	yourself	into	conversation	0	1	[2]	4
+How about not injecting it in the first place ?	inject	it	in	place	3	4	[5]	8
+I got it from injecting it to my game .	inject	it	to	game	4	5	[6]	8
+I inject heroin on a near daily basis .	inject	heroin	on	basis	1	2	[3]	7
+I can only inject two marijuanas at a time	inject	marijuana	at	time	3	5	[6]	8
+Judaism permits abortion in only certain cases .	permit	abortion	in	case	1	2	[3]	6
+including without limitation the rights to use , copy , modify , merge , publish , distribute , sublicense , and/or sell copies of the Software , and to permit persons to whom the Software is furnished to do so ,	permit	person	to	whom	29	30	[31]	32
+The law permits discrimination on the basis of religion .	permit	discrimination	on	basis	2	3	[4]	6
+A raised platform with a counter or other work surface on top situated in the middle area of a room , especially a kitchen , so as to permit access from all sides .	permit	access	from	side	28	29	[30]	32
+When is a citizen not permitted entry into the country ?	permit	entry	into	country	5	6	[7]	9
+Did I mislead you in any way ?	mislead	you	in	way	2	3	[4]	6
+To mislead people on purpose .	mislead	people	on	purpose	1	2	[3]	4
+Misled us into the Iraq war .	mislead	we	into	war	0	1	[2]	5
+Stating what you know as a fact is misleading people to conclusions .	mislead	people	to	conclusion	8	9	[10]	11
+They mislead people from the truth .	mislead	people	from	truth	1	2	[3]	5
+Is also known to call the laws on a nigga therefore endowing them to a status of life long whoredom .	endow	they	to	status	11	12	[13]	15
+I can believe in a god that is omnipotent , but exercises this by endowing freewill in people .	endow	freewill	in	people	14	15	[16]	17
+They tend to be just as controlling , have a strong history of violence and do not endow freedom on others .	endow	freedom	on	other	17	18	[19]	20
+But those bankers endowed an economics chair at my university and he told me that everything they do is for the good of all .	endow	chair	at	university	3	6	[7]	9
+1 ) No , Soros did n't endow the $ 880 million into the Hungarian Central European University .	endow	million	into	University	7	11	[12]	17
+Being a port does n't discount it in any way .	discount	it	in	way	5	6	[7]	9
+I d discount it from trade price .	discount	it	from	price	2	3	[4]	6
+Discount it on that basis if you wish , but I 'll take it .	discount	it	on	basis	0	1	[2]	4
+They will discount it to the insurance prices if need be .	discount	it	to	price	2	3	[4]	7
+You do n't discount anything at this point .	discount	anything	at	point	3	4	[5]	7
+They believe that the existence of such subreddits actually credentials reddit in some way as a ' free speech bastion ' .	credential	reddit	in	way	9	10	[11]	13
+I personally prefer when people credential themselves on reddit .	credential	themselves	on	reddit	5	6	[7]	8
+Saying you 're from a website does not credential you at high security events such as this .	credential	you	at	event	8	9	[10]	13
+You 'll do that by going to the union hall and presenting your training papers and certificates to the Local , so they can credential you into their Local .	credential	you	into	local	24	25	[26]	28
+Dana still wo n't credential Sherdog over it .	credential	Sherdog	over	it	4	5	[6]	7
+Thank for signaling it to me .	signal	it	to	I	2	3	[4]	5
+He would n't signal it in any way .	signal	it	in	way	3	4	[5]	7
+It just signals desperation on the part of the seller .	signal	desperation	on	part	2	3	[4]	6
+If armor is altered to signal gender from a distance , then this means that this person 's gender is literally more important than their very life .	signal	gender	from	distance	5	6	[7]	9
+My police commissioner is always signaling me at the most inopportune times .	signal	I	at	time	5	6	[7]	11
+The point is decoupling insurance from employment .	decouple	insurance	from	employment	3	4	[5]	6
+Decoupling them in an exact , quantitative , and automatable way is signifigantly more difficult .	decouple	they	in	way	0	1	[2]	10
+That awkward moment when I decoupled my Satelitte / Lander / Rover Package on Kerbin escape trajectory to Duna , only to watch it die on me .	decouple	Package	on	trajectory	5	12	[13]	16
+I think Blizzard is about to learn why cross - platform triple - A shooters are such a pain in the ass for developers , and why everyone else has decoupled patch cycles to some extent .	decouple	cycle	to	extent	30	32	[33]	35
+That way , they 'll both fire but you can decouple them at different times .	decouple	they	at	time	10	11	[12]	14
+It can induce psychosis in some people .	induce	psychosis	in	people	2	3	[4]	6
+So induce it on purpose .	induce	it	on	purpose	1	2	[3]	4
+They had to medically induced me into a coma .	induce	I	into	coma	4	5	[6]	8
+he induced me at 39 weeks .	induce	I	at	week	1	2	[3]	5
+On the other hand , religion is a dangerous tactic used only to induce fear to people .	induce	fear	to	people	13	14	[15]	16
+It resembles it in no way .	resemble	it	in	way	1	2	[3]	5
+Yeah , at least ratchet remotely resembles something from the game .	resemble	something	from	game	6	7	[8]	10
+And at that point life wo nt even resemble life on earth anymore .	resemble	life	on	earth	8	9	[10]	11
+KKK garments is n't something I commonly see but it does n't resemble one to me .	resemble	one	to	I	12	13	[14]	15
+When i say reference i mean it resembles it at this point .	resemble	it	at	point	7	8	[9]	11
+And then it spawns you in the same place	spawn	you	in	place	3	4	[5]	8
+And todays daily spawns you on top of one .	spawn	you	on	top	3	4	[5]	6
+They spawn one at a time .	spawn	one	at	time	1	2	[3]	5
+A better solution would be if you could spawn it from the pause menu at any time .	spawn	it	from	menu	8	9	[10]	13
+Well I know how to spawn items into the game .	spawn	item	into	game	5	6	[7]	9
+Smash it into the ground .	smash	it	into	ground	0	1	[2]	4
+Smash him in the face .	smash	he	in	face	0	1	[2]	4
+Smash it on the ground	smash	it	on	ground	0	1	[2]	4
+Smash it to pieces	smash	it	to	piece	0	1	[2]	3
+Smash it out of the park .	smash	it	out of	park	0	1	[2, 3]	5
+I would n't bat an eye at it	bat	eye	at	it	3	5	[6]	7
+my cat used to bat me in the face to wake me up .	bat	I	in	face	4	5	[6]	8
+Bats it out of mid air .	bat	it	out of	air	0	1	[2, 3]	5
+She 'd sit high enough up and bat him on the nose .	bat	he	on	nose	7	8	[9]	11
+The fire bats them to death .	bat	they	to	death	2	3	[4]	5
+I think they might unveil it at E3	unveil	it	at	E3	4	5	[6]	7
+It 's come a long way and we are planning on unveiling it in a few weeks when we launch our kickstarter .	unveil	it	in	week	11	12	[13]	16
+And then you unveil it to the world .	unveil	it	to	world	3	4	[5]	7
+It 's a bad idea to unveil it on that day .	unveil	it	on	day	6	7	[8]	10
+"During her 1979 interview with Ayatollah Khomeini , she addressed him as a "" tyrant "" and managed to unveil herself from the chador : OF : I still have to ask you a lot of things ."	unveil	herself	from	chador	19	20	[21]	23
+If everyone governed themselves in a way that they .	govern	themselves	in	way	2	3	[4]	6
+Tyrants are opposed to allowing the people the opportunity to govern themselves on the local level .	govern	themselves	on	level	10	11	[12]	15
+States can and do govern themselves to varying extents .	govern	themselves	to	extent	4	5	[6]	8
+It is easier for the people to govern themselves at a state level .	govern	themselves	at	level	7	8	[9]	12
+' Black Tower ' sounds like a faction that governs things from a distance .	govern	thing	from	distance	9	10	[11]	13
+pops it in mouth	pop	it	in	mouth	0	1	[2]	3
+Pop a zit on her back .	pop	zit	on	back	0	2	[3]	5
+"pops it into mouth """	pop	it	into	mouth	0	1	[2]	3
+popped my shoulder out of socket	pop	shoulder	out of	socket	0	2	[3, 4]	5
+Or , you pop it at the right time	pop	it	at	time	3	4	[5]	8
+balancing things on my head	balance	thing	on	head	0	1	[2]	4
+We can balance it in many ways .	balance	it	in	way	2	3	[4]	6
+But they did balance it to a point .	balance	it	to	point	3	4	[5]	7
+If you balance the game at gold level .	balance	game	at	level	2	4	[5]	7
+The reason for it is probably that it 's easy to balance it from a mathematical perspective .	balance	it	from	perspective	11	12	[13]	16
+Do they monetize it in any way	monetize	it	in	way	2	3	[4]	6
+Monetize your video on YouTube .	monetize	video	on	YouTube	0	2	[3]	4
+Are you trying to monetize it through ads ?	monetize	it	through	ad	4	5	[6]	7
+I never found a way to monetize it to the point where it was even paying for itself .	monetize	it	to	point	6	7	[8]	10
+Monetize the shit out of it	monetize	shit	out of	it	0	2	[3, 4]	5
+banish him to the shadow realm	banish	he	to	realm	0	1	[2]	5
+"Banishing it from grave is not "" any time "" ."	banish	it	from	grave	0	1	[2]	3
+Special Hoot , EFF banish monster in grave 3 .	banish	monster	in	grave	4	5	[6]	7
+Supermassive black holes banish matter into cosmic voids	banish	matter	into	void	3	4	[5]	7
+Not to mention its ability to banish any card on the field .	banish	card	on	field	6	8	[9]	11
+Salt the roads in winter .	salt	road	in	winter	0	2	[3]	4
+I 'll salt the shit out of it for you .	salt	shit	out of	it	2	4	[5, 6]	7
+Lightly salt it on both sides .	salt	it	on	side	1	2	[3]	5
+I thought he only salted it at the end .	salt	it	at	end	4	5	[6]	8
+I think this year were just going to salt it to death .	salt	it	to	death	8	9	[10]	11
+Strangling her to death ?	strangle	she	to	death	0	1	[2]	3
+I will strangle you in your sleep	strangle	you	in	sleep	2	3	[4]	6
+i would strangle him on the spot .	strangle	he	on	spot	2	3	[4]	6
+Strangling the life out of you .	strangle	life	out of	you	0	2	[3, 4]	5
+I want to strangle him at times .	strangle	he	at	time	3	4	[5]	6
+We sling shit at each other .	sling	shit	at	other	1	2	[3]	5
+I sling it over my shoulder .	sling	it	over	shoulder	1	2	[3]	5
+black dude slinging crack on a street corner ?	sling	crack	on	corner	2	3	[4]	7
+People are slinging mud in both directions .	sling	mud	in	direction	2	3	[4]	6
+Hope Rivers slings it to him .	sling	it	to	he	2	3	[4]	5
+I hunch my ass over the bathtub and wash that shit with water and soap ; works every time .	hunch	ass	over	bathtub	1	3	[4]	6
+If you 're in a bad neighborhood , do n't try to walk really quickly to where you are going , and do n't hunch your shoulders in a defensive way .	hunch	shoulder	in	way	24	26	[27]	30
+It 's when you stand up kind of hunching your knees into a weird position so they do n't move	hunch	knee	into	position	8	10	[11]	14
+Lots of people hunch their shoulders at the computer .	hunch	shoulder	at	computer	3	5	[6]	8
+Started hunching me to the point that he had an orgasm .	hunch	I	to	point	1	2	[3]	5
+You pluck it from the trees .	pluck	it	from	tree	1	2	[3]	5
+Plucked it out of the air .	pluck	it	out of	air	0	1	[2, 3]	5
+They will pluck people off the streets as well .	pluck	people	off	street	2	3	[4]	6
+I pluck them in the middle .	pluck	they	in	middle	1	2	[3]	5
+You pluck a string on your guitar .	pluck	string	on	guitar	1	3	[4]	6
+Comb it in the shower .	comb	it	in	shower	0	1	[2]	4
+Comb it to the side .	comb	it	to	side	0	1	[2]	4
+Comb it through your hair .	comb	it	through	hair	0	1	[2]	4
+then I comb it into place .	comb	it	into	place	2	3	[4]	5
+I am still combing it out of kathys hair .	comb	it	out of	hair	3	4	[5, 6]	8
+Lots of crappy things are well - documented , that does n't really abate them in any way .	abate	they	in	way	13	14	[15]	17
+& gt;The program offers financing of up to $ 15,000 to clear or abate lead from an individual apartment .	abate	lead	from	apartment	13	14	[15]	18
+Income tax is just a drop in the ocean , and this does nothing to abate the real tax burden on the average American .	abate	burden	on	American	15	19	[20]	23
+If I can do something to abate the complaint to a pragmatic , reasonable enough extent , then that 'll benefit more people at the end .	abate	complaint	to	extent	6	8	[9]	15
+Their politicians have been pretty vocal about abating sanctions over Ukraine and in general seem to have a pretty cozy relationship with them .	abate	sanction	over	Ukraine	7	8	[9]	10
+Pump money into it .	pump	money	into	it	0	1	[2]	3
+pumps fists in air	pump	fist	in	air	0	1	[2]	3
+Pumps the blood to your brain .	pump	blood	to	brain	0	2	[3]	5
+pump blood through my body	pump	blood	through	body	0	1	[2]	4
+They pump it out of the ground .	pump	it	out of	ground	1	2	[3, 4]	6
+Or to pierce it in several places ?	pierce	it	in	place	2	3	[4]	6
+I got to pierce ears at age 17 !	pierce	ear	at	age	3	4	[5]	6
+I believe he pierced it on the side of the curve .	pierce	it	on	side	3	4	[5]	7
+""" "" She brings down the rapier , hopefully piercing him through the heart ."	pierce	he	through	heart	9	10	[11]	13
+Piercing me to my very core	pierce	I	to	core	0	1	[2]	5
+Then paw me in the face .	paw	I	in	face	1	2	[3]	5
+My dog paws his food out of his bowl and eats it on the ground every time .	paw	food	out of	bowl	2	4	[5, 6]	8
+Why she has n't pawed you to death .	paw	you	to	death	4	5	[6]	7
+Same technique used by my cat , only he paws me on my face to wake me up .	paw	I	on	face	9	10	[11]	13
+So you saw the way he paws the ground at the end just to make sure ?	paw	ground	at	end	6	8	[9]	11
+Numb yourself to it .	numb	yourself	to	it	0	1	[2]	3
+I started PMOing more and more to numb myself from any pain .	numb	myself	from	pain	7	8	[9]	11
+It has numbed me in some way .	numb	I	in	way	2	3	[4]	6
+So they go to numb me on the other side and it feels like a slight pinch .	numb	I	on	side	4	5	[6]	9
+They numb the shit out of your mouth .	numb	shit	out of	mouth	1	3	[4, 5]	7
+smacks you in face	smack	you	in	face	0	1	[2]	3
+Smack him on his head	smack	he	on	head	0	1	[2]	4
+smack it out of his hand !	smack	it	out of	hand	0	1	[2, 3]	5
+repeatedly smacks head into wall	smack	head	into	wall	1	2	[3]	4
+Smack him across the face .	smack	he	across	face	0	1	[2]	4
+Humor me on this .	humor	I	on	this	0	1	[2]	3
+They humored him in a mocking way that he could n't pick up on .	humor	he	in	way	1	2	[3]	6
+It humors me at this point .	humor	I	at	point	1	2	[3]	5
+But it humors me to no end .	humor	I	to	end	2	3	[4]	6
+My SO is not a board gamer and mostly plays to humor me out of pity I think .	humor	I	out of	pity	11	12	[13, 14]	15
+343i still stamped their name on it .	stamp	name	on	it	2	4	[5]	6
+The NSA is not stamping boots in our faces , so you 're right , Orwell 's world is not a good analogue to our situation , just as this article argues .	stamp	boot	in	face	4	5	[6]	8
+Not only killing it , but also stamping it into the ground .	stamp	it	into	ground	7	8	[9]	11
+Stamp it out of the game .	stamp	it	out of	game	0	1	[2, 3]	5
+Then you stamp it to death .	stamp	it	to	death	2	3	[4]	5
+Puzzles me to this day .	puzzle	I	to	day	0	1	[2]	4
+China puzzles me in so many ways .	puzzle	I	in	way	1	2	[3]	6
+This puzzles the hell out of me .	puzzle	hell	out of	I	1	3	[4, 5]	6
+Barca puzzle me at times .	puzzle	I	at	time	1	2	[3]	4
+and it puzzles me from a console sales perspective .	puzzle	I	from	perspective	2	3	[4]	8
+That is very confusing , but I will ponder it in my heart .	ponder	it	in	heart	8	9	[10]	12
+What if you just ponder it on your own ?	ponder	it	on	own	4	5	[6]	8
+Let me ponder the answer to your question .	ponder	answer	to	question	2	4	[5]	7
+Ponder this at great length .	ponder	this	at	length	0	1	[2]	4
+and I 'll ponder it over the day .	ponder	it	over	day	3	4	[5]	7
+And I 'll nickname it to its English name , no problem !	nickname	it	to	name	3	4	[5]	8
+Where do you nickname them in this game .	nickname	they	in	game	3	4	[5]	7
+I nickname the ones on my team , that 's it .	nickname	one	on	team	1	3	[4]	6
+Just curious : Would you be able to nickname it at another time for me ?	nickname	it	at	time	8	9	[10]	12
+Okay , I do understand the in - game explanation of being unable to nickname a Pokemon from a trade ... that being said , HOWEVER , I do n't agree with the fact that I ca n't GIVE a nickname to a Pokemon from a trade that that does NOT already have a Nickname ....	nickname	Pokemon	from	trade	14	16	[17]	19
+Drill a hole in your head .	drill	hole	in	head	0	2	[3]	5
+Drill it into his head .	drill	it	into	head	0	1	[2]	4
+drill a hole through it	drill	hole	through	it	0	2	[3]	4
+drilling holes on the side .....	drill	hole	on	side	0	1	[2]	4
+So drill it , drill it to death .	drill	it	to	death	4	5	[6]	7
+They popularized it in the US	popularize	it	in	US	1	2	[3]	5
+They popularized FPS on consoles long before Halo .	popularize	fps	on	console	1	2	[3]	4
+MMA has popularized it to the point of it 's being pop - cultural parlance .	popularize	it	to	point	2	3	[4]	6
+Galileo just popularized it at a time when the Church disagreed .	popularize	it	at	time	2	3	[4]	6
+"Even the concept of grabbing a popular "" underground "" sound or genre and popularizing it through aggressive marketing is way older than that and happened to rock / metal more than once but the 80s "" hairmetal "" was the biggest example of it ."	popularize	it	through	marketing	14	15	[16]	18
+Enhanced it in every way .	enhance	it	in	way	0	1	[2]	4
+was thinking of enhancing it to their point of limit .	enhance	it	to	point	3	4	[5]	7
+From what i read here :   Assuming that the guy is right , they only enhanced the graphics on the demo level ....	enhance	graphic	on	level	16	18	[19]	22
+Blends well into the stock design while greatly enhancing it at the same time .	enhance	it	at	time	8	9	[10]	13
+They enhanced it from the last time I saw that .	enhance	it	from	time	1	2	[3]	6
+It 's gon na completely eclipse it in terms of damage .	eclipse	it	in	term	5	6	[7]	8
+Mourinho eclipses him on that front .	eclipse	he	on	front	1	2	[3]	5
+I 'd also second the issue with 4E. Pathfinder has more or less eclipsed it at this point .	eclipse	it	at	point	13	14	[15]	17
+The Prasino warrior towers over his opponent , eclipsing the sun from the view of the eyes below him .	eclipse	sun	from	view	8	10	[11]	13
+Gouda is too mild and smooth - the cheddar will eclipse it to the point you may as well not add it in .	eclipse	it	to	point	10	11	[12]	14
+irritates me to no end	irritate	I	to	end	0	1	[2]	4
+Irritates hell out of me .	irritate	hell	out of	I	0	1	[2, 3]	4
+irritating me in any way .	irritate	I	in	way	0	1	[2]	4
+It irritates me on many levels .	irritate	I	on	level	1	2	[3]	5
+It just irritates me at times .	irritate	I	at	time	2	3	[4]	5
+What size did you enlarge it to ?	enlarge	it	to	size	4	5	[6]	1
+It 's ok , just enlarge it in photoshop .	enlarge	it	in	photoshop	5	6	[7]	8
+OMG - enlarged it on large screen , .... could watch this all day .	enlarge	it	on	screen	2	3	[4]	6
+The power to enlarge women 's breasts at will .	enlarge	breast	at	will	3	6	[7]	8
+First link to native size :   Giphy is enlarging the image from it 's natural size , which is causing it to be less sharp .	enlarge	image	from	size	9	11	[12]	16
+And interrogating me in my living room .	interrogate	I	in	room	1	2	[3]	6
+Not sure why you 're interrogating me on it .	interrogate	I	on	it	5	6	[7]	8
+I 'd be fine with Orochi interrogating me at any time ...	interrogate	I	at	time	6	7	[8]	10
+My dad and brother interrogated me over it .	interrogate	I	over	it	4	5	[6]	7
+Quickly lets interrogate the shit out of him !	interrogate	shit	out of	he	2	4	[5, 6]	7
+Resigned myself to the fact .	resign	myself	to	fact	0	1	[2]	4
+Resign him in the offseason .	resign	he	in	offseason	0	1	[2]	4
+I hope they resign him at the end of the year .	resign	he	at	end	3	4	[5]	7
+You think we resign him on a minors deal ?	resign	he	on	deal	3	4	[5]	8
+Resigning my membership from the Mormon church .	resign	membership	from	church	0	2	[3]	6
+Waging war on each other .	wage	war	on	other	0	1	[2]	4
+You wage war in its name .	wage	war	in	name	1	2	[3]	5
+We wage war over it .	wage	war	over	it	1	2	[3]	4
+They are not waging war across half the globe .	wage	war	across	globe	3	4	[5]	8
+Robb was waging war at the time .	wage	war	at	time	2	3	[4]	6
+It 's to disseminate information to the public .	disseminate	information	to	public	3	4	[5]	7
+We can disseminate information in a fair way now .	disseminate	information	in	way	2	3	[4]	7
+So at least one person is overhearing it and then disseminated it on the internet .	disseminate	it	on	internet	10	11	[12]	14
+and it 's important to try to disseminate fact from fiction .	disseminate	fact	from	fiction	7	8	[9]	10

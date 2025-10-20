@@ -1,0 +1,5 @@
+0.0033121000000000005
+0.006624200000000001
+```
+{"id": "188", "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "This sentence describes monoliths being located across the countryside, not causing the countryside to move. The prepositional phrase 'within a week's march' does not indicate a literal destination of movement for the direct object, but rather serves as a spatial descriptor.", "label": "false"}
+```

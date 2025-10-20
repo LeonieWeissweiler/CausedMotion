@@ -1,0 +1,54 @@
+0.0185669
+0.0371338
+```
+{"id": 2436, "label": "true", "reason": "The verb 'side' in 'side B off the stage' indicates that the agent causes B to be moved off the stage in a literal, directional way."}
+{"id": 1864, "label": "false", "reason": "The verb 'adduce' relates to presenting evidence and is not about causing literal motion of the direct object."}
+{"id": 1727, "label": "false", "reason": "Although 'plait' takes a prepositional phrase, it describes styling or arranging hair, not moving the object along a direction."}
+{"id": 2097, "label": "false", "reason": "Determining a point in space is a locating process and does not involve an agent causing the direct object to move."}
+{"id": 3718, "label": "true", "reason": "The phrase 'convulse him off the ledge' clearly describes causing him to move (fall) off the ledge."}
+{"id": 2835, "label": "false", "reason": "Grumbling to oneself does not involve causing an object to move in a literal, directional manner."}
+{"id": 3165, "label": "false", "reason": "The usage of 'transact person to person' is abstract (referring to communication or transfer) rather than causing a literal movement."}
+{"id": 3927, "label": "false", "reason": "Although it mentions 'shinning a ... hand into your face', the verb does not indicate the agent forcing the object to move, but rather projecting an effect."}
+{"id": 404, "label": "false", "reason": "Jogging a mile on the treadmill describes an activity and distance covered, not the agent causing the direct object to move in the direction of the prepositional phrase."}
+{"id": 2188, "label": "false", "reason": "The construction 'felt it across your shoulderblades' describes a sensory experience, not an agent causing motion."}
+{"id": 1824, "label": "false", "reason": "The verb 'stunt' in this context pertains to inhibiting growth rather than causing the object to move from one location to another."}
+{"id": 561, "label": "false", "reason": "Even though 'plough the fuck out of her' is a vulgar expression, it does not express an agent causing a literal physical displacement of a direct object in a specified direction."}
+{"id": 2515, "label": "false", "reason": "The phrase 'hinging that weight into the drywall' refers to affixing rather than causing the weight to move along a directed path."}
+{"id": 2252, "label": "false", "reason": "Fixating one's eyes on something is a direction of attention, not a literal caused-motion of a physical object."}
+{"id": 3885, "label": "false", "reason": "The use of 'canned' here means being fired; it is metaphorical and does not involve physically moving the direct object."}
+{"id": 3949, "label": "false", "reason": "Conning someone 'to the top' is a metaphorical progression (advancing by deceit) and not a literal caused motion."}
+{"id": 3585, "label": "true", "reason": "Puking 'it through your nose' describes a bodily function where the agent causes the expelled matter (the vomitus) to move in the specified direction."}
+{"id": 3168, "label": "false", "reason": "Transacting Bitcoin through someone is an abstract process rather than the agent causing a physical object to move across space."}
+{"id": 59, "label": "false", "reason": "Fathoming from a perspective is an intellectual process, not a literal movement of the object."}
+{"id": 112, "label": "false", "reason": "Terrifying anyone 'within the LGBT spectrum' uses a spatial prepositional phrase metaphorically rather than describing physical motion."}
+{"id": 1534, "label": "false", "reason": "Refurbishing an object 'into something' indicates transformation, not the agent causing the object to physically move in a direction."}
+{"id": 901, "label": "false", "reason": "Daydreaming 'themselves out of their inferiority complex' is a figurative expression and does not involve literal movement."}
+{"id": 3809, "label": "false", "reason": "Excerption under fair use is not a caused-motion event; the prepositional phrase refers to a condition or rule scope."}
+{"id": 3505, "label": "false", "reason": "Fussing 'on their own' is about letting someone act independently, not about causing a physical displacement."}
+{"id": 716, "label": "false", "reason": "Squawking details 'at him' is a communicative act rather than making the direct object move in a specific direction."}
+{"id": 1311, "label": "false", "reason": "Buck the trend is an idiomatic, metaphorical expression and does not involve causing a physical object to move."}
+{"id": 3883, "label": "false", "reason": "Shit canning someone is a slang term for firing and does not denote causing a literal physical displacement."}
+{"id": 2346, "label": "false", "reason": "Resurfacing 'it from time to time' describes a maintenance process, not an act where the agent causes the direct object to move directionally."}
+{"id": 993, "label": "false", "reason": "Sympathizing 'this on that mission' is abstract and does not involve physical movement of the direct object."}
+{"id": 3517, "label": "true", "reason": "The description of 'flowering fingers down Hulk's throat' (and into his lungs) depicts an agent inserting a body part in a directed, literal manner."}
+{"id": 2381, "label": "false", "reason": "Conniving 'spin on it' is a figurative way of twisting a situation, not a literal physical movement."}
+{"id": 3321, "label": "false", "reason": "Breaching rules 'on impartiality' is an abstract violation, not an event where an object is physically moved."}
+{"id": 2749, "label": "false", "reason": "Misnaming the gorilla does not involve causing any literal motion of the direct object."}
+{"id": 3820, "label": "false", "reason": "Phasing someone 'out of your life' is metaphorical and does not refer to literal physical displacement."}
+{"id": 1685, "label": "false", "reason": "Pounding 'you from the back' describes a form of physical assault but does not specify that the agent is causing you to move in a directional way as required by the construction."}
+{"id": 4012, "label": "false", "reason": "Slicing 'it down the middle' describes a division process rather than causing the object to move along a certain direction."}
+{"id": 309, "label": "false", "reason": "Although the sentence involves movement of plasma, the verb 'roast' is used for heating rather than explicitly causing the direct object to move in the specified direction."}
+{"id": 2344, "label": "false", "reason": "Resurfacing rotors on a car is a maintenance activity and does not involve causing the rotor to move in a directional way."}
+{"id": 2808, "label": "true", "reason": "Flopping 'it over the top' indicates that the agent actively causes the object to move over a boundary."}
+{"id": 430, "label": "false", "reason": "Blooding Fabio is used in a metaphorical or sporting context and the prepositional phrase 'over the years' is temporal, not indicating spatial motion."}
+{"id": 4024, "label": "false", "reason": "Bargaining 'his way out of it' is metaphorical and does not involve physically moving an object along a direction."}
+{"id": 3569, "label": "false", "reason": "Stumping someone, even with the colorful phrase 'stumps the shit out of me', is a metaphorical expression not involving literal caused-motion."}
+{"id": 3259, "label": "false", "reason": "Segueing someone to a different topic is an abstract transition and is not about causing physical displacement."}
+{"id": 1987, "label": "false", "reason": "Mooring in this context means anchoring rather than causing the object to move from one location to another in a directed manner."}
+{"id": 2614, "label": "false", "reason": "Overhearing 'it through a door' involves sensory perception rather than any physical movement of the object."}
+{"id": 2501, "label": "false", "reason": "Attesting people on drug charges is an allegation and does not involve causing a physical motion of the direct object."}
+{"id": 480, "label": "false", "reason": "Motorizing the blinds refers to equipping them with a motor; the prepositional phrase 'in your house' indicates location, not a directed physical movement."}
+{"id": 2458, "label": "false", "reason": "Hailing a cab in NYC refers to summoning rather than causing the cab to move along a specified directional path."}
+{"id": 949, "label": "true", "reason": "Fluffing 'it over the rim' involves the agent causing the object to move over a boundary, fitting the caused-motion construction."}
+{"id": 3280, "label": "false", "reason": "Canoeing 'the Boundary Waters' denotes engaging in an activity on water; the direct object (Waters) is a body of water and is not being moved by the agent."}
+```

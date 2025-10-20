@@ -1,0 +1,4 @@
+0.0003381
+```jsonl
+{"id": 403, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "This is a negative example because the act of drooling does not represent the literal movement of 'it' onto the keyboard; rather, it describes a state of liquid releasing, not a physical motion towards a location.", "label": false}
+```

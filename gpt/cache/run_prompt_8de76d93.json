@@ -1,0 +1,5 @@
+0.0032780000000000005
+0.006556000000000001
+```
+{"id": 454, "sentence": "You stay the hell out of it .", "reason": "This sentence does not depict an agent causing an object's movement. The verb 'stay' indicates remaining in a state rather than moving something, and 'the hell' functions as an intensifier, not as an object that is being moved.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 136, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because while 'stomp' suggests forceful action, it does not indicate a physical movement of 'we' towards a destination. The phrase 'at home' indicates the location of the action rather than a direction of movement.", "label": "false"}
+```

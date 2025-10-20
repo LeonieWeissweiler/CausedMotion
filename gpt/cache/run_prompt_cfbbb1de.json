@@ -1,0 +1,5 @@
+0.0035535500000000004
+0.007107100000000001
+```
+{"id": 149, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because while the sentence has the required syntactic structure, gossiping is a figurative act of spreading information rather than causing literal physical movement of the object 'it' toward 'others'.", "label": "false"}
+```

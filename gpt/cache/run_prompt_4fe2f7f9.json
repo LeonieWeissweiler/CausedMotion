@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because chipping a tooth does not involve the tooth moving to a different location; it describes a change in the tooth's condition, not a motion in space.", "label": "false"}
+```

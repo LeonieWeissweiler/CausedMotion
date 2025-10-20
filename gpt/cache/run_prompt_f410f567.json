@@ -1,0 +1,4 @@
+0.00033585
+```jsonl
+{"id": 483, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This is a negative example because while the subject is attempting to get out of bed, 'out of bed' refers to a state rather than a movement to a physical location. The action of struggling does not result in a literal motion of the direct object 'myself' in the prescribed direction.", "label": "false"}
+```

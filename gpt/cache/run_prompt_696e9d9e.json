@@ -1,0 +1,4 @@
+0.00032767500000000004
+```jsonl
+{"id": 345, "sentence": "how can i center it to the middle of the main towers base ?", "reason": "This is a negative example because 'centering' it does not imply actual motion; it refers to positioning something at the center, not to moving it physically to that location.", "label": "false"}
+```

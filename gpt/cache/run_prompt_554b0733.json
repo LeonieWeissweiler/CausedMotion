@@ -1,0 +1,5 @@
+0.004320800000000001
+0.008641600000000003
+```
+{"id": 369, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This sentence does not illustrate a caused-motion construction because 'hospitalized' here refers to being admitted to a hospital due to drinking, and the prepositional phrase 'through drinking' indicates the cause rather than a literal physical movement to a destination.", "label": "false"}
+```

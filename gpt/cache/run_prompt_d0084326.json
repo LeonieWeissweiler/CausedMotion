@@ -1,0 +1,5 @@
+0.000333075
+0.00066615
+```jsonl
+{"id": 45, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "This is a negative example because 'bubble them' does not indicate a literal motion towards a physical location; it refers to a protective action without movement in a physical space.", "label": false}
+```

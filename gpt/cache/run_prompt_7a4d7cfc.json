@@ -1,0 +1,5 @@
+0.0031152000000000003
+0.0062304000000000005
+```
+{"id": "227", "sentence": "The resulting explosion would rain radioactive debris over a wide area .", "reason": "This is a positive instance because the explosion (agent) causes the debris (object) to move (rain) over the area, which is a literal physical motion.", "label": "true"}
+```

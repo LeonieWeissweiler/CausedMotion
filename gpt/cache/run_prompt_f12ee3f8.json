@@ -1,0 +1,5 @@
+0.00033202499999999995
+0.0006640499999999999
+```jsonl
+{"id": 358, "sentence": "And they blast music in your ear the entire time .", "reason": "This is a negative example because the music is not moving into the ear; it is simply being played at a volume that can be heard. The verb 'blast' refers to the intensity of sound, not to a physical motion of the music into a destination.", "label": "false"}
+```

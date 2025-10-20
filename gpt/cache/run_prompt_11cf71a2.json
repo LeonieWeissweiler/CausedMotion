@@ -1,0 +1,4 @@
+0.00034155
+```jsonl
+{"id": 493, "sentence": "The prices are propped up by huge cartels ( DeBeers is the largest company ) that buy up every rock that sees the light of day and they trickle them out to the public to keep supply down .", "reason": "This is a positive example because the verb 'trickle' indicates that the items (rocks) are being caused to move out to the public, suggesting a literal motion rather than a state or metaphorical meaning.", "label": "true"}
+```

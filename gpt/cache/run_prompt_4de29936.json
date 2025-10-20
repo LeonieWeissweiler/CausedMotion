@@ -1,0 +1,9 @@
+0.00043597499999999996
+0.0008719499999999999
+```jsonl
+{"id": 51, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack .", "reason": "This is a negative example because foraging does not indicate that the apples are moving from the orchard; it simply suggests that the act of collecting is happening.", "label": "false"}
+{"id": 478, "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .", "reason": "This is a positive example because the action of chipping implies that a piece is physically being removed from the rock, indicating movement.", "label": "true"}
+{"id": 444, "sentence": "The crates are heavy , but she manages to budge them out of the way ...", "reason": "This is a positive example because 'budge' indicates causing the crates to move out of their initial position, fulfilling the caused-motion construction.", "label": "true"}
+{"id": 148, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because frowning indicates a facial expression rather than the physical movement of the eyebrows or changing their position.", "label": "false"}
+{"id": 395, "sentence": "I tapped my dentist on the arm until I had his full attention , then very seriously whispered \" you 're so gorgeous \" to him as I drooled blood down my chin .", "reason": "This is a positive example because the 'blood' is physically moving down the 'chin', indicating a literal motion caused by the act of drooling.", "label": "true"}
+```

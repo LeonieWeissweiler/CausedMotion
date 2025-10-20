@@ -1,0 +1,4 @@
+0.000294
+```jsonl
+{"id": 374, "sentence": "Use the laser rifle to blast them from a distance .", "reason": "This is a negative example because the verb 'blast' suggests a damaging action but does not imply that 'they' (the direct object) is moving towards a specific location; rather, it just describes an action performed from a distance.", "label": "false"}
+```

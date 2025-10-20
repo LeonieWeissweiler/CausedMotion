@@ -1,0 +1,5 @@
+0.000328275
+0.00065655
+```jsonl
+{"id": 372, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This is a negative example because the smoke is not moving to a different location; it is produced in the act of burping but does not represent motion towards a destination.", "label": "false"}
+```

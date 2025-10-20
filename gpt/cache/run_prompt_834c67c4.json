@@ -1,0 +1,13 @@
+0.000318975
+```jsonl
+{"id": 430, "sentence": "From squaring the thing inside the brackets .", "reason": "This is a negative example because 'squaring' does not involve the movement of the 'thing' to a new location, rather it refers to a mathematical operation without any physical movement.", "label": "false"}
+{"id": 381, "sentence": "She overheated it in the microwave , forgot it and left to go to the store .", "reason": "This is a negative example as 'overheated' describes a change in state rather than movement to a new location, and there is no physical action of moving 'it' out of the microwave mentioned.", "label": "false"}
+{"id": 284, "sentence": "Lysol bowl cleaner will rust it within 30 minutes .", "reason": "This is a negative example because 'rust' indicates a process of degradation rather than physical movement of 'it' to a different location.", "label": "false"}
+{"id": 146, "sentence": "He stomped his foot through the guy 's face .", "reason": "This is a positive example because 'stomped' implies that his foot is being moved forcefully through the guy's face, which depicts literal motion.", "label": "true"}
+{"id": 451, "sentence": "They trickle them onto the market to their keep value high .", "reason": "This is a positive example because 'trickle' suggests that 'them' (the products) are being moved onto the market, indicating motion in a literal sense.", "label": "true"}
+{"id": 66, "sentence": "Corruption rots a country from the inside", "reason": "This is a negative example as 'rots' refers to a gradual decay process rather than moving the country to a different location.", "label": "false"}
+{"id": 403, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "This is a positive example because 'drool' indicates the motion of 'it' (the liquid) moving onto the keyboard, showing clear caused motion.", "label": "true"}
+{"id": 133, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a negative example because 'shuddered' describes a reflexive action and does not imply actual movement of 'self' from one location to another.", "label": "false"}
+{"id": 144, "sentence": "Stomp it down the drain", "reason": "This is a positive example because 'stomp' explicitly suggests that 'it' is being moved down the drain, depicting clear motion.", "label": "true"}
+{"id": 171, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This is a negative example because 'chug' does not indicate the movement of the beer itself to a new location; it refers to the act of drinking without specifying literal motion.", "label": "false"}
+```

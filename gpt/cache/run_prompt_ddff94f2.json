@@ -1,0 +1,4 @@
+0.0002961
+```jsonl
+{"id": 3, "sentence": "People were giving dirty looks , even staring me down a street , and mumbling as I walked past them .", "reason": "This is a negative example because while people are staring down the street, the action does not involve moving the direct object 'I' in any direction; it only indicates where the gazes are directed.", "label": "false"}
+```

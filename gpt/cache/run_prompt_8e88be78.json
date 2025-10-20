@@ -1,0 +1,5 @@
+0.0003294
+0.0006588
+```jsonl
+{"id": 289, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because calibrating does not involve a physical movement of the direct object 'it' towards the prepositional object 'liking'; instead, it indicates adjusting settings or parameters.", "label": false}
+```

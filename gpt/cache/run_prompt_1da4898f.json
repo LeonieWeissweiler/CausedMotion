@@ -1,0 +1,5 @@
+0.000329025
+0.00065805
+```jsonl
+{"id": 429, "sentence": "I wired them in parallel .", "reason": "This is a negative example because 'in parallel' describes the configuration and not a physical location or movement. The sentence does not indicate that 'they' are being moved to a specific location, but rather that they are being arranged in a certain way.", "label": "false"}
+```

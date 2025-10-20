@@ -1,0 +1,4 @@
+0.00029595
+```jsonl
+{"id": 183, "sentence": "God uses the tough times to conform us to His image .", "reason": "This is a negative example because 'conform' in this context refers to a change in state or identity rather than a physical motion towards a destination. The direct object 'we' is not literally moving to a physical location, but rather being changed or shaped.", "label": "false"}
+```

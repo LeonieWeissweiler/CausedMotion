@@ -1,0 +1,13 @@
+0.000498525
+```jsonl
+{"id": 300, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because 'calibrate it to your liking' does not involve moving the picture to a physical location; it refers to adjusting settings.", "label": "false"}
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a positive example because having someone wail a baseball at your leg indicates that the baseball is being thrown in that direction, causing it to move.", "label": "true"}
+{"id": 307, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because 'replicated it from scratch' describes the creation of something and does not involve the literal movement of an object.", "label": "false"}
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because 'chatting the ears off' is a metaphorical expression and does not involve actual physical movement of ears.", "label": "false"}
+{"id": 60, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This is a negative example since 'react the molecule under basic conditions' refers to a chemical process without any actual movement of the molecule being implied.", "label": "false"}
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because 'crumbling a brick' refers to the deterioration of the wall rather than the movement of the brick to a different location.", "label": "false"}
+{"id": 432, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factor that into their decision' describes a process of consideration and does not involve the movement of any object.", "label": "false"}
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because 'poop my pants over this' is a colloquial expression and does not depict a literal movement of the pants.", "label": "false"}
+{"id": 392, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because 'dribbled it into the net' indicates that the object is being physically moved into the net.", "label": "true"}
+{"id": 386, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a positive example because 'burp alcohol into your mouth' implies the actual movement of alcohol into the mouth.", "label": "true"}
+```

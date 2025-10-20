@@ -1,0 +1,5 @@
+0.004156900000000001
+0.008313800000000001
+```json
+{"id": 231, "sentence": "American also does this annoying thing where they train their pilots to hold the flare a bit too long and stall the plane onto the ground.", "reason": "The sentence describes an action where pilots are trained to stall the plane onto the ground, meaning they deliberately cause the plane to move toward the ground. This satisfies the criteria of the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0037548500000000005
+0.007509700000000001
+```
+{"id": 467, "sentence": "I thinned it out to the same consistency as paint and even used a paint pallet .", "reason": "This sentence describes changing the state or property of 'it' rather than causing it to physically move from one location to another. The prepositional phrase 'to the same consistency' does not indicate a spatial destination but rather a change in character, so it is not a literal caused-motion construction.", "label": "false"}
+```

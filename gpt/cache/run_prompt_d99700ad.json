@@ -1,0 +1,5 @@
+0.0043945
+0.008789
+```json
+{"id": 358, "sentence": "And they blast music in your ear the entire time .", "reason": "This sentence is negative because 'blast' here means to play loud music, and 'in your ear' describes where the sound is received rather than indicating a physical movement caused by the agent.", "label": "false"}
+```

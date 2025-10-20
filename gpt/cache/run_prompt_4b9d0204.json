@@ -1,0 +1,5 @@
+0.004044150000000001
+0.008088300000000001
+```
+{"id": "336", "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This sentence qualifies as a caused-motion construction because the contact lens (agent) is moving itself (direct object) into a specific position (prepositional phrase). The verb 'center' indicates that the lens causes itself to move into the correct position, fulfilling the definition of literal, physical movement.", "label": "true"}
+```

@@ -1,0 +1,8 @@
+0.0003894
+```jsonl
+{"id": 314, "sentence": "I fired one bullet which crit him , shocking him onto the ground where he flopped around until he was dead .", "reason": "This is a positive example because the act of shocking him caused him to move onto the ground.", "label": "true"}
+{"id": 358, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because 'weeped oil' does not imply movement towards a destination; it indicates the oil leaking, not moving to a specific location.", "label": "false"}
+{"id": 159, "sentence": "It is important to note that that piece was a work of Fiction Chicago writer Rebecca Makkai bring us the story of a reality television producer attempting to gossip love into existence — and just how complicated that gets .", "reason": "This is a negative example because 'gossip love into existence' suggests a metaphorical action rather than a literal motion of love towards a defined location.", "label": "false"}
+{"id": 102, "sentence": "Sulla was the first man to march an army on Rome , to get his way .", "reason": "This is a positive example because Sulla marching an army implies that the army is being moved towards Rome.", "label": "true"}
+{"id": 312, "sentence": "I inferred that from your comment .", "reason": "This is a negative example because inferring does not involve a physical object moving to a physical location; it is a cognitive action.", "label": "false"}
+```

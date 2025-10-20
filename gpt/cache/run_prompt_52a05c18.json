@@ -1,0 +1,5 @@
+0.00032204999999999994
+```jsonl
+{"id": 469, "sentence": "" Just so , " he nods his agreement over the spirit of the quote , yet remains contentious of its usage , " But this- what 're the chances ?", "reason": "This is a negative example because nodding is a gesture of agreement and does not involve physical motion of the direct object (agreement) in a spatial direction.", "label": "false"}
+{"id": 488, "sentence": "Probably something like " You should drool the beer out of your mouth onto your shirt bro "", "reason": "This is a positive example because the act of drooling causes the beer to move from the mouth onto the shirt, which is a literal motion.", "label": "true"}
+```

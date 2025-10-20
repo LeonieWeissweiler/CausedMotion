@@ -1,0 +1,4 @@
+0.000325575
+```jsonl
+{"id": 99, "sentence": "Let 's march it down the field", "reason": "This is a positive example because the verb 'march' indicates that 'it' is being caused to move in the direction specified by the prepositional phrase 'down the field'.", "label": true}
+```

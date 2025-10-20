@@ -1,0 +1,5 @@
+0.0003363
+0.0006726
+```jsonl
+{"id": 315, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a negative example because the verb 'disband' does not indicate physical movement of the peasants to a new location; instead, it refers to the act of dissolving or breaking up a group, which does not involve a literal motion to 'in' a city.", "label": "false"}
+```

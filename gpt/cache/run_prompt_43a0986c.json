@@ -1,0 +1,5 @@
+0.00032895
+0.0006579
+```jsonl
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because 'to the court' is not a physical location where 'it' is being moved; rather, it indicates the act of seeking a decision or judgment, which does not involve literal motion.", "label": "false"}
+```

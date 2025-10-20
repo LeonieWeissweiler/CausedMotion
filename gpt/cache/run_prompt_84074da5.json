@@ -1,0 +1,54 @@
+0.01778125
+0.0355625
+```jsonl
+{"id": 482, "reason": "This is a positive example because the vibration causes the phone to move off the table.", "label": true}
+{"id": 492, "reason": "This is a positive example because wiring the money causes it to move out of the account.", "label": true}
+{"id": 172, "reason": "This is a negative example because 'on the spot' is describing the manner of action, not a physical movement.", "label": false}
+{"id": 390, "reason": "This is a negative example because 'witch off the island' is metaphorical, not literal movement.", "label": false}
+{"id": 110, "reason": "This is a negative example because the flouting of the law represents breaking rules, not a physical motion.", "label": false}
+{"id": 79, "reason": "This is a negative example because 'squat them into oblivion' refers to a metaphorical action, not literal movement.", "label": false}
+{"id": 466, "reason": "This is a negative example because 'legislate out of existence' is metaphorical and doesn't describe physical movement.", "label": false}
+{"id": 174, "reason": "This is a negative example because 'chugging at the party' does not describe a physical movement of the beer.", "label": false}
+{"id": 485, "reason": "This is a positive example because blasting them out of the sky involves a movement of physical objects.", "label": true}
+{"id": 357, "reason": "This is a negative example because 'partnering him in defense' refers to a role or relationship, not a physical movement.", "label": false}
+{"id": 81, "reason": "This is a negative example because 'squatting under guidance' does not involve a physical motion of the bar due to the action described.", "label": false}
+{"id": 412, "reason": "This is a positive example because spiraling the rope across the front involves physical movement of the rope.", "label": true}
+{"id": 388, "reason": "This is a positive example because the coke is physically moving through the nose.", "label": true}
+{"id": 3, "reason": "This is a negative example because 'staring me down a street' is metaphorical and does not involve a physical motion of the subject.", "label": false}
+{"id": 445, "reason": "This is a positive example because trickling water into his mouth involves physical movement of the water.", "label": true}
+{"id": 414, "reason": "This is a negative example because spiraling the tongue does not involve a change of location of the tongue.", "label": false}
+{"id": 142, "reason": "This is a positive example because stomping them into the ground involves the objects being moved into the ground.", "label": true}
+{"id": 301, "reason": "This is a negative example because constraining oneself to a genre refers to adhering to a category, not physical movement.", "label": false}
+{"id": 229, "reason": "This is a negative example because 'raining goldfish' describes their location within a shopping center, but no directed motion into it.", "label": false}
+{"id": 112, "reason": "This is a positive example because craning a piano to the upper floors involves moving the piano physically.", "label": true}
+{"id": 214, "reason": "This is a positive example because abducting children into a van involves physically moving them into the van.", "label": true}
+{"id": 488, "reason": "This is a positive example because drooling beer out of the mouth involves the beer physically moving.", "label": true}
+{"id": 359, "reason": "This is a negative example because 'weeping tears at the end' describes an emotion, not a movement of tears in a specific direction.", "label": false}
+{"id": 332, "reason": "This is a negative example because 'stationing troops in countries' describes their placement, not movement caused by an agent.", "label": false}
+{"id": 366, "reason": "This is a negative example because meditating into a trance involves a mental state, not physical movement.", "label": false}
+{"id": 101, "reason": "This is a positive example because marching them through the desert involves physical movement through the desert.", "label": true}
+{"id": 287, "reason": "This is a negative example because embroidering a flower over something does not describe a movement of the flower.", "label": false}
+{"id": 13, "reason": "This is a positive example because pitching something off a cliff involves physically moving it off the cliff.", "label": true}
+{"id": 308, "reason": "This is a negative example because coding them into the game describes integration, not physical movement.", "label": false}
+{"id": 258, "reason": "This is a negative example because certifying someone in a state is about qualification, not physical motion.", "label": false}
+{"id": 119, "reason": "This is a positive example because dangling it on a string involves physical movement on the string.", "label": true}
+{"id": 111, "reason": "This is a positive example because craning something into place involves physically moving it into place.", "label": true}
+{"id": 47, "reason": "This is a negative example because bubbling them at a time refers to protection, not to physical movement.", "label": false}
+{"id": 15, "reason": "This is a negative example because wandering the city streets does not involve an agent causing movement of the streets.", "label": false}
+{"id": 16, "reason": "This is a positive example because wandering the butt into a land evidence vault involves a physical motion.", "label": true}
+{"id": 216, "reason": "This is a positive example because abducting someone into a van involves physical movement into the van.", "label": true}
+{"id": 302, "reason": "This is a negative example because deriving pleasure from something represents an emotional state, not physical movement.", "label": false}
+{"id": 44, "reason": "This is a positive example because bubbling air through something involves the movement of air.", "label": true}
+{"id": 279, "reason": "This is a negative example because cheerleading into war is metaphorical and does not describe physical movement.", "label": false}
+{"id": 456, "reason": "This is a positive example because bubbling CO2 out of the airlock involves physical movement.", "label": true}
+{"id": 498, "reason": "This is a negative example because 'nipping faces through bars' does not involve the movement of the faces or bars.", "label": false}
+{"id": 346, "reason": "This is a negative example because centering yourself in the moment refers to a mental state, not physical movement.", "label": false}
+{"id": 52, "reason": "This is a negative example because inclining them to different behavior is metaphorical and does not involve physical motion.", "label": false}
+{"id": 377, "reason": "This is a positive example because blasting people off ledges involves physically moving the people off the ledge.", "label": true}
+{"id": 71, "reason": "This is a negative example because 'rotting my brain through my eyeballs' is metaphorical and does not describe physical movement.", "label": false}
+{"id": 114, "reason": "This is a negative example because priming something in black refers to application, not motion.", "label": false}
+{"id": 125, "reason": "This is a negative example because wailing it on the guitar refers to playing an instrument, not physical motion.", "label": false}
+{"id": 140, "reason": "This is a negative example because nodding a head within seconds refers to time, not physical movement caused by another agent.", "label": false}
+{"id": 379, "reason": "This is a negative example because hospitalizing oneself into a mental hospital refers to a metaphorical transition, not a physical movement.", "label": false}
+{"id": 12, "reason": "This is a negative example because pitching an idea from that angle refers to a perspective, not physical movement.", "label": false}
+```

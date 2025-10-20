@@ -1,0 +1,10 @@
+0.00404745
+0.0080949
+```json
+{
+  "id": 475,
+  "sentence": "Probably something like \"You should drool the beer out of your mouth onto your shirt bro\"",
+  "reason": "This sentence describes an agent causing the beer (direct object) to move out of the mouth (prepositional phrase) as a result of drooling. The action clearly causes a literal movement of the beer from one location to another, fitting the criteria for a caused-motion construction.",
+  "label": "true"
+}
+```

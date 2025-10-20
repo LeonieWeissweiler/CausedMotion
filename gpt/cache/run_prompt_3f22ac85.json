@@ -1,0 +1,54 @@
+0.0175593
+0.0351186
+```
+{"id": 1198, "label": "false", "reason": "The verb 'lecture' in this sentence is used in a figurative, communicative sense rather than causing any literal physical motion of the object."}
+{"id": 3062, "label": "true", "reason": "The kid 'backpedaled himself in a corner', which is a literal physical movement initiated by the agent (himself) and directed toward a location."}
+{"id": 3376, "label": "false", "reason": "Bathing is an action of cleaning; although it involves the verb 'bath', it does not cause the object to physically move in a directional, literal sense."}
+{"id": 3979, "label": "false", "reason": "The verb 'crossbreed' refers to a genetic mixing process, not to causing physical motion according to a directional prepositional phrase."}
+{"id": 3340, "label": "false", "reason": "The sentence features 'apologise', a communicative act, without any implication of causing the object to move."}
+{"id": 3567, "label": "false", "reason": "Even though 'stump' is used, it figuratively means to best or confound someone in a debate, not causing any literal physical movement."}
+{"id": 3835, "label": "true", "reason": "The sentence describes a user expelling gas into a drive—this is a literal physical movement of the gas directed into a specific container."}
+{"id": 2836, "label": "false", "reason": "The verb 'grumble' relates to speaking in a particular language; no physical movement of the direct object occurs."}
+{"id": 1807, "label": "false", "reason": "The verb 'swelter' here is used as part of a title, and the phrase does not indicate a literal motion of the direct object."}
+{"id": 2048, "label": "false", "reason": "The phrase 'agree to strongly disagree swaps' is idiomatic and involves opinions rather than causing physical movement."}
+{"id": 355, "label": "false", "reason": "Though it mentions 'chocked herself on my big fat cock', this is describing an injury and not a literal caused-motion construction as defined."}
+{"id": 702, "label": "true", "reason": "The verb 'bolt' indicates a forceful, literal movement (fastening or moving an object) through a designated path—the stake hole."}
+{"id": 3250, "label": "false", "reason": "The verb 'procreate' does not involve causing a direct object to move along a literal physical path."}
+{"id": 1053, "label": "false", "reason": "Although 'fuming' is used, it is metaphorical here. The war is not being physically moved; the term is used figuratively."}
+{"id": 2846, "label": "false", "reason": "The expression 'buddy her to Kana' is an informal directive but does not clearly indicate that the subject is causing the object to physically move along a spatial path."}
+{"id": 1153, "label": "false", "reason": "The verb 'cc' refers to carbon copying in communication, not causing any literal physical motion."}
+{"id": 537, "label": "false", "reason": "While the phrase 'drifted me towards it' hints at movement, it is used metaphorically regarding influence rather than literal bodily motion."}
+{"id": 3363, "label": "false", "reason": "The verb 'bask' does not indicate that the agent is causing the object to move; it refers to enjoying warmth or a particular state."}
+{"id": 1149, "label": "false", "reason": "Again, 'cc' is used in the context of copying someone on a message—it does not involve any literal physical motion."}
+{"id": 1459, "label": "false", "reason": "The verb 'prosper' is used to imply causing success or growth in a metaphorical sense, not a literal movement of the object."}
+{"id": 3372, "label": "false", "reason": "The verb 'ideate' refers to generating ideas and is not associated with a literal physical relocation of the object."}
+{"id": 3860, "label": "false", "reason": "Although the sentence involves movement in describing gameplay, 'linger' refers to staying in a location rather than causing the direct object to move along a path."}
+{"id": 3734, "label": "false", "reason": "Modernizing someone does not involve causing them to physically move; the preposition 'into' here marks a transformation, not a literal trajectory."}
+{"id": 2959, "label": "false", "reason": "Packaging an object into a file is a process of grouping or bundling rather than moving the object along a physical path."}
+{"id": 569, "label": "false", "reason": "The verb 'prearrange' in the context of marriage does not involve causing any literal physical movement of the direct object."}
+{"id": 478, "label": "false", "reason": "To 'cluster them near me' is a tactical positioning in a game context and, while it involves grouping, it is not clearly a transmission of the object along a directional path."}
+{"id": 1675, "label": "false", "reason": "The verb 'munch' describes breaking food into pieces via chewing rather than physically moving the object from one place to another along a specified path."}
+{"id": 72, "label": "false", "reason": "The verb 'indenture' deals with binding obligations and is metaphorical here (even with the preposition 'on'), not causing literal physical motion."}
+{"id": 2131, "label": "true", "reason": "The command 'Bank it off the wall' suggests a literal movement of an object (likely a ball) off a wall in a physical, directed manner."}
+{"id": 1290, "label": "false", "reason": "The verbs 'brand and slate' are used figuratively here and do not indicate that the agent is causing any literal physical movement."}
+{"id": 2790, "label": "false", "reason": "While 'testify people into belief' uses 'into' to indicate a change of state, it is a metaphorical transformation rather than a literal movement."}
+{"id": 2164, "label": "true", "reason": "The verb 'boom' in this context is used to describe forcefully moving an object (such as a ball) into the endzone, a clear instance of literal, directed motion."}
+{"id": 4011, "label": "false", "reason": "The verb 'slice' here is used for cutting, and the phrase 'from ear to ear' describes extent rather than directional motion."}
+{"id": 1617, "label": "false", "reason": "The verb 'trounce' means to defeat and does not cause any literal physical movement of the object along a spatial path."}
+{"id": 3413, "label": "false", "reason": "The verb 'repent' is reflective and describes a change in attitude over time, not a physical movement of an object."}
+{"id": 1188, "label": "false", "reason": "Handcrafting something involves making or assembling it rather than causing its literal movement along a direction."}
+{"id": 1221, "label": "true", "reason": "The sentence 'We transition the ball from defense to attack' indicates a sports play where the ball is moved from one area to another, fulfilling the criteria for caused motion."}
+{"id": 3205, "label": "false", "reason": "The verb 'reword' is an act of phrasing or editing language, without any physical relocation of the direct object."}
+{"id": 1670, "label": "false", "reason": "The act of 'munching' here is about eating and does not involve causing physical movement along a spatial path."}
+{"id": 67, "label": "false", "reason": "The command 'indenture themselves into slavery' is metaphorical for binding someone legally or socially, not about physical movement."}
+{"id": 3312, "label": "false", "reason": "Although the sentence describes walking and a boy hollering, the verb 'holler' pertains to speaking; there is no caused physical motion of the direct object."}
+{"id": 3243, "label": "false", "reason": "While 'skyrocket' might imply a rapid increase, in this context it is used metaphorically to mean raising bail rather than causing a literal physical movement."}
+{"id": 3142, "label": "false", "reason": "The verb 'excel' is used to denote outperforming competitors; it does not involve the agent causing the direct object to move along a physical trajectory."}
+{"id": 3647, "label": "false", "reason": "Sanding something on a lathe involves machining or shaping an object, not causing it to move from one place to another along a directional path."}
+{"id": 557, "label": "false", "reason": "To 'plough money into it' is a metaphor for investing funds; the action does not involve a literal, physical movement of the money."}
+{"id": 3054, "label": "true", "reason": "The sentence 'I golfed someone over the Iron Keep bridge' describes a literal, physically directed action—using a golf-like action to propel someone over a bridge."}
+{"id": 1646, "label": "false", "reason": "The verb 'necessitate' in this context describes a requirement for change within society, not a literal physical movement of an object."}
+{"id": 2934, "label": "false", "reason": "Although 'compartmentalized' involves organization, it does not indicate that the agent caused the object to follow a literal physical path."}
+{"id": 775, "label": "false", "reason": "The verb 'ding' here is used in a figurative sense (to penalize), and there is no literal physical movement caused by the agent."}
+{"id": 3686, "label": "false", "reason": "The phrase 'toying the cables' implies manipulating or bundling them rather than causing them to move along a literal directional path."}
+```

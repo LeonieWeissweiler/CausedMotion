@@ -1,0 +1,5 @@
+0.000326325
+0.00065265
+```jsonl
+{"id": 326, "sentence": "We shall erect statues in your honor", "reason": "This is a negative example because while statues are being created ('erected'), they are not physically moving in or to 'honor', which is an abstract concept, not a physical location.", "label": "false"}
+```

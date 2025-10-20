@@ -1,0 +1,5 @@
+0.0034144000000000006
+0.006828800000000001
+```
+{"id": 396, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "This is a positive example because Jamal Crawford is intentionally causing the ball to move through the legs, which is a literal physical movement, meeting the criteria of a caused-motion construction.", "label": "true"}
+```

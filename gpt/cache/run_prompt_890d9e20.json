@@ -1,0 +1,54 @@
+0.01684375
+0.0336875
+```json
+{"id": 330, "sentence": "Tap the pencil icon in the top left corner .", "reason": "Tapping an icon does not cause the icon to physically move; it is more of an activation gesture.", "label": "false"}
+{"id": 334, "sentence": "he fucks her on the side ...", "reason": "Although the sentence describes a physical act, it does not involve causing an object to move along a specified spatial path.", "label": "false"}
+{"id": 610, "sentence": "and you clear it on your own .", "reason": "Clearing something does not involve causing its literal physical movement in a spatial direction.", "label": "false"}
+{"id": 626, "sentence": "i smoke weed on a daily basis", "reason": "Smoking weed is not a caused-motion construction; it does not involve moving an object through space.", "label": "false"}
+{"id": 463, "sentence": "Expand it to \" people \" .", "reason": "Expanding something into a category (or metaphorical form) is transformation rather than literal motion of an object.", "label": "false"}
+{"id": 239, "sentence": "I was out cycling last night and some young one started roaring abuse at me for nothing .", "reason": "Roaring abuse is verbal and does not involve causing an object to move spatially.", "label": "false"}
+{"id": 210, "sentence": "Did you bleed the air from the system ?", "reason": "Bleeding the air from the system implies causing the air (a physical object) to move from inside the system to outside, fitting the caused-motion construction.", "label": "true"}
+{"id": 467, "sentence": "Turn it into something", "reason": "Turning something in this context indicates transformation rather than causing a literal movement from one spatial location to another.", "label": "false"}
+{"id": 181, "sentence": "A vehicle not neighboring a black or white vehicle in the traffic jam .", "reason": "Neighboring describes a state of being adjacent and does not involve causing movement.", "label": "false"}
+{"id": 611, "sentence": "I understand it in a way .", "reason": "Understanding is a mental process and does not involve causing physical movement.", "label": "false"}
+{"id": 498, "sentence": "I employed people at minimum wage .", "reason": "Employment is not about causing physical movement of the people through space.", "label": "false"}
+{"id": 49, "sentence": "Both devastated me on the most basic and visceral levels", "reason": "Devastation here is emotional and does not involve the literal movement of an object.", "label": "false"}
+{"id": 539, "sentence": "I like it in game .", "reason": "Liking something pertains to preference and does not involve causing an object to move.", "label": "false"}
+{"id": 97, "sentence": "tweet it at him", "reason": "Tweeting does not involve physically moving the object; the prepositional phrase has a non-literal target.", "label": "false"}
+{"id": 208, "sentence": "Or dust it on top .", "reason": "Dusting here is an act of cleaning rather than causing the object to move along a path.", "label": "false"}
+{"id": 494, "sentence": "We can only really predict things on a macro scale .", "reason": "Predicting is about forecasting and does not involve causing movement.", "label": "false"}
+{"id": 419, "sentence": "Bid farewell to your friends !", "reason": "Bidding farewell is a metaphorical or social act and does not involve literal motion.", "label": "false"}
+{"id": 401, "sentence": "I detailed it in my post .", "reason": "Detailing an object in a post is an informative action, not inducing physical movement.", "label": "false"}
+{"id": 124, "sentence": "He hypnotized me in some way .", "reason": "Hypnotizing affects mental state and does not cause the object to physically move in space.", "label": "false"}
+{"id": 242, "sentence": "Or peck it to death .", "reason": "Pecking in this context is an action leading to death rather than a spatial movement of an object.", "label": "false"}
+{"id": 295, "sentence": "Do nt kid yourself on that one .", "reason": "Kidding oneself is a mental or social expression and does not entail literal movement.", "label": "false"}
+{"id": 292, "sentence": "Fit it into the schedule .", "reason": "Fitting something into a schedule is metaphorical organization rather than causing a physical movement.", "label": "false"}
+{"id": 545, "sentence": "I 'd please you in every way .", "reason": "Pleasing someone is about satisfaction and does not involve moving an object in space.", "label": "false"}
+{"id": 559, "sentence": "Heat it in the microwave", "reason": "Heating does not cause the object to move from one place to another; it changes its temperature.", "label": "false"}
+{"id": 465, "sentence": "I wrote it in 2 ways .", "reason": "Writing in different ways is a methodological approach and does not involve physical displacement.", "label": "false"}
+{"id": 109, "sentence": "Rediscovering America on the Appalachian Trail", "reason": "Rediscovering is about perception and experience, not causing a physical object to move in space.", "label": "false"}
+{"id": 483, "sentence": "link me to it", "reason": "Linking in this context connects items conceptually rather than causing physical motion of an object.", "label": "false"}
+{"id": 342, "sentence": "It gets to negotiate prices on our behalf .", "reason": "Negotiating prices is a figurative action without any literal spatial movement of an object.", "label": "false"}
+{"id": 550, "sentence": "Flip it in the air .", "reason": "Flipping involves causing the object to move (rotate or change position) through the air, which is a literal movement.", "label": "true"}
+{"id": 121, "sentence": "Enslave them to the will of Sauron .", "reason": "Enslavement here is metaphorical for control and does not involve a literal displacement of the object.", "label": "false"}
+{"id": 263, "sentence": "I manage it in two ways .", "reason": "Managing something describes control or oversight rather than causing physical movement.", "label": "false"}
+{"id": 439, "sentence": "The market supplies it to people who want it .", "reason": "Supplying is about transfer of goods conceptually and does not describe the physical motion of an object in space.", "label": "false"}
+{"id": 169, "sentence": "You can bridge it to your own router though .", "reason": "Bridging in this context refers to establishing a network connection, not causing a physical movement.", "label": "false"}
+{"id": 16, "sentence": "Publish it on a website .", "reason": "Publishing is an act of making content available, not a literal movement of an object in physical space.", "label": "false"}
+{"id": 34, "sentence": "A new era in not concealing your face in public ?", "reason": "Concealing one's face is a state or action related to appearance, not the spatial movement of a literal object.", "label": "false"}
+{"id": 443, "sentence": "Memorized it in 7th grade .", "reason": "Memorization is a mental process and does not involve the literal movement of an object.", "label": "false"}
+{"id": 632, "sentence": "They interpret it from their perspective .", "reason": "Interpreting is a cognitive process and does not result in causing an object to move physically.", "label": "false"}
+{"id": 562, "sentence": "To speed you on your way", "reason": "The verb 'speed' in this context implies causing someone to move faster along a path, fitting the caused-motion construction.", "label": "true"}
+{"id": 362, "sentence": "that casts them in bad light .", "reason": "Casting in this sentence is used metaphorically to describe causing a negative impression, not literal movement.", "label": "false"}
+{"id": 36, "sentence": "Wait til Nintendo reintroduces it to the world !", "reason": "Reintroducing something here is about making it available again rather than moving it from one place to another.", "label": "false"}
+{"id": 520, "sentence": "do octorine core heal you from item damages ?", "reason": "Healing concerns restoration of health and does not involve literally moving an object in space.", "label": "false"}
+{"id": 538, "sentence": "so he shaped it in a way", "reason": "Shaping an object involves altering its form rather than causing it to move along a direction.", "label": "false"}
+{"id": 523, "sentence": "Just shift it to the right", "reason": "Shifting an object implies causing it to move from its current location to a new one (to the right), which fits the construction.", "label": "true"}
+{"id": 528, "sentence": "offended me on a deep level .", "reason": "Offending someone is an emotional or social reaction and does not involve physical movement.", "label": "false"}
+{"id": 283, "sentence": "Split it into parts .", "reason": "Splitting involves dividing an object rather than causing it to move along a spatial trajectory.", "label": "false"}
+{"id": 301, "sentence": "forgot something in the car .", "reason": "Forgetting something does not involve causing that object to move physically.", "label": "false"}
+{"id": 10, "sentence": "but they designed it in a silly way", "reason": "Designing refers to creating or planning rather than physically moving an object.", "label": "false"}
+{"id": 173, "sentence": "Frustrates me to no end", "reason": "Frustration is an emotional reaction and does not involve literal spatial movement.", "label": "false"}
+{"id": 563, "sentence": "Isolating you from friends ?", "reason": "Isolation here describes separation in a social sense, not a literal movement of the object in space.", "label": "false"}
+{"id": 115, "sentence": "Curve it into your arch shape ( sort of ) .", "reason": "Curving an object is about changing its shape rather than causing it to move from one location to another.", "label": "false"}
+```

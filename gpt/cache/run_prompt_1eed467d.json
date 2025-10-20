@@ -1,0 +1,5 @@
+0.0033055
+0.006611
+```
+{"id": 55, "sentence": "I believe they foraged it into extinction .", "reason": "This sentence uses 'extinction' as the endpoint, which is a state or condition rather than a physical location. The foraging action does not cause literal movement of 'it' into a spatial destination, but rather a change in state, so it does not qualify as a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003369
+0.0006738
+```jsonl
+{"id": 19, "sentence": "Supposedly \" Fixed units getting stuck if you embark them on ships . ", "reason": "This is a negative example because although the verb 'embark' suggests that something is being placed on ships, the direct object 'they' are not actually moving in a physical sense; rather, 'embark' refers to a process of getting on a vehicle, which doesn't imply a literal movement to a destination.", "label": "false"}
+```

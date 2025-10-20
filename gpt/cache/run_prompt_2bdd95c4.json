@@ -1,0 +1,4 @@
+0.00028822499999999997
+```jsonl
+{"id": 107, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a positive example because the subject is causing themselves to move to the bathroom, indicating a literal motion.", "label": "true"}
+```

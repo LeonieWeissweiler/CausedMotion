@@ -1,0 +1,4 @@
+0.00032565
+```jsonl
+{"id": 190, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "This is a positive example because the act of crumbling causes the hash to move onto the tobacco.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00033675
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a negative example because while the air is being described as moving out of the ball, it is not a literal instance of caused motion in the same way as a solid object would move. The action of dribbling is not causing the air to move as a physical object; instead, it is a state of the ball losing air.", "label": "false"}
+```

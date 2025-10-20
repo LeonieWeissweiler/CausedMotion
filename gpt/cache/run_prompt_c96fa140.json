@@ -1,0 +1,4 @@
+0.000333975
+```jsonl
+{"id": 340, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "This is a negative example because while 'baptizing' implies a change of state or association, it does not involve the physical movement of the direct object 'people' into the 'church' as a literal motion. Rather, it refers to a ritual act without a physical relocation.", "label": false}
+```

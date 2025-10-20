@@ -1,0 +1,4 @@
+0.000332325
+```jsonl
+{"id": 309, "sentence": "Only because it thins your deck to 56 cards", "reason": "This is a negative example because 'thinning' refers to making the deck contain fewer cards but does not imply any physical movement of the deck itself towards the cards or anywhere else. The 'to' is not indicating motion but rather a resulting state of the deck.", "label": "false"}
+```

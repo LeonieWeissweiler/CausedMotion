@@ -1,0 +1,5 @@
+0.00033524999999999994
+0.0006704999999999999
+```jsonl
+{"id": 54, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "This is a positive example because foraging 'it' off the ground indicates that 'it' is physically moving from the ground.", "label": true}
+```

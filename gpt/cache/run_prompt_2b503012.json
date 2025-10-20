@@ -1,0 +1,9 @@
+0.00045059999999999995
+0.0009011999999999999
+```jsonl
+{"id": 402, "sentence": "The developers may argue that interjecting would only spiral this in the wrong direction, but receiving nothing from Blizzard's end has been exhausting as a player who enjoys competitive PvP.", "reason": "This is a negative example because 'spiral' in this context refers to a metaphorical direction rather than a literal movement of the direct object, 'this'.", "label": "false"}
+{"id": 48, "sentence": "now how do we bubble this up the corp ladders?", "reason": "This is a negative example because 'bubble this up' is a metaphorical expression and does not involve the literal movement of the direct object 'this' to a physical location.", "label": "false"}
+{"id": 104, "sentence": "He just has to crane his neck at the right angle.", "reason": "This is a negative example because while the neck is moving, it does not move to a specific destination; rather, it is adjusting its position, which does not qualify as a caused-motion construction.", "label": "false"}
+{"id": 206, "sentence": "When they abduct her at gunpoint, they inform her that they don't kill women and children.", "reason": "This is a positive example because 'abduct' denotes a literal movement of the direct object 'her' from one location to another, specifically taken at gunpoint.", "label": "true"}
+{"id": 247, "sentence": "No one authorised airstrikes on Libya, there was no chance for gaddafi to defend himself, and I think Putin doesn't like that America can seemingly set up a few pieces, take advantage of a foreign situation and make the country tear itself apart from the inside out.", "reason": "This is a negative example because 'authorise airstrikes' refers to a decision rather than a literal motion of the direct object 'airstrike' to a destination.", "label": "false"}
+```

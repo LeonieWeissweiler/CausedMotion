@@ -1,0 +1,4 @@
+0.00033974999999999994
+```jsonl
+{"id": 56, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "This is a negative example because 'forage it off the ground' does not imply that 'it' is moving; instead, it suggests an action of gathering rather than causing movement towards a destination.", "label": "false"}
+```

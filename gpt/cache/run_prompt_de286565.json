@@ -1,0 +1,53 @@
+0.000735975
+```jsonl
+{"id": 442, "sentence": "wire it through holes", "reason": "The sentence suggests an agent electrically connecting an object (wire) through a location (holes), indicating literal motion.", "label": "true"}
+{"id": 311, "sentence": "polarize people into camp", "reason": "Polarizing implies causing people to move to a specific ideological location (camp), indicating motion.", "label": "true"}
+{"id": 36, "sentence": "bewitched me into bed", "reason": "Suggests causing someone to move to a location (bed), indicating a literal movement resultant from an agent's action.", "label": "true"}
+{"id": 331, "sentence": "progressing you on path", "reason": "To progress implies causing someone to move forward on a designated path, indicating motion.", "label": "true"}
+{"id": 349, "sentence": "center ball towards net", "reason": "Indicates causing the ball to move in the direction of the net, showing literal motion.", "label": "true"}
+{"id": 472, "sentence": "gossip you out of town", "reason": "Gossiping is portrayed as causing someone to leave the town, which entails motion.", "label": "true"}
+{"id": 136, "sentence": "nod head at you", "reason": "Nodding does not cause a direct motion of the object defined in the prepositional phrase; it's more of a reaction, not a cause.", "label": "false"}
+{"id": 343, "sentence": "divorced yourself from reality", "reason": "Divorce here is metaphorical rather than indicating a literal spatial movement.", "label": "false"}
+{"id": 107, "sentence": "hobble myself to bathroom", "reason": "Indicates causing oneself to move towards a location (bathroom), demonstrating literal motion.", "label": "true"}
+{"id": 181, "sentence": "externalize costs to taxpayer", "reason": "This involves a metaphorical movement of costs rather than literal motion, not fitting the construction.", "label": "false"}
+{"id": 189, "sentence": "crumble it to dust", "reason": "Suggests the action of causing an object to move towards being dust, indicating literal motion.", "label": "true"}
+{"id": 83, "sentence": "squat something outside gym", "reason": "This suggests causing the object to move to a location (outside gym), which indicates movement.", "label": "true"}
+{"id": 186, "sentence": "crumble it in hands", "reason": "This seems to denote a more static action and not a directed motion towards a location.", "label": "false"}
+{"id": 325, "sentence": "vibrating bones inside ear", "reason": "Vibration does not indicate causing a movement towards a specific direction; it's more of a static phenomenon.", "label": "false"}
+{"id": 232, "sentence": "party yourself to death", "reason": "While it involves a kind of excessive action, it does not specify a literal spatial movement.", "label": "false"}
+{"id": 489, "sentence": "spiral it out of control", "reason": "This indicates chaotic movement rather than a directed motion towards a specific endpoint.", "label": "false"}
+{"id": 449, "sentence": "trickled water over them", "reason": "Involves causing water to move towards others; hence, it shows a literal motion.", "label": "true"}
+{"id": 51, "sentence": "bubbling soda onto counter", "reason": "Suggests that the soda is being caused to move towards a specific location (counter), indicating motion.", "label": "true"}
+{"id": 480, "sentence": "thinned it out to consistency", "reason": "Does not imply a literal motion; it's more about a state change rather than physical movement.", "label": "false"}
+{"id": 435, "sentence": "supersede law in cases", "reason": "Superseding is more about precedence than causing a physical object to move.", "label": "false"}
+{"id": 148, "sentence": "stomping snow off boots", "reason": "Implies causing snow to be removed in a particular direction (off boots), indicating motion.", "label": "true"}
+{"id": 395, "sentence": "dribbling ball at speed", "reason": "Indicates the ball is being caused to move towards a direction due to the action of dribbling.", "label": "true"}
+{"id": 116, "sentence": "primes people towards thought", "reason": "While suggesting a change in direction, it is metaphorical rather than literal spatial movement.", "label": "false"}
+{"id": 338, "sentence": "persecute Christians in America", "reason": "Persecuting does not imply a literal movement of Christians; it's more about oppression.", "label": "false"}
+{"id": 23, "sentence": "disappear people to Guantanamo", "reason": "Implies causing people to be relocated to a specific place (Guantanamo), indicating literal motion.", "label": "true"}
+{"id": 35, "sentence": "trembled CDs on floor", "reason": "Trembling CDs does not indicate a moving action towards a new location; it's more about vibration.", "label": "false"}
+{"id": 360, "sentence": "wept tear into beard", "reason": "The weeping does not indicate literal motion of the tear towards a location; it's more of a static interaction.", "label": "false"}
+{"id": 98, "sentence": "march us into war", "reason": "Indicates causing a group to move towards war, confirming literal motion is present.", "label": "true"}
+{"id": 295, "sentence": "tanned them into leather", "reason": "This refers to a transformation rather than a literal movement of an object, making it metaphorical.", "label": "false"}
+{"id": 185, "sentence": "crumble them into bowl", "reason": "Indicates causing items to move into a bowl, which involves literal motion.", "label": "true"}
+{"id": 316, "sentence": "pioneered advances in medicine", "reason": "Does not indicate literal motion; it refers to innovation rather than physical movement.", "label": "false"}
+{"id": 321, "sentence": "vibrating it into place", "reason": "Implies causing something to be arranged spatially, indicating a direction and movement.", "label": "true"}
+{"id": 424, "sentence": "inventory everything in car", "reason": "Describing taking stock does not indicate causing physical movement; it's more about accounting.", "label": "false"}
+{"id": 150, "sentence": "peer head down stairs", "reason": "Here, the action does not cause a moving element but rather implies looking downwards instead of creating motion.", "label": "false"}
+{"id": 282, "sentence": "rust car to bone", "reason": "This suggests a deterioration process rather than a physical motion of the car object towards an endpoint.", "label": "false"}
+{"id": 40, "sentence": "Coupling this to fact", "reason": "Coupling is a metaphorical indication of connection rather than a physical motion.", "label": "false"}
+{"id": 193, "sentence": "crumble it through fingers", "reason": "This indicates an action involving the state of an object rather than directed motion toward a specific place.", "label": "false"}
+{"id": 63, "sentence": "politicize it at opportunity", "reason": "Politicizing is metaphorical and does not indicate a literal movement of an object.", "label": "false"}
+{"id": 274, "sentence": "hopped wall into alley", "reason": "Indicates the act of causing movement from one location (wall) to another (alley), demonstrating motion.", "label": "true"}
+{"id": 235, "sentence": "redline it in gear", "reason": "Redlining indicates a metaphorical or figurative expression and does not denote actual spatial movement.", "label": "false"}
+{"id": 373, "sentence": "blast it from orbit", "reason": "This indicates causing an object to move from one location (orbit) to another, showing literal motion.", "label": "true"}
+{"id": 22, "sentence": "disappears people in middle", "reason": "This does not indicate causal motion towards a defined direction but suggests a removal instead.", "label": "false"}
+{"id": 413, "sentence": "spiral this in direction", "reason": "This action implies a circular motion rather than directed movement towards a specific location.", "label": "false"}
+{"id": 135, "sentence": "nodded me towards door", "reason": "While indicating a direction, the nodding does not constitute a physical act of motion by an agent.", "label": "false"}
+{"id": 309, "sentence": "thins deck to cards", "reason": "Describes a status change that does not indicate literal movement towards a directed location.", "label": "false"}
+{"id": 176, "sentence": "chug itself up hill", "reason": "Suggests a self-propelled motion of an object (it), indicating literal movement up a hill.", "label": "true"}
+{"id": 433, "sentence": "adjudicate cases in courts", "reason": "Adjudicating refers to a decision-making process and does not imply causing physical motion.", "label": "false"}
+{"id": 183, "sentence": "conform us to image", "reason": "Conforming suggests a figurative alignment rather than a literal spatial movement.", "label": "false"}
+{"id": 49, "sentence": "bubble it under liquid", "reason": "Bubbling does not imply an actual movement towards a location; it denotes a chemical reaction.", "label": "false"}
+{"id": 194, "sentence": "dot foundation on face", "reason": "Dots indicate a marking or static action rather than a movement of an object towards a destination.", "label": "false"}
+```

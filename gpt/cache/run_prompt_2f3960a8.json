@@ -1,0 +1,5 @@
+0.003586
+0.007172
+```
+{"id": 157, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because although 'frown' involves a change in facial expression, the movement of the eyebrows is not directed toward a literal spatial destination; 'in concern' describes a state rather than a physical movement to a place.", "label": "false"}
+```

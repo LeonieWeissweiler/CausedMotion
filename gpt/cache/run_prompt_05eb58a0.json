@@ -1,0 +1,5 @@
+0.0003324
+0.0006648
+```jsonl
+{"id": 353, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire .", "reason": "This is a negative example because retreating does not imply that the troops are being caused to move from a specific location; it describes a state of withdrawal rather than indicating a literal motion towards or away from a physical place.", "label": "false"}
+```

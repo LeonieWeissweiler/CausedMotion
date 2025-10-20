@@ -1,0 +1,5 @@
+0.000328125
+0.00065625
+```
+{"id": 419, "sentence": "From squaring the thing inside the brackets .", "reason": "This is a negative example because squaring something refers to a mathematical operation and does not involve the literal movement of the direct object 'thing' to a specific location as indicated by the prepositional phrase 'inside the brackets'.", "label": false}
+```

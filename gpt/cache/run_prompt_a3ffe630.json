@@ -1,0 +1,54 @@
+0.023285350000000003
+0.04657070000000001
+```
+{"id": 208, "reason": "The sentence describes abducting children to another country – an agent causes the children to be moved to a destination. This fits the caused‐motion construction.", "label": "true"}
+{"id": 145, "reason": "Blushing a smile on one's face is an expression of emotion, not physically causing the smile to be moved; the prepositional phrase simply locates the smile.", "label": "false"}
+{"id": 432, "reason": "Wiring money through your bank refers to a financial transfer rather than a literal physical movement of money through space.", "label": "false"}
+{"id": 277, "reason": "Sizing the image to the size of the screenshot is about adjusting dimensions rather than causing the image to physically travel to a destination.", "label": "false"}
+{"id": 341, "reason": "Elaborating 'more on this' is an abstract action that does not cause the direct object to move to a literal destination.", "label": "false"}
+{"id": 465, "reason": "Hassling someone 'out of bed' implies causing a person to be moved from the bed – a clear physical motion in the specified direction.", "label": "true"}
+{"id": 317, "reason": "Progressing the ball 'down the field' in Rugby involves causing the ball to move from one location to another; this matches the caused‐motion construction.", "label": "true"}
+{"id": 17, "reason": "Wandering 'the streets on a winter night' describes one’s own movement through a location rather than causing an object to move along a specified path.", "label": "false"}
+{"id": 448, "reason": "Politicizing themselves 'out of the homes' is a metaphorical use referring to a change in state or situation, not a literal physical movement.", "label": "false"}
+{"id": 20, "reason": "Embarking someone on a journey is used metaphorically here to describe starting an experience rather than physically moving the person to a different location.", "label": "false"}
+{"id": 130, "reason": "Nodding ‘Pate down the stairs’ does not clearly indicate that the speaker is causing Pate to move; the use of 'nod' in this context is ambiguous and not a standard caused‐motion construction.", "label": "false"}
+{"id": 238, "reason": "Clubbing someone 'across the face' is a violent action but does not describe causing the direct object to travel to a destination; the prepositional phrase indicates the region of impact, not movement.", "label": "false"}
+{"id": 296, "reason": "Replicating something 'from scratch' involves copying or recreating rather than moving the object from one location to another.", "label": "false"}
+{"id": 286, "reason": "Tending crops 'in their fields' is about working on a crop rather than causing the crop to move from one place to another.", "label": "false"}
+{"id": 336, "reason": "Although the sentence describes a contact lens 'centering itself into position,' the movement is performed autonomously by the lens rather than being caused by an agent acting on a direct object.", "label": "false"}
+{"id": 300, "reason": "Polarizing people 'into one camp or the other' is a figurative, abstract process rather than a literal physical movement of an object from one location to another.", "label": "false"}
+{"id": 149, "reason": "Gossiping 'it to others' does not imply causing a physical movement; it denotes the spreading of information rather than moving an object.", "label": "false"}
+{"id": 203, "reason": "Fining someone 'on the spot' describes imposing a penalty at a location, not causing the person to move toward that location.", "label": "false"}
+{"id": 387, "reason": "Dribbling the ball 'towards the basket' involves causing the ball to move in a specific direction, matching the characteristics of the caused‐motion construction.", "label": "true"}
+{"id": 398, "reason": "Spiraling 'us into debt' is used metaphorically to describe falling into a state (debt) rather than a literal physical movement into a spatial destination.", "label": "false"}
+{"id": 190, "reason": "Jettisoning the tree 'into space' clearly describes causing an object to be propelled to a destination, fulfilling the criteria for a caused‐motion construction.", "label": "true"}
+{"id": 201, "reason": "Standardizing something 'across the board' refers to applying a uniform standard and does not indicate a literal physical movement of the object.", "label": "false"}
+{"id": 418, "reason": "Squaring the ball 'across the field' is used here to indicate directing the ball along a path, showing that the ball is being caused to move in the specified direction.", "label": "true"}
+{"id": 14, "reason": "Pitching 'it onto the cake' clearly involves causing the object to move onto a new location, which fits the caused‐motion construction.", "label": "true"}
+{"id": 55, "reason": "Revolving 'it in thy mind' is metaphorical since the movement occurs within one's imagination rather than being a literal physical displacement.", "label": "false"}
+{"id": 75, "reason": "Startling someone 'off my bike' implies that the person is physically caused to move from the bike, making it a clear instance of caused-motion.", "label": "true"}
+{"id": 284, "reason": "Tanning 'them into leather' refers to a chemical change of state rather than the physical movement of an object from one place to another.", "label": "false"}
+{"id": 39, "reason": "Accustoming oneself 'to it' denotes adapting or becoming used to something, not physically moving the object to a destination.", "label": "false"}
+{"id": 391, "reason": "Tilting back someone's head and 'drooling it into his mouth' describes forcing saliva (or a substance) to move into his mouth, which is a physical movement in the direction specified.", "label": "true"}
+{"id": 460, "reason": "Chugging 'it within a minute' uses 'within' to indicate a time frame, not a spatial destination; thus, it does not meet the criteria for a caused‐motion construction.", "label": "false"}
+{"id": 257, "reason": "Pooping yourself 'to death' uses 'to death' as an idiomatic expression for self-destruction rather than indicating a literal destination of movement.", "label": "false"}
+{"id": 178, "reason": "Crumbling bacon 'on top' describes placing fragments on a surface rather than causing the object to move from one location to another in a literal sense.", "label": "false"}
+{"id": 212, "reason": "Abducting humans 'through their bedroom windows' clearly implies forcibly moving a person from one location to another in a literal and physical manner.", "label": "true"}
+{"id": 472, "reason": "Blasting them 'out of the sky' describes causing the object to be propelled from the sky, which is a literal spatial movement.", "label": "true"}
+{"id": 420, "reason": "Snoozing 'it in my sleep' involves a state of sleeping rather than moving an object to a location; there is no literal movement indicated.", "label": "false"}
+{"id": 67, "reason": "The phrase 'squat you over his head' is used hyperbolically to suggest violence, but it does not clearly describe an agent causing a direct object to physically move to a specified destination.", "label": "false"}
+{"id": 99, "reason": "Fragmenting something 'into bite sized pieces' denotes breaking an item into parts (a change in structure) rather than moving it from one place to another.", "label": "false"}
+{"id": 476, "reason": "Spiraling 'it out of control' is a metaphorical description of losing control and does not denote a literal movement to a destination.", "label": "false"}
+{"id": 97, "reason": "Stumbling oneself 'into interaction' is an idiomatic expression for unexpectedly encountering people and does not indicate a literal spatial movement of an object.", "label": "false"}
+{"id": 196, "reason": "Jettisoning something 'on command' describes ejecting an object as a function rather than causing it to move toward a spatial destination, so it fails to meet the criteria.", "label": "false"}
+{"id": 339, "reason": "Centering something 'inside the outer barrel' involves deliberately moving an object to a central position within a container, fulfilling the criteria for a caused‐motion construction.", "label": "true"}
+{"id": 288, "reason": "Presuming guilt 'in all cases' is an abstract legal or cognitive action that does not involve physical motion of an object.", "label": "false"}
+{"id": 318, "reason": "Progressing 'you towards your goals' employs a metaphor for advancement rather than depicting a literal physical movement through space.", "label": "false"}
+{"id": 457, "reason": "Curb stomping a dude 'outside of a bar' is a violent action but does not inherently describe moving the object from one location to a specific destination as required by the definition.", "label": "false"}
+{"id": 124, "reason": "Shuddering oneself 'off the toilet' is a hyperbolic expression; similar to other examples where a bodily state is described, it does not clearly convey a physically caused movement to a spatial destination.", "label": "false"}
+{"id": 242, "reason": "Specializing oneself 'in a certain area' is about acquiring expertise and does not involve causing a physical movement of an object from one location to another.", "label": "false"}
+{"id": 42, "reason": "Bubbling air 'through it' describes the movement of air passing through a substance, which is a clear instance of causing an object (air) to move in a particular direction.", "label": "true"}
+{"id": 60, "reason": "Politicizing 'it in much the same way' conveys a figurative process of influence rather than the literal physical movement of an object.", "label": "false"}
+{"id": 192, "reason": "Jettisoning her 'in the air' (after flying her up) clearly indicates that the agent causes her to be moved into a specific spatial location, fulfilling the criteria.", "label": "true"}
+{"id": 422, "reason": "Adjudicating cases 'in independent courts' employs 'in' to indicate location of proceedings, not the movement of the case; there is no literal caused motion.", "label": "false"}
+```

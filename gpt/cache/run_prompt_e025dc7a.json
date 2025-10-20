@@ -1,0 +1,4 @@
+0.000327375
+```jsonl
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because 'inch' is not a physical moving object, but rather a unit of measurement, and the sentence indicates that nothing has actually moved.", "label": "false"}
+```

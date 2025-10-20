@@ -1,0 +1,54 @@
+0.027061100000000005
+0.05412220000000001
+```
+{"id": 266, "reason": "The verb 'hopped' is used transitively to cause the bike to move across rocks, which is a literal physical motion.", "label": "true"}
+{"id": 254, "reason": "The phrase 'box him to death' uses 'to death' as a state or result rather than a literal destination, so it is not a literal caused-motion.", "label": "false"}
+{"id": 384, "reason": "The prepositional phrase 'at stupid speed' describes a manner rather than a spatial destination, so the ball isn’t being moved to a new location.", "label": "false"}
+{"id": 497, "reason": "Brainstorming ideas on a white board involves no physical movement of the ideas; it is a mental or abstract process.", "label": "false"}
+{"id": 226, "reason": "The expression 'redline it in every gear' refers to engine performance rather than causing an object to physically move along a spatial path.", "label": "false"}
+{"id": 495, "reason": "Reprinting something 'into oblivion' is metaphorical and does not describe a literal movement of an object.", "label": "false"}
+{"id": 113, "reason": "Reposting something in a thread does not cause a physical object to move from one location to another.", "label": "false"}
+{"id": 19, "reason": "To 'embark them on ships' implies loading units onto ships, which is a literal caused-motion of moving the object onto a new location.", "label": "true"}
+{"id": 218, "reason": "Raining radioactive debris over an area indicates that the explosion causes debris to move over a wide area, a literal movement.", "label": "true"}
+{"id": 118, "reason": "Wailing 'it to everyone' does not describe physically moving an object; it’s figurative and related to sound being expressed.", "label": "false"}
+{"id": 364, "reason": "The fans are 'blasting air through' the heatsink, which is a clear case of causing the air to move through a physical space.", "label": "true"}
+{"id": 385, "reason": "Dribbling the ball 'through' someone's legs clearly describes a physical movement of the ball along a spatial path.", "label": "true"}
+{"id": 437, "reason": "Trickling water 'down' the wall describes water moving along the wall, which qualifies as caused-motion.", "label": "true"}
+{"id": 293, "reason": "Segmenting something 'into' parts is about dividing or transforming it, not about moving it from one location to another.", "label": "false"}
+{"id": 493, "reason": "Overshadowing 'at the time' is a figurative expression and does not involve any literal spatial movement.", "label": "false"}
+{"id": 378, "reason": "Using 'burped' to refer to moving a person 'over the shoulder' is nonstandard and does not clearly describe a literal physical displacement.", "label": "false"}
+{"id": 241, "reason": "Timing yourself in the shower involves measurement rather than causing a physical movement from one location to another.", "label": "false"}
+{"id": 446, "reason": "Foraging bagels out of a dumpster describes retrieving food but does not clearly indicate that the bagels are being physically moved along a spatial path by the agent.", "label": "false"}
+{"id": 435, "reason": "Trickling money 'into the economy' uses 'economy' metaphorically and does not designate a literal spatial destination.", "label": "false"}
+{"id": 27, "reason": "Disappearing people 'off the streets' is used in a metaphorical or state-change sense rather than describing literal physical motion.", "label": "false"}
+{"id": 220, "reason": "Raining goldfish 'inside' a shopping centre describes objects moving through space during the rain, which is a literal caused-motion even if it occurs in a dream.", "label": "true"}
+{"id": 469, "reason": "The Nokia 'vibrated itself off of a table' indicating that it moved from the table due to its own vibrations, a literal physical movement.", "label": "true"}
+{"id": 86, "reason": "Sleeping does not involve physically moving a time unit into a location; it describes a state of rest.", "label": "false"}
+{"id": 361, "reason": "Blasting his horn 'at me' is about producing sound rather than physically moving the horn from one place to another.", "label": "false"}
+{"id": 103, "reason": "Crane-ing grand pianos 'to upper floors' implies using a crane to move the pianos, fulfilling the causative motion with a literal destination.", "label": "true"}
+{"id": 481, "reason": "The idiom 'nip it in the bud' is a figurative expression meaning to stop something early, not to physically move an object.", "label": "false"}
+{"id": 25, "reason": "Disappearing people 'on a regular basis' is used metaphorically and does not denote literal spatial movement.", "label": "false"}
+{"id": 307, "reason": "Vibrating itself 'to pieces' suggests disintegration rather than a literal movement of an object to a specific spatial destination.", "label": "false"}
+{"id": 167, "reason": "Chugging itself 'up' a hill clearly indicates that the vehicle is being caused to move upward along a spatial path.", "label": "true"}
+{"id": 450, "reason": "Flushing water 'out of your body and into your colon' explicitly describes the water being moved from one physical location to another.", "label": "true"}
+{"id": 475, "reason": "Drooling the beer 'out of your mouth' (and implied further onto your shirt) describes causing the beer to move from one place to another.", "label": "true"}
+{"id": 410, "reason": "Chipping it 'down the middle' in a sports context suggests sending the object (likely a ball) in a particular direction, indicating literal movement.", "label": "true"}
+{"id": 221, "reason": "Raining bullets 'towards the enemy' is a literal caused-motion construction where the bullets are propelled in a specific direction.", "label": "true"}
+{"id": 416, "reason": "Squaring himself 'in front of me' indicates that the agent is moving his own body into a position, satisfying the caused-motion construction.", "label": "true"}
+{"id": 105, "reason": "Priming something 'in black' refers to applying a color and does not involve moving the object from one location to another.", "label": "false"}
+{"id": 371, "reason": "Burping smoke 'in my face' describes causing smoke to be expelled towards a specific location, which counts as literal motion.", "label": "true"}
+{"id": 90, "reason": "Marching it 'down the field' clearly forces the object to move along a spatial path, fulfilling the caused-motion construction.", "label": "true"}
+{"id": 452, "reason": "Strolling their baby 'in a baby carriage' causes the baby to be moved along with the carriage; this is a literal physical movement.", "label": "true"}
+{"id": 168, "reason": "Chugging a beer 'under 3 seconds' uses a temporal measurement rather than indicating a spatial destination; no literal movement occurs.", "label": "false"}
+{"id": 240, "reason": "Discriminating 'good from evil' is an abstract, evaluative process and does not involve physical movement.", "label": "false"}
+{"id": 402, "reason": "Spiraling 'in the wrong direction' is used figuratively to describe a process rather than literal physical movement.", "label": "false"}
+{"id": 48, "reason": "Bubbling 'up the corp ladders' is a metaphor for moving up in a corporate hierarchy, not a literal physical movement of an object.", "label": "false"}
+{"id": 104, "reason": "Craning his neck 'at the right angle' describes a physical movement of his neck to achieve a certain position, fulfilling the caused-motion criteria.", "label": "true"}
+{"id": 206, "reason": "Abducting her 'at gunpoint' clearly involves forcibly moving a person from one location to another.", "label": "true"}
+{"id": 247, "reason": "Authorising airstrikes 'on Libya' is about granting permission for an attack and does not involve physically moving an object into a specific spatial location.", "label": "false"}
+{"id": 200, "reason": "Captivating someone 'from the start' is a figurative expression indicating emotional appeal rather than physical movement.", "label": "false"}
+{"id": 62, "reason": "Tormenting someone in a location does not involve causing a physical object to move along a spatial path.", "label": "false"}
+{"id": 477, "reason": "Chipping ice 'out of a grocery store freezer' involves removing pieces of ice from the freezer, which is a literal movement from one place to another.", "label": "true"}
+{"id": 147, "reason": "Leaping himself 'off a cliff' clearly describes the hero moving his body from the edge of the cliff to a new position.", "label": "true"}
+{"id": 146, "reason": "Leaping '4 feet into the air' lists 'foot' as the direct object, which is unusual and does not clearly indicate that a tangible object is being moved along a spatial path.", "label": "false"}
+```

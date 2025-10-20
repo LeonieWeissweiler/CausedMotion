@@ -1,0 +1,4 @@
+0.000327
+```jsonl
+{"id": 321, "sentence": "This causes bubbles to float up through the stone when vibrating it into place.", "reason": "This is a positive example because the act of vibrating is causing 'it' (the object) to move into 'place', which is a physical destination.", "label": "true"}
+```

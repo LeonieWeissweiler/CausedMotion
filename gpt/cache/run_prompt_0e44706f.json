@@ -1,0 +1,5 @@
+0.0034380500000000002
+0.0068761000000000004
+```json
+{"id": 400, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro.", "reason": "The sentence employs 'drooling' in a metaphorical sense, indicating the expression of praise in an abstract manner. Since praise is intangible and not moving in a literal physical direction, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

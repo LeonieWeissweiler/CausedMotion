@@ -1,0 +1,5 @@
+0.0003297
+0.0006594
+```jsonl
+{"id": 384, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because although the robot is dribbling the ball, the preposition 'at' indicates speed rather than a physical destination, thus not fulfilling the caused-motion construction criteria.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 236, "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "This is a negative example because 'submission' is a state rather than a physical location to which the subject is moving. Therefore, the verb 'club' is not causing 'they' to move to a literal destination.", "label": "false"}
+```

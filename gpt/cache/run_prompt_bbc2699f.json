@@ -1,0 +1,5 @@
+0.00032827500000000005
+0.0006565500000000001
+```jsonl
+{"id": 111, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "This is a negative example because 'glow' implies a state of illumination rather than a physical movement towards a destination, even though it describes the brightness of the color orange in the dark.", "label": "false"}
+```

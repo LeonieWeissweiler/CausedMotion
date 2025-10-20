@@ -1,0 +1,4 @@
+0.00030825
+```jsonl
+{"id": 67, "sentence": "I rot my brain on the internet and snack on salty , fatty foods until I 'm engorged with filth and crawl onto my sheet - less bed and slumber until the crack of noon .", "reason": "This is a negative example because 'rotting my brain' does not involve any literal motion of the brain; it describes a state of mental decline rather than a physical movement in a direction, and the prepositional phrase 'on the internet' does not indicate a destination for movement.", "label": "false"}
+```

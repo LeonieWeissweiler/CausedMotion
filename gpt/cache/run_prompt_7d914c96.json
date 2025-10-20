@@ -1,0 +1,5 @@
+0.00033202499999999995
+0.0006640499999999999
+```jsonl
+{"id": 278, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because 'hassling' refers to exerting pressure or annoying, which does not involve any physical movement of the direct object 'I' towards a location. The prepositional phrase 'over it' is not indicating a physical destination.", "label": "false"}
+```

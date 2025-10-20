@@ -1,0 +1,5 @@
+0.0003324
+0.0006648
+```jsonl
+{"id": 57, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because the sentence describes a reaction or behavior in a game, which does not involve physical movement of the direct object 'way' to a location; it's more about an emotional or cognitive state rather than a literal motion.", "label": false}
+```

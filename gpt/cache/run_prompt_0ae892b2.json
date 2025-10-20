@@ -1,0 +1,54 @@
+0.018460200000000003
+0.036920400000000006
+```
+{"id": 224, "label": "false", "justification": "The verb 'search' does not cause a physical movement of its direct object; it indicates looking for something rather than moving it."}
+{"id": 570, "label": "false", "justification": "The verb 'inform' involves communicating information, not causing any literal physical motion."}
+{"id": 655, "label": "false", "justification": "The verb 'pronounce' is about speaking or declaring and does not cause the direct object to move in space."}
+{"id": 276, "label": "false", "justification": "The verb 'vary' refers to changing or alternating and does not involve causing literal spatial motion."}
+{"id": 388, "label": "false", "justification": "The verb 'trust' is about belief or confidence and does not induce any physical motion of its direct object."}
+{"id": 473, "label": "false", "justification": "Although 'return' can involve a movement, the phrase 'at the end' functions more as a temporal marker than a clear spatial direction for a physical object's movement."}
+{"id": 167, "label": "false", "justification": "The verb 'starve' refers to depriving oneself of food rather than causing a literal physical movement with the direct object."}
+{"id": 794, "label": "false", "justification": "The verb 'bear' in this context refers to carrying arms (as a right) but does not involve causing physical motion of an object."}
+{"id": 546, "label": "false", "justification": "The verb 'taste' involves sensory evaluation rather than moving the direct object in a spatial direction."}
+{"id": 175, "label": "false", "justification": "Even though 'migrate' implies movement, in this context it refers to digital or abstract movement (data/server related) and not a literal physical displacement of an object."}
+{"id": 722, "label": "false", "justification": "The verb 'equip' describes attaching or providing equipment; it does not imply causing a physical motion along a directional path."}
+{"id": 623, "label": "false", "justification": "The verb 'doubt' involves uncertainty and does not result in the literal movement of the direct object."}
+{"id": 73, "label": "false", "justification": "The sentence 'I stepped foot on american soil' describes personal movement, but the direct object 'foot' is part of the mover, not an independently moved object in a caused-motion construction."}
+{"id": 663, "label": "false", "justification": "The verb 'freeze' means to turn something into ice or immobilize it rather than causing it to move along a direction."}
+{"id": 699, "label": "false", "justification": "The verb 'arm' here means to equip with weapons rather than to physically move an object from one location to another."}
+{"id": 273, "label": "false", "justification": "The verb 'burst' in this sentence refers to a change in state (from 30% to 0%) rather than causing literal physical movement of the direct object."}
+{"id": 686, "label": "false", "justification": "The verb 'subject' refers to imposing conditions or punishment and does not denote causing a physical movement."}
+{"id": 214, "label": "false", "justification": "The verb 'claim' here is about asserting ownership or legal standing, not moving the direct object along a spatial path."}
+{"id": 363, "label": "false", "justification": "The verb 'school' is used metaphorically to mean teaching or training and does not denote causing physical motion."}
+{"id": 379, "label": "false", "justification": "The slang use of 'shop' in this sentence does not clearly indicate literal physical movement of the direct object."}
+{"id": 166, "label": "false", "justification": "The verb 'starve' here is used metaphorically to induce a state (submission) rather than to cause literal motion."}
+{"id": 373, "label": "false", "justification": "The verb 'say' simply involves speaking and does not result in the movement of the direct object."}
+{"id": 650, "label": "false", "justification": "The verb 'desire' is about wanting and does not cause physical movement of the direct object."}
+{"id": 464, "label": "false", "justification": "The verb 'convict' pertains to declaring guilt and does not involve moving the direct object in space."}
+{"id": 796, "label": "false", "justification": "The verb 'run' in this context is used in an operational sense (e.g., running a program or process) rather than causing a literal movement."}
+{"id": 753, "label": "false", "justification": "The verb 'incur' refers to experiencing or acquiring costs and does not involve causing movement."}
+{"id": 103, "label": "false", "justification": "Although 'danced' implies movement, the construction 'danced themselves to death' is a reflexive action and 'to death' is an outcome rather than a literal spatial direction."}
+{"id": 779, "label": "false", "justification": "The verb 'ooze' describes an emanation or exudation, which is not a clear instance of causing the direct object to move toward a spatial target."}
+{"id": 81, "label": "true", "justification": "The verb 'locate' in 're-locate them to another area' clearly indicates causing the direct object (traps) to be moved to a different physical location."}
+{"id": 296, "label": "false", "justification": "The verb 'elect' refers to choosing someone for office and does not imply physically moving the direct object."}
+{"id": 233, "label": "false", "justification": "The verb 'wound' is about inflicting injury and, despite the directional phrase, does not denote causing literal physical motion."}
+{"id": 677, "label": "true", "justification": "The verb 'dispose' in 'disposing it into a bin' explicitly involves causing the object to be moved into a bin, which is a literal spatial movement."}
+{"id": 46, "label": "false", "justification": "The verb 'project' in this context means to present oneself in a certain light; it is metaphorical rather than causing literal movement."}
+{"id": 71, "label": "false", "justification": "The verb 'prohibit' is about forbidding an action, not moving the direct object in any physical manner."}
+{"id": 721, "label": "false", "justification": "Similar to a previous instance, 'equip' here does not denote a physical moving of the direct object along a spatial path."}
+{"id": 196, "label": "false", "justification": "The verb 'focus' in 'focus it into something' is used in a non-literal, abstract sense rather than indicating a physical motion."}
+{"id": 591, "label": "false", "justification": "The verb 'confess' deals with admitting something and does not involve causing the direct object to move."}
+{"id": 370, "label": "false", "justification": "The verb 'say' merely indicates speaking, with no implication of physical movement for the direct object."}
+{"id": 633, "label": "false", "justification": "The verb 'imprison' refers to confining someone but does not clearly indicate a literal spatial movement in the context provided."}
+{"id": 643, "label": "false", "justification": "The verb 'gasp' is an exclamation and does not involve causing the direct object to move."}
+{"id": 300, "label": "false", "justification": "The verb 'settle' here is ambiguous and does not clearly indicate that the object is being physically moved along a directed spatial path."}
+{"id": 565, "label": "false", "justification": "The verb 'date' refers to engaging in a romantic activity and does not involve literal physical movement of the direct object."}
+{"id": 80, "label": "false", "justification": "The verb 'locate' is used here to mean 'find' and does not imply causing any physical motion."}
+{"id": 387, "label": "false", "justification": "The verb 'trust' pertains to belief and confidence, without any notion of causing physical movement."}
+{"id": 127, "label": "false", "justification": "While 'bend' involves a change in shape, it is a transformation rather than a literal movement along a directed spatial path."}
+{"id": 549, "label": "false", "justification": "The verb 'educate' deals with the transmission of knowledge and does not cause literal physical movement of the direct object."}
+{"id": 470, "label": "false", "justification": "Similar to the earlier 'return', 'return it in similar condition' uses 'in similar condition' to denote state rather than a spatial direction for movement."}
+{"id": 44, "label": "false", "justification": "The verb 'project' in this sentence is used metaphorically to refer to planning or predicting, rather than causing physical movement."}
+{"id": 270, "label": "false", "justification": "The use of 'burst' here focuses on a change in state causing death, not on physically moving the direct object to a different location."}
+{"id": 618, "label": "false", "justification": "The verb 'hatch' refers to producing or emerging (in a biological or game context) and does not involve causing a physical motion of the direct object along a directional path."}
+```

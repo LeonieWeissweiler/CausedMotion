@@ -1,0 +1,5 @@
+0.00032759999999999994
+0.0006551999999999999
+```jsonl
+{"id": 0, "sentence": "It would depend a great deal on the type of building.", "reason": "This is a negative example because the verb 'depend' does not indicate any physical movement of the direct object 'deal'; instead, it refers to a condition or reliance on something else.", "label": "false"}
+```

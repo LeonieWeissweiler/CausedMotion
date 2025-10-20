@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example because while 'budge' suggests movement, the context indicates that the men were unable to cause any movement to or from the position; thus, there is no actual motion described.", "label": "false"}
+```

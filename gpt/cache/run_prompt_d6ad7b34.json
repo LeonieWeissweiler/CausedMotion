@@ -1,0 +1,4 @@
+0.000327
+```jsonl
+{"id": 109, "sentence": "He has prioritised it over other things .", "reason": "This is a negative example because prioritising does not involve the literal movement of the object 'it' over 'other things', but rather signifies a preference or importance that does not entail physical motion.", "label": "false"}
+```

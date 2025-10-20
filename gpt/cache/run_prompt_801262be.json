@@ -1,0 +1,5 @@
+0.00314655
+0.0062931
+```json
+{"id": 227, "sentence": "He would love to profile Muslims in airports.", "reason": "This sentence does not describe a caused-motion construction because the verb 'profile' does not induce a literal physical movement of 'Muslims' into 'airports'; rather, it means to stereotype or analyze, and the location is merely a static setting.", "label": "false"}
+```

@@ -1,0 +1,53 @@
+0.0009290249999999999
+```jsonl
+{"id": 306, "sentence": "Take Witcher for example ; they develop the concepts of discrimination , racism , poverty and struggle , they interweave it into the plot and its characters .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 0, "sentence": "It would depend a great deal on the type of building .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 271, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 276, "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day .", "reason": "Hopped a fence indicates motion caused by the subject.", "label": "true"}
+{"id": 82, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "Squat implies a physical action of movement.", "label": "true"}
+{"id": 191, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 396, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "Dribbled the ball indicates motion caused by the subject.", "label": "true"}
+{"id": 101, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "Round up and march indicates motion caused by the subject.", "label": "true"}
+{"id": 456, "sentence": "After all , your beer is vigorously fermenting and bubbling co2 out of the airlock throughout fermentation .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 364, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire .", "reason": "Retreating indicates motion caused by the subject.", "label": "true"}
+{"id": 446, "sentence": "You are paid a decent wage and build up savings , then when you need something ( demand ) you trickle money into the economy .", "reason": "Trickle money indicates motion caused by the subject.", "label": "true"}
+{"id": 152, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 320, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the " b " part of the sound .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 54, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 259, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 91, "sentence": "You ca n't just flush it into the sewers .", "reason": "Flush indicates motion caused by the subject.", "label": "true"}
+{"id": 256, "sentence": "No one authorised airstrikes on Libya , there was no chance for gaddafi to defend himself , and I think Putin does n't like that America can seemingly set up a few pieces , take advantage of a foreign situation and make the country tear itself apart from the inside out .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 411, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 1, "sentence": "Some one should caption this in English .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 470, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "Curb stomping indicates motion caused by the subject.", "label": "true"}
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "Squat indicates motion caused by the subject.", "label": "true"}
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "Abducted and brought indicate motion caused by the subject.", "label": "true"}
+{"id": 493, "sentence": "The prices are propped up by huge cartels ( DeBeers is the largest company ) that buy up every rock that sees the light of day and they trickle them out to the public to keep supply down .", "reason": "Trickle them out indicates motion caused by the subject.", "label": "true"}
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "Chugging indicates motion caused by the subject.", "label": "true"}
+{"id": 328, "sentence": "The only way you can progress the ball down the field in Rugby is if you pass it backwards and run it down the field , or if you dropkick it forward .", "reason": "Progress indicates motion caused by the subject.", "label": "true"}
+{"id": 461, "sentence": "Really , if some junky wants to rot the flesh off of his bones just to get high , I 'm not stopping them .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "Nipped and passed indicate motion caused by the subject.", "label": "true"}
+{"id": 522, "sentence": "I would rather take the spoon , I can gulp it in one go .", "reason": "Take indicates motion caused by the subject.", "label": "true"}
+{"id": 58, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 369, "sentence": "And they blast music in your ear the entire time .", "reason": "Blast indicates motion caused by the subject.", "label": "true"}
+{"id": 439, "sentence": "I wired it to you .", "reason": "Wired indicates motion caused by the subject.", "label": "true"}
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "Pitch indicates motion caused by the subject.", "label": "true"}
+{"id": 283, "sentence": "If the car has been sat unused for a while outside , and you had not had issues with the brakes in the past ; the pads made have just rusted themselves onto the discs ( or drums at the rear of your car I think ) .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 128, "sentence": "Mad , I picked up this high tech hunk of junk and wailed it across the room , putting a hole in my wall .", "reason": "Picked up and wailed indicate motion caused by the subject.", "label": "true"}
+{"id": 270, "sentence": "Great shot , and also , if I may venture an opinion on such matters , one of the nicest backsides I have seen .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 239, "sentence": "It stalls you in mid air .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 391, "sentence": "He dribbles himself into trouble too often .", "reason": "Dribbles indicates motion caused by the subject.", "label": "true"}
+{"id": 195, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "Dot indicates motion caused by the subject.", "label": "true"}
+{"id": 197, "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "Dot indicates motion caused by the subject.", "label": "true"}
+{"id": 532, "sentence": "He waved off the bodyguards that had trailed him into the room .", "reason": "Waved and trailed indicate motion caused by the subject.", "label": "true"}
+{"id": 305, "sentence": "A mad scientist known as Key Man has created a virus that mutates humans into monstrous creatures called Engineers that sprout bizarre weapons from any injury .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 216, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "Abducted and pulling out both indicate motion caused by the subject.", "label": "true"}
+{"id": 527, "sentence": "She began trailing a finger down his chest .", "reason": "Trailing indicates motion caused by the subject.", "label": "true"}
+{"id": 81, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "Squatting implies a physical action of movement.", "label": "true"}
+{"id": 491, "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .", "reason": "No clear caused-motion construction present.", "label": "false"}
+{"id": 78, "sentence": "Do not squat the bar off the ground .", "reason": "Squat indicates motion caused by the subject.", "label": "true"}
+{"id": 56, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "Forage and dump indicate motion caused by the subject.", "label": "true"}
+{"id": 24, "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "Disappearing indicates motion caused by the subject.", "label": "true"}
+{"id": 386, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "Burp indicates motion caused by the subject.", "label": "true"}
+```

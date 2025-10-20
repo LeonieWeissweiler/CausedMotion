@@ -1,0 +1,4 @@
+0.00032835000000000004
+```jsonl
+{"id": 295, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because tanning is a process that changes the state of the material without involving physical movement toward a destination; leather is not a physical location that they are moving to.", "label": "false"}
+```

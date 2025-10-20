@@ -1,0 +1,5 @@
+0.00033367499999999997
+0.0006673499999999999
+```jsonl
+{"id": 346, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because 'partnering' does not indicate a physical movement of the direct object 'he'. Instead, it describes a cooperative association without literal motion towards or in the direction specified by the prepositional phrase.", "label": "false"}
+```

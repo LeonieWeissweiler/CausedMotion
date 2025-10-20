@@ -1,0 +1,4 @@
+0.00033465
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because while the sentence contains a direct object and a prepositional phrase, the verb 'pitch' does not involve the literal motion of the direct object 'idea' to a location specified by 'to them'. Instead, it refers to the act of proposing or suggesting an idea without implying physical movement.", "label": "false"}
+```

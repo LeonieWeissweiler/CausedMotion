@@ -1,0 +1,4 @@
+0.00034507499999999997
+```jsonl
+{"id": 137, "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "This is a positive example because the action of nodding the ball into the net implies a physical movement where the ball is directed into the net, fulfilling the criteria of the caused-motion construction.", "label": "true"}
+```

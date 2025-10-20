@@ -1,0 +1,5 @@
+0.000329025
+0.00065805
+```jsonl
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factor into' does not indicate a literal motion of the direct object 'that' moving into the 'decision'; instead, it implies incorporation into a thought process, which is abstract and not physical movement.", "label": "false"}
+```

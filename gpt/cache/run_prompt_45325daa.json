@@ -1,0 +1,5 @@
+0.0033704000000000004
+0.006740800000000001
+```
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is not a caused-motion construction. Although the sentence fits the subject-verb-direct object-prepositional phrase structure, 'captain' here means to serve as a leader (as in sports) rather than causing literal physical movement of the direct object 'us' to a physical location. 'Title' represents an abstract achievement, not a concrete destination, so the necessary literal movement is absent.", "label": "false"}
+```

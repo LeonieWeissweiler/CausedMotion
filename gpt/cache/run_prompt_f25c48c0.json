@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 416, "sentence": "It was 31 when I was chipping ice off my windshield this morning .", "reason": "This is a negative example because while the ice is being chipped off, it does not indicate a movement to or from a specific physical location, but rather the state of the ice being removed.", "label": "false"}
+```

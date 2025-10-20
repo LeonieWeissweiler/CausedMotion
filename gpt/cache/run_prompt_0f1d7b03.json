@@ -1,0 +1,4 @@
+0.00033367499999999997
+```jsonl
+{"id": 357, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because the sentence describes a partnership rather than an instance of caused motion. 'Partnering' does not imply that 'he' is being caused to move in the direction or towards the 'defense'.", "label": "false"}
+```

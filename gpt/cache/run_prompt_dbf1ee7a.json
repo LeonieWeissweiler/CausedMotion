@@ -1,0 +1,4 @@
+0.00029489999999999996
+```jsonl
+{"id": 353, "sentence": "I strongly suggest you to audition them in person .", "reason": "This is a negative example because 'audition' in this context refers to the act of performing before an audience, which does not involve the physical movement of the direct object ('they') in a spatial direction, but rather indicates a recommendation for a performance.", "label": "false"}
+```

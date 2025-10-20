@@ -1,0 +1,4 @@
+0.00032655
+```jsonl
+{"id": 346, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because 'in the moment' describes a state or condition rather than a physical location, so the subject does not actually move anywhere.", "label": "false"}
+```

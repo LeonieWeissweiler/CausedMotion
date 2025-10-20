@@ -1,0 +1,5 @@
+0.00033277500000000005
+0.0006655500000000001
+```jsonl
+{"id": 328, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for .", "reason": "This is a negative example because 'debut' describes the act of presenting something to an audience, but does not involve the physical movement of 'it' towards the crowd; rather, it indicates an event or action without literal motion.", "label": "false"}
+```

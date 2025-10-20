@@ -1,0 +1,5 @@
+0.000323775
+0.00064755
+```jsonl
+{"id": 385, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "This is a positive example because the ball is moving through the legs of Nando De Colo.", "label": true}
+```

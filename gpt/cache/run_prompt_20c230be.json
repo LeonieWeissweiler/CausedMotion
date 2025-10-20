@@ -1,0 +1,4 @@
+0.000301275
+```jsonl
+{"id": 184, "sentence": "Just take aluminum foil and crumble it into a ball .", "reason": "This is a negative example because although crumbling implies a change in shape, it does not involve the direct motion of the object (the aluminum foil) to a new location as specified by the prepositional phrase 'into a ball'. The crumbling process is more about altering the form rather than causing the object itself to move to a different physical location.", "label": "false"}
+```

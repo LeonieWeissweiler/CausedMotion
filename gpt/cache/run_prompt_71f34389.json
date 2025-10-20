@@ -1,0 +1,5 @@
+0.0031603
+0.0063206
+```jsonl
+{"id": 356, "sentence": "You can dispute an item on your credit report .", "reason": "This sentence is not a caused-motion construction because the verb 'dispute' does not cause the item to physically move; instead, it refers to the act of challenging or questioning the item's accuracy on the credit report, which is metaphorical rather than a literal movement.", "label": "false"}
+```

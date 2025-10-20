@@ -1,0 +1,4 @@
+0.0002964
+```jsonl
+{"id": 61, "sentence": "My tools sputter the metal onto the wafer whereas there are other metal tools that use organometallic precursors to react metal onto the wafer .", "reason": "This is a positive example because the verb 'react' indicates that the metal is being caused to move onto the wafer as a result of the action described.", "label": "true"}
+```

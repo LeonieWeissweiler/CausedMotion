@@ -1,0 +1,5 @@
+0.0037273500000000004
+0.007454700000000001
+```
+{"id": "85", "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This sentence does not describe causing a physical movement of the direct object. 'Startled myself' indicates a change in state rather than moving 'myself' to a literal location, and 'on multiple occasions' specifies times rather than a directional movement.", "label": "false"}
+```

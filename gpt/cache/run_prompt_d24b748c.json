@@ -1,0 +1,5 @@
+0.005429050000000001
+0.010858100000000002
+```
+{"id": "325", "sentence": "You do know that in MGS1 the Codec is described as just vibrating small bones inside your ear , right ... ?", "reason": "This sentence does not express a caused-motion construction because 'vibrating' here describes a state of motion occurring within a fixed location (inside the ear) rather than an agent causing the small bones to move from one location to another.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000343875
+```jsonl
+{"id": 31, "sentence": "Many drivers will try to scare you or budge you off the bike and floor it if they are annoyed with you .", "reason": "This is a negative example because while the action of 'budging' implies a motion, 'you' as the direct object does not refer to a physical movement from one location to another. Instead, 'you' are being moved off the bike, which indicates a lack of clear caused-motion as it is more about an action taken on 'you' without specifying directional movement.", "label": "false"}
+```

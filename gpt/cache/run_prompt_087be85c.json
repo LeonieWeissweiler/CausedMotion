@@ -1,0 +1,4 @@
+0.000337875
+```jsonl
+{"id": 157, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because frowning is an action that expresses emotion, and while the eyebrows might shift position, they are not moving to a physical destination specified by the preposition 'in'. Concern is also a state of emotion, not a location. Therefore, this does not qualify as a caused-motion construction.", "label": "false"}
+```

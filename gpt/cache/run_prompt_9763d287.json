@@ -1,0 +1,4 @@
+0.0003288
+```jsonl
+{"id": 279, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "This is a negative example because while the media is cheerleading us, it does not literally cause us to move into war; it refers to the action of support and enthusiasm rather than any physical movement.", "label": "false"}
+```

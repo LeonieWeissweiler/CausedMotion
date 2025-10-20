@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because while the beers may be consumed quickly or with intensity, they are not moving to a different location in relation to the party; 'at' does not indicate a direction of movement.", "label": "false"}
+```

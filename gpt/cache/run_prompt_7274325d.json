@@ -1,0 +1,4 @@
+0.00029115
+```jsonl
+{"id": 310, "sentence": "We thin the weak from the herd .", "reason": "This is a negative example because 'thin' refers to the act of reducing the number of weak individuals in the herd, but it does not indicate any physical movement of the weak from a location to another.", "label": "false"}
+```

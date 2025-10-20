@@ -1,0 +1,4 @@
+0.00029069999999999996
+```jsonl
+{"id": 263, "sentence": "Because JDS would try to box him to death .", "reason": "This is a negative example because 'to death' refers to a state rather than a physical location where 'he' is being moved. No literal motion towards a location is implied.", "label": "false"}
+```

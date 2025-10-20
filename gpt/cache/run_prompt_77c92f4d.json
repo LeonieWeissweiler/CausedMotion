@@ -1,0 +1,4 @@
+0.000322725
+```jsonl
+{"id": 370, "sentence": "We blast it into space .", "reason": "This is a positive example because 'blast' indicates that the object (it) is being caused to move into the location of 'space'.", "label": "true"}
+```

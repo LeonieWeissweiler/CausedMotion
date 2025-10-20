@@ -1,0 +1,5 @@
+0.00032505
+0.0006501
+```jsonl
+{"id": 268, "sentence": "They usually bloom it in water before adding .", "reason": "This is a negative example because blooming in water does not indicate movement of 'it' towards the water, but rather a process occurring in a stationary state.", "label": "false"}
+```

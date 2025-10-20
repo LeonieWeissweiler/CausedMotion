@@ -1,0 +1,5 @@
+0.000324675
+0.00064935
+```jsonl
+{"id": 430, "sentence": "I intend to wire it into my car .", "reason": "This sentence contains a caused-motion construction because 'wire' suggests that the object (it) is moving into the car as part of an installation process.", "label": "true"}
+```

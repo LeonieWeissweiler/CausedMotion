@@ -1,0 +1,5 @@
+0.00300685
+0.0060137
+```
+{"id": "289", "sentence": "Picture is nice and crisp once you calibrate it to your liking.", "reason": "This is a negative example because 'calibrate' in this context refers to adjusting settings or preferences rather than causing the picture to physically move in the direction of 'liking'. There is no literal motion of the direct object.", "label": "false"}
+```

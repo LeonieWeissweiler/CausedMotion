@@ -1,0 +1,5 @@
+0.000325275
+0.00065055
+```jsonl
+{"id": 289, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because calibrating does not involve physical movement towards the liking, but rather an adjustment to the picture's settings.", "label": "false"}
+```

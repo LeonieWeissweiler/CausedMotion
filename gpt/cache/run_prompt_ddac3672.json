@@ -1,0 +1,5 @@
+0.00034094999999999997
+0.0006818999999999999
+```jsonl
+{"id": 485, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a negative example because 'nip' does not indicate that the faces are moving through the bars; rather, it describes the action of biting or pinching, which does not entail physical motion through the bars.", "label": "false"}
+```

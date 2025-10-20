@@ -1,0 +1,4 @@
+0.00032910000000000003
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because while 'he' is performing the action of pitching, the 'inning' is not moving into or towards the 'game'; instead, it is just describing the context in which the action takes place.", "label": "false"}
+```

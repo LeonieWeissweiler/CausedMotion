@@ -1,0 +1,4 @@
+0.00033022499999999996
+```jsonl
+{"id": 484, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because 'opting out' does not involve physical movement of the direct object (children) towards the prepositional object (tests); it is an action of choosing not to participate.", "label": "false"}
+```

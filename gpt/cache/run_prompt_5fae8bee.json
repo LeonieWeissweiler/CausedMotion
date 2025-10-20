@@ -1,0 +1,4 @@
+0.000295725
+```jsonl
+{"id": 181, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example because 'externalize costs' refers to the act of transferring financial responsibility, which does not involve the physical movement of the direct object 'cost' to a location represented by 'taxpayer'. There is no literal motion occurring here.", "label": "false"}
+```

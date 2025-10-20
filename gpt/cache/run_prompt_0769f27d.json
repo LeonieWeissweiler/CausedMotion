@@ -1,0 +1,4 @@
+0.0002931
+```jsonl
+{"id": 462, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because being 'out of sleep' refers to a state of wakefulness rather than a physical location. The sentence describes a startled response but does not involve any literal movement of the subject to a specific destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033375
+0.0006675
+```jsonl
+{"id": 186, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because 'in sight' refers to a state of visibility, not a physical destination where the direct object 'everything' is moved to. Therefore, there is no literal motion occurring as a result of the verb 'dot'.", "label": "false"}
+```

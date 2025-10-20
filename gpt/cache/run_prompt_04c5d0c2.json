@@ -1,0 +1,9 @@
+0.00042209999999999996
+0.0008441999999999999
+```jsonl
+{"id": 94, "sentence": "Edit : We 're marching them at gunpoint to boats heading for Europe .", "reason": "This is a positive example because they are being caused to move to the boats by marching.", "label": "true"}
+{"id": 468, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because vibrating itself out of place refers to changing state or position, not moving to a physical destination.", "label": "false"}
+{"id": 292, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This is a negative example because hypothesizing does not involve any physical movement of bicycles or longboards, as it is a conceptual statement.", "label": "false"}
+{"id": 340, "sentence": "They also ordain women to the priesthood .", "reason": "This is a negative example because ordaining does not entail moving women to the priesthood; it is a formal appointment and does not involve physical movement.", "label": "false"}
+{"id": 407, "sentence": "The other day he skulled a shot out of the bunker , then dropped another ball and chipped it into the hole .", "reason": "This is a positive example because chipping the ball causes it to move into the hole physically.", "label": "true"}
+```

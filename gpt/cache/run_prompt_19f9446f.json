@@ -1,0 +1,4 @@
+0.000344625
+```jsonl
+{"id": 253, "sentence": "As a hypothetical , should we shut down operations of a hospital if they contaminate a known carcinogen into water supplies at levels a millions times below the level required to cause a health defect ?", "reason": "This is a negative example because the contamination refers to the introduction of the carcinogen into the water supplies, which is more about mixing rather than a literal movement of the carcinogen as an object. The carcinogen is not being caused to move to a location in the same sense as the caused-motion construction requires.", "label": "false"}
+```

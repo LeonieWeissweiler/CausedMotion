@@ -1,0 +1,5 @@
+0.0032032000000000002
+0.0064064000000000005
+```json
+{"id": 155, "sentence": "After they huddled everyone into the living room and had us lay face down on the carpet they took everyone's ID's and threatened their families.", "reason": "The sentence describes an agent causing the physical movement of people by huddling everyone into the living room, which clearly specifies the movement of the direct object 'everyone' into a location ('living room'). This fits the criteria for a caused-motion construction.", "label": "true"}
+```

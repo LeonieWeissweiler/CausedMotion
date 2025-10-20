@@ -1,0 +1,5 @@
+0.0003252
+0.0006504
+```jsonl
+{"id": 254, "sentence": "Because JDS would try to box him to death .", "reason": "This is a negative example because death is a state, not a location, so the subject isn't causing a physical movement of the direct object towards a destination.", "label": "false"}
+```

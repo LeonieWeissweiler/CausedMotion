@@ -1,0 +1,5 @@
+0.000328725
+0.00065745
+```jsonl
+{"id": 214, "sentence": "Obama would rain hell on them .", "reason": "This is a negative example because 'rain hell' is a metaphorical expression meaning to attack or criticize severely, so it does not describe a literal movement of the direct object (hell) towards the prepositional object (them).", "label": false}
+```

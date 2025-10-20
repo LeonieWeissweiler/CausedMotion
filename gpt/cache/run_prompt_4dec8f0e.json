@@ -1,0 +1,4 @@
+0.00033015
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because while the verb 'wander' implies movement, 'the streets' is not moving. The sentence describes the act of wandering but does not indicate that the streets themselves are a destination or that anything moves in any physical direction.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029804999999999995
+```jsonl
+{"id": 294, "sentence": "On the other hand I think Tripollette is just a terrible ref and always manages to botch calls in the games he is working.", "reason": "This is a negative example because 'botch calls' refers to making mistakes in officiating games, which does not involve any literal movement of the calls; therefore, there is no actual physical motion involved.", "label": false}
+```

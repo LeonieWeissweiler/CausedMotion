@@ -1,0 +1,5 @@
+0.006686350000000001
+0.013372700000000001
+```
+{"id": "389", "sentence": "I always burped him over the shoulder in the beginning.", "reason": "This is classified as a positive example because the sentence describes an agent (‘I’) causing the direct object (‘him’) to move in the literal direction specified by the prepositional phrase (‘over the shoulder’), even though the use of 'burp' in this context is unconventional.", "label": "true"}
+```

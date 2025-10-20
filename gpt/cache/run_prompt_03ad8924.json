@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 246, "sentence": "I believe its somewhere mentioned that Bullroarer Took invented golf by clubbing the head off a goblin , which landed in a rabbit hole", "reason": "This is a positive example because the action of 'clubbing' indicates that the agent is causing the head to move off the goblin.", "label": "true"}
+```

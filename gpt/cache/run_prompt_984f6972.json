@@ -1,0 +1,4 @@
+0.000295875
+```jsonl
+{"id": 410, "sentence": "Yeah just Google mellow mushroom , they spiral their sauce on top too .", "reason": "This is a negative example because 'spiral' in this context refers to arranging or decorating the sauce in a spiral shape rather than causing it to move to a physical location. There is no motion involved that moves the sauce from one place to another.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00033659999999999994
+```jsonl
+{"id": 106, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers .", "reason": "This is a negative example because while 'stumble' implies movement, 'yourself' in this context is not causing motion into a literal location; instead, it suggests a figurative movement into a situation, which does not qualify as caused-motion construction.", "label": "false"}
+```

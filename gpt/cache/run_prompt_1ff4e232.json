@@ -1,0 +1,5 @@
+0.000331125
+0.00066225
+```jsonl
+{"id": 76, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because while 'startling' might cause a reaction, it does not involve a physical movement of the direct object or a movement towards a specific location; 'on occasions' is not a destination.", "label": "false"}
+```

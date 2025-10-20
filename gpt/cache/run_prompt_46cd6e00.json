@@ -1,0 +1,4 @@
+0.000334575
+```jsonl
+{"id": 456, "sentence": "After all , your beer is vigorously fermenting and bubbling co2 out of the airlock throughout fermentation .", "reason": "This is a negative example because while the CO2 is moving out of the airlock, the action of bubbling does not imply that the CO2 is being caused to move by an agent in a literal motion sense, but rather describes a process.", "label": "false"}
+```

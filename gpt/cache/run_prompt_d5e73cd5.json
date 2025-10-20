@@ -1,0 +1,6 @@
+8.609999999999999e-05
+0.00017219999999999998
+```jsonl
+{"id": 219, "sentence": "" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss "", "reason": "The verb 'rain' suggests an action where the agent (Satan) causes the acid to move ('down') towards the specified location (your throat). This fulfills the requirements of the caused-motion construction, as the motion is literal and directed.", "label": "true"}
+{"id": 456, "sentence": "" Just so , " he nods his agreement over the spirit of the quote , yet remains contentious of its usage , " But this- what 're the chances ?", "reason": "In this case, while the verb 'nod' indicates an agreement, it does not involve any literal movement of the direct object 'agreement' towards the prepositional object 'spirit'. Therefore, this does not fulfill the criteria for the caused-motion construction.", "label": "false"}
+```

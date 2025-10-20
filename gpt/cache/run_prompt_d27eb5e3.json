@@ -1,0 +1,14 @@
+0.000529125
+0.00105825
+```jsonl
+{"id": 443, "sentence": "You stay the hell out of it .", "reason": "This is a negative example because 'stay out of' does not indicate literal movement to a physical location; it describes remaining away from something.", "label": "false"}
+{"id": 320, "sentence": "If lack of meditation prevents progress , then meditation must be the only thing progressing you on the path .", "reason": "This is a negative example because 'progressing you on the path' describes metaphorical advancement rather than physical movement to a destination.", "label": "false"}
+{"id": 289, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because 'calibrate it to your liking' describes adjusting rather than causing something to physically move towards a location.", "label": "false"}
+{"id": 389, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example as 'drooling praise over' refers to the expression of admiration rather than literal movement of the praise towards Castro.", "label": "false"}
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "This is a positive example because 'pitched it on the ground' indicates that the flyer is being caused to move and land on the ground.", "label": "true"}
+{"id": 462, "sentence": "you can seed them with chemicals and cause them to rain themselves out of existence .", "reason": "This is a negative example because 'rain themselves out of existence' suggests a hypothetical outcome rather than literal movement to a specific location.", "label": "false"}
+{"id": 249, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because 'accredited to certify you in your state' refers to a process rather than causing physical movement.", "label": "false"}
+{"id": 228, "sentence": "they reverted it to the original state", "reason": "This is a negative example because 'reverted it to the original state' describes a change in condition rather than a physical movement of the object to a location.", "label": "false"}
+{"id": 245, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example as 'contaminated the food at the Halloween party' does not indicate movement to a physical location; it describes a state of the food.", "label": "false"}
+{"id": 211, "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity .", "reason": "This is a positive example because 'abducted children' implies that the children are being physically moved against their will.", "label": "true"}
+```

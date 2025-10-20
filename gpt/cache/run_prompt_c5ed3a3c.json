@@ -1,0 +1,4 @@
+0.00033435
+```jsonl
+{"id": 107, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a negative example because while the subject is able to hobble, 'myself' does not refer to a separate entity moving, but is rather a state of the subject getting to the bathroom; it's not a literal motion caused by the subject independent of themselves.", "label": "false"}
+```

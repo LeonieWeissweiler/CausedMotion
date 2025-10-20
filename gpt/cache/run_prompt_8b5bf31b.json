@@ -1,0 +1,10 @@
+0.002893
+0.005786
+```
+{
+  "id": 233,
+  "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .",
+  "reason": "This sentence is not an instance of the caused-motion construction because the verb 'remark' does not cause the direct object to physically move toward the friend. It is simply a communicative act rather than a physical movement.",
+  "label": "false"
+}
+```

@@ -1,0 +1,5 @@
+0.0003318749999999999
+0.0006637499999999998
+```jsonl
+{"id": 417, "sentence": "I square my shoulders to my target on the lane but walk straight without drifting .", "reason": "This is a negative example because while the shoulders may rotate or adjust, they are not moving towards the target or causing movement in that direction, as the verb 'square' is about positioning rather than literal motion towards a destination.", "label": "false"}
+```

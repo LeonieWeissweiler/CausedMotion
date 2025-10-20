@@ -1,0 +1,4 @@
+0.0002895
+```jsonl
+{"id": 217, "sentence": "The DPR wants to kidnap children and abduct them to another country .", "reason": "This is a positive example because the act of abducting implies that the children are being moved to another country, which represents a literal motion.", "label": "true"}
+```

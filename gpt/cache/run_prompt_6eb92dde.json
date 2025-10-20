@@ -1,0 +1,4 @@
+0.000322725
+```jsonl
+{"id": 78, "sentence": "Do not squat the bar off the ground .", "reason": "This is a positive example because the sentence implies that the action of squatting is causing the bar to move off the ground.", "label": "true"}
+```

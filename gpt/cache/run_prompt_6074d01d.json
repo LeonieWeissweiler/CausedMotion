@@ -1,0 +1,5 @@
+0.00034597499999999994
+0.0006919499999999999
+```jsonl
+{"id": 400, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "This is a negative example because while the sentence suggests that the team is moving towards dysfunction, 'dysfunction' is a state rather than a physical location that the team is moving to. Therefore, it does not fit the caused-motion construction as there is no literal movement of the team towards a location.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00032759999999999994
+```jsonl
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because while bricks can physically crumble, they are not moving to a new location; instead, it describes the process of breaking apart and not a caused-motion construction.", "label": "false"}
+```

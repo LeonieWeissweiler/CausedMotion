@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 85, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because startling oneself does not involve physical movement to a location; it describes a state of surprise rather than movement to or from a specific place.", "label": "false"}
+```

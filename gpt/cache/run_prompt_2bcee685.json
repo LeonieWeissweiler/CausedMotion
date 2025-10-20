@@ -1,0 +1,5 @@
+0.0003315
+0.000663
+```jsonl
+{"id": 462, "sentence": "you can seed them with chemicals and cause them to rain themselves out of existence .", "reason": "This is a negative example because 'rain themselves out of existence' suggests a change of state or disappearance rather than physical movement to a location. There is no agent causing the direct object to literally move in a physical sense.", "label": false}
+```

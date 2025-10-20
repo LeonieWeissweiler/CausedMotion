@@ -1,0 +1,5 @@
+0.0033016500000000006
+0.006603300000000001
+```
+{"id": 210, "sentence": "I used to abduct people off the street and bundle them into a van.", "reason": "This is a positive example because the speaker is causing people (the direct object) to move from the street (off the street) and then into a van. The actions of abducting and bundling clearly indicate causing literal movement in the specified directions.", "label": "true"}
+```

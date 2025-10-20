@@ -1,0 +1,9 @@
+0.000432
+0.000864
+```jsonl
+{"id": 413, "sentence": "Cop said he had to inventory everything in my car before he had it towed because I was driving an unregistered vehicle without a license .", "reason": "This is a negative example because 'inventory' refers to the act of listing items rather than causing them to physically move in a specific direction or location.", "label": "false"}
+{"id": 135, "sentence": "Stomp it down the drain", "reason": "This is a positive example because 'stomp' indicates that the object, 'it', is being caused to move downwards towards the drain.", "label": "true"}
+{"id": 309, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the ' b ' part of the sound .", "reason": "This is a negative example because 'vibrate' does not denote causing the air to move through a specific location in a meaningful way that constitutes caused motion.", "label": "false"}
+{"id": 176, "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a positive example because 'crumble' suggests that the pieces are being caused to move into the bowl.", "label": "true"}
+{"id": 433, "sentence": "Just wire a plug onto it and if the lead is to short use an extension cord .", "reason": "This is a negative example because 'wire' here does not imply that the plug is moving in a physical sense; it refers more to the action of connecting rather than causing movement.", "label": "false"}
+```

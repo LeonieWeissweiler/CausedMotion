@@ -1,0 +1,4 @@
+0.00032722499999999994
+```jsonl
+{"id": 223, "sentence": "Obama would rain hell on them .", "reason": "This is a negative example because 'rain hell on them' uses a metaphorical expression rather than describing a literal physical motion of 'hell' towards 'them', thus not conforming to the caused-motion construction.", "label": false}
+```

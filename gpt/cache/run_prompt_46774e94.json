@@ -1,0 +1,10 @@
+0.0036184500000000005
+0.007236900000000001
+```
+{
+  "id": "468",
+  "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .",
+  "reason": "This sentence is negative because 'nod my head' is a physical movement, but the prepositional phrase 'out of respect' describes the motive rather than indicating a literal spatial destination. It does not cause the head to move into a physical location.",
+  "label": "false"
+}
+```

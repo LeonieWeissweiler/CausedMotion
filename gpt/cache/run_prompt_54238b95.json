@@ -1,0 +1,5 @@
+0.0045716
+0.0091432
+```json
+{"id": 81, "sentence": "I do n't flush them at home because my plumbing is awful.", "reason": "The sentence uses 'at home' as a location indicator rather than as a directional destination that the object moves toward. Here, 'flush' does not cause 'them' to move in a directional manner; it only indicates where the flushing would occur if it happened.", "label": "false"}
+```

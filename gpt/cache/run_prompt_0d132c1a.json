@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because while the sentence describes wandering, 'on a winter night' specifies a time or condition rather than a destination of movement. The streets are not being caused to move to a specific location; instead, the action is occurring within a temporal context without indicating motion of the object.", "label": "false"}
+```

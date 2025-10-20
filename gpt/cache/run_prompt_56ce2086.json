@@ -1,0 +1,5 @@
+0.00032714999999999996
+0.0006542999999999999
+```jsonl
+{"id": 484, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a positive example because the fins are moving off of the betta, indicating a literal movement caused by the tiger barbs.", "label": "true"}
+```

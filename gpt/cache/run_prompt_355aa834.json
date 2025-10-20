@@ -1,0 +1,54 @@
+0.01848
+0.03696
+```jsonl
+{"id": 164, "label": true, "reason": "The act of chugging causes the liquid ('it') to move through the straw, which is a literal motion."}
+{"id": 383, "label": false, "reason": "While dribbling may involve motion, 'basketball' is not a location or destination, so the ball is not moving toward or within a spatial location indicated by the preposition."}
+{"id": 45, "label": false, "reason": "The prepositional phrase 'at the right time' does not indicate motion, but rather refers to timing, so this is not an example of caused motion."}
+{"id": 156, "label": true, "reason": "The sentence indicates that the zombies caused people ('everyone') to physically move into the room, meeting the criteria for caused motion."}
+{"id": 53, "label": false, "reason": "'Extinction' is a state, not a physical location, so this is not an instance of caused motion."}
+{"id": 72, "label": false, "reason": "The bar is already under the guidance, and there is no indication of caused motion in a spatial sense."}
+{"id": 315, "label": true, "reason": "The peasants are being caused to physically move to other cities, satisfying the caused motion construction."}
+{"id": 209, "label": true, "reason": "The sentence describes abducting children ('kids') into an army, which involves literal caused motion into a destination."}
+{"id": 74, "label": false, "reason": "The squatting action does not cause 'something' to move to a different physical location; it refers to an action performed outside."}
+{"id": 333, "label": true, "reason": "The author name ('it') is being caused to move to a new physical location ('on the page'), meeting the criteria for caused motion."}
+{"id": 403, "label": false, "reason": "The verb 'spiral' indicates movement, but 'over your nipples' describes a path, not a destination where the tongue physically moves into."}
+{"id": 415, "label": true, "reason": "The ball is caused to move into the box, fulfilling the requirements of a literal caused motion construction."}
+{"id": 92, "label": true, "reason": "The sentence describes people ('they') being caused to move through the Sierra desert, which is literal motion."}
+{"id": 215, "label": true, "reason": "The arrows are physically moving from the sky, meeting the criteria for caused motion."}
+{"id": 479, "label": true, "reason": "The money is being caused to move out of one account to another, fulfilling the caused motion construction."}
+{"id": 59, "label": false, "reason": "The metal is not moving onto the wafer; rather, a chemical reaction is occurring, so no literal motion takes place."}
+{"id": 368, "label": false, "reason": "Although someone is hospitalized, the prepositional phrase 'into a mental hospital' refers to the result rather than caused motion of the direct object ('myself')."}
+{"id": 163, "label": false, "reason": "The prepositional phrase 'on the spot' refers to timing or manner, not to a location or motion toward it."}
+{"id": 210, "label": true, "reason": "The sentence states that people are caused to move off the street into a van, satisfying the caused motion criteria."}
+{"id": 251, "label": false, "reason": "The objects ('them') are already in the box; no caused motion toward the box occurs."}
+{"id": 443, "label": false, "reason": "The sentence describes someone staying out of something ('it'), which indicates a state of being, not a literal motion."}
+{"id": 320, "label": false, "reason": "The prepositional phrase 'on the path' describes progress metaphorically, not physical caused motion of the object."}
+{"id": 289, "label": false, "reason": "The prepositional phrase 'to your liking' describes a manner or result but does not indicate physical caused motion."}
+{"id": 389, "label": false, "reason": "The praise described as 'drooling' is metaphorical and does not involve literal caused motion of the direct object."}
+{"id": 7, "label": true, "reason": "The flyer is caused to move to a new physical location ('on the ground'), satisfying the caused motion criteria."}
+{"id": 462, "label": false, "reason": "The phrase 'out of existence' refers to a state or condition, not a physical location or literal caused motion."}
+{"id": 249, "label": false, "reason": "The action of certifying does not involve literal motion to a state; the phrase 'in your state' indicates a condition or context."}
+{"id": 228, "label": false, "reason": "'To the original state' refers to a condition, not a physical location, so it is not an instance of caused motion."}
+{"id": 245, "label": false, "reason": "The food is not being moved at the Halloween party; the phrase 'at the party' describes a location where contamination occurred."}
+{"id": 211, "label": false, "reason": "The prepositional phrase 'under false pretenses' indicates a condition under which children were abducted, not a physical motion or destination."}
+{"id": 129, "label": true, "reason": "The act of nodding causes the face to move to a new location ('onto the keyboard'), fulfilling the caused motion criteria."}
+{"id": 162, "label": true, "reason": "The beer is being caused to move from the bottle, which is an example of caused motion."}
+{"id": 223, "label": false, "reason": "The phrase 'to death' refers to a condition or outcome, not a physical location or caused motion."}
+{"id": 41, "label": false, "reason": "While 'chatting the ears off' is metaphorical, it does not involve literal physical motion of the ears."}
+{"id": 278, "label": false, "reason": "The phrase 'hassling me over it' does not involve literal caused motion or any physical movement."}
+{"id": 21, "label": false, "reason": "The sentence describes a legal action ('appeal') but does not involve physical motion toward the court."}
+{"id": 434, "label": true, "reason": "Water is being physically moved into his mouth, fulfilling the requirements of caused motion."}
+{"id": 68, "label": false, "reason": "The act of squatting weight is an exercise and does not involve causing the weight to move to a different location ('at the gym')."}
+{"id": 227, "label": false, "reason": "The action of profiling occurs at airports, but there is no literal caused motion involved."}
+{"id": 151, "label": false, "reason": "While 'lounges himself on his bed' describes a resting position, it does not involve caused motion or moving directionally."}
+{"id": 369, "label": false, "reason": "The phrase 'through drinking' indicates a means, not a caused motion to a physical destination."}
+{"id": 217, "label": true, "reason": "Hell is being caused to move onto the enemy, fulfilling the criteria for literal caused motion."}
+{"id": 154, "label": true, "reason": "The sentence indicates that everyone is caused to move into the room, satisfying caused motion."}
+{"id": 177, "label": false, "reason": "The phrase 'in your hands' describes a location where the crumbling occurs, but there is no caused motion to a new location."}
+{"id": 397, "label": false, "reason": "The act of marketing to people is metaphorical and does not involve literal caused motion of the object."}
+{"id": 139, "label": true, "reason": "The snow is physically moved off her boots, which fulfills the criteria for caused motion."}
+{"id": 141, "label": false, "reason": "The act of peering does not physically move the head; it involves looking, so it does not meet the caused motion condition."}
+{"id": 326, "label": false, "reason": "The phrase 'in your honor' describes a dedication or reason, not a physical destination, and no motion is indicated."}
+{"id": 175, "label": true, "reason": "The foil is being caused to move into a ball, satisfying the criteria for caused motion."}
+{"id": 170, "label": false, "reason": "'Prejudice potential jurors in the case' describes an influence or state, not a physical motion of the jurors."}
+```

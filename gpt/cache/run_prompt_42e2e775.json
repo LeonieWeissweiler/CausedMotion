@@ -1,0 +1,4 @@
+0.00029437499999999993
+```jsonl
+{"id": 386, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a positive example because burping alcohol causes the alcohol to move into the mouth from another location. The motion is literal as it describes the action of burping.", "label": "true"}
+```

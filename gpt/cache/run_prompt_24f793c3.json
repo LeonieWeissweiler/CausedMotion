@@ -1,0 +1,54 @@
+0.0188225
+0.037645
+```jsonl
+{"id": 46, "label": false, "reason": "The action of 'bubbling' does not cause her to move physically; the sentence implies an action related to protection or an effect from a distance, not motion."}
+{"id": 252, "label": false, "reason": "Boxing someone 'in the face' does not cause the person to move; it describes an action that involves hitting, not motion."}
+{"id": 260, "label": false, "reason": "Recycling 'into something useful' describes a transformation, not a movement of the object, so it does not involve physical motion."}
+{"id": 70, "label": false, "reason": "Squatting someone 'into oblivion' uses a metaphorical sense of movement, not a literal physical displacement, so it is not caused motion."}
+{"id": 386, "label": false, "reason": "Dribbling a basketball 'near a location' does not describe motion of the ball in a clear direction; 'near' indicates proximity, not movement."}
+{"id": 427, "label": false, "reason": "Deadbolting a door 'from the inside' describes securing the door, not causing it to move physically, so it is not caused motion."}
+{"id": 204, "label": true, "reason": "The verb 'abducted' involves taking someone and moving them 'from their home,' which demonstrates caused motion."}
+{"id": 298, "label": false, "reason": "'Thinning a deck to 56 cards' refers to reducing its number, not physically moving it, so it is not caused motion."}
+{"id": 219, "label": true, "reason": "'Rain hot acid down your throat' describes a literal action of motion where the acid is moved downwards into a throat."}
+{"id": 299, "label": false, "reason": "'Thin the weak from the herd' is a metaphorical expression about selecting or separating, not physically moving something."}
+{"id": 134, "label": false, "reason": "'Stomped it to death' describes a change of state ('to death'), which is not caused motion because death is not a destination."}
+{"id": 275, "label": false, "reason": "'Rust it within 30 minutes' describes a chemical change, not a physical motion, so it is not caused motion."}
+{"id": 474, "label": true, "reason": "'Dribbling the air out of the ball' causes the air to physically move 'out of the ball,' so this is caused motion."}
+{"id": 126, "label": false, "reason": "'Nodded me towards the door' suggests a gesture or signal directing someone, but not causing physical motion of the person."}
+{"id": 492, "label": false, "reason": "'Captain us to our first title' is a metaphorical use of motion ('to a title' is not a location), so it is not caused motion."}
+{"id": 441, "label": true, "reason": "'Trickling blood onto the stone floor' describes a physical movement of blood onto a surface, fitting the caused motion criteria."}
+{"id": 73, "label": false, "reason": "'Squat your bike up the hill' uses squat metaphorically to imply motion, but no literal caused motion of the bike is described."}
+{"id": 234, "label": false, "reason": "'Unsubscribe their channel into the ground' uses a metaphor for destruction or deactivation, not physical motion of the channel."}
+{"id": 329, "label": false, "reason": "'Baptize people into their church' describes an initiation process, not literal movement of people into a building or location."}
+{"id": 202, "label": false, "reason": "'Clash heads on certain issues' uses a metaphorical sense of conflict, not literal motion, so it is not caused motion."}
+{"id": 255, "label": false, "reason": "'Covert it to virtually any format' refers to transformation of the object, not physical motion, so it is not caused motion."}
+{"id": 335, "label": false, "reason": "'Center yourself in the moment' describes a metaphorical action of focus, not the physical movement of a person."}
+{"id": 376, "label": false, "reason": "'Burping me to death' is metaphorical, as 'to death' represents a state, not a location or literal motion."}
+{"id": 380, "label": false, "reason": "'Dribbles himself into trouble' uses 'into trouble' metaphorically, so it does not describe literal, physical motion."}
+{"id": 367, "label": false, "reason": "'Hospitalized her in the past' specifies a time frame but does not describe a caused physical motion of the person into a hospital."}
+{"id": 290, "label": false, "reason": "'Constrain myself to a particular genre' is a metaphorical limitation, not literal physical movement to a location."}
+{"id": 108, "label": false, "reason": "'Dangled it in front of me' describes holding something in place, not causing it to move, so it is not caused motion."}
+{"id": 33, "label": false, "reason": "'Budged a fucking inch in 30 years' implies lack of motion, making it clear that no caused motion took place."}
+{"id": 137, "label": true, "reason": "'Stomped his foot through the guy's face' describes physical motion of the foot moving through the face."}
+{"id": 205, "label": true, "reason": "'Abduct children in a van' implies taking children and physically moving them, so it is caused motion."}
+{"id": 161, "label": false, "reason": "'Chug a beer in seconds' specifies the manner of action, not caused movement of the beer in a directional sense."}
+{"id": 482, "label": true, "reason": "'Nip the remaining burning ash off the tip' describes a caused movement of the ash off the tip, fitting the caused motion criteria."}
+{"id": 117, "label": true, "reason": "'Wailed that baton into said large dude's shin' describes a caused motion where the baton moves into the shin."}
+{"id": 28, "label": false, "reason": "'Disappearing someone over borders' uses 'over borders' metaphorically and does not describe a literal, physical motion."}
+{"id": 166, "label": true, "reason": "'Chugs it down our throats' describes caused motion as the liquid moves down the throat."}
+{"id": 350, "label": false, "reason": "'Wept blood in Gethsemane' describes where the blood was shed, not a movement from one place to another."}
+{"id": 467, "label": false, "reason": "'Thinned it out to the same consistency' describes a change in consistency, not physical motion."}
+{"id": 285, "label": false, "reason": "'Interspersing English into their conversation' describes blending elements, not caused motion into a location."}
+{"id": 352, "label": false, "reason": "'Plead the fifth to both questions' is metaphorical, as 'to both questions' is not a location or physical direction."}
+{"id": 499, "label": true, "reason": "'Spirits him out of the country' implies physical movement of the person out of the country, so this is caused motion."}
+{"id": 138, "label": false, "reason": "'Stomping teams within 15 minutes' is metaphorical and does not describe physical motion of any object or person."}
+{"id": 463, "label": false, "reason": "'Pray the demon out of me' describes an exorcism metaphorically, not literal, physical movement of the demon."}
+{"id": 236, "label": false, "reason": "'Club them into submission' uses 'submission' metaphorically, not as a physical location, so it is not caused motion."}
+{"id": 409, "label": false, "reason": "'Chipped her tooth at a party' describes damage to the tooth, not motion of an object or person."}
+{"id": 494, "label": false, "reason": "'Injure him on purpose' describes harm and intent but does not involve physical motion of the object."}
+{"id": 438, "label": true, "reason": "'Trickled water over them' describes caused physical motion of water onto their bodies."}
+{"id": 273, "label": false, "reason": "'Rust a car to the bone' describes a chemical process, not physical motion of the car."}
+{"id": 87, "label": true, "reason": "'Marched me to the principal's office' describes caused motion where the person was physically moved to the office."}
+{"id": 411, "label": true, "reason": "'Chips it onto the green' describes caused motion where the object moves onto a surface."}
+{"id": 311, "label": false, "reason": "'Vibrates them into submission' uses 'submission' metaphorically, not as a physical location."}
+```

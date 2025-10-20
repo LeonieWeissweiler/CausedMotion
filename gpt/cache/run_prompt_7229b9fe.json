@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 165, "sentence": "I also forgot to mention that when the zombies did start attacking their main strategy was to huddle everyone into one giant room that is easy to get into but impossible to get out of .", "reason": "This is a positive example because everyone is being caused to move into the room by the zombies' huddle strategy.", "label": "true"}
+```

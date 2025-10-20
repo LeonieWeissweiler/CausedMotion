@@ -1,0 +1,5 @@
+0.00032992499999999996
+0.0006598499999999999
+```jsonl
+{"id": 325, "sentence": "Maybe I exaggerate it in my head .", "reason": "This is a negative example because 'in my head' refers to a mental state, not a physical location where something is moving. The direct object 'it' does not actually move anywhere; rather, it is a change in perception.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000328275
+```jsonl
+{"id": 322, "sentence": "The vibratto : Keyblade that penetrates victims and vibrates them into submission", "reason": "This is a negative example because 'submission' is not a physical location but rather a state or condition, so the subject is not moving anything in a literal sense.", "label": "false"}
+```

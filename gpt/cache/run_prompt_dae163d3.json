@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 267, "sentence": "Here 's a drawing of your cat as requested by a redditor , when he barfs and poops the balls onto your bed later .", "reason": "This is a positive example because the balls are moving onto the bed as a result of the cat's action of pooping.", "label": true}
+```

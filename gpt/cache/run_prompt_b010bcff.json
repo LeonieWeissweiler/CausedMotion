@@ -1,0 +1,10 @@
+0.0041019
+0.0082038
+```json
+{
+  "id": 365,
+  "sentence": "I never loan money to people .",
+  "reason": "This sentence does not depict a literal physical movement of the direct object. Loaning money here refers to a financial transaction rather than causing money to physically move to people.",
+  "label": "false"
+}
+```

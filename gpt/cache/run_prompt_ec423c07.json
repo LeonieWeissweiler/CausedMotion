@@ -1,0 +1,9 @@
+0.00042322499999999995
+0.0008464499999999999
+```jsonl
+{"id": 231, "sentence": "American also does this annoying thing where they train their pilots to hold the flare a bit too long and stall the plane onto the ground .", "reason": "This is a positive example because the act of stalling causes the plane to move onto the ground.", "label": "true"}
+{"id": 264, "sentence": "I broke my wrist by trying to hop my bike tire over a curb .", "reason": "This is a positive example because hopping the bike tire causes it to move over the curb.", "label": "true"}
+{"id": 224, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "This is a negative example because remarking does not involve the physical movement of 'this' towards 'friend', it is a non-physical action.", "label": "false"}
+{"id": 312, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example because vibrating does not imply that the string is moving in relation to the guitar, it refers to an oscillation rather than a location change.", "label": "false"}
+{"id": 356, "sentence": "You can dispute an item on your credit report .", "reason": "This is a negative example because disputing an item does not cause it to move at a physical location, but rather refers to an action within a non-physical context.", "label": "false"}
+```

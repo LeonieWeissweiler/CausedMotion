@@ -1,0 +1,4 @@
+0.00033015
+```jsonl
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because while something is being sprouted, it does not involve physical movement in a specified direction; rather, it refers to a process of growth occurring within the paper towels without the direct object moving.", "label": "false"}
+```

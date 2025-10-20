@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 399, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "This is a negative example because drooling implies a state of blood spilling or falling onto the shirt, and does not indicate movement towards the shirt in a way that meets the criteria for caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003288
+0.0006576
+```jsonl
+{"id": 288, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money.", "reason": "This is a negative example because 'presume guilt' does not involve a physical movement or a directed action; rather, it is a state of belief or assumption.", "label": "false"}
+```

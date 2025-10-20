@@ -1,0 +1,54 @@
+0.020825750000000004
+0.04165150000000001
+```
+{"id": 686, "label": "false", "explanation": "The verb 'gibber' here refers to speaking in an unintelligible way; 'insanity' is not being physically moved in a literal direction."}
+{"id": 214, "label": "false", "explanation": "Archiving something is an abstract action and does not involve moving a physical object along a spatial path."}
+{"id": 363, "label": "false", "explanation": "‘Dunno’ expresses lack of knowledge and is not associated with causing any physical movement."}
+{"id": 379, "label": "false", "explanation": "To ‘goggle’ in this sentence is used in a non-physical sense (i.e. staring) and does not cause an object to move."}
+{"id": 166, "label": "false", "explanation": "Although 'bunch them on opposite sides' involves arranging items, it does not clearly indicate an agent causing a literal physical motion of the object."}
+{"id": 373, "label": "false", "explanation": "‘Gesticulate’ refers to making gestures, and in this case, ‘obscenities’ is not being moved physically in space."}
+{"id": 854, "label": "false", "explanation": "‘Maligns’ is used to denote speaking ill of something; there is no literal movement caused."}
+{"id": 650, "label": "false", "explanation": "Underlining something on a page is an act of marking rather than causing a physical motion of the object."}
+{"id": 464, "label": "false", "explanation": "‘Excepted’ here denotes exclusion (an abstract concept) rather than moving something from one place to another."}
+{"id": 954, "label": "false", "explanation": "The use of ‘romped’ in this context is informal and does not clearly indicate that an object is being physically moved along a spatial path."}
+{"id": 947, "label": "false", "explanation": "‘Holed myself in my room’ implies isolation rather than causing oneself to move to a specific location."}
+{"id": 103, "label": "false", "explanation": "‘Cohabiting’ is about living together; it does not involve an agent causing a direct object to physically move."}
+{"id": 887, "label": "false", "explanation": "‘Loitering’ describes lingering in place rather than causing an entity to move along a specified direction."}
+{"id": 978, "label": "true", "explanation": "The sentence describes an agent scooping and swooping breast tissue into cups, which is a literal physical movement of the object (tissue) into a specific destination."}
+{"id": 875, "label": "false", "explanation": "‘Reposed’ here is used in an unusual or metaphorical manner and does not indicate causing a literal physical movement."}
+{"id": 81, "label": "false", "explanation": "To enrol someone is an abstract administrative action, not a physical displacement of the object."}
+{"id": 296, "label": "false", "explanation": "‘Relearn’ is related to acquiring knowledge and does not involve moving any physical object."}
+{"id": 791, "label": "false", "explanation": "‘Thunder me to death’ is hyperbolic and metaphorical, not describing a literal spatial movement."}
+{"id": 233, "label": "true", "explanation": "Assuming 'life' is a misprint for 'lift,' the sentence describes arms causing you (the direct object) to move off the ground, a clear case of literal physical movement."}
+{"id": 677, "label": "false", "explanation": "‘Ache’ is a sensation and does not involve an agent moving an object."}
+{"id": 46, "label": "false", "explanation": "Even though water is moving, the verb ‘drenched’ describes the act of saturating rather than causing an object to move along a spatial path."}
+{"id": 71, "label": "false", "explanation": "‘Resell’ is an abstract commercial activity and does not indicate the physical motion of an object."}
+{"id": 721, "label": "false", "explanation": "‘Churn it into butter’ describes a processing or transformation rather than causing an object to move through space."}
+{"id": 196, "label": "false", "explanation": "‘Accredits’ pertains to validating courses on a temporal basis, without any physical movement."}
+{"id": 591, "label": "false", "explanation": "The verb ‘gardened’ in this unusual context does not clearly indicate that the spy was physically moved in a literal direction."}
+{"id": 370, "label": "false", "explanation": "While ‘encroaching’ can imply advancing, in this sentence the subject is moving themselves rather than causing the object (Russia) to move."}
+{"id": 882, "label": "false", "explanation": "‘Sickens’ is used to describe an emotional or visceral reaction and does not result in the physical movement of an object."}
+{"id": 906, "label": "false", "explanation": "‘Jeopardise’ refers to placing someone at risk in an abstract sense, not causing a literal spatial movement."}
+{"id": 633, "label": "false", "explanation": "‘Purses her lips’ refers to a facial expression and does not involve moving a distinct, external object to a location."}
+{"id": 643, "label": "false", "explanation": "The verb here expresses contempt in an abstract manner and does not involve physical movement."}
+{"id": 849, "label": "false", "explanation": "‘Crackle something at 5 health’ is a game-related mechanic and the prepositional phrase refers to a numeric value rather than a spatial destination."}
+{"id": 300, "label": "true", "explanation": "‘Ensconce themselves on the back seat floor’ describes an agent deliberately causing themselves to move into a specified location, fitting the caused-motion pattern."}
+{"id": 565, "label": "false", "explanation": "‘Slandering’ is a verbal attack and involves no literal physical movement."}
+{"id": 80, "label": "false", "explanation": "Enrolling someone is an abstract process and does not involve moving an object along a spatial path."}
+{"id": 387, "label": "false", "explanation": "Dodging bullets involves dodging rather than causing the bullets to move; the action does not make the bullet move in a new direction."}
+{"id": 127, "label": "false", "explanation": "‘Remanded’ relates to legal procedures and does not involve physical motion of the direct object."}
+{"id": 549, "label": "false", "explanation": "‘Screeching’ refers to producing a sound, not causing the nails to physically move along the school board."}
+{"id": 470, "label": "false", "explanation": "‘Grunt’ in this context is an expression and does not denote causing a physical movement of an object."}
+{"id": 747, "label": "false", "explanation": "Although ‘stride’ implies walking, the construction 'striding this over Amanda' is ambiguous and likely metaphorical, not a clear instance of causing a physical object to move in a specified direction."}
+{"id": 44, "label": "false", "explanation": "‘Drench it in hot sauce’ describes coating an object with sauce rather than moving the object itself to a new location."}
+{"id": 826, "label": "false", "explanation": "‘Append’ means to add to the end in an abstract sequence and does not involve physical movement."}
+{"id": 270, "label": "false", "explanation": "‘Overlapped’ here refers to things coinciding in time or position, not to an agent causing an object to move along a spatial path."}
+{"id": 618, "label": "false", "explanation": "The sentence, although unusual, does not indicate that the action of ‘snoring’ causes the physical movement of cocaine from one place to another."}
+{"id": 352, "label": "false", "explanation": "‘Amuses’ is an emotional or mental reaction and does not involve physical movement."}
+{"id": 867, "label": "false", "explanation": "‘Deformed it into a javelin shape’ describes a change in shape rather than the object moving to a different location."}
+{"id": 367, "label": "false", "explanation": "‘Encroach’ in this context is used metaphorically regarding rights, not to denote a literal physical movement."}
+{"id": 99, "label": "false", "explanation": "‘Cohabit’ refers to living arrangements, not causing a physical object to move in a specific direction."}
+{"id": 389, "label": "false", "explanation": "‘Chatter my teeth’ is a description of a sound (and slight vibration) without involving a spatial movement as described in a caused-motion construction."}
+{"id": 94, "label": "false", "explanation": "‘Weight it in favor’ is an abstract evaluative expression and does not involve physical movement."}
+{"id": 990, "label": "false", "explanation": "‘Tinker’ implies making adjustments or modifications, not moving an object to a new location as required by a caused-motion construction."}
+```

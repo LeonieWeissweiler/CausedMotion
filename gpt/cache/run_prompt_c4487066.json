@@ -1,0 +1,4 @@
+0.0003291
+```jsonl
+{"id": 74, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds .", "reason": "This is a negative example because while garnishing implies taking, the wages themselves are not physically moving away from the job; rather, it's a legal action that affects possession without literal movement.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.00045052499999999996
+0.0009010499999999999
+```jsonl
+{"id": 424, "sentence": "Federal law does not supersede state law in most cases .", "reason": "This is a negative example because superseding law refers to a hierarchical relationship rather than a physical movement of the law itself.", "label": "false"}
+{"id": 150, "sentence": "It is important to note that that piece was a work of Fiction Chicago writer Rebecca Makkai bring us the story of a reality television producer attempting to gossip love into existence — and just how complicated that gets .", "reason": "This is a negative example because gossiping love into existence refers to a metaphorical act, not a literal motion in a physical space.", "label": "false"}
+{"id": 282, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because hassling does not cause physical motion of the direct object, instead, it describes an action of annoyance but not an actual movement.", "label": "false"}
+{"id": 40, "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...", "reason": "This is a negative example because coupling in this context does not indicate a physical movement of the direct object, but rather a connection or association.", "label": "false"}
+{"id": 193, "sentence": "Worst case scenario , he absolutely needs to get rid of it , he can always jettison it from his ship while in Slipspace .", "reason": "This is a positive example because jettisoning refers to the act of discarding or throwing something away, which indicates movement from the ship.", "label": "true"}
+```

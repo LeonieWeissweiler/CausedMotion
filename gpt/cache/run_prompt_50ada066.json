@@ -1,0 +1,4 @@
+0.00033052499999999997
+```jsonl
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a negative example because while she is nodding, the action does not cause me to move towards the door; the prepositional phrase specifies a direction but does not imply actual motion of the direct object.", "label": "false"}
+```

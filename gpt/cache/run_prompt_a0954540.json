@@ -1,0 +1,4 @@
+0.000324675
+```jsonl
+{"id": 354, "sentence": "It will struggle itself to death .", "reason": "This is a negative example because death is a state, not a destination of physical movement. The sentence implies changing state rather than a literal movement to a location.", "label": "false"}
+```

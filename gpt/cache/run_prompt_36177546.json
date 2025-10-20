@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 395, "sentence": "I tapped my dentist on the arm until I had his full attention , then very seriously whispered \" you 're so gorgeous \" to him as I drooled blood down my chin .", "reason": "This is a positive example because the blood is moving down the chin.", "label": "true"}
+```

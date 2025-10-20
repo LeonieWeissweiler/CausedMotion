@@ -1,0 +1,4 @@
+0.0003314999999999999
+```jsonl
+{"id": 149, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a negative example because stomping the cleat onto someone's face describes an action that does not involve the cleat moving towards a physical destination; rather, it is an action of force being applied to a location.", "label": "false"}
+```

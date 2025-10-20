@@ -1,0 +1,5 @@
+0.0034265
+0.006853
+```json
+{"id": 298, "sentence": "Only because it thins your deck to 56 cards", "reason": "The sentence describes a process where the deck is reduced in number, not moved from one physical location to another. The prepositional phrase 'to 56 cards' indicates a state or quantity rather than a literal destination for movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000344475
+```jsonl
+{"id": 380, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This is a negative example because 'hospitalize' does not describe a motion towards a destination; instead, it refers to the result of an action (the state of being hospitalized) rather than the physical movement of the subjects. The phrase 'through drinking' does not indicate that the people are moving as a result of their drinking; it simply describes the cause of their hospitalization.", "label": false}
+```

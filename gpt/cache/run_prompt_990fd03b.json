@@ -1,0 +1,4 @@
+0.0003234
+```jsonl
+{"id": 254, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because the food is not moving; it is being contaminated, which does not imply physical movement towards the party.", "label": "false"}
+```

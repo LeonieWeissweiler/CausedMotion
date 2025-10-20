@@ -1,0 +1,5 @@
+0.0033627000000000006
+0.006725400000000001
+```
+{"id": 305, "sentence": "When Ibn Sina pioneered many advances in medicine in the 11th century , they were not from the Qur'an and Sunnah .", "reason": "The verb 'pioneered' in this context does not involve causing a literal, physical movement of the direct object 'advances'. Instead, the advances are abstract developments and the phrase 'in medicine' specifies a field of study, not a physical destination. Therefore, this does not match the caused-motion construction.", "label": "false"}
+```

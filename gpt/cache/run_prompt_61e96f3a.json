@@ -1,0 +1,5 @@
+0.00033525
+0.0006705
+```jsonl
+{"id": 98, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a negative example because while the subject is able to hobble, 'bathroom' does not represent a physical destination that the subject is moving toward in the usual sense; rather, it conveys a state of reaching a location, which does not illustrate a typical caused-motion construction.", "label": "false"}
+```

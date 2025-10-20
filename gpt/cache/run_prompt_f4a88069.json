@@ -1,0 +1,5 @@
+0.00327415
+0.0065483
+```
+{"id": 430, "sentence": "From squaring the thing inside the brackets .", "reason": "The sentence does not depict any agent causing the direct object to physically move; 'squaring' here refers to a mathematical operation and the phrase 'inside the brackets' merely indicates location, not a destination resulting from motion.", "label": "false"}
+```

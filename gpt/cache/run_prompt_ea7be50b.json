@@ -1,0 +1,5 @@
+0.00034072499999999995
+0.0006814499999999999
+```jsonl
+{"id": 63, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because the verb 'wrong' refers to causing a grievance or offense, which does not involve a literal physical motion of the direct object 'someone' in the specified direction 'from Afghanistan'. Therefore, there is no caused-motion construction present.", "label": "false"}
+```

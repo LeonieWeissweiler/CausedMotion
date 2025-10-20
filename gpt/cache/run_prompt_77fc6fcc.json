@@ -1,0 +1,4 @@
+0.000334125
+```jsonl
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because while contamination implies an action, 'in sight' does not denote a physical location where 'everything' is moving. The action of contaminating does not fit the caused-motion construction as it does not involve a literal movement of the object to a specific destination.", "label": "false"}
+```

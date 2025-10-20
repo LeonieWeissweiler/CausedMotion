@@ -1,0 +1,14 @@
+0.0048906
+0.0097812
+```
+{"id": 178, "label": "false", "reason": "The verb 'life' (likely intended as 'lift') used in the sentence is employed in a metaphorical sense to imply improving conditions, not to denote the literal physical movement of people."}
+{"id": 1116, "label": "false", "reason": "The verb 'neglect' does not cause any literal movement; it refers to ignoring rather than moving an object physically."}
+{"id": 209, "label": "false", "reason": "Although the verb 'stoop' might imply bending or lowering, in this idiomatic usage ('stoop you to their level') it functions metaphorically, not as a literal, spatially directed motion."}
+{"id": 285, "label": "false", "reason": "The verb 'loaf' refers to idling or being lazy, which does not imply causing any literal motion of an object."}
+{"id": 457, "label": "false", "reason": "The verb 'oil' here means to lubricate rather than causing movement; it does not involve the directed physical motion of an object."}
+{"id": 501, "label": "false", "reason": "Even though the verb 'jet' typically suggests fast movement, in this sentence it is used metaphorically to describe rising in a list, not a literal physical displacement."}
+{"id": 563, "label": "false", "reason": "The sentence 'Hope he dies a slow death from cancer' does not involve an agent causing the literal physical movement of an object."}
+{"id": 51, "label": "false", "reason": "The verb 'atrophy' refers to a gradual decline or wasting away; it does not denote causing literal movement of something from one location to another."}
+{"id": 228, "label": "false", "reason": "The verb 'amuse' does not cause a literal physical motion of the direct object; it refers to evoking emotional or mental response."}
+{"id": 1309, "label": "false", "reason": "The verb 'peak' in this context is used figuratively to indicate stimulating interest rather than causing a literal, spatially directed motion."}
+```

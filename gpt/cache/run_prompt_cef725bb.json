@@ -1,0 +1,5 @@
+0.00356015
+0.0071203
+```
+{"id": 117, "sentence": "You dangled it in front of me .", "reason": "The verb 'dangled' indicates that the direct object 'it' was moved or swung by the agent, and the prepositional phrase 'in front of me' specifies the direction. This fulfills the criteria of causing literal motion.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0003309
+0.0006618
+```jsonl
+{"id": 243, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because 'contaminate' does not describe a literal motion of the direct object 'everything' in the direction specified by the prepositional phrase 'in sight'; rather, it refers to the state of contamination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033202500000000006
+```jsonl
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because the sentence describes a process of making a legal request, but 'appeal it to the court' does not indicate a literal movement of the direct object 'it' towards the court; rather, it refers to an action taken in a judicial context.", "label": "false"}
+```

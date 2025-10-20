@@ -1,0 +1,4 @@
+0.00033105
+```jsonl
+{"id": 84, "sentence": "Nearly startled me off my bike , cunt .", "reason": "This is a negative example because 'startled off' refers to being shocked or surprised, not a literal movement from one place to another; the bike is not a destination and the speaker is not physically moving off the bike as a result of being startled.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 164, "sentence": "He chugged it through a straw in 5 seconds .", "reason": "This is a negative example because while he is moving the liquid through a straw, it is not a physical movement of the direct object 'it' to a specific location; instead, it describes the manner of consuming the liquid.", "label": "false"}
+```

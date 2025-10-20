@@ -1,0 +1,5 @@
+0.0003297
+0.0006594
+```jsonl
+{"id": 221, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a negative example because the bullets are not physically moving towards the enemy; 'rain' is a metaphorical expression in this context and does not indicate literal movement.", "label": "false"}
+```

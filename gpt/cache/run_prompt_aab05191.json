@@ -1,0 +1,10 @@
+0.005042950000000001
+0.010085900000000002
+```json
+{
+  "id": 312,
+  "sentence": "I bet it was also vibrating the E string on the guitar next to it.",
+  "reason": "Although 'vibrating' implies that the string is moving, the prepositional phrase 'on the guitar' only indicates the location of the string rather than a direction or destination. The caused-motion construction requires that the verb causes the movement of the object in the direction specified, not merely causing an oscillation in place.",
+  "label": "false"
+}
+```

@@ -1,0 +1,4 @@
+0.00032887499999999996
+```jsonl
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because although blood is mentioned to potentially move onto the floor, it does not actually involve a literal motion caused by an agent in the structure described.", "label": "false"}
+```

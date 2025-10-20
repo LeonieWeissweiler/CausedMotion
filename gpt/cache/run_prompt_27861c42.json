@@ -1,0 +1,5 @@
+0.0055792
+0.0111584
+```
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This sentence describes the subject causing his own body (himself) to move into a specific spatial location (in front of me). Although 'square' can imply assuming a stance rather than a dynamic movement, it still denotes positioning oneself in a particular place, which qualifies as a literal caused-motion.", "label": "true"}
+```

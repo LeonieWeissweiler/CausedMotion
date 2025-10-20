@@ -1,0 +1,4 @@
+0.0003426
+```jsonl
+{"id": 500, "sentence": "it happened to my dog at the dog park , she was running around with a bull terrier and when he playfully nipped her near the neck , his canines got stuck to the snap .", "reason": "This is a negative example because while the dog was nipped, the nipping itself does not cause a literal movement of the dog; it describes the location of the nip, which is near the neck, rather than a directed motion of a physical object.", "label": "false"}
+```

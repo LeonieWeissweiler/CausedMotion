@@ -1,0 +1,5 @@
+0.00033075
+0.0006615
+```jsonl
+{"id": 142, "sentence": "Peers his head from the bush and tilts his head Mira ....", "reason": "This is a negative example because while 'peering' might suggest looking or moving one's head in a direction, the head itself does not actually move from the bush to another location – it's just the head being positioned to look.", "label": "false"}
+```

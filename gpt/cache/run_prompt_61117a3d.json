@@ -1,0 +1,10 @@
+0.0030987000000000002
+0.0061974000000000005
+```json
+{
+  "id": 286,
+  "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields.",
+  "reason": "This sentence describes tending crops as an action of care or maintenance in a fixed location. The verb 'tend' does not cause the direct object 'crop' to move in a literal, directed manner; it merely indicates an activity performed where the crops already exist. Thus, it does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

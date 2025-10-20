@@ -1,0 +1,4 @@
+0.00033427500000000003
+```jsonl
+{"id": 329, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "This is a negative example because 'goal' is a state of achievement, not a physical location where 'you' can move towards. The verb 'progress' does not indicate a literal movement of the direct object 'you' into a destination; instead, it describes a metaphorical advancement.", "label": "false"}
+```

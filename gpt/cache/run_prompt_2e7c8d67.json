@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 103, "sentence": "Edit : We 're marching them at gunpoint to boats heading for Europe .", "reason": "This is a negative example because while they are being marched, the gunpoint is not a destination that specifies a location for movement; it serves more as a threat rather than an indication of where they are moving.", "label": "false"}
+```

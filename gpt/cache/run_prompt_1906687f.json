@@ -1,0 +1,54 @@
+0.01796125
+0.0359225
+```jsonl
+{"id": 123, "label": false, "reason": "Wailing him in the face is a manner of hitting someone, not causing physical motion in a literal sense."}
+{"id": 29, "label": false, "reason": "Pretending interest is neither literal movement nor causing motion of a physical object."}
+{"id": 122, "label": false, "reason": "Reposting an object (this) in a thread is not causing physical movement, but rather a digital or metaphorical action."}
+{"id": 157, "label": false, "reason": "Frowning eyebrows in concern refers to a state or expression rather than literal movement of the direct object."}
+{"id": 459, "label": false, "reason": "Politicizing themselves out of homes is metaphorical and does not involve literal movement or caused motion."}
+{"id": 330, "label": false, "reason": "Progressing the ball up the pitch is metaphorical for advancing the game and does not describe physical motion caused by the verb."}
+{"id": 9, "label": false, "reason": "Pitching an idea on Shark Tank is metaphorical and does not involve literal caused motion of a physical object."}
+{"id": 250, "label": false, "reason": "Timing oneself in the shower is a temporal action, not one that involves causing physical movement of the object."}
+{"id": 165, "label": true, "reason": "Huddling everyone into a room involves causing the motion of people into the specified location."}
+{"id": 306, "label": false, "reason": "Interweaving something into a plot is metaphorical and does not involve the physical motion of an object."}
+{"id": 0, "label": false, "reason": "Depending on something is a state of reliance or condition and does not involve literal motion."}
+{"id": 271, "label": true, "reason": "Mating an engine to a transmission describes a physical movement of the engine to align it with the transmission."}
+{"id": 276, "label": true, "reason": "Hopping a fence onto someone's property indicates physical movement over the fence and onto the property."}
+{"id": 82, "label": false, "reason": "Squatting a bike up the hill is nonsensical and does not clarify an instance of caused motion."}
+{"id": 191, "label": false, "reason": "Crumbling them under the tap implies breaking them down but does not describe moving them to a new location."}
+{"id": 404, "label": false, "reason": "Drooling himself to death refers to a change of state, not literal motion to a location."}
+{"id": 475, "label": false, "reason": "Raining themselves out of existence describes a metaphorical dispersal, not literal caused motion."}
+{"id": 401, "label": false, "reason": "Drooling himself into dehydration refers to a state of excessive drooling, not literal movement into a location."}
+{"id": 348, "label": false, "reason": "Centering oneself through meditation describes a mental or emotional process, not a physical movement caused by the verb."}
+{"id": 152, "label": true, "reason": "Peering his head under the cart involves causing physical movement of his head under the specified object."}
+{"id": 54, "label": false, "reason": "Foraging food in Alabama pertains to gathering in a metaphorical sense and does not describe causing an object to move into a location."}
+{"id": 259, "label": true, "reason": "Boxing people into categories describes physically placing people in a specified location."}
+{"id": 91, "label": true, "reason": "Flushing it into the sewers involves causing the object (it) to move into the sewer system."}
+{"id": 256, "label": false, "reason": "Authorizing airstrikes on Libya is entirely metaphorical and does not involve physical movement of objects."}
+{"id": 362, "label": true, "reason": "Weeping blood onto the floor describes the movement of blood from a body to the floor."}
+{"id": 1, "label": false, "reason": "Captioning something in English does not describe physical movement or caused motion of an object."}
+{"id": 465, "label": true, "reason": "Strolling their baby in a carriage involves causing the baby to move with the carriage."}
+{"id": 80, "label": true, "reason": "Squatting the bar onto hooks suggests physical movement of the bar onto the hooks."}
+{"id": 222, "label": true, "reason": "Abducting people near the border and bringing them to Mexico describes physical movement caused by the action."}
+{"id": 446, "label": true, "reason": "Trickling money into the economy describes the physical placement of money into a system."}
+{"id": 500, "label": false, "reason": "Nipping near the neck is describing a location where the action occurred, but there is no caused motion."}
+{"id": 457, "label": true, "reason": "Foraging bagels out of a dumpster involves causing the bagels to move out of their location."}
+{"id": 328, "label": true, "reason": "Progressing the ball down the field involves causing the ball's physical movement in the described direction."}
+{"id": 406, "label": true, "reason": "Drooling blood down the chin describes physical movement of the blood due to the action."}
+{"id": 438, "label": false, "reason": "Deadbolting the doors from inside does not describe caused motion of objects, only their adjustment to stay in place."}
+{"id": 58, "label": false, "reason": "Reacting his face into the path of the ball refers to unintended movement rather than caused motion via the action."}
+{"id": 5, "label": false, "reason": "Pitching an idea to someone is metaphorical and does not describe physical movement of the idea."}
+{"id": 283, "label": false, "reason": "Rusted themselves onto the discs describes a change of state where the objects are fixed to the discs without motion involved."}
+{"id": 128, "label": true, "reason": "Wailing it across the room describes causing the object to physically move across the room."}
+{"id": 270, "label": false, "reason": "Venturing an opinion on a matter is entirely metaphorical and does not describe caused motion."}
+{"id": 239, "label": false, "reason": "Stalling someone in mid-air refers to a state of suspension, not caused motion to a new location."}
+{"id": 345, "label": false, "reason": "Centering it to the middle is metaphorical and does not describe literal motion."}
+{"id": 195, "label": false, "reason": "Dotting everything in sight refers to marking objects metaphorically, not causing physical movement."}
+{"id": 197, "label": false, "reason": "Dotting the countryside within a march is about placement of objects metaphorically, not literal movement."}
+{"id": 32, "label": false, "reason": "Budge me on that is metaphorical and does not describe physical movement caused by the verb."}
+{"id": 305, "label": false, "reason": "Mutating humans into creatures refers to transformation, not caused motion to a new location."}
+{"id": 458, "label": false, "reason": "Reacting CO2 out of the air describes removing it, but this does not involve literal movement caused by the action."}
+{"id": 460, "label": false, "reason": "Rotting the mouth out of the head describes decay and metaphorical removal, not actual motion caused by the action."}
+{"id": 431, "label": false, "reason": "Snoozing in sleep refers to inactivity during sleep and does not involve causal motion."}
+{"id": 78, "label": true, "reason": "Squatting the bar off the ground describes movement of the bar caused by the action."}
+```

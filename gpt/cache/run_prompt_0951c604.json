@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 224, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "This is a negative example because 'remark' does not involve causing 'this' to move to or towards the friend; rather, it is an expression of communication.", "label": "false"}
+```

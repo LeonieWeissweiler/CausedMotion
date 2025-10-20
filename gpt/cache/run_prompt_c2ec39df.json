@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 127, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because while 'wailing it to everyone else' suggests communication, it does not indicate that 'it' is being moved to anyone; rather, 'it' remains in its original location.", "label": "false"}
+```

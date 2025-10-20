@@ -1,0 +1,54 @@
+0.01698675
+0.0339735
+```
+{"id": 175, "label": "false", "reason": "The verb 'happen' does not involve an agent causing literal movement of an object."}
+{"id": 66, "label": "false", "reason": "The verb 'cushion' here implies softening impact, not causing physical motion in a literal directional sense."}
+{"id": 350, "label": "false", "reason": "The sentence uses 'stand' in a non-motion, expressive sense rather than causing object movement."}
+{"id": 45, "label": "false", "reason": "The verb 'surmise' involves forming an idea from evidence and does not cause physical movement."}
+{"id": 227, "label": "false", "reason": "The verb 'attempt' does not indicate an action that moves an object from one place to another."}
+{"id": 144, "label": "false", "reason": "Although 'accord' involves granting or bestowing, it does not indicate causing literal motion of an object."}
+{"id": 213, "label": "false", "reason": "The verb 'look' in this context is about perspective, not causing the direct object to move."}
+{"id": 75, "label": "false", "reason": "The verb 'tinkle' here is used in a non-motion sense rather than causing literal movement."}
+{"id": 373, "label": "false", "reason": "The verb 'decide' does not express an action where an agent causes an object to move."}
+{"id": 334, "label": "false", "reason": "The construction 'act' in this sentence does not involve causing literal motion of a direct object."}
+{"id": 88, "label": "true", "reason": "The subject causes the sticky note to move onto the desk, matching the caused-motion construction with a literal directional change."}
+{"id": 365, "label": "false", "reason": "Although 'jump ship' might evoke movement, it is idiomatic for abandoning station rather than causing the ship to move."}
+{"id": 26, "label": "false", "reason": "The verb 'trend' describes a statistical or metaphorical influence rather than causing physical movement."}
+{"id": 72, "label": "false", "reason": "The use of 'tinkling' here refers to producing a sound and does not entail causing literal motion."}
+{"id": 180, "label": "false", "reason": "The verb 'argue' is a mental or verbal action and does not involve physically moving an object."}
+{"id": 31, "label": "true", "reason": "The command 'Angle it to the side' directs the repositioning of an object, which fits the caused-motion construction."}
+{"id": 325, "label": "false", "reason": "Even though the sentence includes a 'put' clause, the provided triplet focuses on 'wait', which does not cause physical movement."}
+{"id": 130, "label": "false", "reason": "The verb 'die' (dye) in this context refers to coloring rather than causing literal motion of the object."}
+{"id": 127, "label": "false", "reason": "The verb 'appear' and its context here describe perception, not an action that moves an object."}
+{"id": 123, "label": "false", "reason": "The verb 'appear' is used to state existence rather than to indicate literal caused motion."}
+{"id": 248, "label": "true", "reason": "The command 'float it on top' directs the movement of the object 'it' onto a position, fitting the caused-motion pattern."}
+{"id": 371, "label": "false", "reason": "The verb 'decide' is about making a choice and does not involve causing physical movement of an object."}
+{"id": 10, "label": "false", "reason": "The verb 'inflect' is used in a vocalic context and does not denote causing literal physical motion."}
+{"id": 65, "label": "false", "reason": "While 'cushion' is a physical verb, in this sentence it is used in the context of softening an impact rather than moving an object."}
+{"id": 314, "label": "false", "reason": "The verb 'live' does not describe causing an object to move; it refers to experiencing life."}
+{"id": 284, "label": "false", "reason": "The verb 'retire' is used here in a metaphorical or administrative sense and does not involve causing motion."}
+{"id": 283, "label": "false", "reason": "Similar to the previous instance, 'retire' in this context does not indicate that the subject is causing the object to physically move."}
+{"id": 64, "label": "false", "reason": "The use of 'cushion' here is metaphorical, aimed at softening a fall rather than initiating literal movement."}
+{"id": 162, "label": "false", "reason": "The verb 'arrive' describes coming to a place, but does not imply that the agent is actively causing an object to move."}
+{"id": 85, "label": "false", "reason": "Although 'flit' involves movement, in this sentence the fireflies are moving on their own rather than causing an external object to move."}
+{"id": 154, "label": "false", "reason": "The verb 'hope' expresses a wish and does not correspond to causing literal physical motion."}
+{"id": 120, "label": "false", "reason": "The verb 'intoxicate' here means to affect or poison oneself, not to move an object in a literal, physical way."}
+{"id": 329, "label": "true", "reason": "The sentence instructs to 'rest it over my shoulder,' which directs the placement (movement) of an object, fitting the caused-motion construction."}
+{"id": 225, "label": "false", "reason": "The verb 'participate' denotes involvement and does not cause an object to move."}
+{"id": 220, "label": "false", "reason": "The verb 'wonder' reflects a mental action rather than an action causing physical movement of an object."}
+{"id": 74, "label": "false", "reason": "Despite the presence of a directional prepositional phrase, 'tinkling' here is used metaphorically with 'mana' and is not literal caused-motion."}
+{"id": 106, "label": "false", "reason": "The verb 'underrepresent' describes a quantitative shortfall and does not involve moving an object in a literal sense."}
+{"id": 203, "label": "false", "reason": "The verb 'suppose' is used to express assumption rather than to cause any literal movement."}
+{"id": 37, "label": "false", "reason": "Although 'foreclose' takes a direct object, it is used metaphorically regarding opportunities rather than literal motion."}
+{"id": 211, "label": "false", "reason": "The imperative 'look' here is about directing one’s gaze, not about causing an object to physically move to a location."}
+{"id": 267, "label": "false", "reason": "The verb 'deal' in this context pertains to affecting an area with damage and does not involve causing literal physical motion."}
+{"id": 231, "label": "false", "reason": "The verb 'engage' when followed by 'in conversation' does not indicate that an object is being moved."}
+{"id": 294, "label": "false", "reason": "The verb 'dress' in this sentence is used in a stylistic sense and does not imply causing the object to move physically."}
+{"id": 167, "label": "false", "reason": "The use of 'rise' is non-standard here and does not clearly indicate causing physical movement of the object in a literal sense."}
+{"id": 165, "label": "false", "reason": "The verb 'arrive' is used here to denote movement towards a destination without an agent causing another object to move."}
+{"id": 93, "label": "false", "reason": "The verb 'diverge' here refers to deviating in discussion (or details) and is not a literal motion construction."}
+{"id": 89, "label": "false", "reason": "Though 'diverge' appears with a directional preposition, it is used metaphorically and does not cause physical motion."}
+{"id": 355, "label": "false", "reason": "The phrase 'compete them out of business' is metaphorical for driving competitors away and is not a literal caused-motion construction."}
+{"id": 317, "label": "false", "reason": "The verb 'base' in this command means to establish a foundation or reference, not to cause literal movement."}
+{"id": 170, "label": "false", "reason": "Although it suggests 'lifting' people out of poverty, the verb used is 'rise' and the construction is metaphorical rather than a literal physical movement."}
+```

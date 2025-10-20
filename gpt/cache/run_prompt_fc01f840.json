@@ -1,0 +1,4 @@
+0.000340725
+```jsonl
+{"id": 401, "sentence": "Admittedly it is an old cat , but I think the fact the oldie is capable of drooling himself into dehydration like that is enough of a sign it is having a really good time .", "reason": "This is a negative example because dehydration is a state, not a physical location. The act of drooling does not cause movement towards a destination; instead, it indicates a resulting condition, not an action that involves literal motion.", "label": "false"}
+```

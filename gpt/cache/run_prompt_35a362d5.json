@@ -1,0 +1,5 @@
+0.00032752500000000006
+0.0006550500000000001
+```jsonl
+{"id": 246, "sentence": "He escalates that to extreme levels .", "reason": "This is a negative example because 'extreme levels' refers to a degree or intensity, not a physical destination. Therefore, there is no literal movement of the direct object 'that' toward a specific location.", "label": "false"}
+```

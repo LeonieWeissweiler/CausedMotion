@@ -1,0 +1,5 @@
+0.0033489500000000003
+0.0066979000000000006
+```
+{"id": "292", "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "The verb 'hypothesize' is used to speculate about a change in quantity, not to cause literal physical movement. The sentence discusses a theoretical increase rather than moving an object from one place to another, so it is not a caused-motion construction.", "label": "false"}
+```

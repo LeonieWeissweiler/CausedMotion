@@ -1,0 +1,4 @@
+0.0002925
+```jsonl
+{"id": 336, "sentence": "Maybe I exaggerate it in my head .", "reason": "This is a negative example because exaggerating is a cognitive process that does not involve physical motion or movement of the object 'it', and 'in my head' indicates a state rather than a physical location where movement occurs.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003291
+0.0006582
+```jsonl
+{"id": 140, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a negative example because the cleat is not causing motion; instead, it is stationary while being stomped onto the face, which does not represent a movement towards the face.", "label": false}
+```

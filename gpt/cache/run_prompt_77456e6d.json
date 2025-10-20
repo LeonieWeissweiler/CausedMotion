@@ -1,0 +1,54 @@
+0.0007505249999999999
+0.0015010499999999999
+```jsonl
+{"id": 266, "sentence": "poop yourself to death", "reason": "The sentence does not contain a direct object that is being caused to move, thus it does not fit the caused-motion construction.", "label": "false"}
+{"id": 254, "sentence": "contaminated food at party", "reason": "There is no action of moving an object caused by an agent in this sentence.", "label": "false"}
+{"id": 384, "sentence": "burping him on shoulder", "reason": "This does not indicate movement of a direct object; it describes a physical action without caused motion.", "label": "false"}
+{"id": 497, "sentence": "nipped fins off of betta", "reason": "While this describes an action, it does not indicate caused motion of an object in a spatial direction.", "label": "false"}
+{"id": 226, "sentence": "raining hell onto enemy", "reason": "This is more metaphorical than literally causing movement of an object.", "label": "false"}
+{"id": 495, "sentence": "nip ash off tip", "reason": "This describes an action rather than a caused-motion where a specific object is actively moved by an agent.", "label": "false"}
+{"id": 113, "sentence": "crane neck at angle", "reason": "This does not imply moving an object; it describes a position.", "label": "false"}
+{"id": 19, "sentence": "embark them on ships", "reason": "This fits the caused-motion construction because it implies moving 'them' onto ships as a result of an agent's action.", "label": "true"}
+{"id": 218, "sentence": "abducting kids into army", "reason": "This fits the caused-motion construction as it indicates moving 'kids' into 'army' as a result of an agent's action.", "label": "true"}
+{"id": 118, "sentence": "dangling it into mouth", "reason": "This describes the action of causing 'it' to move into 'mouth', thus fitting the caused-motion criterion.", "label": "true"}
+{"id": 364, "sentence": "retreating troops from Ukraine", "reason": "This describes troops moving away but does not express an action causing them to move to a specified location.", "label": "false"}
+{"id": 385, "sentence": "burp him at night", "reason": "This does not involve a direct motion of an object being caused to move.", "label": "false"}
+{"id": 437, "sentence": "slides it into pocket", "reason": "This fits the caused-motion construction because it indicates moving 'it' into 'pocket'.", "label": "true"}
+{"id": 293, "sentence": "hassling me down boardwalk", "reason": "The phrase describes an action but does not indicate moving an object in space.", "label": "false"}
+{"id": 493, "sentence": "trickle them out to public", "reason": "This fits the caused-motion construction as it indicates causing 'them' to move 'out' to 'public'.", "label": "true"}
+{"id": 378, "sentence": "hospitalized her in past", "reason": "This describes a state and not an active caused motion of an object.", "label": "false"}
+{"id": 241, "sentence": "stalling Parliament over demonetisation", "reason": "This acts more metaphorically to describe a blockage rather than a literal cause of physical motion.", "label": "false"}
+{"id": 446, "sentence": "trickle money into economy", "reason": "This fits the caused-motion construction as it indicates the motion of 'money' into the 'economy'.", "label": "true"}
+{"id": 435, "sentence": "supersede law in cases", "reason": "This does not deal with physical motion of an object caused by an agent.", "label": "false"}
+{"id": 27, "sentence": "disappearing people off streets", "reason": "This phrase does not imply an action causing the movement of an object in a specific direction.", "label": "false"}
+{"id": 220, "sentence": "abducted children under pretenses", "reason": "This suggests a movement but does not actively specify a caused motion in a directed manner.", "label": "false"}
+{"id": 469, "sentence": "nods agreement over spirit", "reason": "This describes a non-physical state of affirming agreement and does not imply actual motion being caused.", "label": "false"}
+{"id": 86, "sentence": "glancing myself in mirror", "reason": "This does not contain a direct object being caused to move to a location.", "label": "false"}
+{"id": 361, "sentence": "wept blood in Gethsemane", "reason": "This describes an emotional experience and does not involve literal motion of an object by an agent.", "label": "false"}
+{"id": 103, "sentence": "marching them at gunpoint", "reason": "This fits the caused-motion construction as it indicates causing 'them' to move to a location.", "label": "true"}
+{"id": 481, "sentence": "vibrate itself out of place", "reason": "This describes an inherent action rather than the action of an agent causing something to move.", "label": "false"}
+{"id": 25, "sentence": "disappears people on basis", "reason": "This does not present a direct object being caused to move.", "label": "false"}
+{"id": 307, "sentence": "replicated it from scratch", "reason": "Replication does not involve causing a direct object to move and is rather a process.", "label": "false"}
+{"id": 167, "sentence": "huddled myself into ball", "reason": "This describes a state of being and does not involve caused motion of an object.", "label": "false"}
+{"id": 450, "sentence": "trickle water from tank", "reason": "This fits the caused-motion construction because it indicates the action of causing 'water' to move from 'tank'.", "label": "true"}
+{"id": 475, "sentence": "rain themselves out of existence", "reason": "This is metaphorical and does not involve literal movement of an object.", "label": "false"}
+{"id": 410, "sentence": "spiral sauce on top", "reason": "This describes a method of application rather than causing an object to move to a specified place.", "label": "false"}
+{"id": 221, "sentence": "abduct humans through windows", "reason": "This fits the caused-motion construction because it indicates moving 'humans' through 'windows'.", "label": "true"}
+{"id": 416, "sentence": "chipping ice off windshield", "reason": "This describes an action but does not qualify as moving an object in the caused-motion context.", "label": "false"}
+{"id": 105, "sentence": "stumble myself into bed", "reason": "This indicates personal movement rather than causing an object to move in a specific direction.", "label": "false"}
+{"id": 371, "sentence": "blast them into oblivion", "reason": "This fits the caused-motion construction since it describes causing 'them' to move into 'oblivion'.", "label": "true"}
+{"id": 90, "sentence": "flush them at home", "reason": "This implies causing 'them' to move as a result of an action, fitting the caused-motion context.", "label": "true"}
+{"id": 452, "sentence": "trickling blood onto floor", "reason": "This indicates a literal movement of 'blood' onto 'floor', fitting the caused-motion construction.", "label": "true"}
+{"id": 168, "sentence": "huddling myself into ball", "reason": "This describes a state of being rather than the caused motion of a direct object.", "label": "false"}
+{"id": 240, "sentence": "stall plane onto ground", "reason": "This implies the cause of motion of a 'plane' moving to a 'ground', fitting the caused-motion criteria.", "label": "true"}
+{"id": 402, "sentence": "drool it into mouth", "reason": "This suggests an action that causes 'it' to move into 'mouth', which fits the caused-motion construction.", "label": "true"}
+{"id": 48, "sentence": "bubble her from distance", "reason": "This describes a state and action rather than the literal caused motion of an object.", "label": "false"}
+{"id": 104, "sentence": "marched them towards enemy", "reason": "This fits the caused-motion construction as it indicates causing 'them' to move towards the 'enemy'.", "label": "true"}
+{"id": 206, "sentence": "jettison it near guys", "reason": "This fits the caused-motion construction as it indicates causing 'it' to move near 'guys'.", "label": "true"}
+{"id": 247, "sentence": "club her across face", "reason": "This describes an action but does not indicate the caused motion of moving an object in a directed way.", "label": "false"}
+{"id": 200, "sentence": "jettison everything in hangar", "reason": "This fits the caused-motion construction because it implies causing 'everything' to move out of 'hangar'.", "label": "true"}
+{"id": 62, "sentence": "politicizing it in way", "reason": "This describes an abstract process rather than causing a literal movement.", "label": "false"}
+{"id": 477, "sentence": "clubbing bird out of sky", "reason": "This fits the caused-motion construction as it indicates causing 'bird' to move 'out of the sky'.", "label": "true"}
+{"id": 147, "sentence": "stomping teams within minutes", "reason": "This implies an action but does not clearly indicate the direct motion of an object caused by an agent in a specific direction.", "label": "false"}
+{"id": 146, "sentence": "stomped foot through face", "reason": "This describes an action but doesn't imply the caused motion of an object being moved by an agent.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032812499999999997
+0.0006562499999999999
+```jsonl
+{"id": 95, "sentence": "In WWI , the French for example , had brightly colored uniforms and organized men in tight squares and marched them towards the enemy .", "reason": "This is a positive example because the act of marching is causing the men to move towards the enemy.", "label": "true"}
+```

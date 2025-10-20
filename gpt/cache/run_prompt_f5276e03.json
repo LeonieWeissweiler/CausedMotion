@@ -1,0 +1,56 @@
+0.023150050000000002
+0.046300100000000004
+```
+{"id": 357, "label": "false", "reason": "‘Underline’ here is a marking action and does not physically move the direct object in a directional sense."}
+{"id": 955, "label": "false", "reason": "‘Enlist’ does not describe causing literal physical movement but rather enrolling someone into an organization."}
+{"id": 1221, "label": "false", "reason": "‘Proposing’ something in a place is an abstract notion and does not involve physically moving an object along a path."}
+{"id": 271, "label": "false", "reason": "‘Personifying’ is attributing human characteristics and does not involve literal motion."}
+{"id": 518, "label": "true", "reason": "The sentence instructs to ‘raise them up’ and then ‘angle them towards you’, which implies physically repositioning the objects in space."}
+{"id": 218, "label": "false", "reason": "‘Backtrack’ in this context is used in a metaphorical or game-related sense rather than causing literal motion."}
+{"id": 550, "label": "false", "reason": "‘Debug’ is a technical operation and does not involve moving an object in space."}
+{"id": 75, "label": "false", "reason": "‘Endeavoring themselves in the Arts’ is a metaphorical expression and does not denote a literal physical movement."}
+{"id": 1046, "label": "false", "reason": "‘Started me on path’ is an idiomatic or metaphorical usage rather than a literal caused-motion construction."}
+{"id": 576, "label": "false", "reason": "‘Arrived Xinjiang’ describes self-motion of the subjects rather than an agent causing an object to move."}
+{"id": 636, "label": "false", "reason": "‘Live life’ is about living in a manner and does not involve causing physical motion of an object."}
+{"id": 1226, "label": "false", "reason": "‘Interrupt me’ does not involve physically moving the direct object along a spatial direction."}
+{"id": 9, "label": "false", "reason": "‘Scold people’ is a social action without any literal movement in a specified direction."}
+{"id": 74, "label": "false", "reason": "‘Season it’ refers to adding flavor and does not involve causing a physical object to move."}
+{"id": 1188, "label": "false", "reason": "Although ‘blow it out of the water’ uses spatial language, it is an idiomatic expression and not a literal caused-motion action."}
+{"id": 769, "label": "false", "reason": "‘Wound’ here is used in a non-spatial, abstract sense rather than causing a literal physical movement."}
+{"id": 951, "label": "false", "reason": "‘Soaring the comment to the top’ is figurative and refers to elevating its prominence, not physically moving an object."}
+{"id": 1176, "label": "false", "reason": "‘Report it to police’ involves transferring information rather than causing physical motion of the object."}
+{"id": 1117, "label": "false", "reason": "‘Neglect it to the point’ is metaphorical and does not cause a literal change in the object's physical location."}
+{"id": 307, "label": "false", "reason": "‘Riot the shit out of your country’ is an idiomatic and hyperbolic expression, not a literal movement of an object as specified."}
+{"id": 660, "label": "false", "reason": "‘Decide this in general case’ is an abstract cognitive act with no spatial movement of an object."}
+{"id": 687, "label": "false", "reason": "‘Talking shit’ is a verbal or figurative action rather than causing any literal physical motion."}
+{"id": 134, "label": "false", "reason": "‘Flare your nostrils’ refers to a bodily expression and does not imply moving the direct object along a spatial trajectory."}
+{"id": 1215, "label": "false", "reason": "‘Appointed him’ is about assigning a role, not physically moving him into a location."}
+{"id": 1259, "label": "true", "reason": "‘Land a man on the moon’ is the classic example of a caused-motion construction where the agent causes the object to arrive at a specified destination."}
+{"id": 488, "label": "true", "reason": "‘Litter cigarette butts on the ground’ involves the agent causing the objects to be moved from one location (hand) to another (ground) in a literal manner."}
+{"id": 643, "label": "false", "reason": "‘Rest my head in my hand’ describes a positioning state rather than the act of causing the head to move along a directed path."}
+{"id": 418, "label": "false", "reason": "‘Polited myself out of the situation’ is an idiomatic usage and does not denote literal physical movement."}
+{"id": 534, "label": "false", "reason": "‘Cushion you in case you fell’ uses ‘cushion’ in a manner that does not imply causing the object to move in a specific direction."}
+{"id": 647, "label": "false", "reason": "‘Relate it in a different way’ is about expressing or telling, not about physically moving an object."}
+{"id": 858, "label": "false", "reason": "‘Rattled me in a weird way’ describes an internal, often figurative, shaking and does not qualify as causing directed physical motion."}
+{"id": 167, "label": "false", "reason": "‘Boycotting it in protest’ is an abstract social action rather than one that physically moves the object."}
+{"id": 81, "label": "false", "reason": "‘Thrash them in game 2’ is related to a competitive action within a game context rather than literal spatial movement."}
+{"id": 504, "label": "true", "reason": "‘Recess it in the wall’ instructs the agent to move the object into the wall, a literal repositioning into a different spatial location."}
+{"id": 245, "label": "false", "reason": "‘Chatter my teeth to a beat’ uses a rhythmic bodily vibration without indicating directed spatial motion."
+
+}
+{"id": 826, "label": "true", "reason": "‘Collapse it into a black hole’ implies causing the object to be moved or transformed into a specific spatial state, following the directional ‘into’."}
+{"id": 481, "label": "false", "reason": "‘Pigeon hole you’ is an idiom meaning to categorize someone, not actually causing physical motion into a location."}
+{"id": 139, "label": "false", "reason": "‘Glittering gold in the many lights’ describes a quality of shining and does not involve causing an object to move along a trajectory."}
+{"id": 140, "label": "false", "reason": "Even though the phrase uses spatial prepositions, it is used in a hyperbolic, non-literal way that does not involve causing movement."}
+{"id": 380, "label": "false", "reason": "‘Cowering silence’ is a descriptive state and does not indicate an action that moves the direct object in a literal, directional sense."}
+{"id": 164, "label": "false", "reason": "‘Accrediting someone’ is about conferring status and does not involve the agent causing physical movement."}
+{"id": 1040, "label": "false", "reason": "‘Regard it on the same level’ is a comparative or evaluative act without any literal motion."}
+{"id": 116, "label": "false", "reason": "‘Shower praises on you’ is metaphorical; despite using the verb ‘shower’ which can imply a physical action, here it does not denote literal movement of an object."}
+{"id": 322, "label": "false", "reason": "‘Electioneering’ is a political maneuver rather than an action that causes an object to move physically in space."}
+{"id": 1029, "label": "false", "reason": "‘Associate it to other things’ is about linking concepts and does not involve causing the direct object to move along a spatial path."}
+{"id": 976, "label": "true", "reason": "‘Vomit it into my mouth’ clearly describes a physically directed movement where the agent causes the object to be expelled into a specified location."}
+{"id": 102, "label": "false", "reason": "‘Drenched me on the way home’ describes an effect from water but does not involve the agent causing directed motion of an object."}
+{"id": 117, "label": "false", "reason": "‘Enrolled me in school’ is about assigning or placing someone in a category and does not denote literal physical motion."}
+{"id": 642, "label": "false", "reason": "‘Rests head on shoulder’ simply states a position rather than an act of causing the head to move into a new location."}
+{"id": 1091, "label": "false", "reason": "‘Shattering it into pieces’ indicates breaking apart rather than causing the object to move along a directed path; it describes a change in state rather than a spatial relocation."}
+```

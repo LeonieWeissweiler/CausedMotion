@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 452, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a negative example because although the parents are strolling, the baby is not moving; it is being carried in the carriage and is not experiencing motion in relation to the prepositional object.", "label": "false"}
+```

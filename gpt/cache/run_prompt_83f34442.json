@@ -1,0 +1,4 @@
+0.00032752499999999995
+```jsonl
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because the verb 'chip' describes Gonzo causing the object 'it' to move onto the green, which is a physical location.", "label": "true"}
+```

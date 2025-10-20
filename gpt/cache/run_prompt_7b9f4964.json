@@ -1,0 +1,5 @@
+0.000324375
+0.00064875
+```jsonl
+{"id": 380, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a negative example because trouble is not a physical location but rather a state, so the subject did not move into anything physical.", "label": "false"}
+```

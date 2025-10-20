@@ -1,0 +1,54 @@
+0.01957505
+0.0391501
+```
+{"id": 3665, "label": "false", "reason": "The verb 'upholster' here does not cause a physical motion of the direct object, but rather refers to an act of decorating or covering."}
+{"id": 223, "label": "false", "reason": "Although 'colonize' involves movement in a broad sense, it is used metaphorically to describe establishing presence rather than causing literal physical motion."}
+{"id": 186, "label": "false", "reason": "The verb 'astonish' does not denote physical movement, but rather an emotional reaction, so no caused-motion construction is present."}
+{"id": 1123, "label": "false", "reason": "The use of 'left opinions outside the classroom' is metaphorical and does not indicate that an agent causes a literal physical movement of the direct object."}
+{"id": 518, "label": "false", "reason": "Renovating the object is about modifying or updating it; 'near me' provides a location rather than an indication of movement caused by an agent."}
+{"id": 3169, "label": "false", "reason": "The verb 'transact' is used in a financial context and does not imply causing any physical movement of the object."}
+{"id": 2900, "label": "false", "reason": "The action of re-appropriating is not about causing literal movement of an object; it is more about reassigning or reclaiming."}
+{"id": 57, "label": "false", "reason": "Fathoming is a mental process and does not involve any physical movement of an object."}
+{"id": 1238, "label": "false", "reason": "Even though the phrase 'steam wallpaper off the wall' involves removal, it’s about detaching rather than causing a deliberate, directed movement along a path."}
+{"id": 3908, "label": "false", "reason": "The construction 'slither your way onto Reddit' is figurative; the direct object ('way') is not being physically moved by the agent."}
+{"id": 1478, "label": "false", "reason": "The verb 'enroll' is used in a procedural sense and does not indicate causing any physical movement of the direct object."}
+{"id": 931, "label": "false", "reason": "Blindfolding is a non-motion action involving sensory obstruction rather than physically causing the object (oneself) to move along a path."}
+{"id": 1213, "label": "false", "reason": "Although 'beam' might suggest sending a signal, it does not involve causing the signal to move along a literal physical path in the intended sense of caused-motion."}
+{"id": 795, "label": "false", "reason": "The phrase 'panicking my way through the day' uses 'panic' in an idiomatic way and does not entail physically moving an object."}
+{"id": 411, "label": "true", "reason": "In 'jog it up the field', the agent is causing the ball (direct object) to move in a specific direction ('up the field'), which fits the caused-motion construction."}
+{"id": 1159, "label": "false", "reason": "Using 'orphan' here is figurative for creating a state of abandonment rather than causing physical motion of an object."}
+{"id": 2444, "label": "false", "reason": "The act of baptising is a ceremonial act and does not involve causing a literal physical movement of the object."}
+{"id": 2148, "label": "false", "reason": "The verb 'unsettle' in this context describes causing instability in a non-literal, non-physical way and does not trigger a literal movement of the car."}
+{"id": 2414, "label": "false", "reason": "Wedding in this sentence refers to a matrimonial union, not to causing physical motion of the direct object."}
+{"id": 2967, "label": "false", "reason": "Packaging onto a disc does not involve causing literal movement along a path; it describes the process of assembling or placing software."}
+{"id": 1132, "label": "false", "reason": "The verb 'regressed' is used to describe a decline or reversal, not a construction where the object is physically moved."}
+{"id": 1983, "label": "false", "reason": "The verb 'object' here means to express disapproval; it does not involve causing a literal movement of the direct object."}
+{"id": 886, "label": "false", "reason": "Procrastination does not involve any physical motion of an object, so the caused-motion construction is not present."}
+{"id": 3679, "label": "false", "reason": "The verb 'admonish' describes scolding or advising, not causing an object to move in a literal, physical direction."}
+{"id": 758, "label": "false", "reason": "The verb 'frost' in this context refers to applying a frost effect and does not entail moving the glass to a new location."}
+{"id": 2826, "label": "false", "reason": "Melding materia does not involve causing a literal motion of the object; it indicates a combination or fusion rather than movement."}
+{"id": 2194, "label": "false", "reason": "The verb 'diversify' here is metaphorical with respect to allocation and does not reflect the physical movement of the object."}
+{"id": 489, "label": "false", "reason": "In 'inscribe them on a tablet', the action involves etching or writing rather than causing the direct object to move along a path."}
+{"id": 3900, "label": "false", "reason": "While the sentence is colorful, 'teething me into the mans house' does not describe a literal, physically controlled movement as required by the construction."}
+{"id": 788, "label": "false", "reason": "The verb 'panic' is used to describe an emotional reaction and does not indicate causing any physical movement of the direct object."}
+{"id": 2954, "label": "false", "reason": "The verb 'dismember' refers to physically mutilating rather than moving an object along a path, thus it does not match the caused-motion construction."}
+{"id": 494, "label": "false", "reason": "In 'inscribe it within a square', the verb 'inscribe' means to write or engrave; it does not entail causing the object to move."}
+{"id": 944, "label": "false", "reason": "The verb 'fluff' here pertains to arranging or softening the blankets rather than initiating any literal spatial movement of the object."}
+{"id": 3844, "label": "false", "reason": "The term 'overexpose' refers to a process of excessive exposure (typically in photography) and does not involve an agent moving an object along a direction."}
+{"id": 1255, "label": "false", "reason": "Although 'jail' implies confinement, it does not involve an agent causing the object to move along a specific literal path."}
+{"id": 1109, "label": "false", "reason": "Even though the prepositional phrase 'into my mouth' suggests a direction, the verb 'wring' here is about twisting rather than deliberately moving the object from one place to another in a caused-motion sense."}
+{"id": 3825, "label": "false", "reason": "The verb 'phase' in this context means to integrate or assign and does not indicate causing a physical movement of the direct object along a path."}
+{"id": 2878, "label": "false", "reason": "The verb 'hiss' is descriptive of a sound being produced and does not involve causing a physical motion in the direct object."}
+{"id": 1441, "label": "false", "reason": "The verb 'worsen' describes a change in state rather than the physical displacement of the direct object."}
+{"id": 1354, "label": "false", "reason": "Here, 'railed' means to scold or criticize rather than causing any literal physical motion of the direct object."}
+{"id": 3663, "label": "true", "reason": "The hydra is described as 'wreathing flames towards the party members,' which indicates that the agent (the hydra) is causing the flames (direct object) to move in a specific direction."}
+{"id": 1742, "label": "false", "reason": "Although 'plodding his way down the road' involves movement, the construction is describing how the subject moves himself (using 'way' idiomatically) rather than causing an external object to move."}
+{"id": 3976, "label": "false", "reason": "The verb 'crossbreed' pertains to genetic mixing rather than moving the direct object from one location to another."}
+{"id": 2174, "label": "false", "reason": "The phrase 'outmaneuver me into the other position' is used metaphorically and does not represent a literal caused-motion of a physical object."}
+{"id": 2267, "label": "false", "reason": "The usage of 'mass' here describes accumulation rather than the act of physically moving an object in a specific direction."}
+{"id": 3324, "label": "false", "reason": "Breaching 'it' from either side refers to a process of breaking in rather than the agent actively causing the object to move along a path."}
+{"id": 1511, "label": "false", "reason": "The verb 'appall' describes an emotional reaction and does not involve causing the direct object to move physically."}
+{"id": 2382, "label": "false", "reason": "The verb 'connive' here means to scheme or manipulate and does not describe an action that causes physical movement."}
+{"id": 3997, "label": "false", "reason": "Pressurizing involves applying pressure to an object but does not inherently move the object along a directional path as required by the caused-motion construction."}
+{"id": 1254, "label": "false", "reason": "Although 'jail' involves confining someone, it is not presented as causing the physical movement of the direct object along a literal path."}
+```

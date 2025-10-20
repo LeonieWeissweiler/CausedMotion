@@ -1,0 +1,4 @@
+0.00032872500000000003
+```
+{"id": 394, "sentence": "You must dribble the ball in basketball", "reason": "This is a negative example because the ball is not moving in a direction specified by 'in basketball', rather, dribbling is a manner of play, and the phrase does not denote a physical location where the ball moves to or from.", "label": "false"}
+```

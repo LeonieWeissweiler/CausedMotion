@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 439, "sentence": "I wired it to you.", "reason": "This is a negative example because while the sentence contains a direct object and a prepositional phrase, 'you' does not represent a physical location or direction of movement for 'it', but rather a recipient. Therefore, the verb 'wire' does not imply a literal motion of 'it' towards 'you'.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033194999999999996
+0.0006638999999999999
+```jsonl
+{"id": 355, "sentence": "I taught myself to meditate myself into a trance , and go strait into a lucid dream .", "reason": "This is a negative example because while meditation is a process, the direct object 'myself' is not actually moving into the trance; rather, it suggests a state of being rather than a physical motion.", "label": "false"}
+```

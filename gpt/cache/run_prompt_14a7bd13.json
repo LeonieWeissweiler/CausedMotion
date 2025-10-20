@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 117, "sentence": "You dangled it in front of me .", "reason": "This is a negative example because while 'you' caused 'it' to hang in a visible position, there is no literal motion of 'it' to a destination; it is simply being held in place, not moved in a physical sense.", "label": "false"}
+```

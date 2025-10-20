@@ -1,0 +1,5 @@
+0.0003327
+0.0006654
+```jsonl
+{"id": 48, "sentence": "now how do we bubble this up the corp ladders ?", "reason": "This is a negative example because 'bubble up' is metaphorical language indicating promotion or advancement rather than physical movement in a literal sense. The direct object 'this' is not moving 'up' the ladder in a physical sense; instead, it conveys a figurative action.", "label": false}
+```

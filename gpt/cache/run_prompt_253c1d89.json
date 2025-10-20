@@ -1,0 +1,4 @@
+0.00032714999999999996
+```jsonl
+{"id": 399, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "This is a negative example because drooling implies a state of blood coming from the mouth and landing on the shirt rather than causing movement to or from a specific location.", "label": "false"}
+```

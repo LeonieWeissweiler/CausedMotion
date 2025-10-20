@@ -1,0 +1,5 @@
+0.00383955
+0.0076791
+```
+{"id": 431, "sentence": "I snooze it in my sleep .", "reason": "The sentence does not describe a physical movement of 'it' caused by the subject. 'Snooze' refers to sleeping and does not imply that 'it' is being moved into 'sleep' in a literal, spatial sense.", "label": "false"}
+```

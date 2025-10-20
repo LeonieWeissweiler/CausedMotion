@@ -1,0 +1,10 @@
+0.0032373000000000002
+0.0064746000000000005
+```json
+{
+  "id": 497,
+  "sentence": "Me and my brother were planning a father's day suprise for our dad we were about 8 or 9 and we were sitting on my desk brainstorming ideas on the white board .",
+  "reason": "This is a negative instance because 'brainstorming ideas' is a mental activity rather than causing any physical object (the ideas) to move onto the board. The construction does not involve an agent causing a literal, physical movement of the direct object.",
+  "label": "false"
+}
+```

@@ -1,0 +1,5 @@
+0.00032767500000000004
+0.0006553500000000001
+```jsonl
+{"id": 458, "sentence": "Asriel blushes himself out of the room .", "reason": "This is a negative example because blushing does not physically move the subject 'himself' out of the room; it is an emotional response and does not denote physical motion to a destination.", "label": "false"}
+```

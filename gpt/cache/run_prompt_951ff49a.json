@@ -1,0 +1,5 @@
+0.00033210000000000005
+0.0006642000000000001
+```jsonl
+{"id": 394, "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .", "reason": "This is a negative example because the buckets are not moving; rather, 'drooled' describes the act of producing saliva while asleep and does not indicate any physical motion towards a location.", "label": "false"}
+```

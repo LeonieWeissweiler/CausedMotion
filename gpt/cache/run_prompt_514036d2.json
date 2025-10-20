@@ -1,0 +1,5 @@
+0.00486255
+0.0097251
+```
+{"id": "428", "sentence": "I wired it to you .", "reason": "The verb 'wire' in this sentence is used in the sense of transferring or connecting (often electronically) rather than causing a physical, literal movement of the direct object. There is no clear indication that 'it' is physically moved in the direction 'to you', therefore it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

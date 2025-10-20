@@ -1,0 +1,14 @@
+0.000556275
+0.00111255
+```jsonl
+{"id": 225, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is a negative example because designating a spot does not involve the physical movement of 'spot' to 'house'. It's about assigning a location, not causing motion.", "label": "false"}
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example because factoring does not involve the physical movement of 'that' into 'decision'; it's a cognitive process, not a physical action.", "label": "false"}
+{"id": 484, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a positive example because nipping the fins indicates that the fins are moving off the betta as a result of the tiger barbs.", "label": "true"}
+{"id": 491, "sentence": "You will be able to continue to expire air from your lungs long after you took your last breath .", "reason": "This is a negative example because expiring air does not involve physically moving 'air' from the 'lungs' in a spatial sense, it describes a process of release, not motion.", "label": "false"}
+{"id": 451, "sentence": "All that wonderful clean water and he flushes it out to sea .", "reason": "This is a positive example because flushing the water involves it moving from a location (the toilet) out to the sea.", "label": "true"}
+{"id": 109, "sentence": "She is twirling it , piece by piece , around with her fingers and dangling it into her mouth", "reason": "This is a positive example because dangling it into her mouth means the object is physically being moved into her mouth.", "label": "true"}
+{"id": 294, "sentence": "A mad scientist known as Key Man has created a virus that mutates humans into monstrous creatures called Engineers that sprout bizarre weapons from any injury .", "reason": "This is a negative example because mutating does not involve the physical movement of humans into creatures; it describes a change in state, not physical relocation.", "label": "false"}
+{"id": 440, "sentence": "They trickle them onto the market to their keep value high .", "reason": "This is a positive example because trickling involves the items moving from one location (wherever they are) onto the market.", "label": "true"}
+{"id": 121, "sentence": "I ve also had an opportunity to wail it off a few tree branches , and while they were nt too substantial , niether the lens or housing show any sign of damage .", "reason": "This is a positive example as wailing it off suggests the item is being moved away from the tree branches.", "label": "true"}
+{"id": 265, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This is a positive example because hopping the wall means that the subject is moving physically over or into the alley.", "label": "true"}
+```

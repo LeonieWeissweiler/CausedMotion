@@ -1,0 +1,5 @@
+0.0032917500000000004
+0.006583500000000001
+```
+{"id": 171, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "Germinating seeds is a biological process of growth rather than an action where an agent causes the seed to move from one location to another. The sentence does not describe a literal, directed motion, but rather a condition under which seeds sprout.", "label": "false"}
+```

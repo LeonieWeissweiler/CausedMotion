@@ -1,0 +1,5 @@
+0.00032962499999999995
+0.0006592499999999999
+```jsonl
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' does not denote a physical motion of 'people' to a specific location; rather, it describes a state where the people are no longer visible or present, which does not qualify as a caused motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033555
+```jsonl
+{"id": 250, "sentence": "If you time yourself in the shower and force yourself to develop order you do everything in , it 's hard to break the habit once it 's formed .", "reason": "This is a negative example because 'timing yourself' does not involve any literal physical movement to a destination; it describes an act of measuring time rather than causing an object to move.", "label": "false"}
+```

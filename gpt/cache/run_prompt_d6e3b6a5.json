@@ -1,0 +1,5 @@
+0.000326625
+0.00065325
+```jsonl
+{"id": 227, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because the sentence does not describe a physical movement of the Muslims; rather, it describes an action that involves categorizing or assessing them, without any literal motion involved.", "label": "false"}
+```

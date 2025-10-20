@@ -1,0 +1,13 @@
+0.00030764999999999997
+```jsonl
+{"id": 214, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "This is a negative example because 'to abduct' does not indicate children actually moving into the van; instead, it suggests a potential action without real motion context.", "label": "false"}
+{"id": 488, "sentence": "Probably something like 'You should drool the beer out of your mouth onto your shirt bro'.", "reason": "This is a positive example because the act of drooling causes the beer to move from the mouth onto the shirt, indicating a literal motion.", "label": "true"}
+{"id": 359, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because 'weep tears' describes an emotional expression and does not imply the literal movement of tears to a location.", "label": "false"}
+{"id": 332, "sentence": "Why do we still need to station troops in those countries ?", "reason": "This is a negative example because 'station troops' refers to a placement of troops without suggesting any motion; it indicates a location rather than a movement.", "label": "false"}
+{"id": 366, "sentence": "I taught myself to meditate myself into a trance , and go strait into a lucid dream.", "reason": "This is a negative example because 'meditate myself into a trance' suggests a state of being rather than any literal motion of the subject.", "label": "false"}
+{"id": 101, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because 'march them through the Sierra desert' indicates that the subjects are being caused to move literally through a location.", "label": "true"}
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because 'embroider a flower over it' talks about decoration without suggesting that the flower is moving to a literal destination.", "label": "false"}
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "This is a positive example because 'pitch it off a cliff' indicates that the object is being caused to move in a literal manner.", "label": "true"}
+{"id": 308, "sentence": "They coded them into the game .", "reason": "This is a negative example because 'code them into the game' describes an action of integration without a literal motion of the subjects involved.", "label": "false"}
+{"id": 258, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because 'certify you in your state' implies a state of validation rather than any literal motion particularly of the subject.", "label": "false"}
+```

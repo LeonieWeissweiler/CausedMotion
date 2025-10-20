@@ -1,0 +1,4 @@
+0.00033659999999999994
+```jsonl
+{"id": 316, "sentence": "When Ibn Sina pioneered many advances in medicine in the 11th century , they were not from the Qur'an and Sunnah .", "reason": "This is a negative example because while the verb 'pioneer' implies making advances, it does not indicate that the advances are moving to a physical location. The preposition 'in' refers to the field of medicine, not a direction of movement.", "label": "false"}
+```

@@ -1,0 +1,10 @@
+0.004341149999999999
+0.008682299999999999
+```
+{
+  "id": "86",
+  "sentence": "i second that , i almost look for them while glancing myself in the mirror",
+  "reason": "This sentence does not depict a caused-motion construction. The verb 'glance' in this context refers to the act of looking rather than causing 'myself' to physically move into the mirror. The movement implied by 'glance' is not a literal transportation of the direct object to the destination indicated by the prepositional phrase.",
+  "label": "false"
+}
+```

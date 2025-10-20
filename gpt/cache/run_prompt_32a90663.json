@@ -1,0 +1,4 @@
+0.000330825
+```
+{"id": 277, "sentence": "They usually bloom it in water before adding .", "reason": "This is a negative example because while the word 'bloom' is used, it does not indicate that 'it' is moving in the direction of or from 'water'. The use of 'in' refers to the medium rather than a physical movement to a location.", "label": "false"}
+```

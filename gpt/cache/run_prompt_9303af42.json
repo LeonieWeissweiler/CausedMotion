@@ -1,0 +1,4 @@
+0.00032752499999999995
+```jsonl
+{"id": 224, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because the arrows are not moving to a destination; instead, they are falling due to rain, which does not constitute a caused-motion construction towards a specific location.", "label": "false"}
+```

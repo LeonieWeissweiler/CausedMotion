@@ -1,0 +1,5 @@
+0.00034102499999999995
+0.0006820499999999999
+```jsonl
+{"id": 116, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...", "reason": "This is a negative example because while 'wailing' suggests an action, it does not imply that the direct object 'it' is moving. 'On the guitar' specifies the instrument being used rather than a direction of motion, and thus does not fulfill the requirements for a caused-motion construction.", "label": "false"}
+```

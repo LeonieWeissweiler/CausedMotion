@@ -1,0 +1,5 @@
+0.00372625
+0.0074525
+```
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This sentence describes a lack of movement; there is no agent causing the object ('inch') to move toward a spatial destination. Instead, it indicates that no movement has occurred over a period of time, making it a negative example for the caused-motion construction.", "label": "false"}
+```

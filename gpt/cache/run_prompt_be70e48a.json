@@ -1,0 +1,5 @@
+0.0003345
+0.000669
+```jsonl
+{"id": 215, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because while arrows appear to come from the sky, they are not physically moving towards a destination specified by the prepositional phrase. The construction does not indicate a movement to or through a specific physical space, but rather describes a phenomenon of falling, which is not classified as caused motion.", "label": "false"}
+```

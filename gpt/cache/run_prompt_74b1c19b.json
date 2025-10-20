@@ -1,0 +1,4 @@
+0.00033959999999999996
+```jsonl
+{"id": 429, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "This is a negative example because while 'square' suggests a movement direction across the field, the 'it' is not actually moving across the field; rather, it is being positioned or played into a certain area, without indicating that the object itself is in motion.", "label": false}
+```

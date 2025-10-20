@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 383, "sentence": "You must dribble the ball in basketball", "reason": "This is a negative example because while the sentence describes an action in the context of a sport, the ball is not moving in any specific direction. The prepositional phrase 'in basketball' refers to the sport and not a physical destination.", "label": "false"}
+```

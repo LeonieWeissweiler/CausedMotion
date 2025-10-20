@@ -1,0 +1,5 @@
+0.000338475
+0.00067695
+```jsonl
+{"id": 165, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because while 'chugging' implies drinking quickly, the sentence describes an action taking place at the party rather than motion of the beer itself towards or away from a location. Hence, the beer is not moving itself to a specific destination, which is required for the caused-motion construction.", "label": "false"}
+```

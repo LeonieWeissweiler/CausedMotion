@@ -1,0 +1,4 @@
+0.000295125
+```jsonl
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a positive example because the act of wailing a baseball indicates that the baseball is being thrown or propelled towards the leg, which constitutes motion in a specific direction.", "label": "true"}
+```

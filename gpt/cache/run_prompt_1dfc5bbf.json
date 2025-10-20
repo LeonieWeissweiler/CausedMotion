@@ -1,0 +1,5 @@
+0.00331925
+0.0066385
+```
+{"id": 122, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because the phrase 'to death' is used as a state rather than a literal spatial destination. Although the goat is shuddering, the movement is not directed towards a physical location, similar to other negative examples where 'death' does not qualify as a destination.", "label": "false"}
+```

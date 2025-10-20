@@ -1,0 +1,5 @@
+0.0036058
+0.0072116
+```
+{"id": 68, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "The sentence describes performing an exercise at the gym, and while the exercise involves moving weight, the prepositional phrase 'at the gym' indicates the location of the activity rather than a destination to which the weight is moved. There is no agent causing the object to move from one location to another in this literal sense.", "label": "false"}
+```

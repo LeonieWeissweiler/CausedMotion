@@ -1,0 +1,14 @@
+0.000544575
+0.00108915
+```jsonl
+{"id": 359, "sentence": "We blast it into space .", "reason": "This is a positive example because the verb 'blast' implies causing 'it' to move into the destination 'space'.", "label": "true"}
+{"id": 332, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'divorce' in this context refers to a separation in terms of state or relationship, not a physical movement to a location.", "label": "false"}
+{"id": 366, "sentence": "I will be the Lucio who camps certain spots just to blast people off ledges .", "reason": "This is a positive example because 'blast' here suggests causing 'people' to move off the ledge, which indicates physical motion.", "label": "true"}
+{"id": 101, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "This is a negative example because 'flout' refers to disregarding a rule or law, which does not involve physical movement to any location.", "label": "false"}
+{"id": 287, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because 'recollect' refers to remembering something, not to a physical movement of memories from one location to another.", "label": "false"}
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "This is a positive example since 'pitch' implies causing 'it' to move off the cliff, which denotes a direct action of movement.", "label": "true"}
+{"id": 308, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because 'vibrate' refers to rapid motion but not a movement to a different physical location for the eyes, which are just fluctuating in place.", "label": "false"}
+{"id": 258, "sentence": "Here 's a drawing of your cat as requested by a redditor , when he barfs and poops the balls onto your bed later .", "reason": "This is a positive example as 'poops' suggests that the 'balls' are moving onto the bed, indicating an action of causing motion.", "label": "true"}
+{"id": 119, "sentence": "Mad , I picked up this high tech hunk of junk and wailed it across the room , putting a hole in my wall .", "reason": "This is a positive example because 'wailed' implies that 'it' is being moved across the room, thus indicating a caused motion.", "label": "true"}
+{"id": 111, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "This is a negative example because 'glow' does not imply any type of movement; it describes a state of being rather than a physical change in location.", "label": "false"}
+```

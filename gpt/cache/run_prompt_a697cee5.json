@@ -1,0 +1,10 @@
+0.0037928000000000003
+0.0075856000000000005
+```
+{
+  "id": 138,
+  "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .",
+  "reason": "This is a negative example because 'stomping teams' in this sentence is used metaphorically to suggest dominating opponents rather than causing a literal physical movement of the teams in a spatial direction. Additionally, 'within 15 minutes' serves as a temporal constraint rather than specifying a physical destination.",
+  "label": "false"
+}
+```

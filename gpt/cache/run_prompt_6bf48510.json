@@ -1,0 +1,5 @@
+0.00032992499999999996
+0.0006598499999999999
+```jsonl
+{"id": 240, "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because 'discriminate' in this context does not involve moving the direct object 'good' away from 'evil'; rather, it describes the ability to distinguish between them, which is not a physical motion.", "label": "false"}
+```

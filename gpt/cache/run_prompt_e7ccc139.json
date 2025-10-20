@@ -1,0 +1,4 @@
+0.0003462
+```jsonl
+{"id": 168, "sentence": "I thought maybe if I sat down for a few minutes I 'd feel better , but I eventually ended up huddling myself into a ball on the ground until my friend told me I should go home .", "reason": "This is a negative example because while the action of huddling implies a form of movement, the direct object 'myself' does not represent a literal physical motion towards a destination, rather it's indicating a change in position or state into a ball, which does not fulfill the criteria of caused-motion construction.", "label": false}
+```

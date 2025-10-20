@@ -1,0 +1,4 @@
+0.00032977500000000003
+```jsonl
+{"id": 90, "sentence": "I do n't flush them at home because my plumbing is awful .", "reason": "This is a negative example because 'at home' is not a direction or a location indicating movement; it refers to a state of being and does not imply any physical motion of the direct object 'they'.", "label": "false"}
+```

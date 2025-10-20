@@ -1,0 +1,4 @@
+0.00033405
+```jsonl
+{"id": 100, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This is a negative example because while 'marching the streets' implies movement, the phrase 'in protest' does not specify a physical destination, and therefore it does not qualify as caused-motion construction. The streets are not a destination; instead, it describes the context of the action.", "label": false}
+```

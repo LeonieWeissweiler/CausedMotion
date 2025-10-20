@@ -1,0 +1,4 @@
+0.00032744999999999996
+```jsonl
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "This is a negative example because the seeds are not moving; they are being changed or caused to sprout within the paper towel, but not moved towards or into any physical destination.", "label": "false"}
+```

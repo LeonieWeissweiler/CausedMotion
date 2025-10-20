@@ -1,0 +1,5 @@
+0.0003309
+0.0006618
+```jsonl
+{"id": 293, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because the action of segmenting does not involve moving the direct object 'it' into the 'individual parts'; rather, it refers to dividing or categorizing it, which is not a physical motion.", "label": "false"}
+```

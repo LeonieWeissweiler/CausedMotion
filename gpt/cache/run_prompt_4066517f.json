@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 214, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "This is a negative example because 'abduct children in a van' suggests a potential action but does not describe any physical movement of the children themselves; the children are not moving into or from the van as a result of the subject's action.", "label": "false"}
+```

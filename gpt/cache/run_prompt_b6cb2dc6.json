@@ -1,0 +1,4 @@
+0.000337275
+```jsonl
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "This is a negative example because the act of rotting refers to the state of decay of the object (a hole), not physical movement towards a location. Hence, 'hole' is not moving through the 'bottom' but rather being formed due to decay.", "label": "false"}
+```

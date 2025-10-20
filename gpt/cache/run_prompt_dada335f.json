@@ -1,0 +1,5 @@
+0.0034463000000000002
+0.0068926000000000005
+```json
+{"id": 282, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "Although the sentence contains the required structural elements, the verb 'rust' does not denote causing a literal motion; it describes a chemical process (corrosion) rather than moving the car to a new location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003363
+0.0006726
+```jsonl
+{"id": 116, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...\"", "reason": "This is a negative example because while 'wailing' suggests performing energetically, it does not indicate that 'it' is moving in any literal physical direction; the action is centered on the act of playing, not causing movement.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00033967499999999995
+```jsonl
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a negative example because while 'abducted' implies moving people, the preposition 'near' does not indicate a direction of motion necessary for the caused-motion construction. The focus here is on the action of abduction, which does not specify a movement towards a physical destination, making it not a literal motion construction.", "label": "false"}
+```

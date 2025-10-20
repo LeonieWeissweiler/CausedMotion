@@ -1,0 +1,5 @@
+0.0029766000000000003
+0.0059532000000000005
+```
+{"id": 426, "sentence": "She slides it into her own pocket .", "reason": "This is a positive example because the verb 'slide' causes the direct object 'it' to move into a specified location (the pocket), which fits the criteria of a caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.0002946
+```jsonl
+{"id": 55, "sentence": "I believe they foraged it into extinction .", "reason": "This is a negative example because 'extinction' refers to a state of existence that no longer includes the object, rather than a physical location to which it can move. Therefore, the sentence does not indicate a literal motion of the object into a destination.", "label": "false"}
+```

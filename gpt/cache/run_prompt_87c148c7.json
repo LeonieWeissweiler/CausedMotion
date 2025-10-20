@@ -1,0 +1,4 @@
+0.00032879999999999997
+```jsonl
+{"id": 68, "sentence": "that stuff will rot the enamel off your teeth ...", "reason": "This is a negative example because 'rot' in this context does not imply moving the enamel to a new location; rather, it describes a state of decay and change, not a physical motion to a destination.", "label": "false"}
+```

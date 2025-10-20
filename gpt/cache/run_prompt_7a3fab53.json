@@ -1,0 +1,54 @@
+0.02258245
+0.0451649
+```
+{"id": 2228, "label": "false", "justification": "‘Shackled me into wage slavery’ uses a physical verb but the destination 'wage slavery' is metaphorical, not a literal spatial location."}
+{"id": 167, "label": "false", "justification": "‘Foisting their unsafe products to the masses’ is metaphorical and does not involve literally causing physical movement."}
+{"id": 1220, "label": "false", "justification": "‘Transition him into a new role’ is a metaphorical change of state, not a literal physical movement."}
+{"id": 3313, "label": "false", "justification": "‘Holler it from the rooftops’ is an idiom for expressing loudly, not causing physical motion of an object."}
+{"id": 3681, "label": "false", "justification": "‘Admonish them through comics’ does not cause physical movement; it is a figurative use of language."}
+{"id": 1100, "label": "true", "justification": "‘Gun it on the highway’ uses 'gun' in a causative sense (to accelerate or drive), causing the object (vehicle) to move physically."}
+{"id": 964, "label": "false", "justification": "‘Refrigerate it on Sunday’ is an instruction related to temperature preservation, not causing physical motion."}
+{"id": 2591, "label": "false", "justification": "‘Keep bating him in the hopes…’ is not a literal motion construction but rather an idiomatic expression."}
+{"id": 3918, "label": "false", "justification": "‘Saddle it onto unborn Americans’ is a metaphorical construction implying imposition, not a literal physical movement."}
+{"id": 765, "label": "false", "justification": "‘Frost them into dogs’ is metaphorical (transformative) rather than indicating a literal spatial movement."}
+{"id": 3875, "label": "false", "justification": "‘Flattens it onto the ground’ implies a transformation or destruction rather than a straightforward cause-motion of moving an object."}
+{"id": 2657, "label": "false", "justification": "‘Defang it to a point’ is about reducing threat, not causing literal physical movement."}
+{"id": 1955, "label": "false", "justification": "‘Adhere it to the wall’ is about attachment rather than causing the object to physically move from one place to another."}
+{"id": 1439, "label": "false", "justification": "‘Worsen injuries’ is a non-spatial, metaphorical change in condition, not a literal movement."}
+{"id": 1963, "label": "false", "justification": "‘Adhered itself through dried blood’ describes a process of sticking, not a displacement of location."}
+{"id": 448, "label": "false", "justification": "‘Publicize accountability over incidents’ does not involve causing any physical movement."}
+{"id": 452, "label": "false", "justification": "‘Border it on all but one side’ refers to surrounding an object, not a caused-motion where an object is moved."}
+{"id": 1681, "label": "false", "justification": "‘Pound the shit out of you’ is a violent expression but does not indicate a literal movement of the direct object to a new location."}
+{"id": 2190, "label": "false", "justification": "‘Diversify gameplay’ is an abstract, non-physical change and does not involve literal motion."}
+{"id": 1856, "label": "false", "justification": "‘Pissed the shit out of me’ is an idiom expressing anger, not a literal physical movement."}
+{"id": 3645, "label": "false", "justification": "‘Sand it in the same direction’ deals with a process of smoothing rather than causing the object to move spatially."}
+{"id": 3859, "label": "false", "justification": "‘Lingering effects from a serious injury’ pertains to residual impact, not to causing spatial movement."}
+{"id": 1678, "label": "true", "justification": "‘Pound them into the ground’ clearly instructs to cause the direct object to move (be driven) into the ground, a literal physical motion."}
+{"id": 1304, "label": "false", "justification": "‘Sack him’ refers to firing or dismissing someone, a metaphorical change in status—not a literal movement."}
+{"id": 1598, "label": "false", "justification": "‘Vesting power within a class’ is an abstract allocation of power, not a literal spatial movement."}
+{"id": 628, "label": "false", "justification": "‘Eavesdropping themselves through the crack’ does not involve causing any physical displacement."}
+{"id": 3945, "label": "false", "justification": "‘Con me into it’ is an idiomatic expression meaning to trick someone, not to physically move them."}
+{"id": 242, "label": "false", "justification": "‘Concentrate it to the point’ is about intensifying a process rather than moving an object to a specific location."}
+{"id": 1447, "label": "false", "justification": "‘Foretells this outcome from banking’ is a prediction; it does not involve literal movement of an object."}
+{"id": 1833, "label": "false", "justification": "‘Breastfeed a child in public’ does not involve causing the child to move; it is a feeding process."}
+{"id": 736, "label": "false", "justification": "‘Curdling milk in your stomach’ describes a chemical process within a location, not a physical movement from one place to another."}
+{"id": 3501, "label": "false", "justification": "‘Fuss herself to sleep’ is a figurative way of describing causing oneself to be sleepy, not a literal cause-motion."}
+{"id": 23, "label": "false", "justification": "‘Heeding your call to action’ is a cognitive or behavioral response without any implied physical movement."}
+{"id": 1173, "label": "false", "justification": "‘Twinkling my fingers over the internet’ is a figurative depiction of action that is not about causing physical movement."}
+{"id": 2879, "label": "false", "justification": "‘Hissing instructions in his ear’ is a communicative act rather than causing the object to move spatially."}
+{"id": 1644, "label": "false", "justification": "‘Necessitated them into caregivers’ is a figurative way of assigning roles and does not involve literal physical motion."}
+{"id": 675, "label": "false", "justification": "‘Mature eggs outside the body’ describes a biological process without any implication of moving the eggs from one location to another."}
+{"id": 2099, "label": "false", "justification": "‘Misplaced it in his house’ involves an error of location but not a deliberate caused-motion construction where an agent moves the object."}
+{"id": 4027, "label": "false", "justification": "‘Bargained amnesty in exchange for full disclosure’ is a negotiation, not a literal physical movement."}
+{"id": 482, "label": "true", "justification": "‘Motorize it into the wall’ instructs to cause the object to move into the wall, fitting the caused-motion construction."}
+{"id": 3352, "label": "false", "justification": "‘Plummeting me towards the ground’ describes an uncontrolled falling movement due to gravity, not a deliberate caused-motion by an agent."}
+{"id": 534, "label": "false", "justification": "‘Drift the shit out of it’ is a colloquial expression that, despite using a motion verb, does not clearly indicate deliberately causing the object to move in a specified direction."}
+{"id": 3824, "label": "false", "justification": "‘Phase me at this point’ is used idiomatically to mean 'affect' rather than to cause literal physical displacement."}
+{"id": 1916, "label": "false", "justification": "‘Sidetracking Depay’ is used metaphorically in a transfer context rather than describing a literal physical redirection."}
+{"id": 662, "label": "false", "justification": "‘Intrudes an insane way up the screen’ refers to a graphical UI issue, not the movement of an object by an agent."}
+{"id": 1357, "label": "false", "justification": "‘Rail you up the ass’ is a vulgar idiom for verbally attacking someone and does not indicate a literal physical movement."}
+{"id": 287, "label": "false", "justification": "‘Hunkering people on 3 hp or less’ means to take cover; it’s not a caused-motion construction where an agent physically moves the object."}
+{"id": 3510, "label": "false", "justification": "‘Flowering plants’ refers to a natural growth process rather than a deliberate physical movement caused by an agent."}
+{"id": 195, "label": "false", "justification": "‘Domesticated foxes through breeding’ is about taming animals over time, not about causing them to move in a spatial sense."}
+{"id": 1555, "label": "false", "justification": "‘Demolished them at home’ refers to destruction rather than causing an object to move to a new location."}
+```

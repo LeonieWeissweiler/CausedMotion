@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 423, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "This is a negative example because 'magnify' describes a change in scale or representation rather than a physical movement of the direct object towards a location. The 'size' is not a destination in space, but rather a measurement.", "label": "false"}
+```

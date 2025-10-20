@@ -1,0 +1,109 @@
+0.018250100000000002
+0.036500200000000003
+Below is my reasoning for each sentence (in summary) followed by the jsonl output. Note that only the id and label fields are included in the output objects.
+
+1. id 3546 (“vowed revenge through political office”): The verb “vow” does not force an object to move along “through political office” (it is metaphorical). → false  
+2. id 1884 (“pedestrianize Chinatown outside Verizon Center…”): “Pedestrianize” means to convert an area for pedestrians. It does not describe physically causing Chinatown to move. → false  
+3. id 703 (“bolted it out of my room”): Here the speaker uses “bolt” in a transitive sense that appears to force “it” out of the room, a literal displacement. → true  
+4. id 1330 (“couldn’t grieve him at the right time”): “Grieve” is an emotional action, not one that causes a physical object to move. → false  
+5. id 85 (“abide zombies into their midst”): “Abide” does not indicate a physical motion of the object. → false  
+6. id 1659 (“fatigue you in all the right ways”): “Fatigue” does not indicate causing any literal motion. → false  
+7. id 2549 (“mar the paint under your finger”): “Mar” means to damage; there is no indication of causing the paint to physically move. → false  
+8. id 3912 (“happy holidays them near Christmas”): The verb “holiday” does not trigger a literal displacement; the phrase is figurative. → false  
+9. id 1710 (“tents arrayed themselves outside the castle”): The tents “arraying themselves” is a self-arrangement rather than an agent forcing motion. → false  
+10. id 3002 (“resorted it at some point”): “Resort” here is idiomatic; no physical motion is described. → false  
+11. id 1758 (“dismount you at any time”): Although “dismount” can be used to indicate causing someone to get off a mount, the prepositional phrase “at any time” is temporal, not spatial, so not a literal caused-motion. → false  
+12. id 1282 (“clog the front page from time to time”): “Clog” does not denote causing something to physically move. → false  
+13. id 318 (“sizzling HEAT through … armor”): “Sizzle” is descriptive of heat and its effect; the heat isn’t caused to move by an agent in a literal way. → false  
+14. id 3065 (“backpedal his way through it”): Though “backpedal” suggests a reversal of movement, here it is used idiomatically and the prepositional phrase “through it” does not denote a literal caused-motion of an object. → false  
+15. id 76 (“can’t abide hypocrisy in any form”): “Abide” is not a motion verb. → false  
+16. id 3384 (“mandating prayer in school”): “Mandate” does not move the object prayer; it is a command. → false  
+17. id 173 (“don’t wait till they are teens”): “Wait” is temporal/conditional, not a causing of literal motion. → false  
+18. id 1626 (“ramming possibly inflict damage through shields”): “Inflict” causes damage but not literal motion along a spatial path. → false  
+19. id 295 (“vlog his days in Alaska”): “Vlog” is not a movement verb. → false  
+20. id 1450 (“foretelling the blotting out of the sun”): “Foretell” is not a movement verb (nor does it cause motion). → false  
+21. id 2843 (“grumbled racist epithets across the nation”): “Grumble” is not causing physical displacement of any object. → false  
+22. id 3730 (“seethe world outside of the pavement”): “Seethe” is used figuratively here rather than to mean causing the world to be moved. → false  
+23. id 3773 (“mint coins out of…precious metals”): “Mint” means to manufacture coins rather than physically moving metal along a directed path. → false  
+24. id 1557 (“demolishing them to the point…”): “Demolish” signifies destruction, not causing an object to move along a path. → false  
+25. id 529 (“Drift it in the snow”): “Drift” is used here in a way that instructs one to cause “it” to move (to drift) in a literal environment. → true  
+26. id 2896 (“befuddled my… confusion over this picture”): “Befuddle” affects one’s state of mind and does not involve a literal movement. → false  
+27. id 1763 (“dismount the moving chair onto the little hill”): Even though “dismount” appears and there is a spatial prepositional phrase, the snowboarders dismount themselves rather than an agent causing the movement of an object. → false  
+28. id 2037 (“ride off it, it can widen it over time”): “Widen” in this context does not indicate that the subject causes an object to move along the spatial phrase. → false  
+29. id 2287 (“infested everything from top to bottom”): “Infest” does not physically move the object; it only spreads. → false  
+30. id 3782 (“encases them into bubbles, lifting them into the air”): Here the verb “encase” applies a directional spatial modifier “into bubbles” (and then “lifting them into the air”), which is a clear case of causing a literal physical displacement. → true  
+31. id 2524 (“garbling terms at a rate of knots”): “Garble” is a figurative process and does not cause literal movement of terms. → false  
+32. id 3948 (“conning people on the street”): “Con” means to deceive; no literal physical motion is involved. → false  
+33. id 1046 (“waffling shit on the bandwagon”): “Waffle” is not a physical action transferring the object along a location. → false  
+34. id 562 (“ploughed i to AoE II”): “Plough” here is used figuratively regarding time investment rather than moving something spatially. → false  
+35. id 865 (“smudging ink across the paper”): Although “across” appears, “smudge” is about marking, not moving the ink along a directed path. → false  
+36. id 1234 (“steam them over the boiling water”): “Steam” in this context refers to a cooking process and does not imply causing motion. → false  
+37. id 837 (“distilling it into the basic form”): “Distil” is a process of extraction and does not cause literal movement. → false  
+38. id 31 (“persevere faith through the toughest challenges”): “Persevere” is about enduring rather than moving a concrete object. → false  
+39. id 224 (“Colonize the shit out of it”): “Colonize” does not induce literal spatial movement. → false  
+40. id 1618 (“trounce everyone through Sunday”): “Trounce” means to beat or defeat; it does not involve causing literal physical motion. → false  
+41. id 3186 (“subsiding power off peak”): “Subside” here is used in an economic/temporal sense, not as causing a physical relocation. → false  
+42. id 3839 (“overexposing the background in the process”): “Overexpose” does not cause a physical object to move. → false  
+43. id 1263 (“scent myself out of a grenade”): Despite the preposition “out of”, the verb “scent” here does not clearly cause a literal physical motion. → false  
+44. id 2158 (“overrate Law’s input into the fight”): “Overrate” is evaluative, not about causing motion. → false  
+45. id 3628 (“stows it out of sight”): “Stow” causes the object (“it”) to be put away (moved) to a location “out of sight.” → true  
+46. id 1160 (“orphaned her to her aunts”): “Orphan” in this sense means to separate from biological parents and is not a literal physical displacement. → false  
+47. id 454 (“borders it from the ‘utter bullshit’ side”): “Border” indicates placement at an edge rather than causing the object to move. → false  
+48. id 3336 (“submerge myself within an online community”): "Submerge" is used metaphorically for immersion in an online environment rather than a literal physical motion. → false  
+49. id 2797 (“aggravate me on purpose”): “Aggravate” is an emotional/injurious verb and not about physical displacement. → false  
+50. id 466 (“park your car over the line”): “Park” involves moving the car to a particular location (“over the line”), fulfilling the criteria of a literal caused-motion construction. → true
+
+Now, here is the jsonl output with only the id and label fields:
+
+```
+{"id": 3546, "label": "false"}
+{"id": 1884, "label": "false"}
+{"id": 703, "label": "true"}
+{"id": 1330, "label": "false"}
+{"id": 85, "label": "false"}
+{"id": 1659, "label": "false"}
+{"id": 2549, "label": "false"}
+{"id": 3912, "label": "false"}
+{"id": 1710, "label": "false"}
+{"id": 3002, "label": "false"}
+{"id": 1758, "label": "false"}
+{"id": 1282, "label": "false"}
+{"id": 318, "label": "false"}
+{"id": 3065, "label": "false"}
+{"id": 76, "label": "false"}
+{"id": 3384, "label": "false"}
+{"id": 173, "label": "false"}
+{"id": 1626, "label": "false"}
+{"id": 295, "label": "false"}
+{"id": 1450, "label": "false"}
+{"id": 2843, "label": "false"}
+{"id": 3730, "label": "false"}
+{"id": 3773, "label": "false"}
+{"id": 1557, "label": "false"}
+{"id": 529, "label": "true"}
+{"id": 2896, "label": "false"}
+{"id": 1763, "label": "false"}
+{"id": 2037, "label": "false"}
+{"id": 2287, "label": "false"}
+{"id": 3782, "label": "true"}
+{"id": 2524, "label": "false"}
+{"id": 3948, "label": "false"}
+{"id": 1046, "label": "false"}
+{"id": 562, "label": "false"}
+{"id": 865, "label": "false"}
+{"id": 1234, "label": "false"}
+{"id": 837, "label": "false"}
+{"id": 31, "label": "false"}
+{"id": 224, "label": "false"}
+{"id": 1618, "label": "false"}
+{"id": 3186, "label": "false"}
+{"id": 3839, "label": "false"}
+{"id": 1263, "label": "false"}
+{"id": 2158, "label": "false"}
+{"id": 3628, "label": "true"}
+{"id": 1160, "label": "false"}
+{"id": 454, "label": "false"}
+{"id": 3336, "label": "false"}
+{"id": 2797, "label": "false"}
+{"id": 466, "label": "true"}
+```

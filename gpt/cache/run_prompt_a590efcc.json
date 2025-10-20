@@ -1,0 +1,4 @@
+0.00033015
+```jsonl
+{"id": 171, "sentence": "Trying to chug beer from a bottle is hard haha .", "reason": "This is a negative example because while the action of chugging suggests movement, the beer is not moving away from the bottle; it is actually being consumed directly from it, which does not constitute the caused-motion construction.", "label": "false"}
+```

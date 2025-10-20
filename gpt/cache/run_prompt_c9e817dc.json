@@ -1,0 +1,4 @@
+0.0003324
+```jsonl
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because the sentence describes something that has not moved (the inch) even after a long period of time. The verb 'budge' implies a potential motion that hasn't happened, rather than an actual movement of the inch.", "label": false}
+```

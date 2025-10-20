@@ -1,0 +1,4 @@
+0.000333
+```jsonl
+{"id": 448, "sentence": "At the top of the wall was a thin pipe , which trickled water down the wall .", "reason": "This is a negative example because the water is trickling down the wall, but the movement is not caused by an agent in a caused-motion construction; it is a natural flow rather than a literal motion caused by a subject.", "label": "false"}
+```

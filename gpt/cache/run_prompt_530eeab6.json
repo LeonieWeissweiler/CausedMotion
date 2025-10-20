@@ -1,0 +1,4 @@
+0.000326925
+```jsonl
+{"id": 343, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'reality' is not a physical location and 'divorced' in this context does not imply moving to a different place, but rather signifies a state of separation.", "label": "false"}
+```

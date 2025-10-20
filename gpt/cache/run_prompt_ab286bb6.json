@@ -1,0 +1,4 @@
+0.000331875
+```jsonl
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'way' does not represent a moving object, but rather a manner of proceeding through middle school. The verb 'struggle' indicates an effort rather than a literal movement of the direct object 'way'.", "label": "false"}
+```

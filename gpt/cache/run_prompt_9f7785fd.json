@@ -1,0 +1,9 @@
+0.000426825
+0.00085365
+```jsonl
+{"id": 88, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "This is a positive example because the troops are being caused to move into the country.", "label": "true"}
+{"id": 96, "sentence": "suddenly have to puke , and projectile vomit half way down our hallway , then stumble myself into bed .", "reason": "This is a positive example because 'stumble myself into bed' indicates that the subject is moving into the bed.", "label": "true"}
+{"id": 439, "sentence": "Use one of these pumps to trickle water from the main tank into the flask - probably would be enough to turn it over slowly , and keep the water fresh .", "reason": "This is a negative example because the water is being trickled from the tank but not actually moving into a specific location, it suggests movement but not a definite destination.", "label": "false"}
+{"id": 303, "sentence": "I fired one bullet which crit him , shocking him onto the ground where he flopped around until he was dead .", "reason": "This is a positive example because 'shocking him onto the ground' indicates that the shock caused him to move to the ground.", "label": "true"}
+{"id": 50, "sentence": "Accepting that the races have genetic differences that incline them to different behavior .", "reason": "This is a negative example because 'incline them to different behavior' is describing a tendency rather than a physical movement in a literal direction.", "label": "false"}
+```

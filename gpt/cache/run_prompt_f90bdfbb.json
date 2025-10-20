@@ -1,0 +1,56 @@
+0.02113625
+0.0422725
+Here is the JSONL representation of all 50 sentences classified regarding the caused-motion construction with their respective reasons and labels:
+
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "Reacting does not cause a physical movement of the direct object in a literal sense.", "label": false}
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "Her movement off the edge, caused by the weapon, represents literal motion.", "label": true}
+{"id": 370, "sentence": "We blast it into space .", "reason": "Blasting something causes it to physically move into a spatial destination (space).", "label": true}
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "Germination is a process that occurs in one place and does not involve physical movement of the seeds.", "label": false}
+{"id": 218, "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "Abducting causes the kids to physically move into the army, signifying literal motion.", "label": true}
+{"id": 93, "sentence": "I plan on flushing it within a day and having no results to show for it .", "reason": "Flushing within a day is a reference to time, not a physical destination.", "label": false}
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air .", "reason": "Leaping into the air involves a literal movement of a person into a spatial direction.", "label": true}
+{"id": 426, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "Squaring the ball into the box refers to a literal causation of moving the ball into a spatial location.", "label": true}
+{"id": 74, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds .", "reason": "Garnishing wages refers to a metaphorical transfer of funds, not physical movement.", "label": false}
+{"id": 277, "sentence": "They usually bloom it in water before adding .", "reason": "Blooming is a process that happens within a medium, not involving physical movement.", "label": false}
+{"id": 170, "sentence": "I can chug a beer in seconds .", "reason": "The phrase describes the manner and duration of drinking, not a physical movement to a location.", "label": false}
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "Dribbling near a location does not signify a movement of a direct object in the specified direction.", "label": false}
+{"id": 385, "sentence": "Does she burp him at night after nursing ?", "reason": "Burping someone does not cause any physical movement of the direct object.", "label": false}
+{"id": 154, "sentence": "He gasps and blushes a small smile on his face .", "reason": "Blushing a smile refers to a figurative change of expression and does not indicate literal motion.", "label": false}
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "Hassling someone outside the school does not cause a literal movement of the direct object.", "label": false}
+{"id": 245, "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "Clubbing someone into submission is metaphorical and does not describe physical motion.", "label": false}
+{"id": 303, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "Hypothesizing an increase does not involve physical movement of the direct object.", "label": false}
+{"id": 247, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "Clubbing across the face is a metaphor for hitting and does not involve the literal movement of the direct object.", "label": false}
+{"id": 92, "sentence": "Also flushing the toilet on an airplane .", "reason": "Flushing the toilet does not move the toilet itself; it remains stationary.", "label": false}
+{"id": 190, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "Crumbling hash onto the tobacco describes a physical movement of the crumbled pieces onto a surface.", "label": true}
+{"id": 132, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "Shuddering oneself into a frenzy is metaphorical and does not involve literal motion.", "label": false}
+{"id": 417, "sentence": "I chipped my tooth on a urinal after my dad told this joke .", "reason": "Chipping a tooth on something does not indicate physical movement of the direct object.", "label": false}
+{"id": 37, "sentence": "[ ... ] the effect bewitched audiences in the era before widespread recorded sound ...", "reason": "The phrase is a metaphorical description and does not represent literal physical motion.", "label": false}
+{"id": 68, "sentence": "that stuff will rot the enamel off your teeth ...", "reason": "Rotting the enamel off teeth involves physical removal, implying literal motion.", "label": true}
+{"id": 353, "sentence": "I strongly suggest you to audition them in person .", "reason": "Auditioning someone in person is not a literal movement of the direct object.", "label": false}
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "Pitching the flyer on the ground involves literal motion of the flyer to a physical location.", "label": true}
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "Flushing hydrants does not involve the movement of the hydrants themselves.", "label": false}
+{"id": 467, "sentence": "so I go , ... before I about shuddered myself out of my seat", "reason": "Shuddering oneself out of a seat signifies physical motion of the direct object (oneself).", "label": true}
+{"id": 280, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "Rusting is a process of degradation, not movement of the direct object.", "label": false}
+{"id": 481, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "Vibrating itself out of place represents physical motion of the object (itself).", "label": true}
+{"id": 237, "sentence": "they reverted it to the original state", "reason": "Reverting to a state is a change of condition, not physical motion.", "label": false}
+{"id": 409, "sentence": "The party that spirals us into debt ...", "reason": "Spiraling into debt is a metaphorical phrase, not literal movement.", "label": false}
+{"id": 41, "sentence": "And one PM chatted themselves into the operations area ...", "reason": "Chatted into an area is a metaphorical expression, not literal physical movement.", "label": false}
+{"id": 212, "sentence": "They fine you on the spot .", "reason": "Fining someone does not involve literal movement of the direct object (you).", "label": false}
+{"id": 225, "sentence": "the helicopters raining bullets at them ...", "reason": "Raining bullets at them involves literal movement of bullets toward a destination.", "label": true}
+{"id": 396, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "Dribbling the ball through the legs involves physical movement of the ball through a spatial location.", "label": true}
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "Appealing to the court is a metaphorical action, not physical motion.", "label": false}
+{"id": 394, "sentence": "You must dribble the ball in basketball", "reason": "Dribbling the ball does not describe movement in a specific direction.", "label": false}
+{"id": 334, "sentence": "I plan to stay on this diet ... then would like to wane myself off medication .", "reason": "Waning oneself off medication implies a metaphorical process, not physical motion.", "label": false}
+{"id": 45, "sentence": "Why would you bubble it in the first place ?", "reason": "Bubbling something in a place describes a state within, not movement.", "label": false}
+{"id": 88, "sentence": "I flush the toilet in public restrooms .", "reason": "Flushing the toilet does not involve physical movement of the toilet itself.", "label": false}
+{"id": 153, "sentence": "Daiyu blushed an even deeper red ...", "reason": "Blushing red is a figurative phrase, not action involving literal motion.", "label": false}
+{"id": 72, "sentence": "doesn't that rot the wood within the season ...", "reason": "Rotting the wood within a time span implies a state change, not movement.", "label": false}
+{"id": 257, "sentence": "I unleashed hell on them .", "reason": "Unleashing hell is a metaphorical phrase, not literal caused motion.", "label": false}
+{"id": 182, "sentence": "branch the story in different directions ...", "reason": "Branching the story is metaphorical and does not involve physical motion.", "label": false}
+{"id": 89, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "Flushing toxins from the body describes physical removal and movement.", "label": true}
+{"id": 455, "sentence": "she manages to budge them out of the way ...", "reason": "Budge them out of the way involves literal movement of an object.", "label": true}
+{"id": 53, "sentence": "I forage apples from an abandoned orchard ...", "reason": "Foraging apples does not describe movement of the apples themselves.", "label": false}
+{"id": 313, "sentence": "wiggling my toes from the pain ... shocked everyone in the room .", "reason": "Wiggling toes does not cause literal movement of the direct object (everyone).", "label": false}
+{"id": 464, "sentence": "he flushes it out to sea .", "reason": "Flushing it out to sea represents movement of an object to a destination.", "label": true}
+```

@@ -1,0 +1,5 @@
+0.0050523
+0.0101046
+```
+{"id": 35, "sentence": "You know , If an actual earthquake happened and trembled all those CDs on the floor , I would spend the week reorganizing the entire collection .", "reason": "The sentence describes an earthquake causing the CDs to shake while they remain on the floor; the CDs are not being moved from one location to another, but are simply vibrating in place. This does not meet the criteria for a caused-motion construction where an agent causes an object to move in a specified direction.", "label": "false"}
+```

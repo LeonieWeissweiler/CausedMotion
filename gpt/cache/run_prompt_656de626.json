@@ -1,0 +1,54 @@
+0.019490900000000002
+0.038981800000000004
+```
+{"id": 1709, "label": "false", "reason": "The verb 'array' here means to form ranks or lines rather than to cause a physical object to move in a direction."}
+{"id": 2046, "label": "false", "reason": "Although the sentence has a prepositional phrase 'out of him', 'disagree' is not a verb that causes literal physical motion of the direct object."}
+{"id": 2073, "label": "false", "reason": "Buttoning refers to fastening buttons on a shirt and does not involve causing an object to move from one place to another."}
+{"id": 699, "label": "true", "reason": "The construction 're-bolt it into place' indicates that the agent is actively moving or securing the object into a specific location."}
+{"id": 3911, "label": "false", "reason": "The description of 'slithering joint over joint' is depicting a bodily motion rather than an agent causing another object to move in a specified direction."}
+{"id": 2666, "label": "false", "reason": "The verb 'stutter' here is used in a figurative or idiomatic sense; it does not denote causing a physical motion."}
+{"id": 3763, "label": "false", "reason": "The verb 'undervalue' is about estimating worth and is not about causing any literal physical movement."}
+{"id": 551, "label": "false", "reason": "Forcing video ads down people’s throats is an idiomatic expression; the verb does not cause a literal physical motion of an object."}
+{"id": 1619, "label": "false", "reason": "While 'trounce' implies beating in a competitive sense, it does not involve causing a literal physical movement of its direct object."}
+{"id": 1407, "label": "false", "reason": "The verb 'intermarry' indicates forming marital bonds rather than causing a physical motion in a spatial direction."}
+{"id": 3601, "label": "true", "reason": "The sentence 'krampus brimmed me into a corner' employs a verb that forces the object (me) to be moved into a specified location ('into a corner'), satisfying the caused-motion condition."}
+{"id": 2492, "label": "false", "reason": "Patent is used in a figurative sense (to claim ideas) and the prepositional phrase 'under the sun' is idiomatic, not indicating literal motion."}
+{"id": 2036, "label": "false", "reason": "Widening an object is a change of dimension rather than causing a physical movement of the object into a location."}
+{"id": 3620, "label": "false", "reason": "Jumbling words refers to mixing up words or speech rather than causing a literal spatial motion."}
+{"id": 2345, "label": "false", "reason": "Resurfacing a clutch describes a repair or refurbishment process and does not involve moving the clutch from one place to another."}
+{"id": 1307, "label": "false", "reason": "The phrase 'knuck themselves out of it' is idiomatic and metaphorical, not signifying that the agent causes a literal physical movement."}
+{"id": 3810, "label": "false", "reason": "Budgeting money into a category is a metaphor for allocating funds and does not express a physical relocation."}
+{"id": 3187, "label": "false", "reason": "Even though 'subsiding' suggests a downward movement, the construction does not fit the caused-motion pattern where an agent actively moves an object in a specified direction."}
+{"id": 684, "label": "false", "reason": "Spacing text into paragraphs is a formatting action rather than causing an object to physically move from one location to another."}
+{"id": 2126, "label": "false", "reason": "The verb 'forego' means to do without, and the construction here is not about moving an object toward a location."}
+{"id": 1334, "label": "false", "reason": "Grieving a dead son through a video game is a metaphorical use of 'grieve' and does not involve causing physical movement."}
+{"id": 2322, "label": "false", "reason": "The use of 'pale' in this context does not denote causing the game to move, and the FPS reference is about a frame rate, not direction."}
+{"id": 3436, "label": "false", "reason": "Thawing meat is a process of temperature change, not causing the meat to move from one location to another."}
+{"id": 2384, "label": "false", "reason": "The expression 'wrangles her own way out of it' is figurative and does not involve an agent causing the physical movement of an object per the definition."}
+{"id": 732, "label": "true", "reason": "Sifting powdered sugar onto the lamb clearly involves causing the sugar to move from one place (the container) onto the top of the lamb in a literal manner."}
+{"id": 194, "label": "false", "reason": "Domestication here refers to a long-term process of taming, not a physical caused-motion of moving an object from one locale to another."}
+{"id": 1346, "label": "false", "reason": "Harden in this context describes a change in character and does not involve any physical movement caused by an agent."}
+{"id": 3375, "label": "false", "reason": "Bathing someone is an action performed on them but does not involve forcefully moving the direct object into a new spatial location."}
+{"id": 3500, "label": "false", "reason": "Fussing refers to being bothered or perturbed; it does not involve causing physical motion."}
+{"id": 1136, "label": "false", "reason": "The verb 'purport' in this context means to present or claim, which is not a motion verb; hence no object is being moved."}
+{"id": 811, "label": "false", "reason": "Wooing involves courting emotionally, not physically moving the direct object in the direction specified."}
+{"id": 3707, "label": "false", "reason": "Repressing anger is an internal emotional regulation process and does not involve a literal, physical movement."}
+{"id": 114, "label": "false", "reason": "The usage of 'joking me' is idiomatic and does not involve causing any physical movement."}
+{"id": 193, "label": "false", "reason": "Domestication over thousands of years is a transformation or behavioral change rather than a spatial movement of the object."}
+{"id": 2471, "label": "false", "reason": "Reinterpreting something from a perspective is a mental or analytical action, not one that moves an object literally."}
+{"id": 4020, "label": "false", "reason": "Nagging does not involve causing physical motion; the prepositional phrase 'over it' does not indicate a movement of the direct object."}
+{"id": 3963, "label": "true", "reason": "Here, 'spay' is used in a way that, along with 'dragging it on inch by inch', conveys that the agent causes the line to move across the ground."}
+{"id": 727, "label": "true", "reason": "Sifting something through a screen involves making the object (it) move through the barrier of the screen, fitting the caused-motion construction."}
+{"id": 2380, "label": "false", "reason": "The use of 'conniving itself inside peoples barriers' is metaphorical and does not involve an agent causing literal physical motion."}
+{"id": 457, "label": "false", "reason": "Although 'into NATO' might appear directional, the overall expression is about political pressure and does not describe an agent causing literal motion."}
+{"id": 3490, "label": "false", "reason": "While 'cage' typically means to confine, the prepositional phrase 'at night' here is temporal, not indicating a spatial direction of movement."}
+{"id": 3289, "label": "false", "reason": "Canoeing is an activity of self-locomotion, and the structure here incorrectly assigns the direct object as 'East'; it does not reflect an agent causing another object to move."}
+{"id": 3902, "label": "true", "reason": "The sentence shows the speaker causing his tongue (direct object) to move into your mouth, fulfilling the literal caused-motion construction."}
+{"id": 3245, "label": "false", "reason": "Skyrocketing someone 'up the ranks' is a metaphorical use related to status elevation rather than a literal physical movement."}
+{"id": 1538, "label": "false", "reason": "Refurbishing Macs refers to repair work and does not involve causing a physical movement of the direct object."}
+{"id": 259, "label": "false", "reason": "Elapsing refers to the passage of time, not to an agent causing an object to move in space."}
+{"id": 885, "label": "false", "reason": "Procrastinating is a mental or behavioral action, not a physical action causing the direct object to move."}
+{"id": 2780, "label": "false", "reason": "Gloating does not involve a physical movement, and here 'into submission' is used metaphorically rather than to indicate literal motion."}
+{"id": 638, "label": "false", "reason": "Being 'enraged out of me' is a figurative expression relating to emotions and does not describe a literal motion of the direct object."}
+{"id": 3967, "label": "false", "reason": "Skilling someone (or something) up to max is related to improvement or upgrading and does not involve causing the object to move physically."}
+```

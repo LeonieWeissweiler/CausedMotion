@@ -1,0 +1,5 @@
+0.00033614999999999996
+0.0006722999999999999
+```jsonl
+{"id": 351, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because while 'blood' may move, the verb 'weep' in this context refers to a process or state rather than a literal motion of the blood itself to a location. Blood is flowing as a consequence of a physical state rather than being caused to move by an agent.", "label": "false"}
+```

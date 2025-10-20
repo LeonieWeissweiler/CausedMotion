@@ -1,0 +1,4 @@
+0.00031079999999999997
+```jsonl
+{"id": 293, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because although the dude is hassling 'me', he is not causing 'me' to move down the boardwalk; he is merely following or bothering me in that location without causing any literal motion.", "label": "false"}
+```

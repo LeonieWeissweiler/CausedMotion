@@ -1,0 +1,5 @@
+0.0037037000000000003
+0.007407400000000001
+```json
+{"id": 215, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because the verb 'rain' describes a natural phenomenon rather than an agent intentionally causing the direct object to move. Although arrows are moving from the sky, there is no intentional act causing their motion.", "label": "false"}
+```

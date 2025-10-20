@@ -1,0 +1,10 @@
+0.0035761000000000005
+0.007152200000000001
+```
+{
+  "id": 26,
+  "sentence": "They disappear people at will .",
+  "reason": "The sentence does not describe a literal movement of 'people' to a spatial location specified by the prepositional phrase. 'At will' is an adverbial phrase indicating timing or freedom rather than a destination, so the caused-motion construction is not met.",
+  "label": "false"
+}
+```

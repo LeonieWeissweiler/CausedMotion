@@ -1,0 +1,4 @@
+0.00032985
+```jsonl
+{"id": 206, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a positive example because jettisoning involves causing the object 'it' to move away and towards a specified direction (near the bad guys), even if it's not a fixed destination.", "label": "true"}
+```

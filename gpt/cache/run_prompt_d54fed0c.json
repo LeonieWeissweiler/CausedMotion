@@ -1,0 +1,5 @@
+0.0032483
+0.0064966
+```
+{"id": 245, "sentence": "The boy contaminated the food at the Halloween party", "reason": "Contaminating the food does not cause it to physically move; it changes the state or condition of the food rather than moving it from one location to another.", "label": "false"}
+```

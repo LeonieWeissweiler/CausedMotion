@@ -1,0 +1,8 @@
+0.000389025
+```jsonl
+{"id": 75, "sentence": "Tried to squat 100 kg in the gym without any help or spotter.", "reason": "This is a negative example because 'squat' in this context refers to the action of attempting a lift rather than causing a motion of the kg; there's no literal movement of the kg involved, it's just an attempt to lift it.", "label": false}
+{"id": 471, "sentence": "Asriel blushes himself out of the room.", "reason": "This is a positive example because 'blushing' is described as causing Asriel to move out of the room, indicating a change in location.", "label": true}
+{"id": 39, "sentence": "You should accustom yourself to it.", "reason": "This is a negative example because 'accustom' does not denote physical movement; it refers to becoming familiar with something rather than moving towards a location.", "label": false}
+{"id": 201, "sentence": "If all else fails they can fly her up and jettison her in the air just in case.", "reason": "This is a positive example because 'jettison' implies that they are causing her to move and change location into the air.", "label": true}
+{"id": 447, "sentence": "I was a member a few years back, they send correspondences that slowly trickle information to you.", "reason": "This is a negative example because 'trickle' refers to the flow of information rather than a physical movement of the information itself; it is a metaphorical usage.", "label": false}
+```

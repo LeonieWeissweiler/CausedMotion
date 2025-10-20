@@ -1,0 +1,4 @@
+0.00029489999999999996
+```jsonl
+{"id": 270, "sentence": "Great shot , and also , if I may venture an opinion on such matters , one of the nicest backsides I have seen .", "reason": "This is a negative example because the verb 'venture' here does not imply motion; the opinion is not moving in a physical sense but is being expressed.", "label": "false"}
+```

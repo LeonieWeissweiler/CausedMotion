@@ -1,0 +1,4 @@
+0.000331125
+```jsonl
+{"id": 152, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This is a negative example because while he is peering, the head is not being caused to move under the cart, it is simply a position described by the action of peering.", "label": "false"}
+```

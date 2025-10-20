@@ -1,0 +1,4 @@
+0.00032992499999999996
+```jsonl
+{"id": 55, "sentence": "I believe they foraged it into extinction.", "reason": "This is a negative example because extinction is a state, not a destination of physical movement. Therefore, while the verb 'forage' implies an action, it does not refer to a literal movement of 'it' towards a physical location.", "label": "false"}
+```

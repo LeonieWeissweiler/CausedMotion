@@ -1,0 +1,5 @@
+0.0003312
+0.0006624
+```jsonl
+{"id": 316, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because 'progressing' things does not refer to a literal movement of the direct object to a physical location; rather, it implies a change in state or situation without physical relocation.", "label": "false"}
+```

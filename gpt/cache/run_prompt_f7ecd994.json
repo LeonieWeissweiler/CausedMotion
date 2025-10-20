@@ -1,0 +1,5 @@
+0.0036212
+0.0072424
+```
+{"id": 128, "sentence": "Mad, I picked up this high tech hunk of junk and wailed it across the room, putting a hole in my wall.", "reason": "This sentence is a positive instance because the agent (I) causes the object (high tech hunk of junk) to move across the room through the action described by 'wailed', which is interpreted as a form of movement, thereby satisfying the caused-motion construction.", "label": "true"}
+```

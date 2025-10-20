@@ -1,0 +1,5 @@
+0.00665885
+0.0133177
+```
+{"id": "191", "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "Although 'jettison' implies discarding or throwing out objects, the prepositional phrase 'in the hangar' functions as a locative specification (indicating which items are being targeted) rather than specifying a direction of motion. Thus, it does not clearly show an agent causing the object to move along a directional path, as required by the caused-motion construction.", "label": "false"}
+```

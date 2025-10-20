@@ -1,0 +1,9 @@
+0.000425325
+0.00085065
+```jsonl
+{"id": 481, "sentence": "He nipped it in the bud", "reason": "This is a negative example because 'in the bud' describes a state or condition rather than a physical location for movement, so there is no actual caused-motion.", "label": "false"}
+{"id": 25, "sentence": "; Considering the government regularly disappears people on a regular basis as we speak , why is this hard to believe ?", "reason": "This is a negative example because 'disappear' describes a change of state rather than a physical movement to a location, so there is no caused-motion involved.", "label": "false"}
+{"id": 307, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "This is a negative example because 'to pieces' describes a change of state rather than a physical location, indicating the vehicle is breaking apart rather than moving to a specific place.", "label": "false"}
+{"id": 167, "sentence": "My standard trans Ranger could chug itself up a hill on its own with no throttle applied if you gently released the clutch .", "reason": "This is a positive example because 'up a hill' indicates a direction of movement, and the vehicle is described as moving to this physical location.", "label": "true"}
+{"id": 450, "sentence": "It flushes water out of your body and into your colon .", "reason": "This is a positive example because 'into your colon' indicates a movement of water from one place to another, fulfilling the criteria for caused-motion construction.", "label": "true"}
+```

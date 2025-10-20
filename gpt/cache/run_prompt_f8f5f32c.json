@@ -1,0 +1,8 @@
+0.00040312499999999995
+```jsonl
+{"id": 56, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "This is a positive example because foraging it off the ground implies that the subject is causing the object to move (forage), which indicates literal motion.", "label": "true"}
+{"id": 24, "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "This is a negative example because disappearing people into secret camps is a figurative expression, indicating that the people are lost, but it does not involve literal movement of the direct object.", "label": "false"}
+{"id": 46, "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "This is a positive example because bubbling the gas into the acid implies the gas is causing a literal movement into another substance (the acid).", "label": "true"}
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because while the verb 'contaminate' suggests an action, it does not describe a motion of the direct object towards a specific location; contamination refers to a state.", "label": "false"}
+{"id": 260, "sentence": "Then I box them in cardboard boxes .", "reason": "This is a positive example because the action of boxing them in boxes indicates that the boxes are being moved to a location (inside the boxes).", "label": "true"}
+```

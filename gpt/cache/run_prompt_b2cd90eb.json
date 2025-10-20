@@ -1,0 +1,5 @@
+0.00033194999999999996
+0.0006638999999999999
+```jsonl
+{"id": 202, "sentence": "The best part of this new era is that we all know Trump and Putin are going to clash heads on certain issues .", "reason": "This is a negative example because 'clash' does not indicate a physical movement of 'heads' towards a location; rather, it describes a figurative confrontation or conflict over issues.", "label": "false"}
+```

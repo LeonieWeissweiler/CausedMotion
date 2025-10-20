@@ -1,0 +1,4 @@
+0.000342675
+```jsonl
+{"id": 458, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels .", "reason": "This is a negative example because 'reacting CO2 out of the air' refers to a chemical process rather than a physical movement of CO2 as a direct object. The CO2 does not physically move out of the air in this context; instead, it's being transformed, which is not considered caused-motion.", "label": "false"}
+```

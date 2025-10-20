@@ -1,0 +1,5 @@
+0.00033089999999999997
+0.0006617999999999999
+```jsonl
+{"id": 273, "sentence": "I live in Massachusetts , where the salt and snow can rust a car to the bone in just a few years .", "reason": "This is a negative example because the verb 'rust' refers to a chemical change or deterioration of the car, not a literal movement of the car to the 'bone'.", "label": "false"}
+```

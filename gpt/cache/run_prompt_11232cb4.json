@@ -1,0 +1,5 @@
+0.00033479999999999995
+0.0006695999999999999
+```jsonl
+{"id": 415, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This is a negative example because the ball is being squared into the box, but the verb 'square' does not imply literal movement of the ball; it refers to positioning it for a pass rather than actually moving it physically into the box.", "label": "false"}
+```

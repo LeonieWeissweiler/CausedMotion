@@ -1,0 +1,5 @@
+0.00033915
+0.0006783
+```jsonl
+{"id": 61, "sentence": "And we need to do all we can to make sure those roots go as deep as possible so that we can always politicize it at every opportunity .", "reason": "This is a negative example because 'politicize' is not causing 'it' to move in a literal physical sense towards 'opportunity'. Instead, it refers to the act of giving a political interpretation or relevance to something, which does not involve physical movement.", "label": "false"}
+```

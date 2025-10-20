@@ -1,0 +1,4 @@
+0.0002937
+```jsonl
+{"id": 308, "sentence": "They coded them into the game .", "reason": "This is a negative example because coding something is an action that involves creating or programming, not causing a literal movement of an object into a location. The direct object 'them' does not physically move into the game but is being referenced in a programming context.", "label": "false"}
+```

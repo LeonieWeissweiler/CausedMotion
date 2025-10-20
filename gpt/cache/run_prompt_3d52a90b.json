@@ -1,0 +1,5 @@
+0.000328875
+0.00065775
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because while 'wander' implies movement, the sentence does not indicate any specific motion of the streets themselves; it suggests a state of being in the streets rather than causing the streets to move somewhere.", "label": "false"}
+```

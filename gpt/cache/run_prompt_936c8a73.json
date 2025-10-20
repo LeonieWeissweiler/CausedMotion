@@ -1,0 +1,4 @@
+0.00033449999999999994
+```jsonl
+{"id": 443, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because 'through your bank' implies a process of transferring or facilitating rather than indicating that the money is physically moving in a literal sense. The action of wiring money does not fit the caused-motion construction as it does not describe a physical movement of the money through the bank.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000292875
+```jsonl
+{"id": 300, "sentence": "Picture is nice and crisp once you calibrate it to your liking.", "reason": "This is a negative example because calibrating refers to adjusting something to meet a standard or preference, which does not involve literal movement of the direct object to a specific location, but rather altering its properties.", "label": "false"}
+```

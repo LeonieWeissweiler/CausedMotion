@@ -1,0 +1,54 @@
+0.0219769
+0.0439538
+```
+{"id": "966", "label": "false", "justification": "The verb 'refrigerate' with 'to death' is a metaphorical usage and does not indicate an agent causing literal motion."}
+{"id": "141", "label": "false", "justification": "Using 'cope' in relation to behavior patterns on an AI is a metaphorical transfer rather than causing a physical motion."}
+{"id": "123", "label": "false", "justification": "The verb 'situate' here refers to placing in context rather than moving an object in a literal, physical sense."}
+{"id": "1108", "label": "false", "justification": "Although 'wring' involves physical manipulation, 'wringing it in his hands' does not imply moving the direct object from one location to another."}
+{"id": "4016", "label": "false", "justification": "The construction 'nagged him into it' is figurative and does not involve a literal, physical movement of the direct object."}
+{"id": "2502", "label": "false", "justification": "The verb 'attest' is used in a descriptive sense and does not denote causing a physical movement of 'sociopathy' over the Internet."}
+{"id": "3760", "label": "false", "justification": "Liquefying is a transformation process rather than an agent causing the object to move along a spatial path."}
+{"id": "1523", "label": "false", "justification": "The verb 'inquire' does not indicate physical movement of the direct object; it is about asking, not moving."}
+{"id": "1909", "label": "false", "justification": "Snorkeling is an activity of the subject and the phrase does not describe the agent causing the object to move toward a destination."}
+{"id": "2960", "label": "false", "justification": "To 'package him' is used in a non-literal or idiomatic sense rather than causing him to physically move to a destination."}
+{"id": "2430", "label": "false", "justification": "The use of 'side' in this context is idiomatic (likely slang) and does not denote a literal caused motion of the object."}
+{"id": "3383", "label": "false", "justification": "The phrase 'bath the ferret over bathing' is idiomatic, with the prepositional phrase not indicating literal movement."}
+{"id": "3353", "label": "false", "justification": "While 'plummeting' indicates motion, it describes a natural phenomenon (radiation moving) rather than an agent causing the motion."}
+{"id": "2866", "label": "true", "justification": "The command 'invert it onto a plate' directly involves an agent causing the object to change orientation and be repositioned onto the plate."}
+{"id": "44", "label": "false", "justification": "The verb 'resonate' refers to sound transmission or abstract spreading, not a physical relocation of its direct object."}
+{"id": "2165", "label": "false", "justification": "The use of 'boom' here is either metaphorical or descriptive and does not correspond to the physical movement of the object."}
+{"id": "946", "label": "false", "justification": "The phrase 'fluff you to death' is hyperbolic and metaphorical, not an instance of causing physical motion."}
+{"id": "1144", "label": "false", "justification": "The verb 'purport' with 'onto' is used in a non-literal sense, not representing a physical movement caused by an agent."}
+{"id": "2339", "label": "false", "justification": "Here 'deprave yourself into sickness' is a figurative usage, with 'into sickness' marking a state rather than a physical relocation."}
+{"id": "1958", "label": "false", "justification": "The verb 'adhere' involves atoms sticking to a surface rather than being moved through space by an agent."}
+{"id": "3935", "label": "false", "justification": "'Recline' describes a change in posture rather than an agent causing the object's motion along a spatial path."}
+{"id": "850", "label": "false", "justification": "The verb 'embolden' means to inspire or encourage and does not involve physically moving the direct object."}
+{"id": "1051", "label": "false", "justification": "Both 'glared away' and 'fuming suspicions at' are figurative descriptions and do not involve literal caused motion."}
+{"id": "270", "label": "false", "justification": "The use of 'deviate' here is abstract and does not imply that an agent causes the object to physically move away."}
+{"id": "1638", "label": "false", "justification": "The verb 'necessitate' refers to causing something in an abstract sense, not moving an object to a spatial location."}
+{"id": "3800", "label": "true", "justification": "The command 'lob it through your window' clearly involves an agent causing the object to be thrown, resulting in literal movement through space."}
+{"id": "912", "label": "false", "justification": "The term 'deflating our currency through inflation' is used metaphorically to denote devaluation, not physical movement."}
+{"id": "4033", "label": "false", "justification": "The verb 'bargain' is used in a non-physical, conversational sense rather than to indicate literal movement of a cent."}
+{"id": "2291", "label": "false", "justification": "While 'infest' indicates spreading, it does not involve an agent causing the specific, directed motion of people."}
+{"id": "1867", "label": "false", "justification": "The verb 'adduce' means to present or cite evidence and does not involve causing a physical motion."}
+{"id": "3390", "label": "false", "justification": "Mandating something 'into law' is an abstract process and does not indicate physical movement of the object."}
+{"id": "3864", "label": "false", "justification": "The verb 'linger' indicates remaining in place rather than an agent actively causing movement along a spatial trajectory."}
+{"id": "238", "label": "false", "justification": "Although 'warp' implies movement, in this case it refers to a travel mechanism without an explicit agent causing the object's motion."}
+{"id": "904", "label": "false", "justification": "Here 'deflate' refers to reducing pressure, not the agent-caused physical movement of a ball to a specific location."}
+{"id": "3155", "label": "false", "justification": "The act of 'memorializing' is abstract and does not cause the object ('grief') to physically move."}
+{"id": "2714", "label": "false", "justification": "The verb 'stalemate' is used in a competitive context, not to indicate an agent causing movement of a direct object."}
+{"id": "336", "label": "false", "justification": "The phrase 'glaze the fuck out of that pan' is an idiomatic expression and does not depict caused physical motion."}
+{"id": "2045", "label": "false", "justification": "The verb 'disagree' does not involve physical relocation; 'to an extent' is merely a degree modifier."}
+{"id": "2630", "label": "false", "justification": "The usage of 'defile' here is sexual and metaphorical, not indicating a literal movement of the object."}
+{"id": "1463", "label": "false", "justification": "The verb 'idealize' describes forming an ideal image and does not involve moving the object in a physical space."}
+{"id": "2124", "label": "false", "justification": "Using 'forego' in this context is metaphorical and does not describe physical movement of the reply."}
+{"id": "3254", "label": "false", "justification": "The term 'procreate' pertains to reproduction and does not involve an agent causing the object to move spatially."}
+{"id": "1121", "label": "false", "justification": "Though it discusses bodily movement, 'left yourself from the elbows' is an awkward phrasing that does not match the caused-motion construction."}
+{"id": "126", "label": "false", "justification": "The phrase 'situated myself at the top' refers to positioning oneself rather than causing an object to move."}
+{"id": "3445", "label": "false", "justification": "The use of 'meowing' (with 'Bohemian Rhapsody in my head') is a mental or auditory action, not a physical caused motion."}
+{"id": "1155", "label": "false", "justification": "The directive 'CC him off you' does not imply that an agent is causing the physical movement of the object."}
+{"id": "159", "label": "false", "justification": "The act of 'categorize' is abstract and does not denote an agent causing a direct object to move in space."}
+{"id": "3630", "label": "false", "justification": "While 'stowing' involves moving items, the prepositional phrase 'from the Sierra Madre' indicates the origin rather than a destination imposed by an agent in the caused-motion construction."}
+{"id": "3516", "label": "false", "justification": "The verb 'flower' is used metaphorically here to denote transformation, not a literal movement of the plant."}
+{"id": "3518", "label": "false", "justification": "Similarly, 'flower them over a wiest' is a non-literal usage that does not describe the agent causing physical movement."}
+```

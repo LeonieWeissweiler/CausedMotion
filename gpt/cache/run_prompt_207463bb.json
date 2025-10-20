@@ -1,0 +1,4 @@
+0.000332775
+```jsonl
+{"id": 357, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because the sentence does not describe any physical movement of the direct object 'he' towards the location 'defense'. Instead, it conveys a relationship or association rather than a physical caused motion.", "label": "false"}
+```

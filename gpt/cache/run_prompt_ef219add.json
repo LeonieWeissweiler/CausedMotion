@@ -1,0 +1,5 @@
+0.00033435
+0.0006687
+```jsonl
+{"id": 98, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a negative example because while the subject is hobbling, it refers to the action of moving to the bathroom rather than causing 'myself' to move; 'myself' is a reflexive pronoun indicating the subject, not a separate object being moved.", "label": "false"}
+```

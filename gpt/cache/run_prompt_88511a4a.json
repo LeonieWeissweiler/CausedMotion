@@ -1,0 +1,5 @@
+0.00032572499999999996
+0.0006514499999999999
+```jsonl
+{"id": 53, "sentence": "I believe they foraged it into extinction.", "reason": "This is a negative example because extinction is a state, not a destination of physical movement. Therefore, foraging does not cause it to move into extinction in a literal sense.", "label": false}
+```

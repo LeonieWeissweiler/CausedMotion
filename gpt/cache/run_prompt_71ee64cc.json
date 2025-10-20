@@ -1,0 +1,5 @@
+0.00542685
+0.0108537
+```
+{"id": 291, "sentence": "If you're stronger, try to stay close to him and hassle him off the ball.", "reason": "This sentence is a positive example because the subject is using the verb 'hassle' to cause 'him' (the direct object) to move away from the ball, which is a literal physical displacement as indicated by the prepositional phrase 'off the ball'.", "label": "true"}
+```

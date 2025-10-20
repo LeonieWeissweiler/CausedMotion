@@ -1,0 +1,54 @@
+0.0175395
+0.035079
+```
+{"id": 393, "label": "false", "reason": "Although the sentence involves a collapse description, it does not involve an agent intentionally causing the direct object (‘bottom’) to move in a literal directional manner."}
+{"id": 431, "label": "false", "reason": "The verb 'interfer' here does not denote causing any literal physical motion of its direct object."}
+{"id": 521, "label": "false", "reason": "The verb 'rejoice' does not cause an object to move in a literal physical sense; the construction is non-motion."}
+{"id": 350, "label": "false", "reason": "While travel is mentioned, the sentence’s use of 'commute' does not fit the caused-motion construction (the direct object ‘mile’ is a measurement, not an object being moved)."}
+{"id": 112, "label": "false", "reason": "The verb 'interfere' does not imply causing physical motion, and the sentence is not describing an agent moving an object."}
+{"id": 285, "label": "false", "reason": "The verb 'task' assigns responsibility rather than causing literal movement, so it does not belong to a caused-motion construction."}
+{"id": 542, "label": "false", "reason": "The use of 'lapse' in 'lapse consciousness' is figurative for losing awareness and does not describe an agent causing a literal movement."}
+{"id": 327, "label": "false", "reason": "Although 'mill' involves moving cards in game terms, it is a metaphorical effect in game mechanics rather than a literal physical displacement of an object."}
+{"id": 512, "label": "false", "reason": "The verb 'materialize' describes coming into being rather than physically moving an object as a result of an agent’s action."}
+{"id": 506, "label": "false", "reason": "Materializing things out of thin air involves creation, not causing an already-existing object to move in a physical, directional way."}
+{"id": 138, "label": "false", "reason": "The phrase 'bitched his way out of town' is idiomatic and does not denote literal caused motion by the agent."}
+{"id": 388, "label": "false", "reason": "The verb 'trample' here is used figuratively over 'steam sales' and does not indicate an agent causing a tangible object to move."}
+{"id": 473, "label": "false", "reason": "The verb 'pend' in this game-related context does not clearly indicate an agent causing the direct object to move in a literal way."}
+{"id": 167, "label": "false", "reason": "The verb 'launder' refers to handling money (often illicitly) and does not involve literal physical motion of the direct object."}
+{"id": 575, "label": "false", "reason": "The use of 'heightens' here is metaphorical (increasing anxiety) and does not describe causing an object to move."}
+{"id": 175, "label": "false", "reason": "Laundering money under a guise is metaphorical and does not involve literal, agent-caused physical motion."}
+{"id": 73, "label": "false", "reason": "The verb 'dwell' in this context refers to focusing on something and does not denote causing physical movement of the object."}
+{"id": 273, "label": "false", "reason": "While 'gear' is used, it means to equip oneself rather than causing the direct object to move literally in a particular direction."}
+{"id": 214, "label": "false", "reason": "The phrase 'blacked it out of my memory' is idiomatic for forgetting and does not involve literal physical motion."}
+{"id": 363, "label": "false", "reason": "Equalising economic power is metaphorical and does not involve an agent causing tangible motion of the direct object."}
+{"id": 379, "label": "false", "reason": "The verb 'pad' here is used in a metaphorical sense (adding duration) and does not imply literal caused motion of an object."}
+{"id": 166, "label": "false", "reason": "The use of 'launder' refers to financial transactions and does not involve the literal movement of an object by an agent."}
+{"id": 373, "label": "false", "reason": "Padding a file to size is about adjusting dimensions metaphorically rather than causing a physical object to move."}
+{"id": 464, "label": "false", "reason": "The verb 'enshrine' means to embed or preserve, not to cause the direct object to physically move in a literal direction."}
+{"id": 551, "label": "false", "reason": "The use of 'yearn' reflects a desire rather than an action where an agent causes a direct object to move physically."}
+{"id": 545, "label": "false", "reason": "'Lapsed payment' uses 'lapse' in a non-motion context; it does not indicate an agent causing the direct object to move."}
+{"id": 103, "label": "false", "reason": "The verb 'digress' means to deviate from a topic and does not involve physically moving the direct object."}
+{"id": 564, "label": "false", "reason": "Persisting data through state changes is a programming metaphor and not an instance of literal caused motion."}
+{"id": 81, "label": "false", "reason": "The verb 'doom' here indicates a negative outcome and does not involve the physical movement of the direct object."}
+{"id": 296, "label": "false", "reason": "While 'retaliate' suggests a response action, it does not involve causing literal, physical motion of the direct object."}
+{"id": 233, "label": "false", "reason": "The verb 'sprawl' used in the context of maps is metaphorical and does not indicate forced physical movement in a literal sense."}
+{"id": 46, "label": "false", "reason": "Brainstorming involves generating ideas and does not involve causing a physical movement of the object."}
+{"id": 71, "label": "false", "reason": "The verb 'script' here refers to planning or recording an event rather than causing physical displacement of the object."}
+{"id": 196, "label": "false", "reason": "Routing data through a server is a digital process and does not involve literal physical motion of the direct object."}
+{"id": 370, "label": "false", "reason": "Equalising color values is a modification of appearance rather than causing a physical movement in a literal direction."}
+{"id": 300, "label": "false", "reason": "Retaliation in this context is about a political response and does not involve moving a physical object in a literal sense."}
+{"id": 80, "label": "false", "reason": "Dooming someone to a life of misery is metaphorical punishment, not a literal caused-motion action."}
+{"id": 387, "label": "false", "reason": "Although 'trample' suggests stepping on, the sentence employs it in an idiomatic and hyperbolic manner rather than describing literal caused movement."}
+{"id": 127, "label": "false", "reason": "The verb 'economize' here means to save space and does not involve causing a physical object to move within a space."}
+{"id": 470, "label": "false", "reason": "The term 'pend' in this context is used in a technical sense (append) and does not represent causing literal motion of the object."}
+{"id": 44, "label": "false", "reason": "Brainstorming solutions is a mental exercise rather than an action where an agent causes the direct object to move physically."}
+{"id": 270, "label": "false", "reason": "Even though 'surge' might imply movement, in the phrase 'power surge the crap out of them' it is used figuratively rather than to denote literal, agent-caused motion."}
+{"id": 352, "label": "false", "reason": "Dwindling a population refers to decreasing numbers and does not involve physically moving the object as specified by the caused-motion construction."}
+{"id": 367, "label": "false", "reason": "Equalizing fixtures over time is a scheduling or structural adjustment, not a literal movement of the direct object."}
+{"id": 99, "label": "false", "reason": "Cheating someone over a bill is an act of deception and does not involve causing a physical object to move."}
+{"id": 389, "label": "false", "reason": "Trampling Ted Nugent through the mud is used hyperbolically in media language rather than as a literal movement of an object."}
+{"id": 94, "label": "false", "reason": "Cheating someone on a deal is an act of fraud, not a caused-motion instance involving a literal physical movement."}
+{"id": 572, "label": "false", "reason": "Heightening a sense is about intensifying perception and does not involve physically moving the direct object."}
+{"id": 344, "label": "false", "reason": "Commuting a sentence is a legal term meaning to change a punishment, not causing literal physical motion of an object from one place to another."}
+{"id": 220, "label": "false", "reason": "The verb 'black' here is used figuratively (as in 'black out') and does not indicate causing a physical movement of the direct object."}
+```

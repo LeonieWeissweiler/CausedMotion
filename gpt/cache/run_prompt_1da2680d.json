@@ -1,0 +1,5 @@
+0.00416295
+0.0083259
+```
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "The sentence uses 'stomped' in a way that describes a physical action at a location ('at home'), rather than causing 'us' to be moved toward home as a destination. The prepositional phrase denotes where the action occurred, not the destination of a movement caused by the agent.", "label": "false"}
+```

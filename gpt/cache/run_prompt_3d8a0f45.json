@@ -1,0 +1,5 @@
+0.000324
+0.000648
+```jsonl
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factoring' does not involve movement; it is about including something in a decision, not moving something into a physical location.", "label": "false"}
+```

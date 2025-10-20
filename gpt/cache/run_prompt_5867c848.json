@@ -1,0 +1,4 @@
+0.0003336
+```jsonl
+{"id": 200, "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "This is a positive example because 'jettison' implies causing 'everything' to move out of the hangar.", "label": "true"}
+```

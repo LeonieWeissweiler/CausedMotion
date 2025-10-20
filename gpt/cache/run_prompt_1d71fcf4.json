@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 128, "sentence": "Mad , I picked up this high tech hunk of junk and wailed it across the room , putting a hole in my wall .", "reason": "This is a positive example because the verb 'wail' indicates that the object 'it' is being thrown or propelled across the room, demonstrating a literal motion from one location to another.", "label": "true"}
+```

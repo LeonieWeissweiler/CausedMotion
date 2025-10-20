@@ -1,0 +1,5 @@
+0.0034562
+0.0069124
+```
+{"id": "285", "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes .", "reason": "This is a positive instance because the vendor (agent) causes the logos (direct object) to be placed onto the shirt (prepositional object) via the act of embroidering, which fits the caused-motion construction.", "label": "true"}
+```

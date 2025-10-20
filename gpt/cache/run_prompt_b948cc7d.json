@@ -1,0 +1,5 @@
+0.0035871
+0.0071742
+```
+{"id": 69, "sentence": "water finds its way into tiny cracks and will soak into the wood and rot it over time .", "reason": "The sentence does not describe a literal caused-motion event. The verb 'rot' refers to the process of decomposition, which is a change of state over a period ('over time') rather than moving the object to a new physical location.", "label": "false"}
+```

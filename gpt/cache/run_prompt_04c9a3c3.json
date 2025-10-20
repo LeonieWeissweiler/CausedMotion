@@ -1,0 +1,5 @@
+0.00033172499999999995
+0.0006634499999999999
+```jsonl
+{"id": 293, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because while 'segmenting' implies some form of separation, the direct object 'it' is not physically moving into the 'individual parts'; rather, it is being divided into parts without literal motion occurring.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033127499999999996
+```jsonl
+{"id": 19, "sentence": "Supposedly \" Fixed units getting stuck if you embark them on ships .", "reason": "This is a negative example because 'embark' does not indicate that the fixed units are moving onto the ships; instead, it suggests a state of being placed or situated on the ships without a definitive motion occurring in that direction.", "label": "false"}
+```

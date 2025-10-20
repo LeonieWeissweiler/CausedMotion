@@ -1,0 +1,4 @@
+0.00033614999999999996
+```jsonl
+{"id": 349, "sentence": "While I do n't pass to specific players I absolutly attempt to center the ball towards the net and away from the corners .", "reason": "This is a negative example because while the action centers the ball, it does not describe a motion of the ball; instead, it is a reference to the act of focusing on it, which does not constitute a literal movement towards the net.", "label": "false"}
+```

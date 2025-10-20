@@ -1,0 +1,4 @@
+0.00033735000000000004
+```jsonl
+{"id": 165, "sentence": "I also forgot to mention that when the zombies did start attacking their main strategy was to huddle everyone into one giant room that is easy to get into but impossible to get out of .", "reason": "This is a positive example because the act of 'huddling' implies that the zombies are causing everyone to move into the room, which is indeed a literal instance of caused-motion.", "label": "true"}
+```

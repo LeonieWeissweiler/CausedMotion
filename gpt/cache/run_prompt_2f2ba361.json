@@ -1,0 +1,10 @@
+0.0056276
+0.0112552
+```
+{
+  "id": 452,
+  "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .",
+  "reason": "This is a negative example because although the sentence describes blood moving onto the stone floor, there is no intentional agent causing the blood to move; the blood is passively trickling from a wound rather than being externally propelled in a directed, caused-motion construction.",
+  "label": "false"
+}
+```

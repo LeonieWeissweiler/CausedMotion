@@ -1,0 +1,9 @@
+0.00043042499999999996
+0.0008608499999999999
+```jsonl
+{"id": 80, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a negative example because the toxins are not moving to a new location; instead, they are being eliminated, but the act does not imply physical movement in a specific direction.", "label": "false"}
+{"id": 222, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because speculation is an abstract action and does not involve any physical movement of the direct object 'this' in relation to the 'thread'.", "label": "false"}
+{"id": 431, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a positive example because the action of wiring involves causing the direct object 'it' to move through the holes, indicating literal movement.", "label": "true"}
+{"id": 498, "sentence": "Funny idea , but they overdid the hell out of it .", "reason": "This is a negative example because 'hell' does not represent a physical object that is being caused to move; instead, it suggests an enhancement or exaggeration of an action without physical movement.", "label": "false"}
+{"id": 455, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because nodding is a motion of the head but does not involve causing the 'head' to move to a different location; it is an expressive movement without literal relocation.", "label": "false"}
+```

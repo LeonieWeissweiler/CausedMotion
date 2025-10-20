@@ -1,0 +1,4 @@
+0.0003345
+```jsonl
+{"id": 27, "sentence": "I screwed my courage up to tell people and that 's when the Govt started disappearing people off the streets .", "reason": "This is a negative example because while the verb 'disappear' suggests movement, it refers to the act of making people vanish rather than causing them to physically move off the streets; disappearance is a change of state, not a literal motion.", "label": "false"}
+```

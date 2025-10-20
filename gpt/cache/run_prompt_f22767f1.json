@@ -1,0 +1,5 @@
+0.00033194999999999996
+0.0006638999999999999
+```jsonl
+{"id": 115, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a negative example because the baseball is moving 'at' the leg, but it does not indicate a literal motion towards or into a specific location, just a direction.", "label": "false"}
+```

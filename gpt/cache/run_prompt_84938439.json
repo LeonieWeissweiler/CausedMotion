@@ -1,0 +1,54 @@
+0.0208054
+0.0416108
+```
+{"id": 156, "label": "false", "justification": "The verb 'room' here is used in an unusual way and the prepositional phrase 'across the kick' does not denote a clear literal movement of the object to a spatial destination."}
+{"id": 77, "label": "false", "justification": "The verb 'dwell' refers to residing or thinking, not causing any literal motion of the direct object."}
+{"id": 180, "label": "false", "justification": "Although 'handcuff' implies a physical action, it does not primarily cause the object (Ware) to move into a spatial location; it is about restraining."}
+{"id": 139, "label": "false", "justification": "The use of 'bitching' is metaphorical complaining rather than causing the cheaters (object) to physically move into the game."}
+{"id": 346, "label": "false", "justification": "Even though 'commute' involves movement, the direct object '25 miles' is a measure and not an independent object being caused to move to London."}
+{"id": 385, "label": "false", "justification": "The verb 'trample' here describes an action of stepping on people, but does not indicate that the agent is causing the people to move to a different location."}
+{"id": 72, "label": "false", "justification": "The verb 'script' in this context means to write or prepare, not to cause the direct object to physically move toward the prepositional object."}
+{"id": 546, "label": "false", "justification": "The action 'time lapsed' describes filming a flight; it does not involve causing the flight (object) to physically move from one location to another."}
+{"id": 62, "label": "false", "justification": "The verb 'overdo' does not denote moving the direct object through space; it refers to exaggerating or applying too much effort."}
+{"id": 17, "label": "false", "justification": "The verb 'injure' is about causing harm rather than producing literal motion of the object (yourself) in a spatial sense."}
+{"id": 570, "label": "false", "justification": "The verb 'heighten' refers to increasing a degree or level, not causing literal movement of the object to a spatial position."}
+{"id": 478, "label": "false", "justification": "Here 'awoke' functions in a metaphorical sense (stirring internal feelings) and does not cause a literal spatial movement."}
+{"id": 357, "label": "false", "justification": "The verb 'dwindle' denotes a reduction in quantity or size rather than causing literal spatial movement."}
+{"id": 129, "label": "false", "justification": "The verb 'tempt' does not involve producing movement; it is about eliciting desire or interest."}
+{"id": 411, "label": "false", "justification": "The verb 'socialize' here refers to interacting with others, and does not denote causing the object to move in a spatial sense."}
+{"id": 491, "label": "false", "justification": "Although 'labouring it up' might hint at exertion, it does not explicitly cause the object to move to a new spatial location."}
+{"id": 422, "label": "false", "justification": "The verb 'gamble' is about risking something and does not trigger a physical movement of the object to the market."}
+{"id": 265, "label": "false", "justification": "The verb 'surges' in this context describes a physiological process rather than an agent causing literal motion through space."}
+{"id": 240, "label": "true", "justification": "The verb 'costume' is used to describe placing the costume onto something, which is a literal spatial repositioning of the object."}
+{"id": 364, "label": "false", "justification": "The verb 'equalise' here is used in terms of balancing pressure and does not involve causing the direct object to move in a literal spatial direction."}
+{"id": 560, "label": "false", "justification": "The verb 'persist' does not entail moving the object 'it' to the database in a literal spatial sense."}
+{"id": 2, "label": "false", "justification": "The verb 'overshadow' implies a figurative covering or eclipsing and does not indicate causing the object to physically move."}
+{"id": 18, "label": "false", "justification": "The verb 'injure' again in this context relates to harm rather than causing literal movement of the object within a spatial domain."}
+{"id": 192, "label": "false", "justification": "The verb 'cooperate' describes combining or mixing elements, not causing the direct object to move to a specific location."}
+{"id": 530, "label": "false", "justification": "The verb 'stray' in this context describes hairs being out of place, but it is not clearly an instance of an agent causing motion toward a spatial target."}
+{"id": 341, "label": "false", "justification": "Similar to sentence 346, 'commute' here involves movement by the subject rather than the direct object being actively moved into a location."}
+{"id": 76, "label": "false", "justification": "The verb 'dwell' in this usage refers to residing at a level or frequency, not to physically moving something to a location."}
+{"id": 395, "label": "false", "justification": "Although 'decentralized' denotes distribution, it does not describe an agent causing the direct object to change its spatial position."}
+{"id": 235, "label": "false", "justification": "Here the verb 'costume' is paired with 'at the rate', which turns the phrase into one concerning quantity or speed rather than a literal spatial movement."}
+{"id": 490, "label": "false", "justification": "The verb 'labour' is used metaphorically to indicate effort or emotion, not to describe causing a physical relocation."}
+{"id": 447, "label": "false", "justification": "The verb 'sympathize' is about sharing feelings and does not entail causing any literal movement of the object."}
+{"id": 330, "label": "false", "justification": "The verb 'mill' in this context is a game term for discarding cards and does not correspond to a physical movement in space."}
+{"id": 356, "label": "false", "justification": "The verb 'dwindle' is used here in a figurative sense regarding reduction in value, with no literal spatial movement involved."}
+{"id": 527, "label": "false", "justification": "Although 'stray' can denote movement, in this sentence it describes potential displacement of parts (like feet) in a very intransitive manner and not as a result of an agent causing them to move."}
+{"id": 183, "label": "false", "justification": "The usage of 'handcuffed' here is metaphorical/figurative and does not clearly indicate the agent causing literal physical movement of the team."}
+{"id": 171, "label": "false", "justification": "The verb 'launder' refers to cleaning or processing (often in a financial sense) and does not imply physically moving the object to the location."}
+{"id": 52, "label": "false", "justification": "The verb 'brainstorm' is about generating ideas and does not involve causing any literal motion of the object off of the 'top'."}
+{"id": 66, "label": "false", "justification": "The verb 'script' in this context implies writing or preparing a script, not causing the object to move spatially."}
+{"id": 262, "label": "true", "justification": "The verb 'surging' used with troops and the prepositional phrase 'into Afghanistan' clearly implies that the agent is causing a literal movement of troops into a location."}
+{"id": 133, "label": "false", "justification": "The verb 'tempt' is used figuratively here and does not describe an agent causing any literal spatial movement."}
+{"id": 144, "label": "false", "justification": "The act of 'bitching orders' is a figurative use, and the prepositional phrase does not indicate a literal relocation of the direct object."}
+{"id": 149, "label": "true", "justification": "The verb 'room' here is used in the sense of placing someone in a room, explicitly causing the person (direct object) to move to a new location (an Urgent Care)."}
+{"id": 168, "label": "false", "justification": "In the context of money laundering, the verb does not indicate a literal physical movement of money from one spatial location to another."}
+{"id": 107, "label": "false", "justification": "The verb 'digress' is used figuratively regarding hate, with 'onto Trump' serving as a metaphorical target rather than a literal spatial destination."}
+{"id": 20, "label": "false", "justification": "The verb 'bugle' here is not used in a manner that indicates causing the knees to move; it more likely refers to a non-literal exaggeration."}
+{"id": 158, "label": "true", "justification": "In this construction, 'clamored it to a work bench' is used to indicate that the agent actively moved the object ('it') to a specific spatial destination (the bench)."}
+{"id": 351, "label": "false", "justification": "The use of 'dwindle' here refers to a reduction or decrease in quantity rather than causing a literal spatial movement of the object."}
+{"id": 409, "label": "false", "justification": "The verb 'coincide' in this sentence pertains to events happening concurrently and does not involve causing the direct object to move spatially."}
+{"id": 148, "label": "true", "justification": "Here 'room' is used in the literal sense of placing people into a hotel room, meaning the agent causes the object (people) to move to the designated space."}
+{"id": 63, "label": "false", "justification": "The verb 'script' here means to write or prepare, and does not imply that the direct object is being moved into a spatial location."}
+```

@@ -1,0 +1,4 @@
+0.00032662499999999993
+```jsonl
+{"id": 408, "sentence": "They did market it to people .", "reason": "This is a negative example because 'market it to people' does not imply that 'it' physically moves towards 'people', it refers to the act of marketing, which is not a literal movement.", "label": false}
+```

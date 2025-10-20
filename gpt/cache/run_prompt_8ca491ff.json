@@ -1,0 +1,9 @@
+0.00044354999999999997
+0.0008870999999999999
+```jsonl
+{"id": 67, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .", "reason": "This is a negative example because the verb 'squat' is used in a hypothetical or metaphorical sense related to intimidation, not suggesting any actual movement of 'you' over his head.", "label": "false"}
+{"id": 99, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This is a negative example because 'fragment' refers to breaking something into smaller parts rather than moving in a physical direction, hence no actual motion is implied.", "label": "false"}
+{"id": 476, "sentence": "Too bad some fans will spiral it out of control .", "reason": "This is a negative example because 'spiral it out of control' suggests a chaotic change in state rather than a physical movement in a location.", "label": "false"}
+{"id": 97, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers .", "reason": "This is a positive example because 'stumble yourself into interaction' suggests an actual movement towards an interaction with strangers.", "label": "true"}
+{"id": 196, "sentence": "Anyway , the engines are mounted with shear pins designed to allow the engines to rip off if necessary in a crash landing , but a mechanism to jettison them on command sounds scarier than just taking the ( tiny ) risk .", "reason": "This is a positive example because 'jettison them on command' implies a physical action of moving the engines away as a response to a command.", "label": "true"}
+```

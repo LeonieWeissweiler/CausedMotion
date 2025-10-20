@@ -1,0 +1,5 @@
+0.00401225
+0.0080245
+```
+{"id": 281, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This sentence does not depict a caused-motion construction. The verb 'hassle' refers to harassing rather than causing the kid to physically move to a new location, and the prepositional phrase 'outside the school' simply indicates where the action takes place.", "label": "false"}
+```

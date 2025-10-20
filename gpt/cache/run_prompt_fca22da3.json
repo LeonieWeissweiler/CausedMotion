@@ -1,0 +1,9 @@
+0.00043282499999999996
+0.0008656499999999999
+```jsonl
+{"id": 109, "sentence": "She is twirling it , piece by piece , around with her fingers and dangling it into her mouth", "reason": "This is a positive example because the action of dangling is causing the object to move into the mouth.", "label": "true"}
+{"id": 294, "sentence": "A mad scientist known as Key Man has created a virus that mutates humans into monstrous creatures called Engineers that sprout bizarre weapons from any injury .", "reason": "This is a negative example because the mutation is a change of state rather than a physical movement to a new location.", "label": "false"}
+{"id": 440, "sentence": "They trickle them onto the market to their keep value high .", "reason": "This is a positive example because the action of trickling implies the objects (presumably goods) are moving onto the market.", "label": "true"}
+{"id": 121, "sentence": "I ve also had an opportunity to wail it off a few tree branches , and while they were nt too substantial , niether the lens or housing show any sign of damage .", "reason": "This is a positive example because wailing it off indicates that the object is being moved away from the branches.", "label": "true"}
+{"id": 265, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This is a positive example because the action of hopping indicates the wall is being jumped into the alley, suggesting movement.", "label": "true"}
+```

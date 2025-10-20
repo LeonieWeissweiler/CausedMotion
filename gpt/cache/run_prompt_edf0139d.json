@@ -1,0 +1,5 @@
+0.00033644999999999997
+0.0006728999999999999
+```jsonl
+{"id": 277, "sentence": "3 ) To size the image to the size of the screenshot , you have to do lame shit like first set the blank image 's size to 1x1 and then paste .", "reason": "This is a negative example because 'sizing' the image refers to changing its dimensions, not moving it to a physical location. There is no literal movement involved in this construction.", "label": "false"}
+```

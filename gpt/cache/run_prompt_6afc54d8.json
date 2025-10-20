@@ -1,0 +1,5 @@
+0.0035843500000000005
+0.007168700000000001
+```json
+{"id": 469, "sentence": "My old school nokia once vibrated itself off of a table ( and was undamaged from the fall . )", "reason": "This is a caused-motion instance because the nokia's vibration causes it to move off the table, making the prepositional phrase 'off of a table' the destination of its motion.", "label": "true"}
+```

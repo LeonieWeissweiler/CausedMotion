@@ -1,0 +1,5 @@
+0.00282535
+0.0056507
+```
+{"id": 465, "sentence": "They will hassle you out of bed .", "reason": "This is a positive instance because the verb 'hassle' is causing the direct object 'you' to be moved out of the bed, a literal physical location.", "label": "true"}
+```

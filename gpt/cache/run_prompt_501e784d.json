@@ -1,0 +1,5 @@
+0.00033705
+0.0006741
+```jsonl
+{"id": 355, "sentence": "I taught myself to meditate myself into a trance, and go strait into a lucid dream.", "reason": "This is a negative example because although 'meditate' is an action, the movement described (going 'into a trance') is more about entering a mental state rather than a physical movement towards a physical location. 'Trance' is a state of consciousness, not a destination of physical movement.", "label": "false"}
+```

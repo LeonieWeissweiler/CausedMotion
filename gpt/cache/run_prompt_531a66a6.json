@@ -1,0 +1,4 @@
+0.00033495
+```jsonl
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because while 'stomped' suggests some form of movement, in this context it refers to a figurative or competitive defeat rather than a physical motion towards a location. The prepositional phrase 'at home' does not indicate a physical movement but rather a setting.", "label": "false"}
+```

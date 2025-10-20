@@ -1,0 +1,5 @@
+0.0033132
+0.0066264
+```json
+{"id": 346, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "The verb 'partner' in this sentence is used to indicate collaboration or teamwork rather than causing physical movement of the direct object. The prepositional phrase 'in defense' describes a role or position rather than a destination resulting from motion.", "label": "false"}
+```

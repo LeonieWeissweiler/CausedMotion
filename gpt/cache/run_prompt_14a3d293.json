@@ -1,0 +1,4 @@
+0.000328875
+```jsonl
+{"id": 118, "sentence": "She is twirling it , piece by piece , around with her fingers and dangling it into her mouth", "reason": "This is a positive example because the act of dangling is causing the object 'it' (which most likely is food) to move into her mouth.", "label": "true"}
+```

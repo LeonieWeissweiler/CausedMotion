@@ -1,0 +1,5 @@
+0.000331125
+0.00066225
+```jsonl
+{"id": 72, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because while the subject is squatting, the bar is not being caused to move under the guidance, as it is a state of exercise rather than a physical motion towards a location.", "label": "false"}
+```

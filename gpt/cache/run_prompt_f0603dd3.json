@@ -1,0 +1,4 @@
+0.0003367499999999999
+```jsonl
+{"id": 215, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a negative example because while the action of abduction implies movement, the preposition 'at' indicates a location rather than a direction of movement. The sentence does not describe the physical motion of 'her' to a location, but rather the situation of being abducted.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00300465
+0.0060093
+```
+{"id": 200, "sentence": "It captivated me from the start.", "reason": "The sentence uses 'captivated' in a metaphorical sense, indicating emotional engagement rather than physically moving the object 'me' towards the 'start'. The prepositional phrase 'from the start' describes an initial condition, not a destination in literal motion.", "label": "false"}
+```

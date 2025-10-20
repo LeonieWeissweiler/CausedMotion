@@ -1,0 +1,5 @@
+0.0003249
+0.0006498
+```jsonl
+{"id": 382, "sentence": "He dribbles piss on the bathroom floor .", "reason": "This is a negative example because the piss is not moving onto the floor; it is already being deposited on it without suggesting any motion toward the floor.", "label": false}
+```

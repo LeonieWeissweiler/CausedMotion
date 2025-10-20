@@ -1,0 +1,5 @@
+0.00432465
+0.0086493
+```
+{"id": 132, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "Although the sentence uses the construction 'shudders herself into a frenzy,' the destination 'frenzy' refers to an emotional or mental state rather than a literal physical location. Therefore, the direct object is not physically moving to a spatial destination.", "label": "false"}
+```

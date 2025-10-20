@@ -1,0 +1,5 @@
+0.00485375
+0.0097075
+```
+{"id": 91, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This sentence is a negative example because, even though it contains a movement verb ('march'), the subject is not causing the direct object ('the streets') to move. Instead, the sentence implies that people would be moving themselves along the streets, not moving the streets.", "label": "false"}
+```

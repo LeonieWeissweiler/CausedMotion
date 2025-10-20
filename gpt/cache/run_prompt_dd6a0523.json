@@ -1,0 +1,9 @@
+0.000437625
+0.00087525
+```jsonl
+{"id": 350, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "This is a negative example because 'wept' suggests an expression of emotion rather than a physical movement of blood to a location; blood itself is not moving but rather being described as a part of the weeping process.", "label": "false"}
+{"id": 467, "sentence": "I thinned it out to the same consistency as paint and even used a paint pallet .", "reason": "This is a negative example because 'thinned out' does not refer to moving to a location; instead, it refers to changing the state of the substance to match a consistency, not movement.", "label": "false"}
+{"id": 285, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "This is a positive example because the action of 'intersperse' indicates that English is being introduced or mixed into their conversation, which implies movement into a new context.", "label": "true"}
+{"id": 352, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because 'plead the fifth' refers to a legal right and does not indicate physical movement or direction towards questions.", "label": "false"}
+{"id": 499, "sentence": "US condemns act - and then spirits him out of the country where he committed the crimes !", "reason": "This is a positive example because 'spirits him out of the country' clearly indicates that he is being caused to move from one location (the country) to another.", "label": "true"}
+```

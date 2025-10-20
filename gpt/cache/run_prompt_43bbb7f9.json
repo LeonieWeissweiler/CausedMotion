@@ -1,0 +1,4 @@
+0.0003021
+```
+{"id": 470, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a negative example because 'curb stomping' refers to an action causing harm rather than literally moving the 'dude' to a new location. The focus is on the act of violence rather than a caused motion toward a specified location.", "label": false}
+```

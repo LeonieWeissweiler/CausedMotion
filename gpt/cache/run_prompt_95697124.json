@@ -1,0 +1,5 @@
+0.006913500000000001
+0.013827000000000002
+```json
+{"id": 146, "sentence": "Jordan can leap 4 feet into the air.", "reason": "This sentence fits the caused-motion construction because the verb 'leap' causes the direct object ('foot') to move in a literal, physical manner into the air.", "label": "true"}
+```

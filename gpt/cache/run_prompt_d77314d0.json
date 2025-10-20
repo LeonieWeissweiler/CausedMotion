@@ -1,0 +1,4 @@
+0.0003324
+```jsonl
+{"id": 229, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "This is a negative example because the sentence describes a dream and the goldfish are not literally moving; instead, the phrase 'raining goldfish' is figurative and does not describe a physical action of moving the goldfish into the center.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.00032940000000000004
+0.0006588000000000001
+```jsonl
+{"id": 169, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because the word 'occur' does not imply any physical movement of the direct object 'funeral.' The sentence describes the concept of progress happening incrementally, but does not involve the movement of funerals to a location.", "label": false}
+```

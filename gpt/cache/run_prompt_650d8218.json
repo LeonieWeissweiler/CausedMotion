@@ -1,0 +1,5 @@
+0.006041200000000001
+0.012082400000000002
+```
+{"id": 157, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This sentence describes the subject causing his own body to change configuration by moving it into a ball shape. Although the result is a posture rather than a relocation within an external space, it fits the definition of a caused-motion construction where the agent causes the direct object (himself) to move into a specified new state (into a ball).", "label": "true"}
+```

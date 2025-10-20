@@ -1,0 +1,4 @@
+0.00032684999999999995
+```jsonl
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because the action of pooping doesn't cause the pants to move to a different location; it describes an action that may happen, but doesn't involve literal motion in a specified direction.", "label": "false"}
+```

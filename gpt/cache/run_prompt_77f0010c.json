@@ -1,0 +1,8 @@
+0.000406575
+```jsonl
+{"id": 281, "sentence": "If left unchecked , your brake can permanently rust itself into place and the only way to fix it if it gets too far gone is by replacing the entire FSB and getting another brake .", "reason": "This is a negative example because rusting 'into place' indicates a state where the brake is stuck rather than moving to a specific location.", "label": "false"}
+{"id": 243, "sentence": "I do n't care if they cancel everything they have ever planned , unsubscribe their channel into the fucking ground", "reason": "This is a negative example because unsubscribing a channel is not an action that physically moves the channel; 'into the ground' is hyperbolic language that implies complete removal, not literal movement.", "label": "false"}
+{"id": 65, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because 'wronging' someone does not involve physical movement; it is an action that involves causing emotional harm rather than transferring a physical object.", "label": "false"}
+{"id": 64, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because tormenting someone is an action that causes emotional or psychological harm, but does not involve physical movement of the direct object.", "label": "false"}
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a positive example because 'hop' indicates a physical action causing the subject to move from one location to another, specifically moving over the fence and into a different area.", "label": "true"}
+```

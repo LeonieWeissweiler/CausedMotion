@@ -1,0 +1,8 @@
+0.000390225
+```jsonl
+{"id": 214, "sentence": "This is the kind of shit that you would wear to abduct children in a van.", "reason": "This is a negative example because the act of abducting does not cause the children to move into the van; rather, it describes a hypothetical scenario without actual motion described.", "label": "false"}
+{"id": 488, "sentence": "Probably something like \"You should drool the beer out of your mouth onto your shirt bro.\"", "reason": "This is a positive example because the act of drooling causes the beer to move out of the mouth and onto the shirt, indicating a literal motion.", "label": "true"}
+{"id": 359, "sentence": "I wept tears at the end, I couldn't believe it.", "reason": "This is a negative example because weeping tears is an expression of emotion, and the tears do not indicate literal movement to a location; rather, they describe a state.", "label": "false"}
+{"id": 332, "sentence": "Why do we still need to station troops in those countries?", "reason": "This is a negative example because stationing troops refers to their placement in a location, which does not indicate any movement from one place to another.", "label": "false"}
+{"id": 366, "sentence": "I taught myself to meditate myself into a trance, and go straight into a lucid dream.", "reason": "This is a negative example because meditating to enter a trance is not a physical motion; it's a mental state, and thus does not involve literal movement to a location.", "label": "false"}
+```

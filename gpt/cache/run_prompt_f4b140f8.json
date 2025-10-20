@@ -1,0 +1,5 @@
+0.00033029999999999995
+0.0006605999999999999
+```jsonl
+{"id": 57, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because the 'way' does not refer to a physical location where movement occurs; it describes a manner of reacting rather than an action that causes something to move to a destination.", "label": "false"}
+```

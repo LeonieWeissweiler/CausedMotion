@@ -1,0 +1,4 @@
+0.000292125
+```jsonl
+{"id": 261, "sentence": "Sadly , Cricket keeps boxing him in the face .", "reason": "This is a negative example because boxing someone in the face does not describe a movement of the person or an object; instead, it describes an action that is impacting the face without indicating movement toward a specific location.", "label": "false"}
+```

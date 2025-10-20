@@ -1,0 +1,5 @@
+0.0031603
+0.0063206
+```
+{"id": 330, "sentence": "I shall indulge you in this fantasy.", "reason": "The verb 'indulge' here does not cause a literal physical movement of 'you' in the direction of the abstract 'fantasy'. Instead of indicating movement towards an actual, concrete location, it refers to an abstract concept, so it does not qualify as a caused-motion construction.", "label": "false"}
+```

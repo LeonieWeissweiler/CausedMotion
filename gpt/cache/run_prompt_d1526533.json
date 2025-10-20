@@ -1,0 +1,4 @@
+0.000335925
+```jsonl
+{"id": 384, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin .", "reason": "This is a negative example because while the act of burping may imply motion, the direct object 'he' is not moving in the context of the prepositional phrase 'on my shoulder', but rather being held there.", "label": "false"}
+```

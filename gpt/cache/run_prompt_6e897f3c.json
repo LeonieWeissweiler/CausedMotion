@@ -1,0 +1,5 @@
+0.00611325
+0.0122265
+```
+{"id": 362, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "The sentence uses 'blast' as a causative verb where the agent 'they' causes the direct object 'it' to move away from 'orbit'. This matches the pattern of a caused-motion construction.", "label": "true"}
+```

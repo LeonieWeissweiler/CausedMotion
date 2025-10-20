@@ -1,0 +1,4 @@
+0.00032639999999999996
+```jsonl
+{"id": 341, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because the sentence does not involve a physical movement; indulging someone in a fantasy does not imply any moving of the direct object 'you' in a literal sense.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029580000000000003
+```jsonl
+{"id": 289, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because 'hassling' does not imply any physical motion of the direct object 'me' towards the prepositional object 'it'. Instead, it describes a state of annoyance or pressure rather than a literal movement towards or from a location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032355000000000003
+```jsonl
+{"id": 486, "sentence": "To be fair to me I just burped beer out of my nose .", "reason": "This is a positive example because the beer is moving out of the nose, which describes a literal motion.", "label": true}
+```

@@ -1,0 +1,4 @@
+0.00032752500000000006
+```
+{"id": 431, "sentence": "I snooze it in my sleep .", "reason": "This is a negative example because the phrase 'in my sleep' refers to the state in which the action is occurring, rather than a physical destination of movement. The object 'it' is not being caused to move anywhere.", "label": false}
+```

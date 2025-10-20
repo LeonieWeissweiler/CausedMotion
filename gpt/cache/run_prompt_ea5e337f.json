@@ -1,0 +1,5 @@
+0.00034004999999999994
+0.0006800999999999999
+```jsonl
+{"id": 115, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a negative example because the verb 'wail' does not imply motion in the direction specified by the preposition 'at'. Instead, it suggests a forceful action without indicating that the baseball is moving toward the leg; it's more about the action of throwing rather than the movement of the direct object.", "label": "false"}
+```

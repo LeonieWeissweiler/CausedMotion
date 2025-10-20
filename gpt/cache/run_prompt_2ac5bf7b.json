@@ -1,0 +1,54 @@
+0.0162734
+0.0325468
+```
+{"id": 2679, "label": "false", "reason": "The verb 'rampage' does not cause the cities to move in a literal spatial direction; it is more about causing destruction rather than inducing literal motion."}
+{"id": 2405, "label": "false", "reason": "Resetting in Settings is a change of state/configuration and not a literal physical movement of an object along a spatial trajectory."}
+{"id": 3192, "label": "false", "reason": "The verb 'stink' describes a characteristic rather than causing any literal motion of the object."}
+{"id": 3226, "label": "false", "reason": "Lobbying Congress is about petitioning or persuading, and does not involve causing physical movement of the object."}
+{"id": 1519, "label": "false", "reason": "Appalling oneself over a law is metaphorical and does not indicate causing literal physical motion."}
+{"id": 3693, "label": "false", "reason": "Deluding themselves in other ways involves metaphorical or abstract actions rather than a literal movement of an object."}
+{"id": 1591, "label": "false", "reason": "Investing mental energy into a game is an abstract, non-physical act and does not involve literal spatial motion."}
+{"id": 3159, "label": "false", "reason": "Apprising someone on a date is informational and does not involve causing physical movement of an object."}
+{"id": 2201, "label": "false", "reason": "Remunerating capital 'to the detriment' is a metaphorical use of language and does not represent a literal direction of movement."}
+{"id": 2660, "label": "false", "reason": "Defanging nazis through laughter is metaphorical and does not involve physically causing movement."}
+{"id": 398, "label": "false", "reason": "Biasing one group over another does not involve a literal movement of the object; it is an abstract or relational action."}
+{"id": 475, "label": "false", "reason": "Clustering the bronies from Reddit is about grouping or categorization, not causing actual physical motion in a directional space."}
+{"id": 2017, "label": "false", "reason": "Obliging someone into anything does not entail causing physical movement; it is about enforcing a behavior or decision."}
+{"id": 1246, "label": "false", "reason": "Revering God through Baal is a religious or metaphorical expression and lacks the literal spatial movement required for a caused-motion construction."}
+{"id": 152, "label": "false", "reason": "Transmitting something to someone refers to communication or contagion rather than causing an object to physically move along a spatial trajectory."}
+{"id": 185, "label": "false", "reason": "Astonishing someone 'the shit' out of them is figurative language and does not involve causing literal physical motion."}
+{"id": 572, "label": "false", "reason": "Prearranging items on a schedule refers to ordering or planning rather than physically moving objects in space."}
+{"id": 477, "label": "false", "reason": "Clustering items under fuel tanks is an arrangement process, not an instance where an object is moved in a literal directional, spatial manner."}
+{"id": 2807, "label": "true", "reason": "The verb 'flop' clearly involves causing the object (it) to move into a specific location (my mouth), constituting a literal caused-motion construction."}
+{"id": 2605, "label": "false", "reason": "Crowning Myrcella 'under Dornish law' uses 'under' metaphorically to indicate jurisdiction rather than describing a literal spatial movement."}
+{"id": 1901, "label": "false", "reason": "Urbanizing something refers to transforming it rather than physically moving it along a spatial path."}
+{"id": 258, "label": "false", "reason": "Towering anything outside of 'fade' here does not entail a literal motion but is a descriptive term about height."}
+{"id": 906, "label": "false", "reason": "Deflating something 'at time' refers to reducing or diminishing in capacity, not a literal movement from one place to another."}
+{"id": 2498, "label": "false", "reason": "Attesting something 'to the fact' is an evidential or reporting action and involves no movement of a direct object."}
+{"id": 1343, "label": "false", "reason": "Hardening something from network attack is about reinforcing security rather than causing literal physical movement along a spatial direction."}
+{"id": 3876, "label": "false", "reason": "Flattening the tissue changes its shape or structure but does not involve a literal movement of the object from one location to another."}
+{"id": 4031, "label": "false", "reason": "Bargaining a price is a negotiation process, not a physical motion of the direct object."}
+{"id": 1931, "label": "false", "reason": "Embellishing something through bullshitting is a metaphorical use of the verb and does not indicate a literal movement."}
+{"id": 957, "label": "false", "reason": "Skittling the path from blue does not clearly indicate that an object is being moved in a literal, physical way along a spatial trajectory."}
+{"id": 443, "label": "false", "reason": "Publicizing something does not involve a literal physical relocation of an object."}
+{"id": 1521, "label": "false", "reason": "Cowriting a book is a creative collaboration and does not involve causing literal movement of an object."}
+{"id": 1560, "label": "false", "reason": "Demolishing someone 'into tiny little pieces' is a metaphor for destruction, not a description of a literal spatial motion where an object is moved in a specific direction."}
+{"id": 3872, "label": "false", "reason": "Flattening something from the air is metaphorical for an aerial attack rather than explicitly moving an object along a spatial path in a controlled, caused-motion sense."}
+{"id": 1073, "label": "false", "reason": "Refraining oneself 'on account' does not involve causing physical movement of an object."}
+{"id": 1509, "label": "false", "reason": "Disintegrating something over time refers to a process of decay, not the literal movement of an object into a location defined by the prepositional phrase."}
+{"id": 3470, "label": "false", "reason": "Exterminating someone off the face of the earth is a hyperbolic expression for complete destruction, lacking the literal spatial motion required by the construction."}
+{"id": 506, "label": "false", "reason": "Campaigning for interest does not involve causing the interest to physically move from one location to another."}
+{"id": 2197, "label": "false", "reason": "Diversifying bonds is a financial term and does not involve literal spatial movement of the direct object."}
+{"id": 2870, "label": "false", "reason": "The verb 'squirrel' here is used idiomatically and does not indicate causing literal motion of 'him' out of something in a spatial sense."}
+{"id": 3823, "label": "true", "reason": "Phasing them through walls describes causing the objects to move through a physical barrier, which fits the criteria for a caused-motion construction."}
+{"id": 1616, "label": "false", "reason": "While 'trouncing me into the dirt' uses a spatial prepositional phrase, it is an idiomatic or metaphorical description of defeating someone rather than causing literal physical movement."}
+{"id": 2566, "label": "false", "reason": "Stylizing something 'out of it' is a figurative expression and does not meet the criteria for literal caused-motion."}
+{"id": 2558, "label": "false", "reason": "Conflicting itself within a page is about internal inconsistency rather than causing physical movement of the object."}
+{"id": 2282, "label": "false", "reason": "Infesting in this context describes occupying a space rather than the physical movement of the object along a directional path."}
+{"id": 1627, "label": "false", "reason": "Inflicting fear into the people is metaphorical, as fear is not a physical object being moved along a spatial trajectory."}
+{"id": 2911, "label": "false", "reason": "Co-authoring a specification at a certain age is informational and does not involve any literal spatial motion."}
+{"id": 576, "label": "false", "reason": "Restocking refers to replenishment over time and does not involve causing an object to move in a directional, spatial sense as required."}
+{"id": 3489, "label": "true", "reason": "Caging him in a soundproof room involves causing the person to be moved (or confined) into a particular space, fulfilling the criteria for caused-motion."}
+{"id": 1918, "label": "false", "reason": "Sidetracking issues is metaphorical and does not describe the physical movement of an object along a spatial path."}
+{"id": 471, "label": "false", "reason": "Clustering them into groups is about grouping or categorization rather than causing a literal spatial motion of the direct object."}
+```

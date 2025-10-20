@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 247, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This is a negative example because the action of clubbing does not involve the direct object moving to a specified location; instead, it describes an action performed with the fist.", "label": "false"}
+```

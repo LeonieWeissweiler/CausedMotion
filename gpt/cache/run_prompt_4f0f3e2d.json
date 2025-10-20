@@ -1,0 +1,5 @@
+0.00327305
+0.0065461
+```
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "The sentence uses the verb 'blast' to cause the object 'it' to move from the starting location 'orbit', which fits the caused-motion construction.", "label": "true"}
+```

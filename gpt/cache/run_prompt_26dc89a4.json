@@ -1,0 +1,8 @@
+0.00038617499999999994
+```jsonl
+{"id": 300, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because calibrating it refers to adjusting the settings rather than causing any physical motion or movement towards a location.", "label": "false"}
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a positive example because wailing a baseball implies throwing it, which causes the baseball to move in the direction of the leg.", "label": "true"}
+{"id": 307, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because replicating 'it' does not include any physical motion; it refers to creating something similar rather than causing an object to move.", "label": "false"}
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because chatting does not involve any physical movement; it is about talking rather than causing the ears to move.", "label": "false"}
+{"id": 60, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This is a negative example as reacting a molecule does not imply any physical movement towards a destination; it's a chemical interaction, not a caused-motion construction.", "label": "false"}
+```

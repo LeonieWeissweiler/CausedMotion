@@ -1,0 +1,5 @@
+0.000320775
+0.00064155
+```jsonl
+{"id": 235, "sentence": "I can club you over the head .", "reason": "This is a positive example because the action of clubbing implies causing you to move over the head.", "label": "true"}
+```

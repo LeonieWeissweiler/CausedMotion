@@ -1,0 +1,5 @@
+0.004444
+0.008888
+```json
+{"id": 182, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "The verb 'crumble' does not indicate causing the direct object to move from one location to another; it implies breaking apart rather than moving them toward 'under the tap'. Therefore, this does not meet the criteria of a caused-motion construction.", "label": "false"}
+```

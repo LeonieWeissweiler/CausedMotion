@@ -1,0 +1,4 @@
+0.000328725
+```jsonl
+{"id": 55, "sentence": "I believe they foraged it into extinction.", "reason": "This is a negative example because extinction is a state, not a physical location, so while the act of foraging is mentioned, it does not involve the movement of the direct object 'it' to a physical location.", "label": "false"}
+```

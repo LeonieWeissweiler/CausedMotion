@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 493, "sentence": "I think auto rifles were just overshadowing it at the time .", "reason": "This is a negative example because overshadowing implies a state of being or influence rather than a physical movement of the direct object 'it', and 'at the time' does not indicate a location for movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 409, "sentence": "The party that spirals us into debt or the party that spirals us debt ?", "reason": "This is a negative example because while 'spiraling' suggests movement, 'debt' is not a physical location but rather a state or condition. Therefore, the subject is not causing a literal motion of the object into a destination.", "label": "false"}
+```

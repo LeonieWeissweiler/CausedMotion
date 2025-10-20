@@ -1,0 +1,5 @@
+0.00032895
+0.0006579
+```jsonl
+{"id": 284, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a positive example because the process of tanning causes the materials (they) to move into a state of leather, implying a physical transformation that can be understood as movement into a new state.", "label": "true"}
+```

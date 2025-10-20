@@ -1,0 +1,5 @@
+0.0031504000000000002
+0.0063008000000000005
+```
+{"id": 414, "sentence": "Some have , most are just cataloging it in their minds .", "reason": "This is a negative example because 'cataloging' is a mental process where the direct object 'it' is not physically moved into a literal location; the phrase 'in their minds' is metaphorical rather than describing actual physical motion.", "label": "false"}
+```

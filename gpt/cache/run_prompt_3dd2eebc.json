@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a positive example because the verb 'abduct' implies causing people to move from one location to another, specifically away from the border to Mexico.", "label": "true"}
+```

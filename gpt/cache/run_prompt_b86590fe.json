@@ -1,0 +1,5 @@
+0.000329625
+0.00065925
+```jsonl
+{"id": 463, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because praying a demon out refers to a metaphorical action rather than a literal movement of the demon out of the individual.", "label": "false"}
+```

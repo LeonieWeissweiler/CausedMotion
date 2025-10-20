@@ -1,0 +1,5 @@
+0.0003354
+0.0006708
+```jsonl
+{"id": 63, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because 'wronging' someone does not involve a literal motion or physical movement of the direct object, 'someone', but rather a social or emotional action.", "label": "false"}
+```

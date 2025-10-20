@@ -1,0 +1,5 @@
+0.004747050000000001
+0.009494100000000002
+```
+{"id": 405, "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .", "reason": "The sentence does not express a literal caused motion. Although 'drooled' involves liquid moving, the direct object 'buckets' is used hyperbolically to indicate quantity, and the prepositional phrase 'in my sleep' indicates a temporal condition rather than a literal spatial destination.", "label": "false"}
+```

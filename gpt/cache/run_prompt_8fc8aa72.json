@@ -1,0 +1,53 @@
+0.0007624499999999999
+```jsonl
+{"id": 123, "sentence": "wail him in face", "reason": "The verb 'wail' does not indicate movement of the object 'him', so this is not a caused-motion construction.", "label": "false"}
+{"id": 29, "sentence": "pretend interest in something", "reason": "The verb 'pretend' does not involve a literal movement of the object 'interest'.", "label": "false"}
+{"id": 122, "sentence": "repost this in thread", "reason": "'Repost' involves movement of 'this' to 'thread', indicating caused motion. ", "label": "true"}
+{"id": 157, "sentence": "frowned eyebrows in concern", "reason": "'Frowned' does not denote movement of 'eyebrows', so this is not a caused-motion construction.", "label": "false"}
+{"id": 459, "sentence": "politicized themselves out of homes", "reason": "The verb 'politicized' refers to a change in state rather than literal movement out of 'homes'.", "label": "false"}
+{"id": 330, "sentence": "progress it up pitch", "reason": "'Progress' implies movement of 'it' up 'pitch', indicating caused motion.", "label": "true"}
+{"id": 9, "sentence": "pitched idea on Tank", "reason": "The expression does not imply that the 'idea' was physically moved to 'Tank', thus not a caused-motion.", "label": "false"}
+{"id": 250, "sentence": "time yourself in shower", "reason": "'Time' is not describing movement of 'yourself', hence this is not a caused-motion construction.", "label": "false"}
+{"id": 165, "sentence": "huddle everyone into room", "reason": "'Huddle' indicates the movement of 'everyone' into 'room', which qualifies it as caused motion.", "label": "true"}
+{"id": 306, "sentence": "interweave it into plot", "reason": "'Interweave' suggests moving 'it' into 'plot', indicating a caused motion.", "label": "true"}
+{"id": 0, "sentence": "depend deal on type", "reason": "'Depend' does not indicate physical movement of 'deal', thus this is not a caused-motion construction.", "label": "false"}
+{"id": 271, "sentence": "mating engine to transmission", "reason": "'Mating' implies moving 'engine' to 'transmission', which indicates caused motion.", "label": "true"}
+{"id": 276, "sentence": "hopped fence onto property", "reason": "'Hopped' signifies movement of 'fence' onto 'property', thus representing caused motion.", "label": "true"}
+{"id": 82, "sentence": "squat bike up hill", "reason": "'Squat' suggests a movement of 'bike' up 'hill', thus indicating caused motion.", "label": "true"}
+{"id": 191, "sentence": "crumble them under tap", "reason": "'Crumble' does not show literal movement of 'them', making this not a caused-motion construction.", "label": "false"}
+{"id": 404, "sentence": "drooled himself to death", "reason": "'Drooled' does not signify a movement of 'himself', thus it's not a caused-motion construction.", "label": "false"}
+{"id": 475, "sentence": "rain themselves out of existence", "reason": "'Rain' does not involve literal motion of 'themselves', hence this is not a caused-motion construction.", "label": "false"}
+{"id": 401, "sentence": "drooling himself into dehydration", "reason": "'Drooling' does not depict movement of 'himself', making it not a caused-motion construction.", "label": "false"}
+{"id": 348, "sentence": "center yourself through meditation", "reason": "'Center' does not imply a physical movement of 'yourself', thus this is not a caused-motion construction.", "label": "false"}
+{"id": 152, "sentence": "peered head under cart", "reason": "'Peered' does not indicate literal movement of 'head' under 'cart', making it not a caused-motion construction.", "label": "false"}
+{"id": 54, "sentence": "foraging food in Alabama", "reason": "'Foraging' does not indicate the movement of 'food' into 'Alabama', hence not a caused-motion construction.", "label": "false"}
+{"id": 259, "sentence": "box people into categories", "reason": "'Box' describes figurative categorization rather than literal movement of 'people'.", "label": "false"}
+{"id": 91, "sentence": "flush it into sewers", "reason": "'Flush' indicates movement of 'it' into 'sewers', representing caused motion.", "label": "true"}
+{"id": 256, "sentence": "authorised airstrikes on Libya", "reason": "'Authorised' does not indicate movement of 'airstrikes', thus not a caused-motion construction.", "label": "false"}
+{"id": 362, "sentence": "weep blood onto floor", "reason": "'Weep' does not signify movement of 'blood' onto 'floor', hence not caused motion.", "label": "false"}
+{"id": 1, "sentence": "caption this in English", "reason": "'Caption' does not indicate a literal movement of 'this', so it's not a caused-motion construction.", "label": "false"}
+{"id": 465, "sentence": "strolling baby in carriage", "reason": "'Strolling' suggests movement of 'baby' in 'carriage', representing caused motion.", "label": "true"}
+{"id": 80, "sentence": "squat bar onto hooks", "reason": "'Squat' indicates movement of 'bar' onto 'hooks', thus indicating caused motion.", "label": "true"}
+{"id": 222, "sentence": "abducted people near border", "reason": "'Abducted' suggests literal movement of 'people' near 'border', indicating caused motion.", "label": "true"}
+{"id": 446, "sentence": "trickle money into economy", "reason": "'Trickle' suggests movement of 'money' into 'economy', qualifying as caused motion.", "label": "true"}
+{"id": 500, "sentence": "nipped her near neck", "reason": "'Nipped' does not imply movement of 'her', thus it's not a caused-motion construction.", "label": "false"}
+{"id": 457, "sentence": "forge bagels out of dumpster", "reason": "'Forage' suggests movement of 'bagels' out of 'dumpster', indicating caused motion.", "label": "true"}
+{"id": 328, "sentence": "progress ball down field", "reason": "'Progress' indicates movement of 'ball' down 'field', representing caused motion.", "label": "true"}
+{"id": 406, "sentence": "drooled blood down chin", "reason": "'Drooled' doesn't signify movement of 'blood' down 'chin', thus not a caused-motion construction.", "label": "false"}
+{"id": 438, "sentence": "deadbolt doors from inside", "reason": "'Deadbolt' does not imply a movement of 'doors', hence it's not a caused-motion construction.", "label": "false"}
+{"id": 58, "sentence": "reacted face into path", "reason": "'Reacted' does not indicate movement of 'face' into 'path', thus is not a caused-motion construction.", "label": "false"}
+{"id": 5, "sentence": "pitch idea to them", "reason": "'Pitch' does not indicate physical movement of 'idea' to 'them', making it not a caused-motion construction.", "label": "false"}
+{"id": 283, "sentence": "rusted themselves onto discs", "reason": "'Rusted' does not signify movement of 'themselves' onto 'discs', hence not treated as caused motion.", "label": "false"}
+{"id": 128, "sentence": "wailed it across room", "reason": "'Wailed' does not imply movement of 'it' across 'room', thus not a caused-motion construction.", "label": "false"}
+{"id": 270, "sentence": "venture opinion on matters", "reason": "'Venture' does not indicate movement of 'opinion', hence not a caused-motion construction.", "label": "false"}
+{"id": 239, "sentence": "stalls you in air", "reason": "'Stalls' does not indicate movement of 'you', thus this is not a caused-motion construction.", "label": "false"}
+{"id": 345, "sentence": "center it to middle", "reason": "'Center' does not indicate actual movement of 'it' to 'middle', hence not a caused-motion construction.", "label": "false"}
+{"id": 195, "sentence": "dot everything in sight", "reason": "'Dot' does not indicate movement of 'everything', thus not a caused-motion construction.", "label": "false"}
+{"id": 197, "sentence": "dot countryside within march", "reason": "'Dot' does not imply movement of 'countryside', hence not a caused-motion construction.", "label": "false"}
+{"id": 32, "sentence": "budge me on that", "reason": "'Budge' does not indicate literal movement of 'me', so this is not a caused-motion construction.", "label": "false"}
+{"id": 305, "sentence": "mutates humans into creatures", "reason": "'Mutates' implies transformation rather than literal physical movement, thus not a caused-motion construction.", "label": "false"}
+{"id": 458, "sentence": "react CO2 out of air", "reason": "'React' does not signify movement of 'CO2', making it not a caused-motion construction.", "label": "false"}
+{"id": 460, "sentence": "rot mouth out of head", "reason": "'Rot' does not imply literal movement of 'mouth' out of 'head', thus not a caused-motion construction.", "label": "false"}
+{"id": 431, "sentence": "snooze it in sleep", "reason": "'Snooze' does not indicate movement of 'it', hence not a caused-motion construction.", "label": "false"}
+{"id": 78, "sentence": "squat bar off ground", "reason": "'Squat' suggests movement of 'bar' off 'ground', qualifying it as caused motion.", "label": "true"}
+```

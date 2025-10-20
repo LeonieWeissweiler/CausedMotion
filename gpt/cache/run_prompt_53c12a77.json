@@ -1,0 +1,4 @@
+0.0003387
+```jsonl
+{"id": 160, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "This is a negative example because 'lounging himself on his bed' describes a state of being rather than a physical movement of the direct object (himself) to a destination (bed).", "label": "false"}
+```

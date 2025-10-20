@@ -1,0 +1,5 @@
+0.00033285
+0.0006657
+```jsonl
+{"id": 194, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a negative example because 'my life' does not refer to a physical location to which 'they' are being moved; rather, it represents a state or condition, so the direct object is not literally moving.", "label": false}
+```

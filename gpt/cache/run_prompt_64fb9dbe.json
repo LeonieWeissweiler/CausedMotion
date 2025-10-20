@@ -1,0 +1,5 @@
+0.00033397499999999997
+0.0006679499999999999
+```jsonl
+{"id": 28, "sentence": "I think it would be easier than disappearing someone over borders by land or plane .", "reason": "This is a negative example because 'disappearing someone' suggests a state of being gone or concealed rather than a physical movement of 'someone' over borders. The prepositional phrase 'over borders' does not indicate a literal motion towards a physical destination.", "label": "false"}
+```

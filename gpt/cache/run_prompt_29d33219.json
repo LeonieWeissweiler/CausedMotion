@@ -1,0 +1,5 @@
+0.0030019
+0.0060038
+```
+{"id": "464", "sentence": "All that wonderful clean water and he flushes it out to sea .", "reason": "This is a positive example because the verb 'flush' is causing the water (direct object) to be moved out to the sea (prepositional phrase), establishing a clear instance of a caused-motion construction.", "label": "true"}
+```

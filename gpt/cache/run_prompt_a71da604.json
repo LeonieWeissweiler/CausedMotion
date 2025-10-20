@@ -1,0 +1,5 @@
+0.00032865
+0.0006573
+```jsonl
+{"id": 495, "sentence": "I just do n't think Wizards should reprint them into oblivion .", "reason": "This is a negative example because 'oblivion' is a state of being or a condition, not a physical location, so the direct object is not being moved to a literal destination.", "label": "false"}
+```

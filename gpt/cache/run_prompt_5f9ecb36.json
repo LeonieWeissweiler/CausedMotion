@@ -1,0 +1,4 @@
+0.00029092500000000004
+```
+{"id": 236, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because 'profiling' does not imply any physical movement of the direct object 'Muslims' to a different location; instead, it refers to an action of scrutiny or observation.", "label": "false"}
+```

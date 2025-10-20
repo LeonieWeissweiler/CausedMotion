@@ -1,0 +1,5 @@
+0.00032197499999999995
+0.0006439499999999999
+```jsonl
+{"id": 129, "sentence": "I nodded my face onto my keyboard .", "reason": "This is a negative example because the face does not physically move onto the keyboard; it implies a motion without actual movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 337, "sentence": "We shall erect statues in your honor", "reason": "This is a negative example because while the word 'erect' implies the act of putting up statues, 'in your honor' does not indicate a literal motion towards a physical location; instead, it refers to the purpose or dedication of the statues rather than movement itself.", "label": "false"}
+```

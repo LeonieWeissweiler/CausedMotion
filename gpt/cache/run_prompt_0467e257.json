@@ -1,0 +1,5 @@
+0.0028611
+0.0057222
+```
+{"id": "173", "sentence": "He chugged it through a straw in 5 seconds .", "reason": "This is a positive example because the act of chugging causes the liquid (it) to move through the straw, which is a literal movement of the direct object in the direction specified by the prepositional phrase.", "label": "true"}
+```

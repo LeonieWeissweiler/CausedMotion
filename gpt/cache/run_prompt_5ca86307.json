@@ -1,0 +1,8 @@
+0.000396675
+```jsonl
+{"id": 81, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because the action of squatting does not cause the bar to move; it describes a position of the subject in relation to the bar rather than any motion of the bar itself.", "label": "false"}
+{"id": 412, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front .", "reason": "This is a negative example because 'spiral' suggests a formation rather than a movement of the rope from one place to another, hence no literal motion is involved.", "label": "false"}
+{"id": 388, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a positive example because the act of burping causes the coke to move through the nose, which is a literal motion.", "label": "true"}
+{"id": 3, "sentence": "People were giving dirty looks , even staring me down a street , and mumbling as I walked past them .", "reason": "This is a negative example because the people staring do not cause the subject to move; rather, it's the subject who is walking, so there's no caused motion involved.", "label": "false"}
+{"id": 445, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "This is a positive example because the act of trickling water causes it to move into his mouth, representing a literal motion.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00032835
+```jsonl
+{"id": 478, "sentence": "They will hassle you out of bed .", "reason": "This is a negative example because 'hassle' does not indicate a physical movement; it implies causing someone to leave or change their state but does not literally move 'you' to or from a specific physical location.", "label": "false"}
+```

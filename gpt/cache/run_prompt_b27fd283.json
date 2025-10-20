@@ -1,0 +1,5 @@
+0.0003255
+0.000651
+```jsonl
+{"id": 270, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "This is a positive example because the media is causing us to move into a state of war, which implies a literal motion in a specified direction.", "label": "true"}
+```

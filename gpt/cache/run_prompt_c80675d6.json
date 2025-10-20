@@ -1,0 +1,5 @@
+0.00370755
+0.0074151
+```
+{"id": 49, "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This is a positive example because the soda (direct object) is being caused to move onto the counter by the bubbling action (verb), which fits the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.000325275
+```jsonl
+{"id": 244, "sentence": "I can club you over the head .", "reason": "This is a positive example because the verb 'club' implies causing the direct object 'you' to move in the direction of 'over the head', suggesting a literal motion.", "label": "true"}
+```

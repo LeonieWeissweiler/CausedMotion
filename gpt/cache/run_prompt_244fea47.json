@@ -1,0 +1,4 @@
+0.00033862499999999995
+```jsonl
+{"id": 450, "sentence": "Use one of these pumps to trickle water from the main tank into the flask - probably would be enough to turn it over slowly , and keep the water fresh .", "reason": "This is a negative example because while the water is trickling from the tank, it is not actually moving in a direction specified by the prepositional phrase; it is simply exiting the tank, which does not constitute a caused-motion construction.", "label": "false"}
+```

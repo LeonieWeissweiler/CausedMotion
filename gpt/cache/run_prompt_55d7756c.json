@@ -1,0 +1,54 @@
+0.01795
+0.0359
+```jsonl
+{"id": 164, "reason": "The act of chugging causes movement of the liquid (it) through the straw, which is a literal motion.", "label": true}
+{"id": 383, "reason": "Dribbling the ball does involve physical motion, but 'in basketball' is not the direction or path of the motion, so it does not fit the caused-motion construction.", "label": false}
+{"id": 45, "reason": "The sentence suggests 'bubbling them at the right time', but time is not a physical location, so no literal motion occurs.", "label": false}
+{"id": 156, "reason": "Huddling everyone into a giant room causes literal motion of people into a specified location, which matches the caused-motion construction.", "label": true}
+{"id": 53, "reason": "Extinction is a state, not a physical location, so there’s no literal motion happening here.", "label": false}
+{"id": 72, "reason": "The bar is not moving under guidance — guidance is not a location. No caused-motion construction is evident.", "label": false}
+{"id": 315, "reason": "Disbanding people in low populated cities keeps them in a place but does not cause motion into or across a location.", "label": false}
+{"id": 209, "reason": "Abducting kids into an army implies the motion of kids into a location (army), fitting the caused-motion construction.", "label": true}
+{"id": 74, "reason": "Squatting something outside the gym does not involve causing an object to move, as 'squatting something' refers to performing an action.", "label": false}
+{"id": 333, "reason": "Centering something on the page involves positioning but does not involve literal motion of an object.", "label": false}
+{"id": 403, "reason": "Spiraling a tongue over something involves moving the tongue physically, but 'over' is not a destination or direction. This is not consistent with the caused-motion construction.", "label": false}
+{"id": 415, "reason": "Squaring the ball into the box causes literal motion of the ball into the box, fitting the caused-motion construction.", "label": true}
+{"id": 92, "reason": "Marching people through a desert causes literal motion of people across the desert, fitting the caused-motion construction.", "label": true}
+{"id": 215, "reason": "Arrows falling from the sky (raining arrows) involves literal motion of the arrows from one location to another.", "label": true}
+{"id": 479, "reason": "Wiring money out of an account causes motion of the money from one location (account) to another.", "label": true}
+{"id": 59, "reason": "Reacting metal onto a wafer indicates a chemical process, and no literal motion of the metal is described.", "label": false}
+{"id": 368, "reason": "Hospitalizing oneself into a hospital suggests causing oneself to physically move into the hospital, fitting the caused-motion construction.", "label": true}
+{"id": 163, "reason": "Chugging something on the spot involves manner or location but does not cause motion to a destination.", "label": false}
+{"id": 210, "reason": "Abducting people off the street implies literal motion of people from one location to another (e.g., into a van).", "label": true}
+{"id": 251, "reason": "Boxing something into a cardboard box involves physically moving items into the box, fitting the caused-motion construction.", "label": true}
+{"id": 443, "reason": "Staying out of something implies keeping in one place and no physical motion occurs.", "label": false}
+{"id": 320, "reason": "Progressing someone on the path is metaphorical and does not involve literal motion.", "label": false}
+{"id": 289, "reason": "Calibrating something to liking is metaphorical and does not involve literal motion to a physical location.", "label": false}
+{"id": 389, "reason": "Drooling praise is metaphorical and does not involve literal motion of praise.", "label": false}
+{"id": 7, "reason": "Pitching something on the ground causes literal motion of an object (in this case, the flyer) to the ground.", "label": true}
+{"id": 462, "reason": "Raining themselves out of existence describes a state of ceasing to exist, not literal motion to a physical location.", "label": false}
+{"id": 249, "reason": "Certifying someone in a state is not literal motion; it refers to the act of being authorized within a state.", "label": false}
+{"id": 228, "reason": "Reverting something to the original state describes a change of status, not motion.", "label": false}
+{"id": 245, "reason": "Contaminating food at a location (party) does not involve any motion of the food.", "label": false}
+{"id": 211, "reason": "Abducting children under false pretenses does not describe a destination or caused motion; it implies trickery, not movement.", "label": false}
+{"id": 129, "reason": "Nodding one’s face onto a keyboard involves literal motion of the face onto the keyboard.", "label": true}
+{"id": 162, "reason": "Chugging beer from a bottle causes literal motion of the beer out of the bottle, fitting the caused-motion construction.", "label": true}
+{"id": 223, "reason": "Partying oneself to death is metaphorical; death is a state, not a destination.", "label": false}
+{"id": 41, "reason": "Chatting someone's ears off is metaphorical and does not involve literal physical motion.", "label": false}
+{"id": 278, "reason": "Hassling someone over something means arguing or causing annoyance, not causing motion to a physical location.", "label": false}
+{"id": 21, "reason": "Appealing to a court describes a legal action, not movement to a physical location.", "label": false}
+{"id": 434, "reason": "Trickling water into his mouth causes literal motion of water into the mouth, fitting the caused-motion construction.", "label": true}
+{"id": 68, "reason": "Squatting weights at the gym involves an action, but it does not involve causing motion of an object to a destination.", "label": false}
+{"id": 227, "reason": "Profiling Muslims in airports refers to an act of categorization rather than movement of people.", "label": false}
+{"id": 151, "reason": "Lounging on a bed does not involve causing motion of the direct object (himself) to a location but instead describes a state.", "label": false}
+{"id": 369, "reason": "Hospitalizing oneself through drinking is metaphorical and does not involve literal movement to a hospital.", "label": false}
+{"id": 217, "reason": "Raining hell onto the enemy is metaphorical and does not involve literal objects moving.", "label": false}
+{"id": 154, "reason": "Huddling everyone into the top left room causes literal physical motion of people into the room.", "label": true}
+{"id": 177, "reason": "Crumbling something in your hands does not involve movement of the crumbled object to a new location, as it is already in place.", "label": false}
+{"id": 397, "reason": "Marketing something to people is metaphorical and does not involve literal caused motion.", "label": false}
+{"id": 139, "reason": "Stomping snow off her boots involves causing physical motion of snow off the boots, fitting the caused-motion construction.", "label": true}
+{"id": 141, "reason": "Peering one's head down the stairs involves a change in perspective but no literal physical movement of the head to a destination.", "label": false}
+{"id": 326, "reason": "Erecting statues in someone’s honor is metaphorical and does not involve motion of the statues.", "label": false}
+{"id": 175, "reason": "Crumbling aluminum foil into a ball involves causing motion of the foil into a new shape (a ball), fitting the caused-motion construction.", "label": true}
+{"id": 170, "reason": "Prejudicing jurors in a case is a metaphorical act rather than literal motion of the jurors.", "label": false}
+```

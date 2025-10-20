@@ -1,0 +1,4 @@
+0.00029092500000000004
+```jsonl
+{"id": 264, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because 'to virtually any format' describes the result of the conversion process rather than a physical movement of the direct object 'it'. No literal motion occurs in this context.", "label": "false"}
+```

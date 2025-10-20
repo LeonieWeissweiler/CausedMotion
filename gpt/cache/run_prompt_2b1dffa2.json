@@ -1,0 +1,4 @@
+0.0003363
+```jsonl
+{"id": 480, "sentence": "I thinned it out to the same consistency as paint and even used a paint pallet .", "reason": "This is a negative example because thinned it out refers to a change in the state or quality of the object, not a literal movement to a destination. The 'consistency' is not a physical location or direction; therefore, it does not meet the criteria for caused-motion construction.", "label": "false"}
+```

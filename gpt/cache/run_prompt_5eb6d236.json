@@ -1,0 +1,54 @@
+0.017625
+0.03525
+```jsonl
+{"id": 172, "reason": "'Externalize' here refers to metaphorically passing a cost onto the taxpayer. Costs are not physically moving to the taxpayer.", "label": false}
+{"id": 390, "reason": "'Drooling himself into dehydration' metaphorically describes a state change rather than a literal movement to dehydration.", "label": false}
+{"id": 110, "reason": "'Dangling' something on a string implies hanging it, not causing it to move in the direction of the string.", "label": false}
+{"id": 79, "reason": "Flushing the toilet does not involve the toilet physically moving in the direction of the restroom; flushing affects what is inside the toilet, not the toilet itself.", "label": false}
+{"id": 464, "reason": "'Clubbing a bird out of the sky' involves causing the bird to physically move out of the sky, making this a literal caused-motion instance.", "label": true}
+{"id": 174, "reason": "'Conform us to His image' is metaphorical and does not describe physical movement toward the image.", "label": false}
+{"id": 483, "reason": "'Nip them to death' describes a state change (death), not a literal motion to a physical destination.", "label": false}
+{"id": 357, "reason": "'Predestines some to salvation' is metaphorical and does not involve actual physical movement to salvation.", "label": false}
+{"id": 81, "reason": "The sentence concerns flushing objects in the toilet, but they are not being moved in the direction of 'home' (a location reference unrelated to movement).", "label": false}
+{"id": 412, "reason": "'Magnify it to the size of a galaxy' refers to resizing something, not causing physical movement to a location.", "label": false}
+{"id": 388, "reason": "Drooling blood onto the shirt involves causing a liquid (blood) to move onto the shirt, satisfying the caused-motion criteria.", "label": true}
+{"id": 3, "reason": "'Staring me down a street' does not involve causing someone or something to move; it refers to looking.", "label": false}
+{"id": 445, "reason": "CO2 bubbling out of the airlock involves a literal movement of the gas out of the airlock.", "label": true}
+{"id": 414, "reason": "'Cataloging it in their minds' is a mental action and does not involve physical movement into the mind.", "label": false}
+{"id": 142, "reason": "'Peers his head from the bush' describes the head becoming visible but not being physically moved away from the bush.", "label": false}
+{"id": 301, "reason": "'Inferred that from your comment' involves a cognitive process and not a literal movement.", "label": false}
+{"id": 229, "reason": "'Defer that to someone else' describes transferring responsibility rather than causing a physical motion.", "label": false}
+{"id": 112, "reason": "'Grinned themselves to death' refers to a change of state (death), not physical movement.", "label": false}
+{"id": 214, "reason": "Raining hell on someone metaphorically refers to an intense attack or bombardment, not a literal caused motion.", "label": false}
+{"id": 486, "reason": "'Nipped the ball over me' describes physically moving a ball over someone, satisfying the caused-motion construction.", "label": true}
+{"id": 359, "reason": "'Blast it into space' involves causing something to move into space, making this a literal caused-motion example.", "label": true}
+{"id": 332, "reason": "'Divorced yourself from reality' is metaphorical and does not involve literal motion away from reality.", "label": false}
+{"id": 366, "reason": "'Blast people off ledges' involves causing people to physically move off the ledges, which is a caused-motion instance.", "label": true}
+{"id": 101, "reason": "'Flouted the law in unprecedented ways' describes improper behavior, not literal physical movement.", "label": false}
+{"id": 287, "reason": "'Recollect memories from your past' is a cognitive action, not involving any literal movement.", "label": false}
+{"id": 13, "reason": "'Pitch it off a cliff' describes causing something to move off a cliff, satisfying the caused-motion construction.", "label": true}
+{"id": 308, "reason": "'Vibrate my eyes at will' describes motion in place, not a caused physical movement toward a destination.", "label": false}
+{"id": 258, "reason": "'Poops the balls onto your bed' involves causing the balls to move onto the bed, satisfying caused-motion criteria.", "label": true}
+{"id": 119, "reason": "'Wailed it across the room' describes throwing something across the room, involving caused motion.", "label": true}
+{"id": 111, "reason": "'Glowed orange in the dark' describes emitting light, not physical movement.", "label": false}
+{"id": 47, "reason": "'Bubble it under the liquid' involves causing the gas to move under the liquid, which satisfies the caused-motion criteria.", "label": true}
+{"id": 15, "reason": "'Wander the city streets' describes roaming, not a caused motion of the streets themselves.", "label": false}
+{"id": 16, "reason": "'Wander your butt into a vault' involves moving oneself into the vault, satisfying caused motion.", "label": true}
+{"id": 216, "reason": "'Raining bullets at them' describes bombardment and not movement in a specific direction.", "label": false}
+{"id": 302, "reason": "'Shocked everyone in the room' refers to a mental reaction, not physical movement.", "label": false}
+{"id": 44, "reason": "'Bubble H2S gas into Sulfuric acid' involves causing the gas to physically move into the acid, satisfying the construction.", "label": true}
+{"id": 279, "reason": "'Hassle people in the street' does not refer to causing physical movement.", "label": false}
+{"id": 456, "reason": "'Nods his agreement over the spirit' does not indicate physical motion resulting from an action.", "label": false}
+{"id": 496, "reason": "'Staggered it over 3 years' refers to temporal distribution, not physical movement.", "label": false}
+{"id": 346, "reason": "'Partnering him in defense' refers to a state of collaboration, not literal physical movement.", "label": false}
+{"id": 52, "reason": "'Foraging food in Alabama' describes looking for food in a location, not causing food to move into Alabama.", "label": false}
+{"id": 377, "reason": "'Burped coke through my nose' involves causing coke to move through the nose, satisfying caused motion.", "label": true}
+{"id": 71, "reason": "'Squat the bar onto the hooks' describes causing the bar to move onto the hooks, satisfying caused motion.", "label": true}
+{"id": 114, "reason": "'Wail him in the face' involves hitting someone, not causing movement towards or into the face.", "label": false}
+{"id": 125, "reason": "'Nod your head in agreement' describes motion in place, not caused movement.", "label": false}
+{"id": 140, "reason": "'Stomp his cleat onto someone’s face' involves causing the cleat to move onto the face, satisfying caused motion.", "label": true}
+{"id": 379, "reason": "'Witch us off the island' is a metaphorical statement, not literal physical motion.", "label": false}
+{"id": 12, "reason": "'Pitch it from that angle' does not involve caused motion; 'angle' is metaphorical.", "label": false}
+{"id": 57, "reason": "'Reacting the same way in the game' is a behavioral response, not physical movement.", "label": false}
+{"id": 327, "reason": "'Persecute Christians in America' involves actions of oppression, not causing them to move into America.", "label": false}
+```

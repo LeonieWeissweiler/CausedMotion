@@ -1,0 +1,54 @@
+0.01707375
+0.0341475
+```jsonl
+{"id": 266, "reason": "The bike is being physically moved across the rocks. This describes literal motion caused by the agent.", "label": true}
+{"id": 254, "reason": "Death is a state, not a physical location. The act of boxing 'to death' describes a figurative outcome.", "label": false}
+{"id": 384, "reason": "The ball is being physically dribbled, but 'at stupid speed' describes the manner, not a location or direction.", "label": false}
+{"id": 497, "reason": "Ideas cannot physically move; brainstorming ideas on a whiteboard is metaphorical and non-physical.", "label": false}
+{"id": 226, "reason": "Redlining refers to pushing to a limit, and 'in every gear' does not denote physical motion or a literal location.", "label": false}
+{"id": 495, "reason": "Reprinting into 'oblivion' uses 'oblivion' metaphorically rather than referring to a physical destination.", "label": false}
+{"id": 113, "reason": "Reposting something in a thread does not involve physical movement; it is metaphorical.", "label": false}
+{"id": 19, "reason": "Embarking something on ships involves physically loading it, which is a literal caused motion.", "label": true}
+{"id": 218, "reason": "Debris is being physically moved by rain, spreading over a wide physical area.", "label": true}
+{"id": 118, "reason": "'Wailing it to everyone else' is figurative and does not describe a physical motion.", "label": false}
+{"id": 364, "reason": "Air is being physically blasted through an object, describing literal movement caused by fans.", "label": true}
+{"id": 385, "reason": "The ball is being physically moved through Nando De Colo's legs, describing literal caused motion.", "label": true}
+{"id": 437, "reason": "Water is being physically moved down the wall, which involves literal motion.", "label": true}
+{"id": 293, "reason": "Segmenting 'it into parts' refers to dividing or categorizing, which is metaphorical and not physical motion.", "label": false}
+{"id": 493, "reason": "'Overshadowing it at the time' describes a figurative dominance, not literal physical movement.", "label": false}
+{"id": 378, "reason": "The act of burping someone does not involve physically moving them; 'over the shoulder' is a position.", "label": false}
+{"id": 241, "reason": "Timing yourself in a shower does not involve literal caused motion; it's a figurative action.", "label": false}
+{"id": 446, "reason": "Bagels are being physically moved out of the dumpster, which describes literal motion.", "label": true}
+{"id": 435, "reason": "Money is being distributed metaphorically into the economy; this is not literal motion.", "label": false}
+{"id": 27, "reason": "Disappearing people 'off the streets' implies a figurative removal rather than a physical motion caused by an agent.", "label": false}
+{"id": 220, "reason": "Goldfish are raining 'inside a shopping centre,' which describes literal motion of an object being caused by rain.", "label": true}
+{"id": 469, "reason": "The Nokia vibrated itself off the table, describing a literal motion caused by the object's vibration.", "label": true}
+{"id": 86, "reason": "Sleeping up to 22 hours in a day describes time spent asleep and does not involve literal motion.", "label": false}
+{"id": 361, "reason": "Blasting a horn at someone is non-physical and sound-based, not literal caused motion.", "label": false}
+{"id": 103, "reason": "Craning grand pianos to upper floors involves literal physical motion being caused.", "label": true}
+{"id": 481, "reason": "'Nipping it in the bud' is metaphorical and does not involve a literal physical motion.", "label": false}
+{"id": 25, "reason": "Disappearing people metaphorically on a regular basis involves no physical caused motion.", "label": false}
+{"id": 307, "reason": "'Vibrating itself to pieces' describes a state of disintegration, not a physical destination or direction.", "label": false}
+{"id": 167, "reason": "The vehicle chugging up a hill involves literal physical motion in a direction.", "label": true}
+{"id": 450, "reason": "Water is being physically moved out of the body and into the colon, demonstrating literal motion.", "label": true}
+{"id": 475, "reason": "Beer is physically drooled out of the mouth and onto a shirt, describing literal movement.", "label": true}
+{"id": 410, "reason": "'Chips it down the middle' describes a physical motion of an object caused by an agent.", "label": true}
+{"id": 221, "reason": "'Rain bullets' toward the enemy describes a trajectory but is metaphorical as bullets are not literally raining.", "label": false}
+{"id": 416, "reason": "'Squares himself in front' describes positioning rather than physical motion caused by an agent.", "label": false}
+{"id": 105, "reason": "Priming something in black is a description of applying paint, not literal motion caused by an agent.", "label": false}
+{"id": 371, "reason": "Burping smoke into someone’s face involves literal motion of the smoke towards the person.", "label": true}
+{"id": 90, "reason": "Marching 'it down the field' implies a literal caused motion in a specific direction.", "label": true}
+{"id": 452, "reason": "Strolling a baby in a carriage involves physically moving the baby, which constitutes caused motion.", "label": true}
+{"id": 168, "reason": "Chugging a beer refers to drinking and not physical motion of the beer in a direction.", "label": false}
+{"id": 240, "reason": "Discriminating good from evil is a conceptual comparison rather than a physical movement.", "label": false}
+{"id": 402, "reason": "'Spiraling in the wrong direction' describes figurative motion rather than literal physical movement.", "label": false}
+{"id": 48, "reason": "'Bubbling this up the ladders' is figurative and does not describe literal physical motion.", "label": false}
+{"id": 104, "reason": "Craning the neck to a specific angle involves a physical motion being caused by the subject.", "label": true}
+{"id": 206, "reason": "'Abduct her at gunpoint' involves physically moving her away, which is literal caused motion.", "label": true}
+{"id": 247, "reason": "Authorizing airstrikes on Libya is metaphorical and does not describe literal physical motion.", "label": false}
+{"id": 200, "reason": "'Captivated me from the start' is metaphorical and does not describe literal physical motion.", "label": false}
+{"id": 62, "reason": "Tormenting someone in middle school is situational and metaphorical, not physical motion.", "label": false}
+{"id": 477, "reason": "Chipping ice out of a freezer involves physically moving the ice from the freezer.", "label": true}
+{"id": 147, "reason": "Leaping off a cliff involves literal physical movement in a specified direction.", "label": true}
+{"id": 146, "reason": "Leaping into the air describes literal physical movement in a specified direction.", "label": true}
+```

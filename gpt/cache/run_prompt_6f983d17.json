@@ -1,0 +1,13 @@
+0.00050055
+```jsonl
+{"id": 81, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because the act of squatting does not cause the bar to move; it describes a position not motion.", "label": "false"}
+{"id": 412, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front .", "reason": "This is a negative example because spiraling does not indicate a motion of the rope into a specific location, it describes its arrangement.", "label": "false"}
+{"id": 388, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a positive example because burping caused the coke to move from the mouth through the nose, indicating a literal motion.", "label": "true"}
+{"id": 3, "sentence": "People were giving dirty looks , even staring me down a street , and mumbling as I walked past them .", "reason": "This is a negative example because although 'stare down' implies direction, it does not involve any physical movement of the direct object.", "label": "false"}
+{"id": 445, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "This is a positive example because trickling water into his mouth indicates a literal movement of water towards the mouth, facilitating hydration.", "label": "true"}
+{"id": 414, "sentence": "Perfect , I want to spiral my tongue over your nipples until they 're nice and hard ....", "reason": "This is a negative example because spiraling the tongue over nipples is a description of movement not resulting in the actual motion of the tongue as a direct object.", "label": "false"}
+{"id": 142, "sentence": "We stomped them into the ground .", "reason": "This is a positive example because the act of stomping caused the direct object 'them' to move towards and into the ground.", "label": "true"}
+{"id": 301, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because constraining oneself to a genre does not indicate any physical motion, but rather a limitation.", "label": "false"}
+{"id": 229, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "This is a negative example because 'raining goldfish' is a metaphorical expression and does not indicate a literal caused motion.", "label": "false"}
+{"id": 112, "sentence": "did people really crane grand pianos to upper floors ?", "reason": "This is a positive example as craning grand pianos implies they are being physically moved to upper floors, indicating literal motion.", "label": "true"}
+```

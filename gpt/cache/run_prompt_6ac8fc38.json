@@ -1,0 +1,54 @@
+0.0200684
+0.0401368
+```
+{"id": 249, "label": "false", "justification": "The verb 'float' here is used in an ambiguous, non-standard way and does not clearly indicate that the agent is causing the building to physically move toward the corner."}
+{"id": 94, "label": "false", "justification": "The verb 'bisect' means to divide rather than to move an object along a path, so it does not qualify as a caused-motion construction."}
+{"id": 158, "label": "false", "justification": "While the sentence has a direction ('to the walls'), the verb 'go' is used in an idiomatic sense and does not indicate that an agent is causing the ball to move."}
+{"id": 164, "label": "false", "justification": "The verb 'arrive' is intransitive and does not have an agent causing the motion of its object; it merely describes reaching a destination."}
+{"id": 246, "label": "false", "justification": "The command 'Float it in water' instructs to place something where it floats, which is more about achieving a state than causing movement along a specific path."}
+{"id": 228, "label": "false", "justification": "Attempting suicide is a mental or self-directed act and does not involve an agent causing the direct object to move physically."}
+{"id": 190, "label": "false", "justification": "The verb 'care' does not have the meaning of causing movement; it expresses an emotional reaction rather than physically inducing motion."}
+{"id": 122, "label": "false", "justification": "Intoxicating oneself into a state is metaphorical; the verb 'intoxicate' here does not imply a literal, physical movement along a path."}
+{"id": 256, "label": "false", "justification": "Although the sentence uses the preposition 'at', the verb 'aim' here directs attention rather than physically moving the object."}
+{"id": 291, "label": "false", "justification": "The verb 'dress' in this context means to clothe someone, and although it involves a change of state, it does not cause the object to move along a directional path."}
+{"id": 192, "label": "false", "justification": "The verb 'remain' implies staying in place rather than causing the object (or, in this case, a song) to move, so it is not a literal caused-motion construction."}
+{"id": 304, "label": "false", "justification": "Breathe describes the action of respiration and does not involve an agent causing the air to move in a directed manner as required by the construction."}
+{"id": 38, "label": "false", "justification": "Foreclosing houses refers to a legal/financial process and does not describe an agent causing physical movement of the object."}
+{"id": 315, "label": "false", "justification": "Living life 'through your eyes' is metaphoric in this context, with no literal movement of an object along a specified path."}
+{"id": 388, "label": "false", "justification": "The verb 'last' relates to duration and does not denote causing or moving an object in a literal, physical sense."}
+{"id": 363, "label": "false", "justification": "The idiom 'jump ship' means to abandon or leave, and it does not involve causing the ship to move along a spatial path."}
+{"id": 43, "label": "false", "justification": "The verb 'surmise' deals with inferring or guessing and does not involve any motion or physical displacement."}
+{"id": 217, "label": "false", "justification": "Wondering is a mental process and does not involve a literal movement of an object in a specified direction."}
+{"id": 99, "label": "false", "justification": "Debugging refers to troubleshooting in a digital context and does not have any element of caused physical movement."}
+{"id": 53, "label": "false", "justification": "Although 'rap' involves striking, the action does not cause the object (in this case, 'you') to move along a spatial path; it is an impact rather than a caused motion."}
+{"id": 270, "label": "false", "justification": "Dealing damage from a distance is an effect of an action and lacks the component of inducing literal movement of a direct object."}
+{"id": 169, "label": "false", "justification": "The expression 'rise taxes' is a metaphorical phrase for increasing something rather than physically moving an object along a direction."}
+{"id": 251, "label": "false", "justification": "The verb 'proceed' as used here does not convey causing an object to move along a directional path; it instead implies a sequence or order."}
+{"id": 77, "label": "false", "justification": "Enchantment here is used in a figurative sense to describe an emotional effect, not the physical movement of an object."}
+{"id": 9, "label": "false", "justification": "Inflecting pain is an abstract or expressive action and does not involve moving an object along a defined path."}
+{"id": 68, "label": "false", "justification": "The verb 'croak' in this context means to speak or make a sound and does not imply causing a physical movement in the object."}
+{"id": 198, "label": "false", "justification": "Laying siege describes a prolonged military action and does not involve an agent causing a physical displacement along a spatial direction."}
+{"id": 2, "label": "false", "justification": "Although the bartender nods them 'towards a table', the nod serves as a directional cue rather than causing their physical movement in the literal sense required."}
+{"id": 372, "label": "false", "justification": "Deciding 'that on my own' is a mental act and does not denote causing a direct object to move along a path."}
+{"id": 331, "label": "false", "justification": "The phrase 'counter act it in a way' does not indicate causing motion along a direction but is more about responding to an action."}
+{"id": 390, "label": "false", "justification": "The verb 'last' is related to temporal duration rather than moving an object along a physical path."}
+{"id": 253, "label": "false", "justification": "The verb 'proceed' is used here in a context of sequence rather than causing a literal physical movement of an object."}
+{"id": 244, "label": "false", "justification": "Suspecting is a mental function and does not involve the agent causing the object to move along a directed path."}
+{"id": 209, "label": "false", "justification": "While 'sit him over others' involves placing someone, it does not explicitly describe causing a physical motion along a directional path as in classical caused-motion constructions."}
+{"id": 55, "label": "false", "justification": "Rapping over a beat refers to performing musically and does not involve causing the object to move along a spatial trajectory."}
+{"id": 34, "label": "false", "justification": "Foreclosing homes is a legal action and does not imply the physical relocation of an object along a specified direction."}
+{"id": 353, "label": "false", "justification": "Competing at an energy level is a metaphorical expression rather than one involving an agent causing physical movement."}
+{"id": 259, "label": "false", "justification": "The command 'Aim it to the side' directs orientation, but the object is not physically moved along a path as required for a caused-motion construction."}
+{"id": 59, "label": "false", "justification": "Sculpting in this context is about shaping or forming and does not involve causing a direct object to move along a directional path."}
+{"id": 243, "label": "false", "justification": "Suspecting bias is an abstract mental act and does not involve the physical displacement of an object."}
+{"id": 385, "label": "false", "justification": "Replying from an inbox is a digital communication action and does not involve causing physical movement."}
+{"id": 288, "label": "false", "justification": "The use of 'sound' here is related to perception or expression and does not indicate causing any physical motion."}
+{"id": 230, "label": "false", "justification": "Attempting something from time to time is a sporadic activity and does not involve causing the direct object to move along a directional path."}
+{"id": 387, "label": "false", "justification": "Lasting a certain time in bed refers to temporal duration and does not imply any physical movement of an object."}
+{"id": 29, "label": "true", "justification": "The directives 'raise them up' and 'angle them towards you' explicitly instruct an agent to move objects in specified directions, fulfilling the criteria for a caused-motion construction."}
+{"id": 330, "label": "false", "justification": "Resting players refers to giving them a break or pausing, not to actively causing their movement along a path."}
+{"id": 240, "label": "false", "justification": "Becoming professional athletes is a developmental or training process, not a literal physical movement of an object along a directional path."}
+{"id": 97, "label": "false", "justification": "The verb 'bisect' here involves dividing a figure rather than causing it to move, so it does not qualify as a caused-motion construction."}
+{"id": 338, "label": "false", "justification": "Relating a story is a narrative act and does not involve an agent causing a direct object to move physically."}
+{"id": 143, "label": "false", "justification": "The verb 'accord' in this context refers to granting or assigning, not to causing physical motion along a specified direction."}
+```

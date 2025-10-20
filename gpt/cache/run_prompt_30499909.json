@@ -1,0 +1,6 @@
+7.4775e-05
+0.00014955
+```jsonl
+{"id": 219, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "reason": "The verb 'rain' suggests an action where hot acid is caused to move down your throat, fulfilling the caused-motion construction. The phrase 'down your throat' indicates the direction of the motion of the object (hot acid).", "label": "true"}
+{"id": 456, "sentence": "\"Just so,\" he nods his agreement over the spirit of the quote, yet remains contentious of its usage, \"But this - what 're the chances?\"", "reason": "The sentence does not contain any action that involves an agent causing an object to move in a literal sense. The dialogue does not demonstrate any caused-motion construction.", "label": "false"}
+```

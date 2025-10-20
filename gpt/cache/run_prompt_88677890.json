@@ -1,0 +1,109 @@
+0.019455700000000003
+0.038911400000000006
+Below is my reasoning for each instance along with the final true/false label (each object only includes the id and the label):
+
+1. id 1253 ("invest time into it ."): “invest” does not cause a literal object to move into a location—it’s a metaphorical phrase. → false  
+2. id 66 ("Retracted my upvote from the post ."): “retract” here is about removing a vote, not physically causing movement. → false  
+3. id 978 ("Did n't fancy it at the time ."): “fancy” does not denote causing movement; it expresses a feeling. → false  
+4. id 275 ("I have switched from iPhone 6 to Lumia 930 …"): “suffices” refers to being adequate—not causing literal physical movement. → false  
+5. id 261 ("Denounce it in every possible way ?"): “denounce” is an evaluative act, not a movement-causing action. → false  
+6. id 1074 ("Not directing it at you ."): “direct” here means to aim, not to move the object from one place to another. → false  
+7. id 813 ("What roots you to the ground ?"): “root” means to fix in place, not to cause movement. → false  
+8. id 1067 ("Seat them in his section ."): “seat” implies placing people into a specific spatial location (causing them to move into that section). → true  
+9. id 983 ("By incurring thousands in student loan debt ?"): “incur” does not refer to causing an object to move. → false  
+10. id 1102 ("The Mongolians destroyed Russia and reigned terror on them …"): “destroy” and “reign” here are not about literal movement. → false  
+11. id 1224 ("Tell that to people"): “tell” involves communication, not moving an object through space. → false  
+12. id 347 ("... I just yawned my way through it ..."): Although “yawned my way through” is a figurative expression, it is not a literal caused-motion construction. → false  
+13. id 905 ("Dated a girl from my school ."): “date” here means to engage in a relationship, not a literal movement. → false  
+14. id 614 ("Aims it at you ."): “aim” is to direct attention; it does not physically force an object along a path. → false  
+15. id 750 ("This intrigues me in a way ."): “intrigue” does not cause any physical relocation. → false  
+16. id 1058 ("They have not differentiated themselves in any way ."): “differentiate” is conceptual rather than spatial. → false  
+17. id 1306 ("" Distance is not a problem " until you're faced with the prospect of staffing …"): “staff” assigns people but doesn’t move the school itself. → false  
+18. id 779 ("Note it on your page ."): “note” means to record, not to cause literal movement. → false  
+19. id 568 ("" I will not attack your doctrines if they accord liberty to me ."): “accord” is not about moving an object. → false  
+20. id 857 ("Just so happens that most people are able to conceive children on our own ."): “conceive” is about procreation, not a physical movement. → false  
+21. id 1095 ("He works to empower women through education ."): “empower” does not involve any literal spatial motion. → false  
+22. id 1180 ("burying head in sand"): Although the phrase is sometimes taken literally, it is more idiomatic (and even taken literally it is about covering rather than causing a directional motion). → false  
+23. id 364 ("My boner throbs your name in morse code ."): “throb” is an internal pulsation, not causing the object to move spatially. → false  
+24. id 991 ("... have one box to buzz individual apartments in a building ."): “buzz” is about signaling rather than inducing movement of the object. → false  
+25. id 289 ("Fringe me to death ."): “fringe” in this context is not a literal movement; it is a stylized (likely non-literal) phrase. → false  
+26. id 665 ("I was just replying this in another thread ."): “reply” involves communication, not causing movement. → false  
+27. id 401 ("Do n't worry, you probably just jostled something out of place ."): “jostle” implies bumping something so that it moves out of its set place. → true  
+28. id 721 (">there are some poisonous fruit that are not only hanging, but striving thanks to Christianity ..."): “strive” here is used figuratively rather than to denote literal forced movement. → false  
+29. id 35 ("... sheeting them in metal = $1500 ..."): “sheet” means to cover, not to move the object along a spatial path. → false  
+30. id 823 ("Radical progressives will deem anything to the right of them as reactionary conservatives ."): “deem” is evaluative, not spatial. → false  
+31. id 2 ("so you detach yourself from reality ."): “detach” does not cause physical movement in a spatial sense. → false  
+32. id 1075 ("... they will wai if they're within sight ... and they accidentally wai it in front of me ..."): “wai” is a culturally specific gesture of respect and does not involve moving an object in the required spatial manner. → false  
+33. id 938 ("Dispatch them in any way you see fit ."): “dispatch” means to send them off—that is, to cause them to move to a destination. → true  
+34. id 757 ("Not that I contribute much in the way of answers ."): “contribute” is non-spatial. → false  
+35. id 794 ("Elect them to office ?"): “elect” is about choosing or appointing, not moving someone physically. → false  
+36. id 771 ("cool it in the fridge ."): “cool” here implies causing the object to be placed (moved) inside the fridge so it may cool. → true  
+37. id 883 ("We'll dedicate it in her honor ."): “dedicate” does not involve literal physical motion. → false  
+38. id 1272 ("woke me from sleep ) ."): “wake” shifts state rather than physically moving someone in space. → false  
+39. id 1121 ("They'd extradite him from the UK ."): “extradite” means to forcibly remove someone from a location—a clear instance of causing someone to move. → true  
+40. id 603 ("but I attempted it on my own ."): “attempt” does not cause physical movement. → false  
+41. id 49 ("People actually belived it in the first place ?"): “belive” here is about accepting an idea, not moving an object. → false  
+42. id 1044 ("ants can survive a fall from any height ."): “fall” occurs naturally; no agent is making the object move directionally. → false  
+43. id 677 ("Relax every muscle in your body ."): “relax” does not cause movement. → false  
+44. id 1299 ("We can withdraw consent at any time ."): “withdraw” here refers to abandoning consent (non-physical). → false  
+45. id 212 ("You're not going to melt the ice by poring water on it ."): “pore” indicates placement of water, but the intention here is not to cause the ice to move. → false  
+46. id 207 ("The tattoer was clearly looking at the dude face while tattoing the face on his arm ."): “tattoe” is about applying ink, not causing the tattooed element to move. → false  
+47. id 1290 ("He did disguise it in that way ."): “disguise” is about changing appearance, not moving something spatially. → false  
+48. id 684 ("Someone just smiling a genuine smile at me ."): “smile” does not entail causing a physical object to move. → false  
+49. id 298 ("I laugh and clink my glass to yours ."): “clink” is used to describe the act of physically bringing two glasses together (causing them to move toward one another). → true  
+50. id 850 ("Do you age it in a barrel ?"): “age” here refers to maturing over time; no motion is involved. → false
+
+Below is the jsonl codeblock with the final classifications:
+
+```
+{"id": 1253, "label": "false"}
+{"id": 66, "label": "false"}
+{"id": 978, "label": "false"}
+{"id": 275, "label": "false"}
+{"id": 261, "label": "false"}
+{"id": 1074, "label": "false"}
+{"id": 813, "label": "false"}
+{"id": 1067, "label": "true"}
+{"id": 983, "label": "false"}
+{"id": 1102, "label": "false"}
+{"id": 1224, "label": "false"}
+{"id": 347, "label": "false"}
+{"id": 905, "label": "false"}
+{"id": 614, "label": "false"}
+{"id": 750, "label": "false"}
+{"id": 1058, "label": "false"}
+{"id": 1306, "label": "false"}
+{"id": 779, "label": "false"}
+{"id": 568, "label": "false"}
+{"id": 857, "label": "false"}
+{"id": 1095, "label": "false"}
+{"id": 1180, "label": "false"}
+{"id": 364, "label": "false"}
+{"id": 991, "label": "false"}
+{"id": 289, "label": "false"}
+{"id": 665, "label": "false"}
+{"id": 401, "label": "true"}
+{"id": 721, "label": "false"}
+{"id": 35, "label": "false"}
+{"id": 823, "label": "false"}
+{"id": 2, "label": "false"}
+{"id": 1075, "label": "false"}
+{"id": 938, "label": "true"}
+{"id": 757, "label": "false"}
+{"id": 794, "label": "false"}
+{"id": 771, "label": "true"}
+{"id": 883, "label": "false"}
+{"id": 1272, "label": "false"}
+{"id": 1121, "label": "true"}
+{"id": 603, "label": "false"}
+{"id": 49, "label": "false"}
+{"id": 1044, "label": "false"}
+{"id": 677, "label": "false"}
+{"id": 1299, "label": "false"}
+{"id": 212, "label": "false"}
+{"id": 207, "label": "false"}
+{"id": 1290, "label": "false"}
+{"id": 684, "label": "false"}
+{"id": 298, "label": "true"}
+{"id": 850, "label": "false"}
+```

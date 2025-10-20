@@ -1,0 +1,10 @@
+0.00557205
+0.0111441
+```
+{
+  "id": 247,
+  "sentence": "I walk up to the side of the bed and club her across the face with my fist .",
+  "reason": "This sentence does not describe a literal spatial displacement of 'her'. The prepositional phrase 'across the face' specifies where the strike lands rather than indicating a movement of 'her' in space as a result of the action.",
+  "label": "false"
+}
+```

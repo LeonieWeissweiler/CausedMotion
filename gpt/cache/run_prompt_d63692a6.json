@@ -1,0 +1,8 @@
+0.00039255
+```jsonl
+{"id": 364, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire.", "reason": "This is a positive example because the action of retreating implies that the troops are moving away from Ukraine, fulfilling the caused-motion construction.", "label": "true"}
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position.", "reason": "This is a negative example because while they are trying to budge the speaker, it does not imply that the speaker actually moves from that position; 'budge' here indicates an unsuccessful attempt to cause motion.", "label": "false"}
+{"id": 402, "sentence": "Then, while staring into the man's eyes, I tilt back his head and drool it into his mouth.", "reason": "This is a positive example because the act of drooling is causing something (the drool) to move from one location (the subject's mouth) into the man's mouth.", "label": "true"}
+{"id": 463, "sentence": "It flushes water out of your body and into your colon.", "reason": "This is a positive example because the action of flushing causes the water to move from the body's location into the colon, fitting the caused-motion construction.", "label": "true"}
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap.", "reason": "This is a negative example because 'struggling' does not describe a motion of a direct object towards a specific location; it refers to a continuous effort without literal movement.", "label": "false"}
+```

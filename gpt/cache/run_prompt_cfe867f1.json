@@ -1,0 +1,5 @@
+0.000347325
+0.00069465
+```jsonl
+{"id": 282, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because while someone is hassling, it does not imply that the direct object 'I' is moving down the boardwalk; rather, it indicates an action directed toward the person without any literal motion.", "label": "false"}
+```

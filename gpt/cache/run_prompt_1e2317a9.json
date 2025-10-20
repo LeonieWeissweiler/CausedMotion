@@ -1,0 +1,4 @@
+0.000294
+```jsonl
+{"id": 189, "sentence": "I can crumble it to dust with my fingers .", "reason": "This is a negative example because 'to dust' describes the result of the crumbling action rather than a literal movement to a specific location. Crumbling does not involve moving the direct object to a spatial destination, but rather altering its state.", "label": "false"}
+```

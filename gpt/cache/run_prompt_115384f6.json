@@ -1,0 +1,5 @@
+0.00607805
+0.0121561
+```
+{"id": "200", "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "The sentence uses the verb 'jettison' which usually implies throwing something out, but the prepositional phrase 'in the hangar' simply restricts the location of 'everything' rather than specifying a destination into which the object is moved. Therefore, the PP does not indicate a literal motion as required by the caused-motion construction.", "label": "false"}
+```

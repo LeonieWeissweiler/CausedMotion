@@ -1,0 +1,5 @@
+0.0032873500000000005
+0.006574700000000001
+```
+{"id": 463, "sentence": "It flushes water out of your body and into your colon .", "reason": "This sentence is a positive instance because the verb 'flush' causes the water to move from out of your body and into your colon, which is a literal physical movement of the direct object in the direction specified by the prepositions.", "label": "true"}
+```

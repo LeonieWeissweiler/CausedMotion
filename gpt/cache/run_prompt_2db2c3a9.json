@@ -1,0 +1,58 @@
+0.01848935
+0.0369787
+Below is my reasoning for each sentence. I looked for a case where an agent uses the verb in a way that physically causes the object (a noun) to move along a spatial path (the prepositional phrase). In almost every example the verb’s meaning is figurative, abstract, or refers to a change in state rather than literal movement. Only the sentence with id 1755 – “Problem, Shift dismounts you from the horse, maybe use Ctrl ?” – clearly uses “dismount” as an action in which the agent (Shift) causes you (the direct object) to leave (move away from) the horse (the source of motion). 
+
+Below is the JSONL output with each id and its label:
+
+```
+{"id": 1338, "label": "false"}
+{"id": 1862, "label": "false"}
+{"id": 866, "label": "false"}
+{"id": 1340, "label": "false"}
+{"id": 3349, "label": "false"}
+{"id": 1065, "label": "false"}
+{"id": 3270, "label": "false"}
+{"id": 744, "label": "false"}
+{"id": 1891, "label": "false"}
+{"id": 555, "label": "false"}
+{"id": 1755, "label": "true"}  // "dismounts you from the horse" causes your physical movement off the horse.
+{"id": 2632, "label": "false"}
+{"id": 343, "label": "false"}
+{"id": 111, "label": "false"}
+{"id": 2715, "label": "false"}
+{"id": 2311, "label": "false"}
+{"id": 2424, "label": "false"}
+{"id": 1613, "label": "false"}
+{"id": 110, "label": "false"}
+{"id": 3922, "label": "false"}
+{"id": 2548, "label": "false"}
+{"id": 3478, "label": "false"}
+{"id": 1914, "label": "false"}
+{"id": 3766, "label": "false"}
+{"id": 2966, "label": "false"}
+{"id": 1656, "label": "false"}
+{"id": 2781, "label": "false"}
+{"id": 2739, "label": "false"}
+{"id": 1376, "label": "false"}
+{"id": 1592, "label": "false"}
+{"id": 118, "label": "false"}
+{"id": 3650, "label": "false"}
+{"id": 1785, "label": "false"}
+{"id": 1117, "label": "false"}
+{"id": 3866, "label": "false"}
+{"id": 1999, "label": "false"}
+{"id": 903, "label": "false"}
+{"id": 2470, "label": "false"}
+{"id": 2236, "label": "false"}
+{"id": 3009, "label": "false"}
+{"id": 3061, "label": "false"}
+{"id": 2204, "label": "false"}
+{"id": 1716, "label": "false"}
+{"id": 1597, "label": "false"}
+{"id": 3655, "label": "false"}
+{"id": 1223, "label": "false"}
+{"id": 1440, "label": "false"}
+{"id": 24, "label": "false"}
+{"id": 1953, "label": "false"}
+{"id": 1558, "label": "false"}
+```

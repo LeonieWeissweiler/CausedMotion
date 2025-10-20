@@ -1,0 +1,5 @@
+0.004253700000000001
+0.008507400000000002
+```
+{"id": 247, "sentence": "No one authorised airstrikes on Libya , there was no chance for gaddafi to defend himself , and I think Putin does n't like that America can seemingly set up a few pieces , take advantage of a foreign situation and make the country tear itself apart from the inside out .", "reason": "The verb 'authorise' in this sentence does not cause literal physical movement of the airstrikes into Libya; it refers to granting permission for an action. Thus, it does not fit the definition of the caused-motion construction.", "label": "false"}
+```

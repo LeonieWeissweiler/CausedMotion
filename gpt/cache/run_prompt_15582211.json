@@ -1,0 +1,4 @@
+0.00032385
+```jsonl
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because pleading the fifth does not involve any physical movement towards the questions; it's a legal expression that does not indicate any literal motion.", "label": "false"}
+```

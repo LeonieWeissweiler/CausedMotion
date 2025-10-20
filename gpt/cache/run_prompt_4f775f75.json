@@ -1,0 +1,4 @@
+0.00032835
+```jsonl
+{"id": 117, "sentence": "You dangled it in front of me .", "reason": "This is a negative example because 'in front of me' does not represent a movement towards a physical location but rather a position relative to the speaker, so the direct object is not being moved to a destination.", "label": "false"}
+```

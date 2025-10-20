@@ -1,0 +1,9 @@
+0.00042975
+0.0008595
+```jsonl
+{"id": 95, "sentence": "In WWI , the French for example , had brightly colored uniforms and organized men in tight squares and marched them towards the enemy .", "reason": "This is a positive example because they are marching the men towards the enemy, indicating movement in a specified direction.", "label": "true"}
+{"id": 100, "sentence": "He has prioritised it over other things .", "reason": "This is a negative example because prioritising does not involve any physical movement of the direct object 'it', it refers to a status or preference instead.", "label": "false"}
+{"id": 419, "sentence": "From squaring the thing inside the brackets .", "reason": "This is a negative example because squaring refers to a mathematical operation and the direct object 'thing' is not moving physically in relation to the brackets.", "label": "false"}
+{"id": 394, "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .", "reason": "This is a negative example because while buckets may suggest some movement, they are not actually moving anywhere; the act of drooling does not constitute caused motion towards a destination.", "label": "false"}
+{"id": 155, "sentence": "After they huddled everyone into the living room and had us lay face down on the carpet they took everyone 's ID 's and threatened their families .", "reason": "This is a positive example because huddling everyone into the living room indicates that they caused 'everyone' to move physically into that location.", "label": "true"}
+```

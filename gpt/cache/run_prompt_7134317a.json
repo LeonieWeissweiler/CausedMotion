@@ -1,0 +1,5 @@
+0.0057398000000000015
+0.011479600000000003
+```
+{"id": "132", "sentence": "I stomped everything in my path.", "reason": "While the sentence includes a subject, verb, direct object, and a prepositional phrase, the verb 'stomp' here does not cause the direct object 'everything' to move toward a destination. Instead, it describes an action taking place in a location ('in my path') where the objects remain rather than being displaced, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

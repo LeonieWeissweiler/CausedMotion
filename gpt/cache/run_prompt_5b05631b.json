@@ -1,0 +1,54 @@
+0.017312900000000003
+0.034625800000000005
+```
+{"id": 2682, "label": "false", "justification": "Although the sentence describes a tank 'rampaging everything near its water hole,' the verb 'rampage' does not clearly indicate that the agent is causing a literal, directed motion of the direct object; it is more descriptive of destructive movement in general."}
+{"id": 3928, "label": "false", "justification": "The sentence involves 'shining a light through' an oak tree, which does not cause the tree to move. There is no agent moving an object in a literal spatial direction."}
+{"id": 3258, "label": "false", "justification": "The verb 'segue' here is used metaphorically to transition into conversation, not to cause a literal, directional movement of an object."}
+{"id": 3731, "label": "false", "justification": "The verb 'modernize' does not imply physically moving an object from one place to another. It is about updating, not causing literal motion."}
+{"id": 1171, "label": "false", "justification": "Though 'twinkle' is used here in an unusual way, it is metaphorical and does not indicate a literal, directional movement of an object."}
+{"id": 1570, "label": "false", "justification": "The verb 'legalise' does not imply causing any physical motion. There is no literal movement in the sentence."}
+{"id": 431, "label": "false", "justification": "The expression 'blood the moon out of all of them' is an idiomatic or metaphorical usage and does not entail causing an object to move in a spatial direction."}
+{"id": 1333, "label": "false", "justification": "Even though the sentence mentions 'grieves the fk out of me,' the verb 'grieve' does not denote a literal caused-motion; it expresses an emotional reaction."}
+{"id": 3556, "label": "true", "justification": "The sentence uses 'shunted it to the side', which clearly shows an agent causing the object ('it') to move in a specified direction ('to the side')."}
+{"id": 1181, "label": "false", "justification": "The verb 'handcraft' is about making artwork and the prepositional phrase only describes location, not causing any physical movement."}
+{"id": 1579, "label": "false", "justification": "The verbs 'undercompensating' and 'overcompensating' do not indicate any literal movement; they refer to financial or metaphorical adjustments."}
+{"id": 1313, "label": "true", "justification": "The phrase 'buck you off of her' clearly denotes an agent causing the object ('you') to be physically moved (thrown off) in a specific direction."}
+{"id": 93, "label": "false", "justification": "The verb 'quash' means to suppress or put an end to something, not to physically move an object in a literal spatial direction."}
+{"id": 166, "label": "false", "justification": "The verb 'foist' means to impose, not to physically cause an object to move, so it does not satisfy the literal motion requirement."}
+{"id": 58, "label": "false", "justification": "The verb 'fathom' in this context means to understand the extent of something, with no relation to physical motion."}
+{"id": 2975, "label": "false", "justification": "Although 'ski' involves motion, in this sentence it is used in a colloquial exclamation rather than as a caused-motion construction where an agent moves an object along a specified spatial path."}
+{"id": 2367, "label": "true", "justification": "The command 'Trap it under a glass of water' clearly describes an action causing the object 'it' to be moved into a specific location ('under a glass of water')."}
+{"id": 691, "label": "false", "justification": "The sentence describes water evaporating, which is a natural process of change in state rather than an agent causing the water to move in a literal, directed manner."}
+{"id": 1825, "label": "false", "justification": "The verb 'stunt' here means to hinder growth, and does not involve an agent causing an object to move in space."}
+{"id": 1475, "label": "false", "justification": "The verb 'enroll' involves registering or signing someone up, not causing physical movement of an object along a spatial path."}
+{"id": 1278, "label": "false", "justification": "Although 'clog' implies a blockage, it does not involve causing an object to move from one location to another."}
+{"id": 1349, "label": "false", "justification": "The expression 'Railing you in the ass' is used metaphorically and does not indicate that an agent is moving the direct object in a literal, spatial sense."}
+{"id": 3019, "label": "false", "justification": "The verb 'brag' is about boasting and does not involve causing the object 'it' to move in a literal spatial direction."}
+{"id": 315, "label": "false", "justification": "The sentence 'sizzle your bowl to a crisp' refers to cooking and does not denote causing the object to move, even though a change (to crisp) occurs."}
+{"id": 1189, "label": "false", "justification": "The command 'Don't lecture me on it' involves communication rather than causing an object to move spatially."}
+{"id": 1212, "label": "false", "justification": "Despite the sentence having two verbs, the provided verb is 'beam' as used in 'beam him in the head,' which does not clearly communicate a literal, directed movement of an object but rather an atypical or idiomatic usage."}
+{"id": 2178, "label": "false", "justification": "The verb 'outmaneuvered' is used in a strategic or political sense, not in a literal spatial context where an agent physically moves an object."}
+{"id": 1312, "label": "true", "justification": "The sentence 'I will buck you to the ground' clearly fits the caused-motion construction, with the agent causing the direct object 'you' to move to the specified location 'to the ground.'"}
+{"id": 1705, "label": "false", "justification": "The verb 'perfume' here is used metaphorically to describe applying fragrance; it does not involve physically moving the object 'hair' in space."}
+{"id": 191, "label": "false", "justification": "The verb 'domesticate' refers to taming rather than causing an object to move along a directional path."}
+{"id": 3442, "label": "false", "justification": "The verb 'thaw' involves a change of state from frozen to unfrozen and is not about causing an object to move from one place to another."}
+{"id": 1258, "label": "false", "justification": "Although the phrase 'jail you inside the house' uses a prepositional phrase, 'jail' here means to confine and is not about causing a literal spatial movement of the object."}
+{"id": 620, "label": "false", "justification": "The verb 'vie' means to compete and does not indicate causing the direct object to move to a specified direction."}
+{"id": 2383, "label": "false", "justification": "The phrase 'wrangled it into submission' is a figurative expression meant to indicate control, not a literal caused-motion where an object is moved through space."}
+{"id": 3322, "label": "false", "justification": "The verb 'breached' in 'breached his right to privacy' is used metaphorically and does not depict a literal spatial movement of the object."}
+{"id": 2389, "label": "false", "justification": "In 'wrangle my kids at the same time,' the prepositional phrase 'at the same time' indicates timing, not a spatial direction, so it does not qualify as a literal caused-motion."}
+{"id": 1128, "label": "false", "justification": "The verb 'regress' here means to revert to a previous state and does not involve an agent causing a physical, directional movement of the object."}
+{"id": 1300, "label": "false", "justification": "The phrase 'sack the shit out of him' is idiomatic and does not clearly indicate that the agent is causing the object to physically move along a directional path."}
+{"id": 402, "label": "false", "justification": "The verb 'bias' in this context means to influence and does not entail causing the object to move in a literal, spatial direction."}
+{"id": 513, "label": "false", "justification": "The sentence describes renovating a building, which involves altering its structure rather than moving it to a different location."}
+{"id": 1886, "label": "false", "justification": "The verb 'harks' (likely intended as 'heralds' or a similar term) does not entail causing a literal movement of an object from one spatial location to another."}
+{"id": 2327, "label": "false", "justification": "The verb 'titillates' refers to causing excitement or stimulation, not to physically moving an object along a specific spatial direction."}
+{"id": 1062, "label": "false", "justification": "The construction 'sin yourself out of salvation' is metaphorical and does not involve an agent causing the direct object to move in a literal spatial sense."}
+{"id": 708, "label": "false", "justification": "The verb 'prune' here refers to trimming or shaping, not to causing an object to move to a different location."}
+{"id": 461, "label": "true", "justification": "The command 'Park it on the street' clearly fits the caused-motion construction, as the agent causes the object 'it' to be placed or moved to the location 'on the street.'"}
+{"id": 1452, "label": "false", "justification": "The verb 'prosper' is used in the sense of flourishing rather than causing physical motion of an object in a literal, directional manner."}
+{"id": 660, "label": "false", "justification": "Even though the sentence mentions 'intruded nothing inside the home,' the verb 'intrude' is not used here to indicate an agent causing an object to move; rather, it is part of a description of a detection process."}
+{"id": 331, "label": "true", "justification": "The verb 'circulate' involves causing the air to continuously move within the specified space 'inside the case,' which meets the criteria for a literal, caused-motion construction."}
+{"id": 337, "label": "false", "justification": "The verb 'glaze' means to coat with glaze and does not involve causing the object to move to a different physical location."}
+{"id": 622, "label": "false", "justification": "The verb 'vie' here means to compete, and the prepositional phrase 'at 60 FPS' describes a parameter rather than a spatial direction; there is no literal movement caused."}
+```

@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 358, "sentence": "And they blast music in your ear the entire time .", "reason": "This is a negative example because the music is not moving into the ear; it is simply being played at a volume that can be heard. The phrase 'in your ear' does not indicate a movement towards a destination.", "label": false}
+```

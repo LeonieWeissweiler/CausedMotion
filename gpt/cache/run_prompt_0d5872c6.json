@@ -1,0 +1,4 @@
+0.00032669999999999997
+```jsonl
+{"id": 251, "sentence": "In the master year you specialize yourself in a certain area of law .", "reason": "This is a negative example because 'specializing' refers to focusing or concentrating in a field, which does not involve physical movement to a specific location.", "label": "false"}
+```

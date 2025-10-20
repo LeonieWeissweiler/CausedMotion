@@ -1,0 +1,5 @@
+0.000337725
+0.00067545
+```jsonl
+{"id": 116, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...", "reason": "This is a negative example because while 'wailing' suggests an action, the phrasing indicates that the direct object 'it' is not moving; rather, it refers to the sound produced, which does not involve literal motion of an object.", "label": false}
+```

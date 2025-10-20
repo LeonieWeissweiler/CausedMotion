@@ -1,0 +1,4 @@
+0.000296325
+```jsonl
+{"id": 152, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This is a negative example because peering involves looking rather than causing any physical motion of the head. The head itself does not move under the cart; it is only the action of looking that is described.", "label": "false"}
+```

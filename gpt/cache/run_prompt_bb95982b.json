@@ -1,0 +1,4 @@
+0.00033705000000000003
+```jsonl
+{"id": 67, "sentence": "I rot my brain on the internet and snack on salty , fatty foods until I 'm engorged with filth and crawl onto my sheet - less bed and slumber until the crack of noon .", "reason": "This is a negative example because 'rot' refers to a change of state (the brain deteriorating) rather than a literal movement of the brain onto the internet.", "label": "false"}
+```

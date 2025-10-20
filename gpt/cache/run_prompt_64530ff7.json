@@ -1,0 +1,4 @@
+0.00032527500000000003
+```jsonl
+{"id": 230, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a positive example because the act of raining bullets involves causing the bullets to move towards the enemy.", "label": "true"}
+```

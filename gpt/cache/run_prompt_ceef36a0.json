@@ -1,0 +1,4 @@
+0.00032999999999999994
+```jsonl
+{"id": 290, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because 'in the street' does not indicate a motion towards or from a specific location; it refers to a state of being and does not describe any physical movement of the direct object 'people'.", "label": "false"}
+```

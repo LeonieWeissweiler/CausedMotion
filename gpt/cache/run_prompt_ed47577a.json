@@ -1,0 +1,4 @@
+0.0003318
+```jsonl
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because while 'segmenting' suggests dividing it into parts, it does not imply that the direct object 'it' is moving to or arriving at any physical destination, as 'individual parts' is not a location.", "label": "false"}
+```

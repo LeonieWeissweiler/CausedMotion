@@ -1,0 +1,4 @@
+0.00033614999999999996
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because even though the sentence mentions revolving, the action is occurring 'in thy mind', which is not a physical location for literal motion, but rather a state or condition of thought. Therefore, it does not describe a physical caused-motion construction.", "label": "false"}
+```

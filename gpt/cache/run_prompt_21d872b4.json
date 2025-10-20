@@ -1,0 +1,5 @@
+0.000328425
+0.00065685
+```jsonl
+{"id": 139, "sentence": "Saige walked into the dining hall , stomping the snow off her boots as she took her jacket off and spotted him and smiled", "reason": "This is a positive example because the act of stomping is causing the snow to move off her boots.", "label": "true"}
+```

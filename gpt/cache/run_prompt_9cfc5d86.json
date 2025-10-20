@@ -1,0 +1,60 @@
+0.013614150000000002
+0.027228300000000004
+Below is our reasoning summary followed by the JSONL output.
+
+We examined each sentence to see if its verb causes the direct object to physically move in the direction indicated by the prepositional phrase. In almost every case the verbs denote operations (modernizing, appropriating, forecasting, etc.) that do not imply a literal, physical displacement of an object. Only sentences where an agent causes a physical relocation of an object (or person) were judged as true. In our set only “transitioned him to his crib,” “park it outside my house” and “lob it in his direction” meet that literal caused‐motion requirement.
+
+Below is the JSONL output:
+
+```
+{"id": 3733, "label": "false"}
+{"id": 2907, "label": "false"}
+{"id": 1444, "label": "false"}
+{"id": 2970, "label": "false"}
+{"id": 2647, "label": "false"}
+{"id": 1380, "label": "false"}
+{"id": 1541, "label": "false"}
+{"id": 3391, "label": "false"}
+{"id": 2601, "label": "false"}
+{"id": 573, "label": "false"}
+{"id": 338, "label": "false"}
+{"id": 3813, "label": "false"}
+{"id": 3537, "label": "false"}
+{"id": 2113, "label": "false"}
+{"id": 2147, "label": "false"}
+{"id": 959, "label": "false"}
+{"id": 2189, "label": "false"}
+{"id": 1957, "label": "false"}
+{"id": 1495, "label": "false"}
+{"id": 3964, "label": "false"}
+{"id": 1854, "label": "false"}
+{"id": 2217, "label": "false"}
+{"id": 1247, "label": "false"}
+{"id": 1219, "label": "true"}
+{"id": 3170, "label": "false"}
+{"id": 463, "label": "true"}
+{"id": 2064, "label": "false"}
+{"id": 3795, "label": "true"}
+{"id": 1462, "label": "false"}
+{"id": 2508, "label": "false"}
+{"id": 3715, "label": "false"}
+{"id": 1828, "label": "false"}
+{"id": 2772, "label": "false"}
+{"id": 1708, "label": "false"}
+{"id": 351, "label": "false"}
+{"id": 319, "label": "false"}
+{"id": 2343, "label": "false"}
+{"id": 145, "label": "false"}
+{"id": 1107, "label": "false"}
+{"id": 3316, "label": "false"}
+{"id": 425, "label": "false"}
+{"id": 3674, "label": "false"}
+{"id": 3764, "label": "false"}
+{"id": 1037, "label": "false"}
+{"id": 3595, "label": "false"}
+{"id": 1782, "label": "false"}
+{"id": 1017, "label": "false"}
+{"id": 1362, "label": "false"}
+{"id": 602, "label": "false"}
+{"id": 2788, "label": "false"}
+```

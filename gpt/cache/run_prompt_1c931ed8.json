@@ -1,0 +1,5 @@
+0.00033015
+0.0006603
+```jsonl
+{"id": 213, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a positive example because the verb 'abduct' indicates that people are being caused to move towards a location (Mexico), which fulfills the criteria for the caused-motion construction.", "label": "true"}
+```

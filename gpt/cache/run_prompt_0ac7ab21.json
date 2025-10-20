@@ -1,0 +1,4 @@
+0.00033772500000000004
+```jsonl
+{"id": 481, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because while 'vibrate' suggests movement, the action does not involve moving to a specific physical destination, as 'place' is more of a fixed state rather than a location. Therefore, the direct object 'itself' is not actually moving out of 'place' in a literal sense.", "label": "false"}
+```

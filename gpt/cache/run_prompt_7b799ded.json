@@ -1,0 +1,5 @@
+0.0057629
+0.0115258
+```
+{"id": 139, "sentence": "The man behind the counter paused for only a brief second before nodding Pate down the stairs , grabbing the rat and throwing it onto a pile of other rodents .", "reason": "The verb 'nod' typically describes a head movement rather than an action that causes a direct object (Pate) to move, even though the phrase 'down the stairs' is present. There's no clear indication that nodding is used in a causative way to physically move Pate.", "label": "false"}
+```

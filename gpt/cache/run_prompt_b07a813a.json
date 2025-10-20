@@ -1,0 +1,4 @@
+0.00029955
+```jsonl
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a negative example because squatting the bar onto the hooks is an action that requires the bar to move, but the sentence is phrased as an imagination or thought rather than a literal action causing the bar to actually move to a location.", "label": "false"}
+```

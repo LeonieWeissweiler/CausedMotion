@@ -1,0 +1,5 @@
+0.007532800000000001
+0.015065600000000002
+```
+{"id": "383", "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This sentence does not indicate a directional movement of the smoke. The phrase 'in class' functions as a location where the action takes place rather than specifying a destination towards which the smoke is moved. Thus, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.003399
+0.006798
+```
+{"id": 241, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned .", "reason": "This sentence does not describe a literal cause-motion construction. Although the verb 'stall' is used with 'Parliament' as the direct object, 'stalling' here refers to delaying or hindering proceedings rather than causing Parliament to physically move in a literal direction indicated by 'over demonetisation'.", "label": "false"}
+```

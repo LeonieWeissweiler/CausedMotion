@@ -1,0 +1,5 @@
+0.000342825
+0.00068565
+```jsonl
+{"id": 442, "sentence": "Second , just make a trench under him , dig under him so he falls into the trench , then close it up and let him wander his happy ass out of the trench you dug to get under him .", "reason": "This is a negative example because 'wander' implies a motion that is not directly caused by an agent acting on the direct object 'ass'; instead, it suggests a voluntary action of moving away from a location rather than a caused motion towards a destination.", "label": "false"}
+```

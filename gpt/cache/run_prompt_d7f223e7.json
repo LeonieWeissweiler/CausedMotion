@@ -1,0 +1,4 @@
+0.000325125
+```jsonl
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'death' is a state, not a physical location, and therefore the subject is not causing the direct object to move anywhere.", "label": false}
+```

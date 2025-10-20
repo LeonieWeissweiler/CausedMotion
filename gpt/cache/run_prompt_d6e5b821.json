@@ -1,0 +1,10 @@
+0.00393525
+0.0078705
+```json
+{
+  "id": 394,
+  "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .",
+  "reason": "This sentence is negative because the verb 'drool' in this context is used idiomatically to indicate excessive drooling during sleep rather than literally causing buckets to move in space. The buckets here do not represent objects being moved by the action, but rather a hyperbolic expression of the amount of drool produced.",
+  "label": "false"
+}
+```

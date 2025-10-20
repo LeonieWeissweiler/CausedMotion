@@ -1,0 +1,4 @@
+0.00033112499999999993
+```jsonl
+{"id": 451, "sentence": "They trickle them onto the market to their keep value high .", "reason": "This is a negative example because while the action suggests a movement, the direct object 'them' refers to items being introduced to the market, which does not specify movement to or from a specific physical location, but rather an action of placing.", "label": "false"}
+```

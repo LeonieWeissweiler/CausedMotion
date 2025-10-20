@@ -1,0 +1,9 @@
+0.00042104999999999996
+0.0008420999999999999
+```jsonl
+{"id": 208, "sentence": "The DPR wants to kidnap children and abduct them to another country .", "reason": "This is a positive example because the action of abducting indicates that the children are caused to move to another country.", "label": "true"}
+{"id": 145, "sentence": "He gasps and blushes a small smile on his face .", "reason": "This is a negative example because blushing a smile is not causing any movement; it describes an expression rather than a physical motion.", "label": "false"}
+{"id": 432, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because 'wire money' does not indicate a physical movement towards a destination; it refers to the process of transferring funds.", "label": "false"}
+{"id": 277, "sentence": "3 ) To size the image to the size of the screenshot , you have to do lame shit like first set the blank image 's size to 1x1 and then paste .", "reason": "This is a negative example because sizing an image is not a physical motion to a location; it describes changing dimensions, not movement.", "label": "false"}
+{"id": 341, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because 'elaborating more' is not a physical movement or direction; it refers to providing additional information, not motion.", "label": "false"}
+```

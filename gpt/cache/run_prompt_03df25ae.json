@@ -1,0 +1,5 @@
+0.004444
+0.008888
+```
+{"id": "191", "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because 'crumble' describes breaking apart the objects rather than causing them to move to a different location. The prepositional phrase 'under the tap' indicates where the action takes place rather than serving as a destination for motion.", "label": "false"}
+```

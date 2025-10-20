@@ -1,0 +1,5 @@
+0.00514525
+0.0102905
+```json
+{"id": 56, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "Although the use of 'react' as a transitive verb is unconventional, the sentence implies that he caused his face (the direct object) to move into the path of the ball, fulfilling the criteria of a literal, caused-motion construction.", "label": "true"}
+```

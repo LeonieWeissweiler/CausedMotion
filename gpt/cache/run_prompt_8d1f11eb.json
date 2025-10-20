@@ -1,0 +1,4 @@
+0.000297675
+```jsonl
+{"id": 119, "sentence": "Try dangling it on a string inside the PC case .", "reason": "This is a negative example because 'dangling' does not cause 'it' to move to a different location; instead, it implies that 'it' is suspended but not in motion towards a destination. The prepositional phrase 'on a string' describes the position rather than a movement.", "label": "false"}
+```

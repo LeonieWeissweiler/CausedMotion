@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 303, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This is a negative example because hypothesizing is not an action that causes bicycles or longboards to move; rather, it reflects a belief about a potential increase, which does not involve literal motion.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.0038621000000000003
+0.0077242000000000005
+```json
+{"id": 481, "sentence": "He nipped it in the bud", "reason": "This sentence uses the idiomatic expression 'nip it in the bud', which means to stop something before it develops, rather than causing literal physical movement of an object to a location. The bud isn't moving from one place to another, so it does not fit the literal caused-motion construction.", "label": "false"}
+```

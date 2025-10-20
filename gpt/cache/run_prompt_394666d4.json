@@ -1,0 +1,54 @@
+0.01648735
+0.0329747
+```
+{"id": "515", "sentence": "I encounter it in real life .", "reason": "The verb 'encounter' does not cause the direct object to move; it describes meeting in real life.", "label": "false"}
+{"id": "51", "sentence": "I hope you resume work on it !", "reason": "The verb 'resume' here refers to restarting work, not moving the direct object to a location.", "label": "false"}
+{"id": "288", "sentence": "Burned a hole in our pocket .", "reason": "The phrase 'burn a hole' is idiomatic and does not involve causing the hole to move spatially into the pocket.", "label": "false"}
+{"id": "307", "sentence": "Or even accompany her to the appointment .", "reason": "The verb 'accompany' indicates going together, not physically moving the direct object in the specified direction.", "label": "false"}
+{"id": "4", "sentence": "woke me from sleep ) .", "reason": "Although 'wake' changes a state, it does not transport the direct object in a literal spatial sense.", "label": "false"}
+{"id": "37", "sentence": "reintroduced more carbs into my diet .", "reason": "The verb 'reintroduce' here does not cause a literal movement; the diet is an abstract collection, not a destination in physical space.", "label": "false"}
+{"id": "316", "sentence": "it 's still a much better article than 90 % of the trash that floods the front page on a daily basis .", "reason": "Even though 'floods' can imply movement, in this context it is metaphorical information overload and not literal caused-motion.", "label": "false"}
+{"id": "564", "sentence": "Isolated myself in my room .", "reason": "The verb 'isolate' does not involve moving an object to a specified location in a literal, physical manner.", "label": "false"}
+{"id": "153", "sentence": "Personalize it to your liking .", "reason": "The action of personalizing does not involve causing the direct object to move from one place to another.", "label": "false"}
+{"id": "423", "sentence": "Honor him in any way .", "reason": "The verb 'honor' does not involve a physical motion of the direct object.", "label": "false"}
+{"id": "202", "sentence": "I hack people to death .", "reason": "The verb 'hack' here describes an act of violence and does not involve physically moving the object.", "label": "false"}
+{"id": "361", "sentence": "Cast it on turn 2 .", "reason": "Although 'cast' can mean 'throw', in this context (likely a game instruction) it does not indicate a literal movement of the object through space as specified by a spatial preposition.", "label": "false"}
+{"id": "492", "sentence": "He specifies it on page 9 .", "reason": "The verb 'specify' is about providing details rather than moving the direct object to a location.", "label": "false"}
+{"id": "345", "sentence": "Limit it to 50 people .", "reason": "There is no literal spatial movement implied by 'limit'; it sets a numerical boundary.", "label": "false"}
+{"id": "609", "sentence": "Clear it in 3 minutes .", "reason": "The verb 'clear' in this context means to remove or finish, not to cause the direct object to physically relocate.", "label": "false"}
+{"id": "133", "sentence": "Flavor it in any way you want .", "reason": "The verb 'flavor' is about adding taste and does not involve moving the direct object spatially.", "label": "false"}
+{"id": "522", "sentence": "Then boast it on the Internet", "reason": "The verb 'boast' involves speaking or showing off, not causing an object to move towards a location.", "label": "false"}
+{"id": "267", "sentence": "Stretch it to the limit .", "reason": "The verb 'stretch' here describes extending something but not moving it from one location to another as required by the caused-motion construction.", "label": "false"}
+{"id": "289", "sentence": "He hunts them in the wild", "reason": "While 'hunt' involves pursuit, the verb does not cause its object to move in a specified direction; the prey moves on its own.", "label": "false"}
+{"id": "298", "sentence": "Climb the rocks on the side and with a running start hop to it", "reason": "The provided analysis focuses on 'climb the rocks on the side', where the rocks are not moved by the agent; hence, it does not match the caused-motion construction.", "label": "false"}
+{"id": "577", "sentence": "He waived his right to a trial .", "reason": "The verb 'waive' implies giving up a right rather than moving an object to a new location.", "label": "false"}
+{"id": "335", "sentence": "Notice the guy in the background .", "reason": "The verb 'notice' involves perception rather than causing physical movement of the direct object.", "label": "false"}
+{"id": "317", "sentence": "Tripping balls on acid .", "reason": "Though 'trip' can mean to cause someone to stumble, in this idiomatic usage 'tripping balls' refers to hallucination rather than a literal object being moved.", "label": "false"}
+{"id": "20", "sentence": "Plot it on a graph .", "reason": "The verb 'plot' here relates to representing data on a graph, not moving a physical object to a new location.", "label": "false"}
+{"id": "456", "sentence": "He 's not gon na forgo it on no account .", "reason": "The verb 'forgo' means to abstain from or do without something, without any movement of an object.", "label": "false"}
+{"id": "526", "sentence": "you do nt warrant a response from me", "reason": "The verb 'warrant' is used in the sense of justifying, not causing the direct object to move spatially.", "label": "false"}
+{"id": "450", "sentence": "So bust him on it .", "reason": "The verb 'bust' in this context is ambiguous and does not clearly indicate causing the direct object to move in a literal spatial sense.", "label": "false"}
+{"id": "291", "sentence": "Fit it in my mouth .", "reason": "The verb 'fit' here implies the agent causes the object to be placed (i.e., moved) into the mouth, matching the literal caused-motion construction.", "label": "true"}
+{"id": "451", "sentence": "Implicate you in crimes .", "reason": "The verb 'implicate' involves associating someone with crimes rather than causing any physical movement.", "label": "false"}
+{"id": "397", "sentence": "PM Modi in Vietnam will meet President Tran Dai Quang to deepen ties in key areas of defence , security and trade , oil exploration , solar energy and some other sectors .", "reason": "The verb 'deepen' is used metaphorically to mean strengthening relationships, not causing a literal movement.", "label": "false"}
+{"id": "120", "sentence": "Or distort it to the point of meaninglessness .", "reason": "The verb 'distort' here means to change or alter, not to cause a literal object to move to a new space.", "label": "false"}
+{"id": "434", "sentence": "She dips a toe into the water .", "reason": "The action 'dip' causes the toe (the direct object) to move into the water, fulfilling the criteria for a literal caused-motion construction.", "label": "true"}
+{"id": "304", "sentence": "They benefit themselves at the expense of others .", "reason": "The verb 'benefit' describes gaining an advantage and does not involve moving an object from one location to another.", "label": "false"}
+{"id": "481", "sentence": "so I exclude it from my list )", "reason": "The verb 'exclude' is about leaving something out of a group or set and does not involve causing physical motion.", "label": "false"}
+{"id": "631", "sentence": "You interpret it in a way .", "reason": "The verb 'interpret' relates to understanding or explaining and does not cause literal movement of the object.", "label": "false"}
+{"id": "41", "sentence": "Only 1 card peaks my interest at this time .", "reason": "The verb 'peak' here (likely meant as 'piques') concerns arousing interest, not causing any literal movement.", "label": "false"}
+{"id": "260", "sentence": "I implore you on behalf of Christ , be reconciled to God .", "reason": "The verb 'implore' is a plea and does not involve a literal movement of the direct object in space.", "label": "false"}
+{"id": "402", "sentence": "I detail cars on the side .", "reason": "The verb 'detail' involves cleaning or describing but does not indicate moving a car to a different location.", "label": "false"}
+{"id": "597", "sentence": "I mention it in my post", "reason": "The verb 'mention' is to refer to something verbally, not to move an object.", "label": "false"}
+{"id": "506", "sentence": "I chose it in the first place .", "reason": "The verb 'choose' involves selection rather than causing the object to be moved to a location.", "label": "false"}
+{"id": "530", "sentence": "Amazes me to this day", "reason": "The verb 'amaze' implies causing wonder, not physical movement of the object.", "label": "false"}
+{"id": "244", "sentence": "Me and the gf christened the new apartment on Friday .", "reason": "The verb 'christen' refers to naming and does not cause the apartment to be moved, even though a date is mentioned.", "label": "false"}
+{"id": "299", "sentence": "Compare yourself to others .", "reason": "The verb 'compare' involves evaluating similarities or differences, not moving an object.", "label": "false"}
+{"id": "378", "sentence": "Printing it in a core set ...", "reason": "The verb 'print' means to produce a printed version, not to cause the direct object to move spatially.", "label": "false"}
+{"id": "349", "sentence": "I did approve it in the first place ...", "reason": "The verb 'approve' concerns giving consent and does not involve transferring the direct object to a location.", "label": "false"}
+{"id": "160", "sentence": "So they redistribute wealth from the rich to the poor ?", "reason": "Although 'redistribute' implies a transfer, the wealth here is an abstract concept rather than a physical object moving through space.", "label": "false"}
+{"id": "508", "sentence": "Stir it into your water .", "reason": "The verb 'stir' causes the direct object to be moved and mixed into the water, fitting the literal caused-motion construction.", "label": "true"}
+{"id": "277", "sentence": "Figure that into the equation .", "reason": "The verb 'figure' means to incorporate or account for, not to physically move the direct object into a space.", "label": "false"}
+{"id": "588", "sentence": "Paint it on walls .", "reason": "The verb 'paint' involves applying a substance rather than moving an object to a physical location.", "label": "false"}
+{"id": "491", "sentence": "Ill specify that in the post", "reason": "The verb 'specify' is about giving details and does not cause the direct object to move from one place to another.", "label": "false"}
+```

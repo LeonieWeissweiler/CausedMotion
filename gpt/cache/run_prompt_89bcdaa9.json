@@ -1,0 +1,4 @@
+0.00032324999999999997
+```jsonl
+{"id": 11, "sentence": "It has pitched me into this depression .", "reason": "This is a negative example because depression is a state, not a physical location, so the subject here didn't actually cause me to move anywhere.", "label": "false"}
+```

@@ -1,0 +1,13 @@
+0.000498375
+```jsonl
+{"id": 486, "sentence": "To be fair to me I just burped beer out of my nose .", "reason": "This is a positive example because the act of burping caused the beer to move out of the nose.", "label": "true"}
+{"id": 149, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a positive example because stomping the cleat onto their face implies that the cleat is causing a motion or impact onto the face.", "label": "true"}
+{"id": 210, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "This is a negative example because standardizing implies making changes but does not involve the motion of an object in a physical sense.", "label": "false"}
+{"id": 188, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "This is a negative example because crumbling cookies over ice cream describes an arrangement rather than causing the cookies to move to a new location.", "label": "false"}
+{"id": 391, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a negative example because 'dribbling himself' does not imply a physical motion towards a location; it suggests a state of being in trouble.", "label": "false"}
+{"id": 407, "sentence": "The worst thing is Cruz is drooling hate at this conference and people are commenting on Carson .", "reason": "This is a negative example because drooling hate is a figurative expression and does not convey actual motion of an object.", "label": "false"}
+{"id": 208, "sentence": "They likely wo n't unless the console release massively invigorates interest in this game .", "reason": "This is a negative example because invigorating interest does not involve any physical movement of an object; it's an abstract concept.", "label": "false"}
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because chipping a tooth does not imply motion towards a location.", "label": "false"}
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "This is a positive example because pitching the object onto the cake indicates a clear motion of 'it' landing on the cake.", "label": "true"}
+{"id": 55, "sentence": "I believe they foraged it into extinction .", "reason": "This is a negative example because to forage it into extinction does not imply a physical motion of an object traveling to a location.", "label": "false"}
+```

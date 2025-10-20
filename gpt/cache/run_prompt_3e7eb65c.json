@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 114, "sentence": "I started by priming it in black .", "reason": "This is a negative example because the act of priming refers to applying paint or primer to an object, but 'in black' does not indicate a movement to a location; rather, it describes the color being applied without suggesting the object is moving.", "label": "false"}
+```

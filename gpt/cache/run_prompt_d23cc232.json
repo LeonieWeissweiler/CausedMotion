@@ -1,0 +1,4 @@
+0.00029482499999999997
+```jsonl
+{"id": 92, "sentence": "Also flushing the toilet on an airplane .", "reason": "This is a negative example because flushing the toilet does not cause the toilet itself to move in a physical space; it's an action that involves the mechanical operation of the toilet, not a literal motion of the toilet. The prepositional phrase indicates location rather than movement.", "label": "false"}
+```

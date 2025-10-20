@@ -1,0 +1,54 @@
+0.0270226
+0.0540452
+```
+{"id": "482", "label": "true", "reason": "The sentence describes the phone causing itself to move off of the table through its vibration, which fits the caused-motion construction."}
+{"id": "492", "label": "false", "reason": "‘Wiring money’ is a metaphorical financial transfer, not a literal physical movement from one location to another."}
+{"id": "172", "label": "false", "reason": "‘Chug it on the spot’ indicates rapid drinking at a fixed location rather than moving the object from one place to another."}
+{"id": "390", "label": "true", "reason": "The verb ‘witch’ is used to cause the direct object (us) to be moved off the island, fitting the caused-motion pattern."}
+{"id": "110", "label": "false", "reason": "‘Flout the law in unprecedented ways’ modifies manner and is abstract; it does not involve physically moving the law."}
+{"id": "79", "label": "false", "reason": "Although ‘squat’ appears, here it is used in a non-standard, figurative way rather than causing a literal movement of an object."}
+{"id": "466", "label": "false", "reason": "‘Legislated them out of existence’ is metaphorical and deals with abstract existence rather than a literal physical movement."}
+{"id": "174", "label": "false", "reason": "Chugging beers at a party refers to drinking behavior and does not involve moving the beers from one location to another."}
+{"id": "485", "label": "true", "reason": "‘Blast them out of the sky’ clearly depicts an agent causing the object to be propelled away from its original location."}
+{"id": "357", "label": "false", "reason": "The verb ‘partner’ here describes a relationship or collaboration in defense, not a physical motion of the object."}
+{"id": "81", "label": "false", "reason": "In this context, ‘squatting low bar’ is part of a weightlifting exercise and does not entail causing the bar to move to a new location."}
+{"id": "412", "label": "true", "reason": "‘Spiral some climbing rope across the front’ describes arranging the rope so that it moves in a spiral path across a destination."}
+{"id": "388", "label": "true", "reason": "Burping coke through the nose causes the substance (coke) to move along the pathway (through the nose), fitting the construction."}
+{"id": "3", "label": "false", "reason": "‘Staring me down a street’ is an idiomatic expression and does not indicate a literal movement of the direct object along a specified path."}
+{"id": "445", "label": "true", "reason": "Trickling water into his mouth clearly causes the water to move in a physical and literal manner into a destination."}
+{"id": "414", "label": "true", "reason": "Spiraling the tongue over someone's nipples is a literal description of moving the tongue along a specified path."}
+{"id": "142", "label": "true", "reason": "‘Stomped them into the ground’ directly fits the construct by describing an action that causes the objects to be driven into a destination."}
+{"id": "301", "label": "false", "reason": "Constraining oneself to a genre is metaphorical in nature and does not involve physically moving an object from one location to another."}
+{"id": "229", "label": "false", "reason": "Although it mentions ‘raining goldfish’, the process is described as a dream and lacks an agent causing literal movement along a path."}
+{"id": "112", "label": "true", "reason": "Using a crane to move a grand piano to upper floors is a literal example of causing an object to be moved to a destination."}
+{"id": "214", "label": "true", "reason": "Abducting children in a van describes a forcible moving of the child from one place to another and thus fits the construction."}
+{"id": "488", "label": "true", "reason": "The construction ‘drool the beer out of your mouth’ implies causing the beer to leave the mouth and move onto the shirt, following a literal motion."}
+{"id": "359", "label": "false", "reason": "Weeping tears at the end describes an emotional reaction and the prepositional phrase indicates time, not a spatial movement."}
+{"id": "332", "label": "false", "reason": "Stationing troops refers to positioning or assigning them, not actively moving the direct object along a spatial path."}
+{"id": "366", "label": "false", "reason": "Meditating oneself into a trance is a metaphorical or mental state transition rather than a literal physical movement."}
+{"id": "101", "label": "true", "reason": "Marching (and rounding up) implies physically moving people (even though unpleasantly) through a specific location."}
+{"id": "287", "label": "false", "reason": "Embroidering a flower over something is about decorative placement rather than causing the flower to move along a spatial path."}
+{"id": "13", "label": "true", "reason": "Pitching something off a cliff is a clear instance where an object is thrown away from its original location."}
+{"id": "308", "label": "false", "reason": "Coding them into the game refers to inserting data rather than physically moving an object through space."}
+{"id": "258", "label": "false", "reason": "Certifying you in your state is about meeting standards or qualifications rather than causing physical motion."}
+{"id": "119", "label": "true", "reason": "Dangling something on a string involves suspending an object so that it moves (swings) under the influence of gravity."}
+{"id": "111", "label": "true", "reason": "Craning it into place implies using a crane to actively move an object into a designated location."}
+{"id": "47", "label": "false", "reason": "‘Bubble them at the right time’ uses a prepositional phrase that indicates timing rather than a literal spatial destination."}
+{"id": "15", "label": "false", "reason": "Although ‘wander’ indicates movement, in this sentence the direct object is mis-assigned and it does not describe causing an object to move along a path."}
+{"id": "16", "label": "false", "reason": "The use of ‘wander’ with ‘butt’ in this context is non-standard and does not clearly indicate a controlled, literal movement to a destination."}
+{"id": "216", "label": "true", "reason": "Abducting someone into a van is a clear example of a caused-motion construction where the subject is forcibly moved into a location."}
+{"id": "302", "label": "false", "reason": "Deriving pleasure from something is an abstract, non-physical relation and does not involve literal motion along a spatial path."}
+{"id": "44", "label": "true", "reason": "Bubbling air through something describes causing air to move through an object in a literal physical manner."}
+{"id": "279", "label": "false", "reason": "Cheerleading us into war is metaphorical; ‘war’ is an abstract result rather than a literal spatial destination."}
+{"id": "456", "label": "true", "reason": "Bubbling CO2 out of the airlock describes a physical expulsion of gas from one location to another."}
+{"id": "498", "label": "false", "reason": "Nipping someone’s face does not imply that the face is being moved along a spatial path; it is an act of biting rather than causing movement."}
+{"id": "346", "label": "false", "reason": "Centering yourself in the moment is a figurative, mental exercise rather than a literal physical movement into a location."}
+{"id": "52", "label": "false", "reason": "Inclining someone to different behavior is metaphorical and refers to predisposition rather than any literal spatial movement."}
+{"id": "377", "label": "true", "reason": "Blasting people off ledges clearly involves causing the objects (people) to be propelled from one physical location to another."}
+{"id": "71", "label": "false", "reason": "‘Rot my brain through my eyeballs’ is a figurative expression and does not describe a literal physical movement of the brain."}
+{"id": "114", "label": "false", "reason": "Priming it in black refers to applying a coat of primer and does not involve moving the object from one location to another."}
+{"id": "125", "label": "false", "reason": "Wailing it on the guitar refers to performing and playing, not causing the direct object to move along a spatial path."}
+{"id": "140", "label": "false", "reason": "Nodding one’s head within a time span describes a temporal measurement and does not specify a spatial destination of movement."}
+{"id": "379", "label": "true", "reason": "Hospitalizing oneself ‘into a mental hospital’ fits the construction since it implies being moved (or taken) into a specific location."}
+{"id": "12", "label": "false", "reason": "Pitching it from that angle specifies a manner or starting point rather than a destination to which the object is moved."}
+```

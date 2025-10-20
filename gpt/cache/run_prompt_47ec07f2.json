@@ -1,0 +1,4 @@
+0.000334575
+```jsonl
+{"id": 497, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a negative example because although the sentence suggests a potential movement of the fins, the phrasing 'off of' indicates removal rather than movement to a specific destination; the fins are not moving to a location, they are implied to be detached.", "label": "false"}
+```

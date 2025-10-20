@@ -1,0 +1,5 @@
+0.00033397499999999997
+0.0006679499999999999
+```jsonl
+{"id": 41, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because while the verb 'chat' suggests conversation, it does not involve the physical or literal movement of the direct object 'ears'. The phrase 'off those red guys' conveys a figurative expression rather than a physical motion to a destination.", "label": false}
+```

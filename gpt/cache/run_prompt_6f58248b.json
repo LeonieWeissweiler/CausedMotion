@@ -1,0 +1,8 @@
+0.000399825
+```jsonl
+{"id": 421, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a negative example because the act of chipping does not cause 'it' to move down the middle as a physical motion, it's more about the direction of the action rather than an actual movement to a destination.", "label": "false"}
+{"id": 158, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because gossiping does not involve physical movement of the direct object 'it' to a location; rather, it's about the act of sharing information.", "label": "false"}
+{"id": 315, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "This is a negative example because while 'shocked' can suggest a direction, it does not involve the physical movement of 'I', rather it describes an emotional impact.", "label": "false"}
+{"id": 38, "sentence": "I dunno , I 'd certainly like to bewitch that cute girl from the office downstairs .", "reason": "This is a negative example because to bewitch does not involve causing someone to move anywhere; it denotes an enchantment or influence rather than physical motion.", "label": "false"}
+{"id": 244, "sentence": "I can club you over the head .", "reason": "This is a positive example because the verb 'club' indicates a form of action that implies movement towards a location (the head), which suggests that 'you' would be physically moved as a consequence of that action.", "label": "true"}
+```

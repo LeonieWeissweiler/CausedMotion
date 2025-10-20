@@ -1,0 +1,4 @@
+0.00032654999999999994
+```jsonl
+{"id": 113, "sentence": "He just has to crane his neck at the right angle .", "reason": "This is a negative example because the neck is not moving to a location; rather, it is changing position to meet a specific angle without a literal motion toward a destination.", "label": "false"}
+```

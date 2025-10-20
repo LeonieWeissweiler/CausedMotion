@@ -1,0 +1,5 @@
+0.0003351
+0.0006702
+```jsonl
+{"id": 413, "sentence": "Cop said he had to inventory everything in my car before he had it towed because I was driving an unregistered vehicle without a license .", "reason": "This is a negative example because 'inventory' does not describe a motion of the direct object 'everything' into the location 'car'. Instead, it implies a process of recording items without indicating physical movement.", "label": "false"}
+```

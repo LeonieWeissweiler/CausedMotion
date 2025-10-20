@@ -1,0 +1,5 @@
+0.00320155
+0.0064031
+```
+{"id": 170, "sentence": "See this article   & gt ; In a 26 - page affidavit , Minton elaborated on his earlier testimony in the case , arguing that Tampa attorney Ken Dandar asked him to lie , drew up false court records for him to sign and urged him to generate bad publicity for Scientology to prejudice potential jurors in the McPherson wrongful death case .", "reason": "This sentence does not depict a literal caused-motion construction. The verb 'prejudice' is used metaphorically to mean influencing or biasing jurors rather than causing them to physically move from one place to another, and the prepositional phrase 'in the case' does not specify a literal destination.", "label": "false"}
+```

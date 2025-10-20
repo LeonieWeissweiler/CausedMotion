@@ -1,0 +1,5 @@
+0.0035695000000000006
+0.007139000000000001
+```
+{"id": 490, "sentence": "I used to chip ice out of a grocery store freezer and change broken fan blades.", "reason": "This is a positive example because the act of chipping ice causes the ice (the direct object) to be moved out of the freezer (the specified destination), fulfilling the criteria for a literal caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,8 @@
+0.000374325
+```jsonl
+{"id": 439, "sentence": "I wired it to you .", "reason": "This is a negative example because 'to you' indicates a recipient rather than a physical destination where 'it' is moved.", "label": "false"}
+{"id": 11, "sentence": "It has pitched me into this depression .", "reason": "This is a negative example because 'depression' is a state, not a physical location that 'I' is being moved to.", "label": "false"}
+{"id": 6, "sentence": "I pitch them in the trash .", "reason": "This is a positive example because 'them' is being physically moved to the location specified by 'in the trash'.", "label": "true"}
+{"id": 398, "sentence": "Dribbling the ball towards the basket , he gives her a slight shrug before shooting the ball from past the arc and watching it bounce off the backboard to go in .", "reason": "This is a positive example because the ball is being moved towards the basket as described by the prepositional phrase.", "label": "true"}
+{"id": 254, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because 'at the Halloween party' suggests a location of the food rather than indicating movement.", "label": "false"}
+```

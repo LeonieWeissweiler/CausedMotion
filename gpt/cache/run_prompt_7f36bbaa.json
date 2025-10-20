@@ -1,0 +1,4 @@
+0.000289575
+```jsonl
+{"id": 91, "sentence": "You ca n't just flush it into the sewers .", "reason": "This is a positive example because the action of flushing causes the object 'it' to move into the sewers, indicating a literal movement in a specified direction.", "label": "true"}
+```

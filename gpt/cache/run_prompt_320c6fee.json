@@ -1,0 +1,4 @@
+0.00032797500000000004
+```jsonl
+{"id": 300, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because 'to your liking' does not represent a physical location or direction; it refers to a state of satisfaction rather than movement to or from a place.", "label": "false"}
+```

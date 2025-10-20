@@ -1,0 +1,5 @@
+0.00032662499999999993
+0.0006532499999999999
+```jsonl
+{"id": 493, "sentence": "I think auto rifles were just overshadowing it at the time .", "reason": "This is a negative example because overshadowing does not indicate physical movement. 'It' is not moving to a location, it is simply being compared to auto rifles.", "label": "false"}
+```

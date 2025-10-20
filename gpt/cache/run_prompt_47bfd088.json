@@ -1,0 +1,53 @@
+0.017336550000000003
+0.034673100000000005
+```
+{"id": 316, "label": "false", "reason": "The verb 'shriek' describes a sound, not an action causing the object (insults) to move in a physical direction."}
+{"id": 321, "label": "false", "reason": "The verb 'bewilder' does not indicate an agent causing a literal movement of its direct object."}
+{"id": 424, "label": "false", "reason": "Injuring someone does not involve causing an object to move along a spatial path; it refers to causing harm."}
+{"id": 150, "label": "false", "reason": "The action 'snooze' does not cause the direct object to physically move; it describes an action that occurs during sleep."}
+{"id": 282, "label": "false", "reason": "Crocheting into something alters the state or form rather than causing the object to move through space."}
+{"id": 40, "label": "false", "reason": "‘Disband’ refers to breaking up or dissolving a group, not moving an object along a spatial path."}
+{"id": 193, "label": "false", "reason": "Fading something 'into the background' is a metaphorical transition in appearance, not a literal caused-motion."}
+{"id": 472, "label": "true", "reason": "The agent’s act of pushing and sprawling clearly causes the direct object (me) to move physically across the floor."}
+{"id": 498, "label": "false", "reason": "Dwindling something to nothing describes a reduction or decay rather than causing a physical movement."}
+{"id": 63, "label": "false", "reason": "Persecuting people does not involve causing them to physically move in a particular direction."}
+{"id": 274, "label": "false", "reason": "Charring on the grill is a cooking process and does not involve causing an object to move along a path."}
+{"id": 470, "label": "false", "reason": "Blacking something out of memory is a mental or metaphorical act, not one of physical motion."}
+{"id": 44, "label": "false", "reason": "Stationing troops involves positioning rather than moving an object through space in a caused-motion sense."}
+{"id": 270, "label": "false", "reason": "Caking makeup on faces is an application process and does not cause the direct object to physically move."}
+{"id": 352, "label": "false", "reason": "Exfoliating the skin does not result in a physical movement of the skin in the direction indicated."}
+{"id": 367, "label": "false", "reason": "Palpitating nerves refers to an involuntary beating and does not imply an agent causing a deliberate motion."}
+{"id": 99, "label": "false", "reason": "Co-opting something into a concept is metaphorical and does not describe physical movement."}
+{"id": 389, "label": "false", "reason": "Aerating in the mouth describes mixing or circulating air but does not depict movement of the direct object by an agent."}
+{"id": 94, "label": "false", "reason": "Partnering in midfield is a positional or functional association rather than a caused physical motion."}
+{"id": 542, "label": "false", "reason": "Lapsing something into a time period is a temporal transition, not a literal movement through space."}
+{"id": 344, "label": "false", "reason": "Panting targets on backs is a figurative expression and does not involve causing a direct object to move along a directed path."}
+{"id": 220, "label": "false", "reason": "Climaxing oneself into a ditch is a non-standard and likely metaphorical use, not clearly a caused-motion construction."}
+{"id": 159, "label": "false", "reason": "Intervening in a conflict does not involve physically moving the direct object in a spatial direction."}
+{"id": 528, "label": "false", "reason": "Awakening someone from slumber is about changing state rather than causing a physical movement from one location to another."}
+{"id": 348, "label": "false", "reason": "Crawling 'my way to the top' uses 'crawl' in a metaphorical sense and the direct object 'way' is not being moved."}
+{"id": 540, "label": "false", "reason": "Marginalizing someone pertains to social positioning or status rather than moving an entity along a physical path."}
+{"id": 163, "label": "false", "reason": "Tethering an object to a phone establishes a connection rather than causing the object to move through space."}
+{"id": 6, "label": "false", "reason": "Segmenting people into groups is a categorization, not a physical movement of the direct object."}
+{"id": 284, "label": "true", "reason": "Tumbling a coin into another wallet clearly involves causing the object (coin) to move physically into a new location."}
+{"id": 459, "label": "false", "reason": "Clamoring 'them into frenzies' is a metaphorical usage; it does not involve a literal, physical movement of an object."}
+{"id": 225, "label": "false", "reason": "Wriggling one's way out of something is a metaphor for escaping, not an instance of an agent causing an object to move in the designated construction."}
+{"id": 429, "label": "false", "reason": "Staggering someone in hits describes a state induced by impacts rather than explicitly causing a direct object to move along a defined path."}
+{"id": 203, "label": "false", "reason": "Gulping air from the surface is an ingestion action and does not fit the caused-motion pattern of moving the direct object along a spatial path."}
+{"id": 27, "label": "false", "reason": "Shocking 'the hell' out of someone uses figurative language and does not depict a physical movement of an object."}
+{"id": 517, "label": "false", "reason": "Shading eyes from the sun is about blocking light, not causing the direct object (eye) to move."}
+{"id": 238, "label": "false", "reason": "Frolicking a dent into a car is an odd, non-standard usage and does not clearly involve causing physical motion in the intended sense."}
+{"id": 223, "label": "false", "reason": "Cascading one into another describes a sequence of failures in a figurative sense, not a literal movement of a direct object by an agent."}
+{"id": 95, "label": "false", "reason": "Partnering someone at the back refers to a positional role rather than causing the direct object to move physically."}
+{"id": 30, "label": "false", "reason": "Emigrating Scotland to Canada is a misuse of the verb with a non-literal subject and does not describe an agent causing movement in a physical, caused-motion sense."}
+{"id": 32, "label": "false", "reason": "Vibrating air is a description of a physical phenomenon, but it does not involve an agent causing the direct object to move along a specific direction."}
+{"id": 432, "label": "false", "reason": "Brainstorming solutions is a mental activity and does not involve a literal, directed movement of the direct object."}
+{"id": 89, "label": "false", "reason": "Elaborating something in detail is explanatory and does not involve causing a physical motion."}
+{"id": 104, "label": "false", "reason": "Retreating someone to safety might suggest movement, but the usage here is more about repositioning for safety rather than an agent causing the direct object to physically move in a caused-motion construction."}
+{"id": 142, "label": "false", "reason": "Magnifying something in one's mind is a mental process and does not result in physical movement of the direct object."}
+{"id": 228, "label": "false", "reason": "Writhing an argument on a reddit post is a metaphorical use where the verb does not cause a literal, physical motion of the argument."}
+{"id": 250, "label": "false", "reason": "Clinging onto nostalgia is a figurative expression and does not involve physically moving the direct object."}
+{"id": 281, "label": "false", "reason": "Crocheting something 'in a round' is about the method of creation rather than causing the direct object to move along a spatial path."}
+{"id": 25, "label": "false", "reason": "Inferring something in a way does not involve causing the direct object to move physically."}
+{"id": 114, "label": "false", "reason": "Hinging them from the board refers to attaching items so that they can rotate; it is about fixed attachment rather than causing controlled movement along the specified path."}
+```

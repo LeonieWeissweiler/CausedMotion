@@ -1,0 +1,5 @@
+0.0031174000000000006
+0.006234800000000001
+```
+{"id": 437, "sentence": "She slides it into her own pocket.", "reason": "This is a positive example because the agent 'she' causes the object 'it' to literally move into the pocket, which is a physical movement in the direction specified by the prepositional phrase.", "label": "true"}
+```

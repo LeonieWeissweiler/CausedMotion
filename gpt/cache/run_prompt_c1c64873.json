@@ -1,0 +1,4 @@
+0.00032527500000000003
+```jsonl
+{"id": 175, "sentence": "The professor actually chugs it down our throats.", "reason": "This is a positive example because the act of chugging implies that the liquid (it) is being caused to move down into the throats.", "label": "true"}
+```

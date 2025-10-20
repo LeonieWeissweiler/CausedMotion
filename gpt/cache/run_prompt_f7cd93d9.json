@@ -1,0 +1,5 @@
+0.00346115
+0.0069223
+```json
+{"id": 202, "sentence": "Worst case scenario , he absolutely needs to get rid of it , he can always jettison it from his ship while in Slipspace .", "reason": "This sentence is a positive example because 'jettison' causes the object 'it' to be thrown out from the ship, resulting in a literal movement as specified by the prepositional phrase.", "label": "true"}
+```

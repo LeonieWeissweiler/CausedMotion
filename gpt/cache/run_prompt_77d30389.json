@@ -1,0 +1,4 @@
+0.00032549999999999994
+```jsonl
+{"id": 311, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because while people can be polarized into groups, the motion described is metaphorical and not a literal physical movement into a camp.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033555
+0.0006711
+```jsonl
+{"id": 205, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "This is a negative example because the prepositional phrase 'in a van' does not indicate a direction of movement; rather, it is specifying the vehicle in which the action of abducting is intended to take place. The children themselves are not described as moving in this context.", "label": "false"}
+```

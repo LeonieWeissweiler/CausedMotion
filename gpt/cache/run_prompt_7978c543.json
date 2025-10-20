@@ -1,0 +1,5 @@
+0.00032984999999999997
+0.0006596999999999999
+```jsonl
+{"id": 249, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because the act of certifying does not involve moving the direct object 'you' to a physical location; it refers to the process of recognizing or validating qualifications or credentials, which is not a motion.", "label": "false"}
+```

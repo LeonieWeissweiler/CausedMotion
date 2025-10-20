@@ -1,0 +1,5 @@
+0.00033052499999999997
+0.0006610499999999999
+```jsonl
+{"id": 172, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example because externalizing costs does not involve the physical movement of the direct object 'cost' towards the 'taxpayer'; instead, it refers to the idea or action of shifting responsibility, which is not a literal motion.", "label": false}
+```

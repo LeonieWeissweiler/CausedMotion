@@ -1,0 +1,5 @@
+0.0029815500000000003
+0.005963100000000001
+```
+{"id": 435, "sentence": "Federal law does not supersede state law in most cases .", "reason": "This sentence does not describe any agent causing an object to physically move. The verb 'supersede' here is used in a legal or hierarchical sense rather than describing literal movement.", "label": "false"}
+```

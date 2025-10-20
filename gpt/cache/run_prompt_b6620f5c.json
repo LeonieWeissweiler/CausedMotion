@@ -1,0 +1,54 @@
+0.0146399
+0.0292798
+```
+{"id": 536, "label": "false", "reason": "Although 'compel' suggests causing someone to act, the prepositional phrase 'into any positive action' is abstract and not a literal spatial movement of an object."}
+{"id": 288, "label": "false", "reason": "The phrase 'sucking money from you' is metaphorical; money isn’t physically moved along a literal path."}
+{"id": 318, "label": "false", "reason": "Embedding videos from sites is about incorporation of content, not causing any literal motion of an object."}
+{"id": 458, "label": "true", "reason": "The loud hit causes the pictures to physically rattle on the wall, which is a literal movement in the specified direction."}
+{"id": 4, "label": "true", "reason": "The verb 'vanish' is used here to indicate moving the objects into your hand, treating it as a physical relocation (as in a card game context), which fits the caused-motion construction."}
+{"id": 37, "label": "false", "reason": "The phrase 'talk me out of it' is an idiomatic expression aimed at persuasion rather than physically moving an object."}
+{"id": 384, "label": "false", "reason": "The command 'TRUST me on this' does not involve any literal movement of an object; it's purely abstract."}
+{"id": 471, "label": "true", "reason": "The sentence directs that cards are returned from the graveyard to the hand, implying a literal spatial relocation of the cards."}
+{"id": 579, "label": "false", "reason": "Crying oneself to sleep is a figurative expression about an emotional state, not about causing literal physical movement."}
+{"id": 153, "label": "false", "reason": "Betting items from an inventory refers to a transactional or game action rather than causing a physical object to move."}
+{"id": 330, "label": "false", "reason": "Postponing an event does not involve causing any physical motion; it's about time management."}
+{"id": 343, "label": "false", "reason": "The phrase 'roots itself into the ground' describes a natural growing process rather than an agent causing literal movement in a directional sense."}
+{"id": 789, "label": "false", "reason": "Commencing a journey into a topic refers to initiating a discussion or exploration, not causing a physical movement of an object."}
+{"id": 202, "label": "false", "reason": "Succeeding someone to a throne is a metaphor for inheritance or succession rather than a literal physical motion."}
+{"id": 568, "label": "false", "reason": "Dating someone 'the shit out of you' is an idiomatic expression and does not involve causing literal movement of an object."}
+{"id": 122, "label": "false", "reason": "Failing someone to a certain point is a metaphorical expression, not indicative of an agent causing literal physical motion."}
+{"id": 509, "label": "false", "reason": "Folding something 'in half' changes its shape, but it does not involve moving the object from one place to another along a trajectory."}
+{"id": 366, "label": "false", "reason": "Deeming something 'on the same level' is an evaluative, abstract act, not a literal caused-motion of a physical object."}
+{"id": 342, "label": "false", "reason": "While 'root you out of your prejudiced keep' uses a directional phrase, it is a figurative expression for expulsion rather than a literal physical movement."}
+{"id": 755, "label": "false", "reason": "Instructing someone 'on the peeing way' does not involve causing a physical object to move, but rather a manner of behavior."}
+{"id": 133, "label": "false", "reason": "Entitling one person over another is a metaphorical, social ranking action and not a literal caused-motion construction."}
+{"id": 662, "label": "false", "reason": "Freezing something is about changing its state rather than causing it to move along a literal path."}
+{"id": 267, "label": "false", "reason": "Continuing something 'to this day' conveys temporal extension with no implication of physical movement."}
+{"id": 289, "label": "false", "reason": "Beginning work on something is an initiation of an activity, not a spatial relocation of an object."}
+{"id": 298, "label": "false", "reason": "Electing someone from a party is a non-literal, political action and does not denote literal physical movement."}
+{"id": 336, "label": "false", "reason": "Declining friend requests is an abstract decision process rather than an act of causing physical movement."}
+{"id": 717, "label": "false", "reason": "Obeying the law 'on my road' does not imply that the law (or any object) is being physically moved."}
+{"id": 496, "label": "false", "reason": "Observing something on a time scale involves looking at changes over time, not causing any physical motion of an object."}
+{"id": 317, "label": "false", "reason": "The use of 'embed' here refers to cultural or situational integration rather than a literal caused-motion of moving an object."}
+{"id": 20, "label": "false", "reason": "Disappointing someone 'the hell out of me' is an idiomatic expression and does not involve literal physical motion."}
+{"id": 593, "label": "false", "reason": "Confessing feelings is an emotional act and does not involve causing an object or entity to move in space."}
+{"id": 729, "label": "false", "reason": "Merging a file 'on top of' another is a computer operation that, while it indicates placement, is not considered literal physical movement in the intended sense."}
+{"id": 126, "label": "false", "reason": "Bending something 'in half' changes its shape and does not indicate moving it from one location to another."}
+{"id": 291, "label": "false", "reason": "Beginning puberty is a developmental process and does not involve an agent causing the movement of an object."}
+{"id": 455, "label": "false", "reason": "While 'rattled me to my core' employs a physical-sounding verb, it is used idiomatically to express deep emotional impact rather than literal motion."}
+{"id": 482, "label": "false", "reason": "Wishing good in someone's life is an abstract sentiment with no implication of physical movement."}
+{"id": 61, "label": "false", "reason": "Shining a light 'through it' involves emitting light, but the light itself is not an object being moved by an agent in a literal, caused-motion manner."}
+{"id": 206, "label": "false", "reason": "Contributing towards something is an abstract act and does not involve the physical relocation of an object."}
+{"id": 120, "label": "false", "reason": "Failing something 'on purpose' does not denote an action causing an object to move in a literal sense."}
+{"id": 560, "label": "false", "reason": "Trying something 'in game' is a suggestion to test or attempt an action, not to cause a physical object to move."}
+{"id": 345, "label": "false", "reason": "Sinking some hours in something is metaphorical for spending time, not about causing any literal spatial movement."}
+{"id": 34, "label": "false", "reason": "The command 'smile your on camera' (despite its grammatical oddity) instructs an action that has no relation to physically moving an object."}
+{"id": 304, "label": "false", "reason": "Shrinking something 'to micro size' involves a change in scale rather than moving an object from one location to another."}
+{"id": 35, "label": "false", "reason": "Smiling someone 'to death' is an idiomatic expression and does not imply that the smile causes a literal physical movement."}
+{"id": 534, "label": "false", "reason": "Not compelling them 'to action' refers to failing to provoke an abstract reaction, not causing a literal movement of an object."}
+{"id": 435, "label": "false", "reason": "Aging oneself 'to death' is a figurative expression regarding deterioration over time, not a physical movement."}
+{"id": 41, "label": "false", "reason": "Talking shit in chat is a verbal act without any literal spatial relocation of an object."}
+{"id": 260, "label": "false", "reason": "Speaking volumes is a metaphor for conveying a lot of information or emotion rather than physically moving an object."}
+{"id": 491, "label": "false", "reason": "Referring people 'on your own account' does not involve causing a physical object to move, but is rather an abstract action."}
+{"id": 508, "label": "false", "reason": "Assuming anything at a given point is an abstract mental action, not one involving literal caused motion."}
+```

@@ -1,0 +1,53 @@
+0.000776325
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game", "reason": "This sentence does not indicate any agent causing an object to move literally; it discusses behavior in a game context.", "label": "false"}
+{"id": 207, "sentence": "jettisoning her off the edge", "reason": "The verb 'jettisoning' implies causing 'her' to move off the edge literally, fitting the caused-motion construction.", "label": "true"}
+{"id": 370, "sentence": "blast it into space", "reason": "The verb 'blast' indicates causing 'it' to move towards space, which complies with the caused-motion construction.", "label": "true"}
+{"id": 180, "sentence": "germinate seeds in a moist paper towel", "reason": "'Germinate' does not indicate movement of the seeds; rather, it describes a process of growth.", "label": "false"}
+{"id": 218, "sentence": "abducting little kids into your army", "reason": "The verb 'abducting' represents causing the kids to move into an army literally, fitting the definition.", "label": "true"}
+{"id": 93, "sentence": "flushing it within a day", "reason": "'Flushing' typically refers to a process but does not suggest a distinct motion of an object in space.", "label": "false"}
+{"id": 155, "sentence": "leap 4 feet into the air", "reason": "While 'leap' describes a motion, there is no agent causing an object (a specific direct object isn't implied here).", "label": "false"}
+{"id": 426, "sentence": "squares the ball into the box", "reason": "'Squares' implies moving the ball to the box, thus showing a direct motion caused by the subject.", "label": "true"}
+{"id": 74, "sentence": "garnish your wages from your current job", "reason": "'Garnish' is metaphorical in this context and does not indicate physical movement of wages.", "label": "false"}
+{"id": 277, "sentence": "bloom it in water", "reason": "'Bloom' refers to a growth process and does not suggest a physical movement of the object involved.", "label": "false"}
+{"id": 170, "sentence": "chug a beer in seconds", "reason": "'Chug' implies drinking rather than causing the beer to move in space.", "label": "false"}
+{"id": 397, "sentence": "dribble his basketball near a location", "reason": "'Dribble' indicates moving the basketball but not in a clear caused-motion sense towards a specific destination.", "label": "false"}
+{"id": 385, "sentence": "burp him at night", "reason": "This does not indicate causing an object to move, rather refers to a bodily function.", "label": "false"}
+{"id": 154, "sentence": "blushes a small smile on his face", "reason": "'Blushes' does not imply causing a literal motion of an object.", "label": "false"}
+{"id": 292, "sentence": "hassling some short kid outside the school", "reason": "'Hassling' does not denote any clear movement either by the subject or of an object.", "label": "false"}
+{"id": 245, "sentence": "club them into submission", "reason": "'Club' suggests causing 'them' to move as a result of the action, which fits the criteria.", "label": "true"}
+{"id": 303, "sentence": "hypothesize an increase in bicycles", "reason": "'Hypothesize' is metaphorical and does not indicate physical movement of bicycles.", "label": "false"}
+{"id": 247, "sentence": "club her across the face", "reason": "The action 'club' implies a direct action causing movement, fitting the caused-motion design.", "label": "true"}
+{"id": 92, "sentence": "flushing the toilet on an airplane", "reason": "'Flushing' does not create a context of causing movement of an object away from a location.", "label": "false"}
+{"id": 190, "sentence": "crumble it onto the tobacco", "reason": "'Crumble' does not suggest a movement directed at a spatial prepositional phrase in the caused-motion sense.", "label": "false"}
+{"id": 132, "sentence": "shudders herself into a frenzy", "reason": "'Shudders' does not involve the motion of an external object but describes a reaction.", "label": "false"}
+{"id": 417, "sentence": "chipped my tooth on a urinal", "reason": "'Chipped' does not indicate a caused motion of the tooth but rather an incident.", "label": "false"}
+{"id": 37, "sentence": "bewitched audiences in the era", "reason": "'Bewitched' conveys a metaphorical influence, not a literal movement causing something to go somewhere.", "label": "false"}
+{"id": 68, "sentence": "rot the enamel off your teeth", "reason": "'Rot' indicates decay but does not suggest that the enamel is moving somewhere literal.", "label": "false"}
+{"id": 353, "sentence": "audition them in person", "reason": "'Audition' does not particularly imply a motion of an object from one place to another.", "label": "false"}
+{"id": 7, "sentence": "pitched it on the ground", "reason": "'Pitched' indicates that an object is being caused to move toward the ground, which fits the definition.", "label": "true"}
+{"id": 94, "sentence": "flushing the fire hydrants near your house", "reason": "'Flushing' does not indicate movement of a direct object in a spatial relationship.", "label": "false"}
+{"id": 467, "sentence": "shuddered myself out of my seat", "reason": "'Shuddered' refers to a body movement, not an object's movement towards a specific location.", "label": "false"}
+{"id": 280, "sentence": "rust it from the inside", "reason": "'Rust' describes a process affecting an object rather than physical motion caused by an agent.", "label": "false"}
+{"id": 481, "sentence": "vibrate itself out of place", "reason": "'Vibrate' does imply movement, but it does not fit the caused-motion construction as it lacks an external agent.", "label": "false"}
+{"id": 237, "sentence": "reverted it to the original state", "reason": "'Reverted' does not indicate movement through space, rather it describes a change in state.", "label": "false"}
+{"id": 409, "sentence": "spirals us into debt", "reason": "'Spirals' is metaphorical and does not result in a literal motion of an object.", "label": "false"}
+{"id": 41, "sentence": "chatted themselves into the operations area", "reason": "'Chatted' does not involve a physical motion but rather conversing, which is not a caused-motion instance.", "label": "false"}
+{"id": 212, "sentence": "fine you on the spot", "reason": "'Fine' suggests a legal penalty, not a literal movement of any physical object.", "label": "false"}
+{"id": 225, "sentence": "raining bullets at them", "reason": "'Raining' is again metaphorical and doesn't literally involve bullets moving in a defined direction.", "label": "false"}
+{"id": 396, "sentence": "dribbled the ball through the legs", "reason": "'Dribbled' indicates the ball is moving, thereby causing the ball's motion through a defined area, qualifying it.", "label": "true"}
+{"id": 21, "sentence": "appeal it to the court", "reason": "'Appeal' does not suggest any physical motion of an object in space.", "label": "false"}
+{"id": 394, "sentence": "dribble the ball in basketball", "reason": "'Dribble' suggests causing the ball to move while playing basketball, fitting the construction.", "label": "true"}
+{"id": 334, "sentence": "wane myself off medication", "reason": "'Wane' indicates a gradual process but does not imply literal movement of any object.", "label": "false"}
+{"id": 45, "sentence": "bubble it in the first place", "reason": "'Bubble' does not suggest any real motion of an object in space.", "label": "false"}
+{"id": 88, "sentence": "flush the toilet in public restrooms", "reason": "Similar to previous examples of 'flushing', this does not represent movement of an object to a destination.", "label": "false"}
+{"id": 153, "sentence": "blushed an even deeper red at the compliment", "reason": "'Blushed' is a reaction and does not involve the kind of movement necessary for a caused-motion construction.", "label": "false"}
+{"id": 72, "sentence": "rot the wood within the season", "reason": "'Rot' refers to decay, not movement through space directed by an agent.", "label": "false"}
+{"id": 257, "sentence": "unleashed hell on them", "reason": "'Unleashed' implies causing an action but is not a literal movement of objects.", "label": "false"}
+{"id": 182, "sentence": "branch the story in different directions", "reason": "'Branch' applies to metaphorical or figurative movements and not to literal physical movement of an object.", "label": "false"}
+{"id": 89, "sentence": "flush toxins from the body", "reason": "'Flush' metaphorically indicates removal but does not cause toxins to move to a specific location.", "label": "false"}
+{"id": 455, "sentence": "budge them out of the way", "reason": "'Budge' indicates causing 'them' to move out of the way literally, fulfilling the caused-motion criteria.", "label": "true"}
+{"id": 53, "sentence": "forage apples from an abandoned orchard", "reason": "'Forage' implies collecting or seeking, but not causing a physical motion of apples.", "label": "false"}
+{"id": 313, "sentence": "shocked everyone in the room", "reason": "'Shocked' is metaphorical and does not imply physical movement of subjects.", "label": "false"}
+{"id": 464, "sentence": "flushes it out to sea", "reason": "'Flushes' implies an action causing something to be sent to the sea literally, fitting the caused-motion construction.", "label": "true"}
+```

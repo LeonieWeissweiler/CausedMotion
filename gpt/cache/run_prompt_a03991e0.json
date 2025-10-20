@@ -1,0 +1,4 @@
+0.00033
+```jsonl
+{"id": 421, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a negative example because while 'chip' suggests sending something in a direction, the action does not indicate a physical movement of the object 'it' down the middle in a literal sense.", "label": "false"}
+```

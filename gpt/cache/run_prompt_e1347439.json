@@ -1,0 +1,4 @@
+0.000341625
+```jsonl
+{"id": 167, "sentence": "I was planning whether to confront them , or just escape when I realized I had huddled myself into a ball , was breathing shallow and had my eyes closed , getting very agitated and upset .", "reason": "This is a negative example because huddling into a ball describes a change in physical position or posture rather than a literal movement towards a different location; the subject is not moving from one place to another but rather is changing their shape or form.", "label": "false"}
+```

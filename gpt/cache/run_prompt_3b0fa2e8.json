@@ -1,0 +1,5 @@
+0.0036476000000000004
+0.007295200000000001
+```
+{"id": 458, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels.", "reason": "This sentence does not describe causing an object to move in a literal physical way. Although it involves a chemical reaction that removes CO2 from the air, the CO2 is not being physically moved by an agent but rather chemically transformed. Therefore, it does not satisfy the criteria for a caused-motion construction.", "label": "false"}
+```

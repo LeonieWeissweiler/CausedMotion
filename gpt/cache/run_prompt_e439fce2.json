@@ -1,0 +1,5 @@
+0.000328725
+0.00065745
+```jsonl
+{"id": 172, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example because 'externalize' refers to transferring or shifting burdens but does not involve the literal movement of 'costs' to a physical location; rather, it indicates a conceptual shift.", "label": "false"}
+```

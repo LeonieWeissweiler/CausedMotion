@@ -1,0 +1,4 @@
+0.00034372499999999997
+```jsonl
+{"id": 283, "sentence": "If the car has been sat unused for a while outside , and you had not had issues with the brakes in the past ; the pads made have just rusted themselves onto the discs ( or drums at the rear of your car I think ) .", "reason": "This is a negative example because rusting onto the discs describes a change of state rather than physical movement; the pads are not causing themselves to move to the discs, they are merely becoming attached or stuck to them.", "label": "false"}
+```

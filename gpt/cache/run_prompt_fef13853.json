@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 461, "sentence": "Really , if some junky wants to rot the flesh off of his bones just to get high , I 'm not stopping them .", "reason": "This is a negative example because 'rotting flesh' refers to a decay state rather than a physical motion of the flesh; it does not indicate the flesh moving from one location to another.", "label": "false"}
+```

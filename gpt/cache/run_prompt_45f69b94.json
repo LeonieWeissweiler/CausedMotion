@@ -1,0 +1,4 @@
+0.00032347500000000004
+```jsonl
+{"id": 324, "sentence": "What happens when your phone vibrates itself off the stand ?", "reason": "This is a positive example because the act of vibrating causes the phone to move off the stand, indicating literal motion.", "label": "true"}
+```

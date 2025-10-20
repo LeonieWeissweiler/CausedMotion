@@ -1,0 +1,4 @@
+0.00032234999999999995
+```jsonl
+{"id": 275, "sentence": "I hopped my bike across some rocks to cross a stream .", "reason": "This is a positive example because the bike is moving across the rocks in the direction of the stream.", "label": "true"}
+```

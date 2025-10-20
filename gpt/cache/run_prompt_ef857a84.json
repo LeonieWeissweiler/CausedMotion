@@ -1,0 +1,5 @@
+0.000338775
+0.00067755
+```jsonl
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a negative example because the blood is described as trickling, which represents a state of the blood falling onto the floor rather than a caused motion of the blood moving as an object from one place to another.", "label": "false"}
+```

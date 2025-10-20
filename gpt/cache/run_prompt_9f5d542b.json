@@ -1,0 +1,5 @@
+0.0003285
+0.000657
+```jsonl
+{"id": 324, "sentence": "My friend had hinted it to me .", "reason": "This is a negative example because 'hinting' does not involve the physical movement of the direct object 'it' to the indirect object 'me', it refers to conveying a suggestion or idea rather than a literal motion.", "label": "false"}
+```

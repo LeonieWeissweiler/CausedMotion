@@ -1,0 +1,4 @@
+0.0003333
+```jsonl
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air .", "reason": "This is a negative example because while Jordan is leaping, 'feet' here is not moving. The phrase 'into the air' describes the direction of the leap, but the direct object 'foot' does not represent something moving to a location; it is more of a measure of distance.", "label": "false"}
+```

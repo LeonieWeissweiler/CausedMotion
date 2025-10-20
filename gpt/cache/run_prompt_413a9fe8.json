@@ -1,0 +1,5 @@
+0.00033217500000000004
+0.0006643500000000001
+```jsonl
+{"id": 131, "sentence": "Dope , I was nodding my head within the first 10 seconds .", "reason": "This is a negative example because while the head is being nodded, it is not moving towards any destination specified by a prepositional phrase. The phrase 'within the first 10 seconds' describes a time frame, not a physical location.", "label": "false"}
+```

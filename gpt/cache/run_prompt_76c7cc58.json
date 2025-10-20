@@ -1,0 +1,4 @@
+0.00029445
+```jsonl
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because 'pooping' does not cause the pants to move to a location; instead, it's a bodily action resulting in a state (the pants being soiled). There is no actual motion involved in the direction specified by 'over'.", "label": false}
+```

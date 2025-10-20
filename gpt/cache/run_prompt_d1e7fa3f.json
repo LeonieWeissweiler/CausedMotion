@@ -1,0 +1,53 @@
+0.00080355
+```jsonl
+{"id": 408, "sentence": "market it to people", "reason": "The verb 'market' implies promoting or selling, which does not indicate a literal motion of the direct object 'it'.", "label": "false"}
+{"id": 164, "sentence": "huddled everyone into the living room", "reason": "The verb 'huddled' indicates causing people to gather, which suggests movement into a specific location.", "label": "true"}
+{"id": 317, "sentence": "emigrate Jews to Palestine", "reason": "The verb 'emigrate' suggests causing Jews to move to Palestine, indicating a literal movement.", "label": "true"}
+{"id": 375, "sentence": "blasting air through it", "reason": "The verb 'blasting' suggests causing air to move through 'it', indicating a literal motion of air.", "label": "true"}
+{"id": 177, "sentence": "chug a beer under 3 seconds", "reason": "The verb 'chug' refers to consuming beer rapidly but does not indicate a movement of the beer itself.", "label": "false"}
+{"id": 286, "sentence": "embroidering pillows at hobby stores", "reason": "The verb 'embroidering' is about decoration and does not express a literal motion of pillows.", "label": "false"}
+{"id": 145, "sentence": "stomped us at home", "reason": "The verb 'stomped' implies forceful movement but pertains to a motion of the subject rather than the object 'us'.", "label": "false"}
+{"id": 266, "sentence": "poop yourself to death", "reason": "The construction here does not involve a literal motion of an object directed by an agent.", "label": "false"}
+{"id": 326, "sentence": "disband them in low populated cities", "reason": "The verb 'disband' indicates causing a group to disperse, which involves a motion directed towards the cities.", "label": "true"}
+{"id": 468, "sentence": "nod my head out of respect", "reason": "The verb 'nod' refers to the subject's action rather than causing movement of 'head' to a location.", "label": "false"}
+{"id": 162, "sentence": "huddle everyone in a fucking corner", "reason": "The verb 'huddle' indicates causing a group to gather, involving movement into a specific place.", "label": "true"}
+{"id": 319, "sentence": "vibrate my eyes at will", "reason": "The verb 'vibrate' here relates to the subject's own body, not causing movement of an object.", "label": "false"}
+{"id": 17, "sentence": "Wander the streets on a winter night", "reason": "The verb 'wander' indicates movement of the subject rather than causing an object to move.", "label": "false"}
+{"id": 450, "sentence": "trickle water from the main tank", "reason": "The verb 'trickle' implies causing water to move, indicating a literal motion from one location to another.", "label": "true"}
+{"id": 20, "sentence": "embarked me on a journey", "reason": "The verb 'embarked' suggests causing the subject to start a journey, indicating motion towards a goal.", "label": "true"}
+{"id": 130, "sentence": "wail it off a few tree branches", "reason": "The verb 'wail' does not indicate causing a physical motion of 'it' in a literal sense.", "label": "false"}
+{"id": 294, "sentence": "botch calls in the games", "reason": "The verb 'botch' does not indicate any literal motion associated with an object in a directional prepositional phrase.", "label": "false"}
+{"id": 405, "sentence": "drooled buckets in my sleep", "reason": "The verb 'drooled' refers to an action that doesn't demonstrate a literal motion of an object as a result of an agent.", "label": "false"}
+{"id": 288, "sentence": "size the image to the size", "reason": "The verb 'size' indicates adjustment rather than causing a movement of the image literal.", "label": "false"}
+{"id": 423, "sentence": "magnify it to the size", "reason": "The verb 'magnify' involves altering the appearance but does not indicate producing motion of the object.", "label": "false"}
+{"id": 486, "sentence": "burped beer out of my nose", "reason": "The action of burping does cause 'beer' to exit but does not pertain to a movement of an object in a directed sense.", "label": "false"}
+{"id": 149, "sentence": "stomp his cleat onto someone's face", "reason": "The verb 'stomp' indicates a forceful action causing 'cleat' to move towards the face.", "label": "true"}
+{"id": 210, "sentence": "standardized it across the board", "reason": "The construction refers to making something standard rather than causing it to move.", "label": "false"}
+{"id": 188, "sentence": "crumble them over ice cream", "reason": "The verb 'crumble' suggests causing the 'them' to break, not involving a directional motion.", "label": "false"}
+{"id": 391, "sentence": "dribbles himself into trouble", "reason": "The verb 'dribbles' implies movement of the subject rather than any object in a literal motion.", "label": "false"}
+{"id": 407, "sentence": "drooling hate at this conference", "reason": "The construction does not entail a literal movement of an object caused by the subject.", "label": "false"}
+{"id": 208, "sentence": "invigorates interest in this game", "reason": "The verb 'invigorates' does not denote movement of 'interest' as a direct object in a literal sense.", "label": "false"}
+{"id": 420, "sentence": "chipped her tooth at a party", "reason": "The verb 'chipped' indicates an action on the tooth but does not demonstrate directed motion of an object.", "label": "false"}
+{"id": 14, "sentence": "pitched it onto the cake", "reason": "The verb 'pitched' suggests causing the object 'it' to move towards the cake.", "label": "true"}
+{"id": 55, "sentence": "foraged it into extinction", "reason": "The verb 'foraged' indicates causing a species to move towards extinction but lacks literal motion of an object.", "label": "false"}
+{"id": 75, "sentence": "squat 100 kg in the gym", "reason": "The verb 'squat' refers to the action of lifting but does not cause the movement of '100 kg' to a particular location.", "label": "false"}
+{"id": 471, "sentence": "blushes himself out of the room", "reason": "The verb 'blushes' does not indicate a literal motion of a direct object directed by an agent.", "label": "false"}
+{"id": 39, "sentence": "accustom yourself to it", "reason": "The verb 'accustom' refers to getting used to something, lacking a concept of movement.", "label": "false"}
+{"id": 201, "sentence": "jettison her in the air", "reason": "The verb 'jettison' implies causing 'her' to be thrown away in an aerial direction, indicating motion.", "label": "true"}
+{"id": 447, "sentence": "trickle information to you", "reason": "The verb 'trickle' suggests causing 'information' to move towards 'you', indicating literal direction.", "label": "true"}
+{"id": 262, "sentence": "box it inside another box", "reason": "The verb 'box' indicates causing 'it' to move into 'another box', which suggests direct motion.", "label": "true"}
+{"id": 318, "sentence": "vibrate itself to pieces", "reason": "The construction suggests causing itself to disintegrate rather than a direct motion caused by an agent.", "label": "false"}
+{"id": 187, "sentence": "crumble it on top", "reason": "The verb 'crumble' indicates breaking but not causing 'it' to move to a specific location in a literal sense.", "label": "false"}
+{"id": 178, "sentence": "occurs one funeral at a time", "reason": "The verb 'occurs' does not signify a caused motion of an object.", "label": "false"}
+{"id": 228, "sentence": "rain hot acid down your throat", "reason": "The verb 'rain' implies causing acid to move down, indicating literal motion towards the throat.", "label": "true"}
+{"id": 368, "sentence": "predestines some to salvation", "reason": "The verb 'predestines' suggests a conceptual movement, not a literal object movement.", "label": "false"}
+{"id": 422, "sentence": "chips it onto the green", "reason": "The verb 'chips' indicates causing 'it' to move onto the green, indicating literal motion.", "label": "true"}
+{"id": 323, "sentence": "vibrating the E string on the guitar", "reason": "The verb 'vibrating' refers to causing vibration rather than movement towards a specific location.", "label": "false"}
+{"id": 99, "sentence": "march it down the field", "reason": "The verb 'march' suggests causing 'it' to move in a directed manner towards the field.", "label": "true"}
+{"id": 310, "sentence": "thin the weak from the herd", "reason": "The verb 'thin' indicates reducing or removing, but does not indicate literal movement of 'the weak'.", "label": "false"}
+{"id": 97, "sentence": "marched troops into the country", "reason": "The verb 'marched' implies causing troops to move into a location, indicating literal motion.", "label": "true"}
+{"id": 203, "sentence": "jettisoned them from my life", "reason": "The verb 'jettisoned' suggests a metaphorical removal rather than a literal motion of 'them'.", "label": "false"}
+{"id": 233, "sentence": "remarked this to my friend", "reason": "The verb 'remarked' does not imply any movement of the subject directed towards an object.", "label": "false"}
+{"id": 337, "sentence": "erect statues in your honor", "reason": "The verb 'erect' indicates placement rather than a movement that is directed.", "label": "false"}
+{"id": 320, "sentence": "vibrate air through your nasal cavity", "reason": "The verb 'vibrate' implies causing air to move but does not entail a literal motion indicating caused motion of a direct object.", "label": "false"}
+```

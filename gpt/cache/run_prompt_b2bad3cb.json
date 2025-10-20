@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 146, "sentence": "Jordan can leap 4 feet into the air .", "reason": "This is a negative example because while Jordan is leaping, the direct object 'foot' refers to a measurement of distance rather than an object that is moving. The air is not a physical destination for movement in the context of caused-motion construction.", "label": "false"}
+```

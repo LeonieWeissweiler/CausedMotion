@@ -1,0 +1,5 @@
+0.00033952499999999997
+0.0006790499999999999
+```jsonl
+{"id": 497, "sentence": "Me and my brother were planning a father 's day suprise for our dad we were about 8 or 9 and we were sitting on my desk brainstorming ideas on the white board .", "reason": "This is a negative example because 'brainstorming ideas' describes a mental process and not a physical movement, so there is no literal motion of the direct object 'ideas' onto or onto the 'board'.", "label": "false"}
+```

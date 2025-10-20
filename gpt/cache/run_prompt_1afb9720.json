@@ -1,0 +1,54 @@
+0.023229250000000003
+0.04645850000000001
+```
+{"id": 668, "label": "false", "reason": "The verb 'round' here describes a bodily position change rather than causing a literal object to move along a specified direction."}
+{"id": 282, "label": "false", "reason": "‘Unbind’ in this context does not cause the direct object to physically move; it is a figurative or abstract action."}
+{"id": 939, "label": "false", "reason": "The teacher’s glowering leading to submission is metaphorical; the verb does not cause a literal motion of the object."}
+{"id": 944, "label": "false", "reason": "‘Misguide’ is used metaphorically to influence behavior, not to cause a physical, literal movement."}
+{"id": 606, "label": "false", "reason": "‘Slump them into the same category’ is a figurative categorization rather than causing physical movement."}
+{"id": 959, "label": "false", "reason": "Although the sentence describes physical actions, 'jingle his penis to the music' is not clearly a directed, literal movement as required by the construction."}
+{"id": 934, "label": "false", "reason": "‘Bulge’ here describes a bodily condition and does not involve the agent causing the object to move in a directional, literal way."}
+{"id": 731, "label": "false", "reason": "Haggling about price is an abstract negotiation and does not involve literal physical motion of an object."}
+{"id": 287, "label": "false", "reason": "‘Shaves 45 seconds off his 1 acre time’ is a metaphorical expression of reduction, not a literal movement of an object in a direction."}
+{"id": 527, "label": "false", "reason": "The phrase 'blundered their way' describes movement of the subjects themselves rather than the agent causing an object to move along a directional path."}
+{"id": 807, "label": "false", "reason": "Starching fabric to walls indicates applying a substance rather than causing the fabric to move toward the wall in a literal sense."}
+{"id": 229, "label": "false", "reason": "Living one's life isn’t about an agent causing an object to move—it is an idiomatic expression."}
+{"id": 436, "label": "false", "reason": "‘Grudged it on my EOT’ is not about causing literal motion; it is a figurative usage."}
+{"id": 28, "label": "false", "reason": "Booting someone off a team is metaphorical removal rather than causing a literal, spatial movement."}
+{"id": 374, "label": "false", "reason": "Gesticulating orders does not involve causing the direct object to move in a literal, directional manner."}
+{"id": 819, "label": "false", "reason": "‘Blood lusted’ is used in a metaphorical sense and does not result in a literal physical motion of the object."}
+{"id": 316, "label": "true", "reason": "‘Pored it down the drain’ (likely meaning 'poured it down the drain') clearly has the agent causing a liquid to move downward along a specified direction."}
+{"id": 560, "label": "false", "reason": "Backbiting on the internet is an abstract, figurative action rather than the agent causing literal movement."}
+{"id": 241, "label": "false", "reason": "Entrenching oneself 'on one side' is metaphorical and does not indicate a literal physical displacement."}
+{"id": 149, "label": "false", "reason": "‘Coalesce them into something’ describes an abstract transformation, not an agent causing an object to move in a specific physical direction."}
+{"id": 516, "label": "false", "reason": "Toiling in a factory refers to labor and does not involve an agent causing an object to move physically."}
+{"id": 417, "label": "false", "reason": "Befriending people is a social action and does not involve causing a literal physical movement of the direct object."}
+{"id": 660, "label": "false", "reason": "The drooping (or inclining) of a head is an involuntary or natural change in position rather than an agent-caused directed motion."}
+{"id": 198, "label": "false", "reason": "Accrediting programs at universities is an administrative action and does not involve causing an object to physically move."}
+{"id": 585, "label": "false", "reason": "Depopulating America refers to reducing numbers and is not a literal movement of an object in a directional manner."}
+{"id": 325, "label": "false", "reason": "‘Remerging summary statistics’ in a log is a data operation, not a physical movement caused by an agent."}
+{"id": 823, "label": "false", "reason": "Lusting after shadows is a metaphorical expression and does not involve causing literal, directional motion."}
+{"id": 702, "label": "false", "reason": "Cowering, even though physical, is a self-initiated, involuntary response rather than an agent causing the object to move in a specified direction."}
+{"id": 949, "label": "false", "reason": "Being pigeon-holed is about categorization and does not involve literal directional movement of the object."}
+{"id": 515, "label": "false", "reason": "‘Clinked myself into the arguement’ is used metaphorically and does not denote a literal, directional movement caused by the agent."}
+{"id": 864, "label": "false", "reason": "‘Feting’ someone means to celebrate them, not to cause a literal movement of the direct object."}
+{"id": 836, "label": "false", "reason": "Chiseling something into a stone is a sculptural carving process and does not involve the agent causing the object to move along a literal spatial direction."}
+{"id": 877, "label": "false", "reason": "‘Quoth’ is simply an archaic verb for speaking and does not involve causing motion."}
+{"id": 359, "label": "false", "reason": "‘Rumbled halo to death’ is idiomatic and does not describe an agent causing a literal physical displacement of the object."}
+{"id": 594, "label": "false", "reason": "Guerilla gardening does not involve causing an object to move in a specified, literal directional sense."}
+{"id": 788, "label": "false", "reason": "Certificating the jb from safari is an abstract technical action with no literal caused motion."}
+{"id": 188, "label": "false", "reason": "Percolating his desperation is metaphorical and does not involve an agent causing a physical movement of the direct object."}
+{"id": 66, "label": "true", "reason": "The phrase ‘fend those fuckers off of him’ clearly indicates an attempt to cause the object (the opponents) to move away in a literal, directed manner."}
+{"id": 355, "label": "false", "reason": "Amusing someone ‘on some level’ is a mental reaction rather than an agent causing a literal motion."}
+{"id": 799, "label": "false", "reason": "‘Slim it to 60 cards’ is about reducing a deck’s size and does not involve causing physical movement of an object along a spatial direction."}
+{"id": 902, "label": "true", "reason": "‘Tramp it to him’ implies that the agent is causing an object (likely a ball) to physically move toward him, fulfilling the caused-motion construction."}
+{"id": 920, "label": "false", "reason": "Droning people to death is hyperbolic and idiomatic; it does not involve literal physical motion in the required sense."}
+{"id": 942, "label": "false", "reason": "Misguiding people on purpose is metaphorical and does not describe a literal physical movement of the object."}
+{"id": 330, "label": "false", "reason": "Backtracking a hacker on a site is a figurative expression referring to online tracking rather than causing literal motion."}
+{"id": 727, "label": "false", "reason": "While ‘clang it on the ground’ describes an action with physical contact, it does not clearly involve causing the object to move directionally in the literal sense required."}
+{"id": 396, "label": "false", "reason": "Exulting men over women is about expressing superiority and is not a construction where the agent causes an object to physically move."}
+{"id": 463, "label": "false", "reason": "‘Suffice me at the moment’ is a state description and does not involve any literal physical motion."}
+{"id": 393, "label": "false", "reason": "Chattering ‘the fuck out of your ears’ is an idiomatic description of loud talking rather than an instance of causing physical movement."}
+{"id": 311, "label": "false", "reason": "The mention of ‘Stoop Kid from Hey Arnold’ is a pop culture reference and does not reflect a literal caused-motion construction."}
+{"id": 680, "label": "false", "reason": "‘Ache’ refers to a bodily sensation and does not indicate that the agent causes the direct object to move in a literal, directional manner."}
+```

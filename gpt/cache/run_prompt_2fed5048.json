@@ -1,0 +1,5 @@
+0.00033705
+0.0006741
+```jsonl
+{"id": 211, "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity .", "reason": "This is a negative example because while 'abducted' implies movement, the prepositional phrase 'under false pretenses' does not indicate a physical destination; instead, it describes the condition under which the action took place. Therefore, there is no caused motion happening in this sentence.", "label": "false"}
+```

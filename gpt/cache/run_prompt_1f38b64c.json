@@ -1,0 +1,4 @@
+0.000298125
+```jsonl
+{"id": 476, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me.", "reason": "This is a negative example because 'pray the demon out of me' does not describe a physical motion; rather, it refers to a metaphorical or spiritual action, and the demon itself is not physically moving out of the speaker.","label": "false"}
+```

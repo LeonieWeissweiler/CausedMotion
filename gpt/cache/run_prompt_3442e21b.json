@@ -1,0 +1,4 @@
+0.00034094999999999997
+```jsonl
+{"id": 328, "sentence": "The only way you can progress the ball down the field in Rugby is if you pass it backwards and run it down the field , or if you dropkick it forward .", "reason": "This is a negative example because while progressing the ball implies movement, the verb 'progress' does not itself describe an agent causing the ball to move in the direction specified. The sentence structures the action as a method of advancement rather than a literal causation of motion.", "label": "false"}
+```

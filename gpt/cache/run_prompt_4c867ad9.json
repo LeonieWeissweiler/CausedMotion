@@ -1,0 +1,54 @@
+0.0008313749999999999
+0.0016627499999999997
+```jsonl
+{"id": 172, "sentence": "chug it on spot", "reason": "The sentence implies an action of moving an object ('it') by ingesting, which does not denote a caused motion literally.", "label": "false"}
+{"id": 390, "sentence": "witch us off island", "reason": "The phrase suggests causing a group to leave a location ('off island'), indicating a movement caused by the subject, thus it qualifies as caused-motion construction.", "label": "true"}
+{"id": 110, "sentence": "flouted law in ways", "reason": "The sentence does not specify motion of an object as a direct action caused by the subject, thus it does not fit the caused-motion construction.", "label": "false"}
+{"id": 79, "sentence": "squat them into oblivion", "reason": "The phrase indicates a cause of motion of 'them' (the object) being squatted into a state of oblivion, thus it qualifies as caused-motion construction.", "label": "true"}
+{"id": 464, "sentence": "flushes it out to sea", "reason": "The sentence describes a clear action of causing 'it' to move ('out') to a specific location ('to sea'), fitting the caused-motion construction.", "label": "true"}
+{"id": 174, "sentence": "chugging beers at party", "reason": "The action described does not suggest a motion caused by an agent to another location, failing to fit the caused-motion construction.", "label": "false"}
+{"id": 483, "sentence": "struggled myself out of bed", "reason": "The phrase describes a movement with 'myself', but it lacks a distinct motion of an object being caused by an agent to move.", "label": "false"}
+{"id": 357, "sentence": "partnering him in defense", "reason": "This construction focuses on collaboration rather than literal movement of an object, thus not fitting the caused-motion construction.", "label": "false"}
+{"id": 81, "sentence": "squatting bar under guidance", "reason": "The action is about the subject's action involving an object, but it does not indicate motion caused by an agent towards a location, so it is not caused-motion.", "label": "false"}
+{"id": 412, "sentence": "spiral rope across front", "reason": "This implies motion of the 'rope', but does not indicate that this motion is caused by an agent leading to a specific destination.", "label": "false"}
+{"id": 388, "sentence": "burped coke through nose", "reason": "The sentence describes an action that doesn't involve moving an object somewhere by an agent; hence, it’s not caused-motion.", "label": "false"}
+{"id": 3, "sentence": "staring me down street", "reason": "This sentence implies visual perception rather than a caused movement of an object to a location, disqualifying it from being caused-motion.", "label": "false"}
+{"id": 445, "sentence": "trickle water into mouth", "reason": "This indicates 'water' moving to 'mouth' due to the subject's action, which constitutes a caused-motion construction.", "label": "true"}
+{"id": 414, "sentence": "spiral tongue over nipples", "reason": "The sentence indicates a motion but does not cause an object to move from one place to another, thus it does not qualify as caused-motion.", "label": "false"}
+{"id": 142, "sentence": "stomped them into ground", "reason": "Here, 'them' is being caused to move down ('into ground'), which qualifies as caused-motion construction.", "label": "true"}
+{"id": 301, "sentence": "constrain myself to genre", "reason": "The focus is on restriction of self rather than causing an object to move, hence does not qualify as caused-motion.", "label": "false"}
+{"id": 229, "sentence": "raining goldfish inside centre", "reason": "Although 'goldfish' are mentioned, the construction does not identify a specific movement caused by an agent, thus does not fit caused-motion.", "label": "false"}
+{"id": 112, "sentence": "crane pianos to floors", "reason": "The verb suggests causing the pianos to move to another place (floors), indicating a clear caused-motion construction.", "label": "true"}
+{"id": 214, "sentence": "abduct children in van", "reason": "This illustrates causing children to move into a van, meeting the criteria of caused-motion construction.", "label": "true"}
+{"id": 486, "sentence": "burped beer out of nose", "reason": "The sentence describes an expelling action, not a caused motion of an object in a literal sense, hence it’s not a caused-motion construction.", "label": "false"}
+{"id": 359, "sentence": "wept tears at end", "reason": "The phrase does not imply causing tears to move in a literal sense to another location; thus, it does not qualify.", "label": "false"}
+{"id": 332, "sentence": "station troops in countries", "reason": "This indicates causing troops to be positioned ('stationed') in a location, fitting caused-motion construction.", "label": "true"}
+{"id": 366, "sentence": "meditate myself into trance", "reason": "The sentence describes a mental state rather than causing an object to move, therefore it is not caused-motion construction.", "label": "false"}
+{"id": 101, "sentence": "march them through desert", "reason": "This indicates that 'them' are caused to move through 'desert', which fits the definition of caused-motion construction.", "label": "true"}
+{"id": 287, "sentence": "embroider flower over it", "reason": "Embroidering does not convey a movement of an object to a location but rather a crafting action, disqualifying it from caused-motion.", "label": "false"}
+{"id": 13, "sentence": "pitch it off cliff", "reason": "The phrase indicates causing 'it' to move ('off cliff'), which qualifies as a caused-motion construction.", "label": "true"}
+{"id": 308, "sentence": "coded them into game", "reason": "While 'they' are being coded, there is no literal movement involved, so this does not fit the caused-motion construction.", "label": "false"}
+{"id": 258, "sentence": "certify you in state", "reason": "This describes a process of qualification, not a movement of an object, thus it does not fit as caused-motion.", "label": "false"}
+{"id": 119, "sentence": "dangling it on string", "reason": "Dangling does not imply a motion caused by an agent directed towards a location, thus it is not caused-motion.", "label": "false"}
+{"id": 111, "sentence": "crane it into place", "reason": "This shows an action of causing 'it' to move to another position ('into place'), which qualifies as caused-motion construction.", "label": "true"}
+{"id": 47, "sentence": "bubble them at time", "reason": "Here, 'them' are not being caused to move to a location but rather described in a state, hence it is not caused-motion.", "label": "false"}
+{"id": 15, "sentence": "wander streets in search", "reason": "Wandering does not indicate that an object is caused to move, so it does not qualify as caused-motion construction.", "label": "false"}
+{"id": 16, "sentence": "wander butt into vault", "reason": "This literally indicates motion of the subject's body into a location ('vault'), thus it qualifies as caused-motion construction.", "label": "true"}
+{"id": 216, "sentence": "abducted me into van", "reason": "This clearly indicates a movement of 'me' being caused to move into the van, qualifying as caused-motion construction.", "label": "true"}
+{"id": 302, "sentence": "derive pleasure from it", "reason": "Deriving does not denote any movement involved, hence it does not fit as caused-motion construction.", "label": "false"}
+{"id": 44, "sentence": "bubbles air through it", "reason": "This indicates air's movement, but does not show a clear caused movement by an agent, thus it does not qualify as caused-motion.", "label": "false"}
+{"id": 279, "sentence": "cheerleading us into war", "reason": "This implies causing 'us' to move into 'war', thus it fits the criteria for caused-motion construction.", "label": "true"}
+{"id": 456, "sentence": "bubbling co2 out of airlock", "reason": "This does not imply caused movement of an object in a controlled direction or to a destination, hence it is not caused-motion.", "label": "false"}
+{"id": 496, "sentence": "nip them to death", "reason": "This suggests a cause of motion ('nip them'), indicating a literal movement that correlates with the definition of caused-motion construction.", "label": "true"}
+{"id": 346, "sentence": "center yourself in moment", "reason": "This focuses on self-positioning rather than causing an object to move, thus it does not qualify as caused-motion.", "label": "false"}
+{"id": 52, "sentence": "incline them to behavior", "reason": "This describes influence rather than a direct cause of movement, failing to meet the definition of caused-motion construction.", "label": "false"}
+{"id": 377, "sentence": "blast people off ledges", "reason": "This indicates causing people to move ('off ledges'), which fits into the caused-motion construction.", "label": "true"}
+{"id": 71, "sentence": "rot brain through eyeballs", "reason": "The phrase describes a state of being rather than a literal caused movement of an object, thus does not qualify as caused-motion.", "label": "false"}
+{"id": 114, "sentence": "priming it in black", "reason": "Priming describes a transformation, not causing motion of an object, thus it does not qualify as caused-motion construction.", "label": "false"}
+{"id": 125, "sentence": "wailing it on guitar", "reason": "Wailing does not denote the movement of an object to a specified location or direction, hence it does not fit as caused-motion.", "label": "false"}
+{"id": 140, "sentence": "nodding head within seconds", "reason": "This describes an action rather than causing an object to move towards another location, thus it does not qualify as caused-motion.", "label": "false"}
+{"id": 379, "sentence": "hospitalizing myself into hospital", "reason": "This indicates causing oneself to be transferred ('into hospital'), which qualifies as caused-motion construction.", "label": "true"}
+{"id": 12, "sentence": "pitch it from angle", "reason": "Pitching indicates a movement of 'it', but does not direct it knowingly towards a certain destination, failing the caused-motion litmus test.", "label": "false"}
+{"id": 57, "sentence": "revolving it in mind", "reason": "Here, 'it' is being considered mentally, and there's no literal movement towards a direction or location, thus it does not qualify as caused-motion.", "label": "false"}
+{"id": 327, "sentence": "progress things in direction", "reason": "This suggests moving objects ('things') towards a direction, which qualifies as caused-motion construction.", "label": "true"}
+```

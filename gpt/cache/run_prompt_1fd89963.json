@@ -1,0 +1,5 @@
+0.00032925
+0.0006585
+```jsonl
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself in front, there is no literal motion of himself to a location; it describes the act of positioning rather than moving to a destination.", "label": "false"}
+```

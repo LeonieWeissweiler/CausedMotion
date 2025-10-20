@@ -1,0 +1,4 @@
+0.00033075
+```jsonl
+{"id": 444, "sentence": "Just wire a plug onto it and if the lead is to short use an extension cord .", "reason": "This is a negative example because while the plug is being wired onto something, it does not indicate a movement of the plug to a new location; instead, it implies an attachment without literal motion.", "label": "false"}
+```

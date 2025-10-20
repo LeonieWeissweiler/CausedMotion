@@ -1,0 +1,14 @@
+0.000515625
+0.00103125
+```jsonl
+{"id": 475, "sentence": "Probably something like \" You should drool the beer out of your mouth onto your shirt bro \"", "reason": "This is a positive example because the action of drooling causes the beer to move out of the mouth onto the shirt.", "label": "true"}
+{"id": 410, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a positive example because the action of chipping causes the object to move down the middle.", "label": "true"}
+{"id": 221, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a positive example as the act of raining bullets causes them to move towards the enemy.", "label": "true"}
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because squaring is a positioning action and does not cause any motion towards a destination.", "label": "false"}
+{"id": 105, "sentence": "I started by priming it in black .", "reason": "This is a negative example because priming refers to changing the state or condition of the object, not causing it to move.", "label": "false"}
+{"id": 371, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a negative example because burping refers to expelling smoke, but it does not indicate motion of the smoke towards a specific destination.", "label": "false"}
+{"id": 90, "sentence": "Let 's march it down the field", "reason": "This is a positive example because the action of marching causes the direct object to move down the field.", "label": "true"}
+{"id": 452, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a positive example because strolling causes the baby in the carriage to move.", "label": "true"}
+{"id": 168, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because chugging refers to consuming the beer, not causing it to move to a specific location.", "label": "false"}
+{"id": 240, "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because discriminate refers to differentiating, which does not involve any literal movement of the direct object.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.004169
+0.008338
+```
+{"id": 264, "sentence": "I broke my wrist by trying to hop my bike tire over a curb .", "reason": "This sentence describes an agent (I) attempting to cause a bike tire (direct object) to move in the direction specified by the prepositional phrase ('over a curb'). Even though the action may have been unsuccessful or led to injury, it still fulfills the criteria of a caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.000325425
+```
+{"id": 231, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because the act of speculating does not involve the physical movement of the direct object 'this' into a physical location specified by 'in another thread'.", "label": "false"}
+```

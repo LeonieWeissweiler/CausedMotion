@@ -1,0 +1,4 @@
+0.00029489999999999996
+```
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because 'progress' in this context refers to an attempt to advance a state or situation rather than causing a physical object to move in a specified direction. There is no literal motion involved.", "label": "false"}
+```

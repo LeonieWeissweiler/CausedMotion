@@ -1,0 +1,4 @@
+0.0003246
+```jsonl
+{"id": 308, "sentence": "They coded them into the game .", "reason": "This is a negative example because the items (them) are being transformed into something within the game, but they are not actually moving into the game as a physical location.", "label": "false"}
+```

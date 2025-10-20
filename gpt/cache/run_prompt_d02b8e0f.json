@@ -1,0 +1,5 @@
+0.00033022499999999996
+0.0006604499999999999
+```jsonl
+{"id": 197, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a negative example because while 'jettison' implies throwing or dropping something, the prepositional phrase 'near the bad guys' does not indicate a destination for movement – it's just indicating proximity.", "label": "false"}
+```

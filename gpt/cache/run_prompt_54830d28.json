@@ -1,0 +1,5 @@
+0.00468655
+0.0093731
+```
+{"id": "83", "sentence": "Also flushing the toilet on an airplane.", "reason": "This is a negative example because the action of flushing does not cause the toilet (the direct object) to move from one location to another; rather, it triggers a process in which water flows, and the toilet remains stationary on the airplane.", "label": "false"}
+```

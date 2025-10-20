@@ -1,0 +1,4 @@
+0.00029519999999999997
+```jsonl
+{"id": 224, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because the sentence describes arrows descending from the sky, but it does not involve an agent causing arrows to move to a specific location. The motion described is not caused by an agent, but rather an event that occurs due to rain.", "label": "false"}
+```

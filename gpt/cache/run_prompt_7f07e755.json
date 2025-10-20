@@ -1,0 +1,5 @@
+0.000334125
+0.00066825
+```jsonl
+{"id": 337, "sentence": "I would recommend you take some time to center yourself through meditation , prayer or reflection .", "reason": "This is a negative example because 'centering yourself' refers to a state of mental or emotional alignment rather than a physical movement in a specific direction defined by 'through meditation'. There is no literal motion of the direct object towards the prepositional object.", "label": "false"}
+```

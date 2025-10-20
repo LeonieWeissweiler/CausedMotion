@@ -1,0 +1,5 @@
+0.0031234500000000003
+0.0062469000000000005
+```
+{"id": 97, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "This is a positive example because the verb 'marched' is causing the troops (direct object) to move into the country (prepositional phrase), satisfying the literal caused-motion construction.", "label": "true"}
+```

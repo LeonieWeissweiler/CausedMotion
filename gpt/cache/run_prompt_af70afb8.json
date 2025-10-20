@@ -1,0 +1,4 @@
+0.000329325
+```jsonl
+{"id": 319, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because although the eyes might be said to vibrate, the construction does not indicate a physical movement towards a specific location or direction; 'at will' refers to the ability to do so rather than a destination.", "label": "false"}
+```

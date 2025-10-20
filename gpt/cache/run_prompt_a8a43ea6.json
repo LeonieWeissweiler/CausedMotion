@@ -1,0 +1,5 @@
+0.00032445
+0.0006489
+```jsonl
+{"id": 137, "sentence": "He stomped his foot through the guy 's face .", "reason": "This is a positive example because the act of stomping causes the foot to move through the guy's face, indicating a literal motion.", "label": "true"}
+```

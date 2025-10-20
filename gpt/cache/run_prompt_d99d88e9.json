@@ -1,0 +1,5 @@
+0.00032984999999999997
+0.0006596999999999999
+```jsonl
+{"id": 341, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because the act of elaborating does not involve moving an object in a physical sense, but rather providing more details or explanation about something. The direct object 'more' is not a physical entity being moved to a location.", "label": false}
+```

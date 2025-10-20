@@ -1,0 +1,4 @@
+0.00032647499999999995
+```jsonl
+{"id": 68, "sentence": "that stuff will rot the enamel off your teeth ...", "reason": "This is a negative example because while enamel is undergoing a process of decay, it does not physically move off the teeth; it essentially describes a change in state rather than a literal movement.", "label": false}
+```

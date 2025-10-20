@@ -1,0 +1,4 @@
+0.00029955
+```jsonl
+{"id": 413, "sentence": "The developers may argue that interjecting would only spiral this in the wrong direction , but receiving nothing from Blizzard 's end has been exhausting as a player who enjoys competitive PvP.", "reason": "This is a negative example because 'spiral' in this context refers to a metaphorical change in direction rather than a literal movement of 'this' in a physical direction.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00033135
+```jsonl
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because 'dribble' does not imply that the basketball is moving towards a physical destination; rather, it describes an action involving the ball without indicating a specific motion towards a location.", "label": "false"}
+```

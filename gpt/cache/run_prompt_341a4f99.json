@@ -1,0 +1,4 @@
+0.000291075
+```jsonl
+{"id": 332, "sentence": "Why do we still need to station troops in those countries ?", "reason": "This is a negative example because the action of stationing troops refers to positioning them in a location, not causing them to move to that location, hence there is no literal motion involved.", "label": "false"}
+```

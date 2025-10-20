@@ -1,0 +1,5 @@
+0.0033506000000000005
+0.006701200000000001
+```
+{"id": 465, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a positive example because the verb 'stroll' is used by the parents to move the baby, as indicated by the direct object 'baby' and the prepositional phrase 'in a baby carriage'. Even though the baby is in a carriage, the parents are actively causing the movement of the baby along with the carriage.", "label": "true"}
+```

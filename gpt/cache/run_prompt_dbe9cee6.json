@@ -1,0 +1,4 @@
+0.00029580000000000003
+```jsonl
+{"id": 358, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because the act of weeping does not cause the oil to move to a destination; it describes the oil leaking or oozing from the cover but not in a directional movement, hence it does not satisfy the criteria for caused-motion construction.", "label": "false"}
+```

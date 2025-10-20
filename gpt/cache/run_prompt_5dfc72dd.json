@@ -1,0 +1,54 @@
+0.025702600000000003
+0.051405200000000005
+```
+{"id": 3653, "label": "false", "reason": "The verb 'overtop' here is used in a figurative sense to mean 'to overshadow' rather than causing a physical movement of the battle."}
+{"id": 91, "label": "false", "reason": "Quashing an investigation refers to stopping it rather than causing its physical motion."}
+{"id": 3995, "label": "false", "reason": "Pressurizing DE is used metaphorically; it does not involve causing any literal physical motion."}
+{"id": 1680, "label": "true", "reason": "Pounding something 'on the ground' implies that an agent is forcefully causing the object to be moved down onto the ground."}
+{"id": 1695, "label": "false", "reason": "Festooning means decorating; it does not involve moving the direct object from one location to another."}
+{"id": 524, "label": "false", "reason": "Stopping people from reusing a joke isn’t about physically moving the joke—the verb 'reuse' is not used to cause motion."}
+{"id": 2054, "label": "false", "reason": "Advertising the Notifier does not entail physically causing the notifier to change location."}
+{"id": 2622, "label": "false", "reason": "Looting 'it off their corpses' describes taking something away, but does not specify the object being caused to move along a spatial path by an agent."}
+{"id": 2904, "label": "false", "reason": "Appropriating cultures is an abstract act of taking or borrowing, not a literal movement of a physical object."}
+{"id": 441, "label": "false", "reason": "Publicizing 'it' in a given manner does not involve causing the object to move from one place to another."}
+{"id": 2680, "label": "false", "reason": "While 'rampaging' may involve motion, here the Baloth is described by its own fierce behavior rather than an agent causing its movement in a directional sense."}
+{"id": 3319, "label": "false", "reason": "Hollering racism 'over every damn event' uses 'holler' in an auditory, non-spatial sense."}
+{"id": 135, "label": "false", "reason": "Coping 'it on the chin' is an idiom about accepting hardship, not about moving something physically."}
+{"id": 3917, "label": "false", "reason": "Saddling sympathy into a role is a metaphorical use of 'saddle' and does not denote physical motion."}
+{"id": 3299, "label": "false", "reason": "Paddling 'it out of me' is used figuratively to describe extracting something (perhaps emotions or problems) and is not a literal caused-motion construction."}
+{"id": 1070, "label": "false", "reason": "Sinning 'it towards you' does not indicate any literal physical movement; the action is abstract."}
+{"id": 3017, "label": "false", "reason": "Retrofit refers to modifying or updating items and does not involve causing the lights to physically move under the hood."}
+{"id": 455, "label": "false", "reason": "Bordering is about geographical adjacency rather than an agent causing the object (Canada) to move through Lake Erie."}
+{"id": 2884, "label": "false", "reason": "Hissing is an auditory action by Quagmire, not an action that causes physical movement along the prepositional phrase."}
+{"id": 5, "label": "false", "reason": "Channeling Jim Jones is used figuratively, with no literal physical movement induced."}
+{"id": 1943, "label": "true", "reason": "Interpreting 'He roses you towards the lake' as a variant of 'rows' suggests that the agent causes you to move (e.g., in a boat) in the direction of the lake."}
+{"id": 2292, "label": "false", "reason": "Irradiating something in a reactor is a process involving radiation exposure rather than causing physical movement."}
+{"id": 2620, "label": "false", "reason": "Looting everything in sight implies taking items, but it does not establish the agent causing a directed movement of the objects."}
+{"id": 3819, "label": "false", "reason": "Budgeting groceries is about financial allocation, not moving the groceries along a spatial path."}
+{"id": 1706, "label": "false", "reason": "Arraying oneself in clothes describes dressing up rather than an agent causing an object to move in space."}
+{"id": 2395, "label": "false", "reason": "Serializing data into JSON is a data processing operation, not a physical movement of an object."}
+{"id": 2192, "label": "false", "reason": "Diversifying yourself from others is an abstract, metaphorical action and does not involve physical movement."}
+{"id": 3840, "label": "false", "reason": "Overexposing an image on a camera relates to light exposure rather than causing the image to move along a space."}
+{"id": 1608, "label": "false", "reason": "Although 'bowl' in some contexts might imply knocking over, 'from both ends' here does not clearly define a destination or path of physical motion."}
+{"id": 728, "label": "false", "reason": "Sifting rocks out of soil is a process of filtering or separating material rather than causing a directed physical movement."}
+{"id": 842, "label": "false", "reason": "Distilling Poitín on an industrial scale is a chemical process and does not involve an agent causing the object to physically move."}
+{"id": 2651, "label": "false", "reason": "Hogtying catches refers to restraining them rather than moving the catches along a spatial path as required by the construction."}
+{"id": 2675, "label": "false", "reason": "Rampaging the crew to death suggests a violent action leading to death, not an instance where an agent is causing the direct object to move in a literal sense."}
+{"id": 1449, "label": "false", "reason": "Foretelling a reception across states is a statement about future events, not about causing the reception (or an object) to physically move."}
+{"id": 1940, "label": "false", "reason": "The use of 'rose' in the furnace is ambiguous and appears metaphorical rather than indicating a physical motion of the objects."}
+{"id": 730, "label": "false", "reason": "Sifting CVs is about sorting or reviewing documents, not about causing them to move from one location to another."}
+{"id": 252, "label": "false", "reason": "Eiffel towering some chick is a metaphor for impressing someone, not for physically moving the chick."}
+{"id": 3325, "label": "false", "reason": "Breaching a temperature limit refers to exceeding a threshold and does not relate to physically moving 50C under load."}
+{"id": 2447, "label": "false", "reason": "Baptising 150 across the mission is a ritual act and does not involve an agent causing the object (150) to move spatially."}
+{"id": 3563, "label": "true", "reason": "Shunting 'you in the right direction' clearly indicates that the agent is causing you to move along a specified spatial path."}
+{"id": 790, "label": "false", "reason": "Panicking someone is an emotional reaction and does not involve causing a direct, physical motion."}
+{"id": 2474, "label": "false", "reason": "Reinterpreting something at will is a mental or conceptual process, not a physical movement of the object."}
+{"id": 1079, "label": "false", "reason": "Refraining things under a guise is an abstract action and does not entail causing physical motion."}
+{"id": 1098, "label": "true", "reason": "‘Gun it’ is a command typically meaning to accelerate (as with a vehicle), thereby causing it to move, which fits the caused-motion construction."}
+{"id": 2224, "label": "false", "reason": "Afflicting people with bullying or depression involves emotional or situational effects rather than physical movement."}
+{"id": 2673, "label": "false", "reason": "Rampaging by immigrants describes their violent behavior in a city but does not involve causing the city (the direct object) to move."}
+{"id": 190, "label": "false", "reason": "Domestication involves taming or adapting, not causing the subject (them) to be moved along a spatial path."}
+{"id": 2689, "label": "false", "reason": "Proliferating WMD refers to production or spread in an abstract sense rather than to physically moving objects."}
+{"id": 384, "label": "false", "reason": "Lagging someone 'to death' is a hyperbolic expression and does not denote causing the direct object to move."}
+{"id": 2092, "label": "false", "reason": "Sputtering something to an effect is about speaking or emitting sound, not about causing a direct physical motion."}
+```

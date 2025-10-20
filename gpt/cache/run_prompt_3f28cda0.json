@@ -1,0 +1,5 @@
+0.00033217499999999993
+0.0006643499999999999
+```jsonl
+{"id": 484, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a positive example because the verb 'nip' indicates that the tiger barbs are causing the fins to be removed from the betta, thus implying a literal motion of the fins being nipped off.", "label": "true"}
+```

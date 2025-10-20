@@ -1,0 +1,10 @@
+0.0031559
+0.0063118
+```json
+{
+  "id": 53,
+  "sentence": "I believe they foraged it into extinction .",
+  "reason": "This is a negative example because 'extinction' represents a state of nonexistence rather than a literal physical destination. Although the structure includes a prepositional phrase, the movement described is metaphorical and not a literal caused-motion.",
+  "label": "false"
+}
+```

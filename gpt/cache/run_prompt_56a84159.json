@@ -1,0 +1,8 @@
+0.00039225
+```jsonl
+{"id": 472, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because 'gossip' does not cause a physical motion or movement of the direct object 'you' out of the town, but rather indicates a social action without literal motion.", "label": "false"}
+{"id": 136, "sentence": "I would nod my head at you", "reason": "This is a negative example because 'nod' refers to a motion of the head, but 'at you' does not indicate a direction that involves movement of a direct object, it merely indicates an action toward a person without causing them to move.", "label": "false"}
+{"id": 343, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'divorce' is a metaphorical action that implies separation but does not cause a physical movement of the direct object 'yourself' from a physical location such as 'reality'.", "label": "false"}
+{"id": 107, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a positive example because 'hobble' indicates a literal movement of the subject moving themselves to the bathroom, which fits the caused-motion construction.", "label": "true"}
+{"id": 181, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example because 'externalize' refers to an abstract or financial action and does not represent a physical movement of costs to the taxpayer.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032572499999999996
+```jsonl
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because the idea is not actually moving; it is being proposed, but there is no physical motion in a specified direction.", "label": "false"}
+```

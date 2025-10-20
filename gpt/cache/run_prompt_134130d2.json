@@ -1,0 +1,4 @@
+0.00032895
+```jsonl
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'pitching it from that angle' refers to presenting an idea or argument rather than causing a physical movement towards a location.", "label": "false"}
+```

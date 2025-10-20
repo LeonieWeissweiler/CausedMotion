@@ -1,0 +1,5 @@
+0.000328125
+0.00065625
+```jsonl
+{"id": 433, "sentence": "Just wire a plug onto it and if the lead is to short use an extension cord .", "reason": "This is a negative example because the plug is not physically moving onto 'it'; rather, it implies the action of attaching the plug without suggesting any literal motion.", "label": "false"}
+```

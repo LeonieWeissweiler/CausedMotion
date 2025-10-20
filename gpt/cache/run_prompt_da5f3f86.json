@@ -1,0 +1,5 @@
+0.004869150000000001
+0.009738300000000002
+```
+{"id": "120", "sentence": "I reel back and wail you across the face with my staff in an attempt to knock you out", "reason": "This sentence implies that by executing the action 'wail' the speaker causes the direct object 'you' to move across the face. The prepositional phrase 'across the face' indicates a literal spatial change, making this a caused-motion construction.", "label": "true"}
+```

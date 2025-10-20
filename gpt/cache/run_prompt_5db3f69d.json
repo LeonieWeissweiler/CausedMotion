@@ -1,0 +1,8 @@
+0.00038265
+```jsonl
+{"id": 414, "sentence": "Perfect , I want to spiral my tongue over your nipples until they 're nice and hard ....", "reason": "This is a negative example because the action of spiraling does not indicate a physical movement of the tongue towards a location, but rather an action performed over a surface.", "label": "false"}
+{"id": 142, "sentence": "We stomped them into the ground .", "reason": "This is a positive example because the action of stomping indicates that 'they' are being moved (or forced) into the ground by the subject.", "label": "true"}
+{"id": 301, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because the verb 'constrain' implies a limitation rather than a physical movement toward a location.", "label": "false"}
+{"id": 229, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "This is a negative example because the act of raining refers to a phenomenon and does not indicate the movement of the goldfish in a literal sense.", "label": "false"}
+{"id": 112, "sentence": "did people really crane grand pianos to upper floors ?", "reason": "This is a positive example because the verb 'crane' suggests lifting or moving pianos up to a higher location, which involves literal motion.", "label": "true"}
+```

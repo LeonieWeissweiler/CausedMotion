@@ -1,0 +1,4 @@
+0.00029505
+```jsonl
+{"id": 38, "sentence": "I dunno , I 'd certainly like to bewitch that cute girl from the office downstairs .", "reason": "This is a negative example because 'bewitch' does not imply causing physical movement of the girl; rather, it suggests enchanting or influencing her, which is metaphorical and not a literal motion.", "label": "false"}
+```

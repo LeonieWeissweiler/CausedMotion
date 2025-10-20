@@ -1,0 +1,5 @@
+0.0003297
+0.0006594
+```jsonl
+{"id": 230, "sentence": "It stalls you in mid air .", "reason": "This is a negative example because the verb 'stall' does not indicate a motion of the direct object 'you' towards the destination 'mid air'; instead, it implies a cessation or pause in movement, not a movement into or through a physical location.", "label": "false"}
+```

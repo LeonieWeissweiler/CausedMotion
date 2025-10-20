@@ -1,0 +1,14 @@
+0.0005340750000000001
+0.0010681500000000001
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because 'inning' does not represent a physical object that moves; it is a measure of time in a game instead.", "label": "false"}
+{"id": 267, "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day .", "reason": "This is a positive example because hopping the fence causes the person to move onto the property.", "label": "true"}
+{"id": 485, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a negative example because while 'nip' indicates contact, it does not involve a direct motion of the face through the bars.", "label": "false"}
+{"id": 233, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'to death' does not indicate movement to a physical location but rather refers to a state.", "label": "false"}
+{"id": 261, "sentence": "Great shot , and also , if I may venture an opinion on such matters , one of the nicest backsides I have seen .", "reason": "This is a negative example because 'venture' in this context does not imply a physical movement of the opinion.", "label": "false"}
+{"id": 401, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front .", "reason": "This is a negative example because while the rope may be moved, 'across the front' refers to an arrangement rather than a destination of physical movement.", "label": "false"}
+{"id": 291, "sentence": "I derive pleasure from it .", "reason": "This is a negative example because 'derive' does not imply any physical movement; it refers to obtaining a feeling or concept.", "label": "false"}
+{"id": 198, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "This is a positive example because 'jettisoning' indicates that she is being moved off the edge.", "label": "true"}
+{"id": 132, "sentence": "I stomped everything in my path .", "reason": "This is a negative example because 'in my path' does not imply the actual moving of the objects but rather being in proximity to the action of stomping.", "label": "false"}
+{"id": 324, "sentence": "My friend had hinted it to me .", "reason": "This is a negative example because 'hint' does not imply physical movement of the object toward the speaker.", "label": "false"}
+```

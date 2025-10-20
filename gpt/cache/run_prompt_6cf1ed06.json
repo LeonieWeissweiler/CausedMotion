@@ -1,0 +1,5 @@
+0.000326625
+0.00065325
+```jsonl
+{"id": 366, "sentence": "I will be the Lucio who camps certain spots just to blast people off ledges .", "reason": "This is a positive example because the verb 'blast' implies causing the people to move away from the ledge, indicating literal motion.", "label": "true"}
+```

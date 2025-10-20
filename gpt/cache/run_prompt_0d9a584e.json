@@ -1,0 +1,4 @@
+0.00032744999999999996
+```jsonl
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because the phrase 'plead the fifth' is a legal expression and does not indicate any physical movement of the direct object 'fifth' towards the prepositional object 'questions'.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003357
+0.0006714
+```jsonl
+{"id": 192, "sentence": "If all else fails they can fly her up and jettison her in the air just in case .", "reason": "This is a negative example because while 'jettison' suggests a movement, the prepositional phrase 'in the air' does not specify a direction of motion that results in a physical movement to a destination; rather, it describes a state above the ground.", "label": "false"}
+```

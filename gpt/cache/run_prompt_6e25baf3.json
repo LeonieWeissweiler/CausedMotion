@@ -1,0 +1,4 @@
+0.00034027499999999996
+```jsonl
+{"id": 461, "sentence": "Really , if some junky wants to rot the flesh off of his bones just to get high , I 'm not stopping them .", "reason": "This is a negative example because 'rotting' is a decay process and while it describes a change in the state of the flesh, it does not describe a literal movement to a destination. The phrase 'off of his bones' indicates a state of separation rather than motion towards a new location.", "label": "false"}
+```

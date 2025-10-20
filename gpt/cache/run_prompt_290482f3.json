@@ -1,0 +1,5 @@
+0.00033135
+0.0006627
+```jsonl
+{"id": 335, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because while 'centering yourself' suggests some form of adjustment or mental focus, it does not involve literal physical movement to a specific location. 'In the moment' does not describe a physical destination for movement.", "label": "false"}
+```

@@ -1,0 +1,6 @@
+0.0038016000000000005
+0.007603200000000001
+```
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This sentence uses 'revolving it in thy mind' to describe a mental or figurative rotation, not a literal physical movement of the Wheel. The motion occurs in the mind, which is abstract rather than a physical location.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "The sentence uses 'progress things in the direction of dating' in a metaphorical or abstract sense, not as a literal caused motion where an agent physically moves an object. The movement is conceptual, not physical.", "label": "false"}
+```

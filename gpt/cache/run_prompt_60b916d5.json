@@ -1,0 +1,5 @@
+0.0039534
+0.0079068
+```
+{"id": 390, "sentence": "She could witch us off the island.", "reason": "The sentence uses 'witch' as a verb where the subject causes 'us' (the direct object) to move off the island, matching the definition of a caused-motion construction.", "label": "true"}
+```

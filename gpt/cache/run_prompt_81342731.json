@@ -1,0 +1,4 @@
+0.0003269999999999999
+```jsonl
+{"id": 187, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because crumbling does not imply movement towards a destination; it describes a change in form rather than a physical motion of the direct object towards a location.", "label": "false"}
+```

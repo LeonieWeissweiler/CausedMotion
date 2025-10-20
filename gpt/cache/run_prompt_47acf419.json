@@ -1,0 +1,4 @@
+0.000297825
+```jsonl
+{"id": 100, "sentence": "And yet nobody is rioting or marching the streets in protest.", "reason": "This is a negative example because the sentence suggests that nobody is taking the action of marching in the streets; rather, it is stating a lack of action. Therefore, there is no actual movement of the streets or a direct object being moved to a location specified in the prepositional phrase.", "label": "false"}
+```

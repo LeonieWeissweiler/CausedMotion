@@ -1,0 +1,5 @@
+0.00032977500000000003
+0.0006595500000000001
+```jsonl
+{"id": 68, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because squatting refers to exerting force on the weights but does not involve moving the weights to a specific destination; the action occurs at the gym but does not imply movement in a literal sense.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029355
+```jsonl
+{"id": 396, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "This is a positive example because the act of dribbling the ball causes the ball to move through a specified area, which in this case is 'the legs of Nando De Colo'.", "label": "true"}
+```

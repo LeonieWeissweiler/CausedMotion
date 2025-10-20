@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air .", "reason": "This is a negative example because while Jordan is leaping, the direct object 'foot' refers to a measurement of distance rather than an object that is being caused to move. The action does not involve an object being moved to a specific location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor.", "reason": "This is a negative example because while blood is mentioned to move onto the floor, the action of 'weeping' is describing a state or condition rather than a physical motion caused by an agent.", "label": "false"}
+```

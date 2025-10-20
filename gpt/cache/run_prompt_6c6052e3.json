@@ -1,0 +1,4 @@
+0.00033525
+```jsonl
+{"id": 451, "sentence": "They trickle them onto the market to their keep value high .", "reason": "This is a negative example because while 'trickle' suggests a movement, the direct object 'they' (which likely refers to goods or products) is not moving to a location in a literal sense; rather, it suggests a distribution or offering without a clear physical motion towards 'the market'.", "label": "false"}
+```

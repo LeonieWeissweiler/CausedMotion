@@ -1,0 +1,9 @@
+0.0004296
+0.0008592
+```jsonl
+{"id": 140, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a negative example because the cleat is not moving onto the face; rather, it describes a sudden impact or contact, which doesn't involve motion of the cleat towards the face.", "label": "false"}
+{"id": 379, "sentence": "She could witch us off the island .", "reason": "This is a negative example because 'witch' here refers to supernatural action and does not imply literal motion of the subjects (we) off the island.", "label": "false"}
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'pitch' is used metaphorically here to indicate suggesting or presenting an idea, and does not imply a physical motion of the direct object 'it' from an angle.", "label": "false"}
+{"id": 57, "sentence": "Reacting the same way in the game as most would react in real life.", "reason": "This is a negative example because the verb 'react' does not describe a physical movement of the direct object 'way' in relation to the 'game'.", "label": "false"}
+{"id": 327, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example because 'persecute' here indicates an action of legal or social consequence rather than causing 'Christians' to physically move in a literal sense within America.", "label": "false"}
+```

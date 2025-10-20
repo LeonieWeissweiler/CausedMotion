@@ -1,0 +1,9 @@
+0.00042847499999999994
+0.0008569499999999999
+```jsonl
+{"id": 300, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because polarizing people does not involve physical movement into a camp; it describes a categorization or division that doesn't imply spatial movement.", "label": "false"}
+{"id": 149, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because gossiping does not involve physical movement of the direct object 'it' to others; it is an abstract action and does not imply a literal motion.", "label": "false"}
+{"id": 203, "sentence": "They fine you on the spot .", "reason": "This is a negative example because 'fine you' does not involve any physical motion; it is a transactional action and does not imply spatial relocation.", "label": "false"}
+{"id": 387, "sentence": "Dribbling the ball towards the basket , he gives her a slight shrug before shooting the ball from past the arc and watching it bounce off the backboard to go in .", "reason": "This is a positive example because dribbling the ball involves the physical motion of the ball towards the basket, fulfilling the criteria of causing an object to move literally.", "label": "true"}
+{"id": 398, "sentence": "The party that spirals us into debt or the party that spirals us debt ?", "reason": "This is a negative example because while spiraling suggests movement, 'debt' is not a physical location but rather an abstract state, hence there is no literal movement of the subject.", "label": "false"}
+```

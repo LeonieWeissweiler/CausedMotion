@@ -1,0 +1,5 @@
+0.000326325
+0.00065265
+```jsonl
+{"id": 308, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because although the eyes might be moving, it does not imply a physical motion towards a location; instead, it suggests a change in state without a specific destination.", "label": "false"}
+```

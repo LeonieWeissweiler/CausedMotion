@@ -1,0 +1,5 @@
+0.00033765
+0.0006753
+```jsonl
+{"id": 292, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This is a negative example because 'increase' refers to a change in quantity or presence, not a physical movement of bicycles or longboards to a destination. Therefore, the direct object does not indicate motion caused by the subject.", "label": "false"}
+```

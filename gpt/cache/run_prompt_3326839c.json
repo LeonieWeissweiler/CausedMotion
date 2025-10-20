@@ -1,0 +1,4 @@
+0.0003282
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because while he is pitching, the inning is not moving to a different location; it is simply part of the activity in the game and does not indicate literal movement to or from a place.", "label": "false"}
+```

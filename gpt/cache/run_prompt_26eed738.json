@@ -1,0 +1,4 @@
+0.000327825
+```
+{"id": 64, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because the action of tormenting does not involve the movement of the direct object 'I' to a physical location; rather, it describes an ongoing action that occurred during a time in middle school.", "label": "false"}
+```

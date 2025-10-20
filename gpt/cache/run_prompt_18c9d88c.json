@@ -1,0 +1,4 @@
+0.00033029999999999995
+```jsonl
+{"id": 40, "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...", "reason": "This is a negative example because 'coupling this to the fact' does not indicate any physical movement of the direct object or the subject; it describes a logical connection rather than a literal motion.", "label": "false"}
+```

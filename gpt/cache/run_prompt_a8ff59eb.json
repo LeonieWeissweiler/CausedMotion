@@ -1,0 +1,4 @@
+0.000294075
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because 'in a game' specifies the context in which the action occurs, but it does not indicate a literal movement of the direct object 'inning' towards a destination. The action of pitching does not involve moving the inning itself.", "label": "false"}
+```

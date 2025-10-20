@@ -1,0 +1,54 @@
+0.018425
+0.03685
+```jsonl
+{"id": 230, "label": false, "reason": "It stalls 'you in mid air,' but there is no motion happening. 'In mid air' is a state, so this is not a caused-motion event."}
+{"id": 362, "label": true, "reason": "The phrase 'blast it from orbit' indicates that 'it' is being physically moved from orbit, which satisfies the caused-motion construction."}
+{"id": 237, "label": true, "reason": "The phrase 'clubbing the head off a goblin' describes the head being physically moved off the goblin, so this is a caused-motion example."}
+{"id": 353, "label": true, "reason": "The phrase 'retreating Russian troops from Ukraine' indicates that the troops are being moved from Ukraine, fulfilling the caused-motion construction."}
+{"id": 85, "label": false, "reason": "The hydrants are not moving; rather, 'flushing' indicates water is coming out near the house. No caused-motion is occurring for the hydrants."}
+{"id": 323, "label": false, "reason": "The phrase 'wane myself off medication' refers to a metaphorical reduction in medication, not a literal movement."}
+{"id": 171, "label": false, "reason": "'Germinating seeds in a moist paper towel' describes a process or state of growth, not a physical movement of seeds in a direction."}
+{"id": 393, "label": false, "reason": "'Drooling himself to death' describes a change in state (death), not a physical location or movement."}
+{"id": 153, "label": false, "reason": "'Huddle everyone in a corner' describes a gathering action, but it does not involve moving the direct object (everyone) in a specific direction."}
+{"id": 313, "label": true, "reason": "'Vibrate itself off the stand' describes the phone moving off the stand due to vibrations, which fits the caused-motion construction."}
+{"id": 38, "label": false, "reason": "The phrase 'bewitch that cute girl from the office' describes a metaphorical action of influencing, not physical motion."}
+{"id": 392, "label": true, "reason": "'Drool it onto my keyboard' describes liquid moving onto the keyboard due to drooling, which fits the caused-motion construction."}
+{"id": 69, "label": true, "reason": "The phrase 'squat the bar off the ground' suggests that the bar is being physically moved off the ground, satisfying the caused-motion construction."}
+{"id": 106, "label": false, "reason": "'Prime the coils through the side-holes' indicates preparation of coils, and no physical motion of the direct object is described."}
+{"id": 348, "label": false, "reason": "'Wept tears at the end' describes tears shedding as part of an emotional response, not a literal directional movement."}
+{"id": 489, "label": false, "reason": "'Fork myself in the eye' describes an action but does not indicate literal motion to a location."}
+{"id": 428, "label": true, "reason": "'Wired it to you' describes transferring something (presumably money or information) to another person, which satisfies literal movement in a direction."}
+{"id": 158, "label": true, "reason": "'Huddled myself into a ball' describes movement of the person's body into a position, satisfying the caused-motion construction."}
+{"id": 31, "label": true, "reason": "'Budge you off the bike' describes physically moving 'you' off the bike, fitting the caused-motion construction."}
+{"id": 244, "label": false, "reason": "'Contaminate a known carcinogen into water supplies' describes a dispersal or mixture, not the physical movement of the carcinogen into water supplies."}
+{"id": 8, "label": false, "reason": "'Pitch one inning in a game' refers to an action within the context of the inning, not a caused-motion of the direct object."}
+{"id": 267, "label": true, "reason": "'Hopped a fence onto someone’s property' describes the literal movement of the object 'fence' onto the property."}
+{"id": 485, "label": false, "reason": "'Nip each other’s faces through the bars' describes an action but does not involve physical movement of the direct object."}
+{"id": 233, "label": false, "reason": "'Apologizes them to death' involves a metaphorical change of state (death) and does not describe caused-motion."}
+{"id": 261, "label": false, "reason": "'Venture an opinion on such matters' describes sharing an idea, which is not physical movement."}
+{"id": 401, "label": false, "reason": "'Spiral some climbing rope across the front' describes arranging rope in a specific pattern, not a directional motion."}
+{"id": 291, "label": false, "reason": "'Derive pleasure from it' describes the experience of pleasure but does not involve physical movement."}
+{"id": 198, "label": true, "reason": "'Jettisoning her off the edge' describes physically moving the person off the edge, fitting caused-motion."}
+{"id": 132, "label": false, "reason": "'Stomped everything in my path' describes destruction but does not involve moving the direct object."}
+{"id": 324, "label": false, "reason": "'Hinted it to me' describes giving information, not physical motion."}
+{"id": 322, "label": false, "reason": "'Generalized it to everyone' describes an action related to information, not physical motion."}
+{"id": 2, "label": false, "reason": "'Staring you in the face' is describing a state of being and not a physical movement."}
+{"id": 18, "label": false, "reason": "'Wander Chicago over the Thanksgiving weekend' describes roaming a location but not caused movement in a specific direction."}
+{"id": 488, "label": true, "reason": "'Forked it into another project' describes physically transferring the object ('it') into a different project space, satisfying caused-motion."}
+{"id": 263, "label": true, "reason": "'Hop the fence in my backyard' describes literal movement of hopping the fence, fitting the caused-motion construction."}
+{"id": 76, "label": false, "reason": "'Startled myself on multiple occasions' describes an emotional reaction, not physical movement."}
+{"id": 253, "label": false, "reason": "'Box it inside another box' describes containment rather than caused movement."}
+{"id": 314, "label": false, "reason": "Describes vibrations inside the ear; there is no movement of the bones in a direction."}
+{"id": 351, "label": true, "reason": "'Weep blood onto the floor' describes literal movement of blood onto a surface, fitting caused-motion criteria."}
+{"id": 471, "label": false, "reason": "'Opt your children out of state tests' describes a decision or metaphorical withdrawal, not physical movement."}
+{"id": 143, "label": false, "reason": "'Peered his head under the cart' describes a position but no physical movement."}
+{"id": 449, "label": false, "reason": "'Startles me out of sleep' describes a reaction, not physical movement out of a location."}
+{"id": 66, "label": false, "reason": "'Squat 100 kg in the gym' describes a verb's action but does not involve directional motion of the weight."}
+{"id": 179, "label": true, "reason": "'Crumble them over ice cream' describes physical motion of crumbs falling onto the ice cream, fitting caused-motion."}
+{"id": 133, "label": true, "reason": "'Stomped them into the ground' describes physically moving them into the ground, satisfying caused-motion."}
+{"id": 144, "label": false, "reason": "'Blushed an even deeper red at the compliment' describes a change of state, not physical motion."}
+{"id": 406, "label": false, "reason": "'Chipped my tooth on a urinal' describes the result of an action, not caused movement."}
+{"id": 280, "label": false, "reason": "'Hassling him off the ball' describes an action without directly moving the object (him) in a direction."}
+{"id": 269, "label": false, "reason": "'Cater it to my needs' describes metaphorical adjustment, not caused physical movement."}
+{"id": 466, "label": false, "reason": "'Hassling people outside of a shop' describes an action but not physical movement of the direct object (people)."}
+```

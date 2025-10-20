@@ -1,0 +1,56 @@
+0.020051350000000003
+0.040102700000000005
+```
+{"id": "15", "label": "false", "justification": "The verb 'temper' here refers to moderating expectations, a metaphorical change rather than causing literal movement of the object."}
+{"id": "1590", "label": "false", "justification": "Vesting power in the government does not involve causing physical motion of the direct object."}
+{"id": "667", "label": "false", "justification": "The use of 'mature' here describes a change in character, not a literal physical movement."}
+{"id": "55", "label": "false", "justification": "Fathoming a situation is a mental process and does not involve causing literal motion."}
+{"id": "668", "label": "false", "justification": "The verb 'mature' is used to indicate progression rather than causing a physical movement of an object."}
+{"id": "3144", "label": "false", "justification": "The verb 'excel' is used in a comparative sense and does not indicate that an object is moved."}
+{"id": "2568", "label": "false", "justification": "The verb 'stylize' refers to self-expression and has no implication of moving the direct object along a spatial path."}
+{"id": "371", "label": "false", "justification": "Despite the unusual phrasing, 'pee' does not denote causing the direct object to move in the intended literal, caused-motion sense."}
+{"id": "683", "label": "false", "justification": "Re-spacing an object refers to adjusting its position or layout rather than initiating a literal motion in a specific direction."}
+{"id": "2324", "label": "false", "justification": "The phrase 'pale myself' involves a change of state (losing color) rather than causing a physical movement."}
+{"id": "88", "label": "false", "justification": "Quashing something 'at the source' implies suppression, not the physical displacement of an object."}
+{"id": "2737", "label": "false", "justification": "Patronizing someone is a figurative act that does not involve making the direct object move."}
+{"id": "2313", "label": "false", "justification": "Furnishing transportation is about providing a service rather than causing an object to move along a specified path."}
+{"id": "1536", "label": "false", "justification": "Refurbishing does not involve causing physical motion; it refers to renovating or repairing."}
+{"id": "704", "label": "false", "justification": "Bolting something at two ends means fastening it in place, which prevents motion rather than causing it."}
+{"id": "3591", "label": "false", "justification": "Alternating books refers to a scheduling or switching order, not causing a literal movement of a physical object."}
+{"id": "1753", "label": "false", "justification": "Cropping a face onto a body refers to image editing, not the physical movement of the direct object."}
+{"id": "2145", "label": "false", "justification": "Unsettling someone or persuading them to request a transfer does not involve literal movement."
+
+}
+{"id": "3593", "label": "false", "justification": "Alternating items over time is a figurative process and does not involve physically moving the object along a spatial path."}
+{"id": "3209", "label": "false", "justification": "Prepaying a fee does not imply that the fee is being moved, but rather that it is being provided in advance."}
+{"id": "3828", "label": "false", "justification": "Phasing something out refers to gradually discontinuing it, not causing an object to move in space."}
+{"id": "3335", "label": "false", "justification": "Submerging something suggests immersion rather than causing the object to move along a directional path as required by the construction."}
+{"id": "197", "label": "false", "justification": "Domesticating ourselves is metaphorical and does not involve literal movement of the direct object."}
+{"id": "3685", "label": "false", "justification": "Toying with something on a platform refers to experimenting with it, not causing literal physical motion."}
+{"id": "3868", "label": "false", "justification": "Flattening something into a disk involves changing its shape rather than moving it from one location to another."}
+{"id": "2052", "label": "false", "justification": "Disagreeing with a faction involves an abstract argument rather than a literal movement of the direct object."}
+{"id": "1721", "label": "false", "justification": "Weaving something on a loom refers to creating fabric; it is a process of assembling threads, not moving an object along a spatial path."}
+{"id": "1473", "label": "false", "justification": "Enrolling someone at a school is an administrative action, not one that involves physically moving the object."}
+{"id": "3164", "label": "false", "justification": "Transacting pennies on a blockchain is a financial action rather than causing any literal movement."}
+{"id": "3327", "label": "false", "justification": "Breaching containment refers to breaking a barrier, but here 'containment' is a state rather than a physical object being moved along a spatial trajectory."}
+{"id": "2518", "label": "false", "justification": "Stagging an item on eBay involves listing it for sale; it does not involve physically moving the direct object."}
+{"id": "1802", "label": "false", "justification": "Condensing something means to compress it, which is a transformation rather than causing it to move in a specific spatial direction."}
+{"id": "692", "label": "false", "justification": "Evaporating water off your skin is a change of state (liquid to vapor) rather than causing the water to traverse space in a directed motion."}
+{"id": "3001", "label": "false", "justification": "Resorting alliances is an abstract reorganization and does not involve literal physical movement of an object."}
+{"id": "723", "label": "false", "justification": "Squawking VFR refers to transmitting a radio call, not causing the direct object to move."}
+{"id": "3775", "label": "false", "justification": "Minting coins is a production process and does not involve causing the coins to move along a specified spatial path."}
+{"id": "4000", "label": "true", "justification": "Pressurizing liquid through a jet describes a physical process where an agent causes the liquid to move through the jet, fulfilling the criteria for a caused-motion construction."}
+{"id": "923", "label": "false", "justification": "Blindfolding involves covering someone's eyes rather than causing the direct object to physically move along a spatial trajectory."}
+{"id": "3426", "label": "false", "justification": "Meshing things from an era is a metaphorical combination, not a process of moving an object."}
+{"id": "1403", "label": "false", "justification": "Decreasing damage from certain types is a modification of values, not causing the direct object to move."}
+{"id": "296", "label": "false", "justification": "Vlogging a trip is about recording events and does not involve causing the trip (the direct object) to move."}
+{"id": "2019", "label": "false", "justification": "Obliging someone under a condition is a social or administrative act, not a literal caused-motion of the object."}
+{"id": "3910", "label": "true", "justification": "Whipping out and slithering 'it' across her face clearly indicates that the agent causes the object to move along a spatial path."}
+{"id": "3941", "label": "true", "justification": "Having someone recline your seat onto your knees implies the agent causes the seat to move in a specific direction (onto the knees), satisfying the caused-motion construction."}
+{"id": "1546", "label": "false", "justification": "Fortifying something 'out of' is a figurative expression and does not involve the physical movement of the direct object."}
+{"id": "2656", "label": "false", "justification": "Defanging in this context is metaphorical and does not involve a literal spatial displacement of the object."}
+{"id": "827", "label": "false", "justification": "Bathing something in cold water refers to immersing it rather than inducing it to move along a specific motion path."}
+{"id": "3072", "label": "false", "justification": "Invoicing something is a financial action and does not cause the object to move."}
+{"id": "1487", "label": "false", "justification": "Animating something, especially 'over time', is generally metaphorical (as in bringing drawings to life) and does not necessarily involve causing literal spatial motion."}
+{"id": "2559", "label": "false", "justification": "Forcing information upon someone and 'conflicting him off of a case' are figurative expressions that do not involve physical movement of the direct object."}
+```

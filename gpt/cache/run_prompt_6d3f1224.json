@@ -1,0 +1,4 @@
+0.0003291
+```jsonl
+{"id": 136, "sentence": "I would nod my head at you", "reason": "This is a negative example because nodding the head does not involve movement towards a location; it is a motion without a directional destination. The head is moving in a manner of acknowledgment but not in a literal sense of moving towards 'you'.", "label": "false"}
+```

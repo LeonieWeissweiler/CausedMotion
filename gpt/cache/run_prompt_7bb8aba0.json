@@ -1,0 +1,10 @@
+0.0049258
+0.0098516
+```json
+{
+  "id": 386,
+  "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .",
+  "reason": "The verb 'dribble' does involve moving the basketball, but the prepositional phrase 'near a location' does not denote a destination in which the agent directs the motion of the ball. Instead, it indicates a spatial relation and does not satisfy the criteria for a caused-motion construction where the object is moved in a directed manner to a different location.",
+  "label": "false"
+}
+```

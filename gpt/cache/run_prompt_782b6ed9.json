@@ -1,0 +1,4 @@
+0.000328575
+```jsonl
+{"id": 332, "sentence": "Why do we still need to station troops in those countries ?", "reason": "This is a negative example because while 'stationing' suggests placement, it does not imply movement of troops to a new location; rather, it suggests that they are being placed in those countries or remain there.", "label": "false"}
+```

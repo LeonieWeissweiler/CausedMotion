@@ -1,0 +1,5 @@
+0.00034155000000000003
+0.0006831000000000001
+```jsonl
+{"id": 373, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin .", "reason": "This is a negative example because while burping is an action involving the subject and the direct object, the direct object (him) is not moving in a literal physical sense to a destination; rather, the burping is simply a vocal action without any physical motion implied in the direction specified by 'on'.", "label": "false"}
+```

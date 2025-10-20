@@ -1,0 +1,14 @@
+0.0005337
+0.0010674
+```jsonl
+{"id": 143, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This is a negative example because while the head is being presented, it is stationary and not moving under the cart.", "label": "false"}
+{"id": 449, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because sleep is a state and not a physical location that can be moved out of.", "label": "false"}
+{"id": 66, "sentence": "Tried to squat 100 kg in the gym without any help or spotter .", "reason": "This is a negative example because squatting does not involve the direct object kg moving to a location; it refers to the action of lifting weight.", "label": "false"}
+{"id": 179, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "This is a negative example because the cookies are not being moved; rather, they are being broken into smaller pieces over the ice cream.", "label": "false"}
+{"id": 133, "sentence": "We stomped them into the ground .", "reason": "This is a positive example because the action of stomping is causing them (the direct object) to move into the ground.", "label": "true"}
+{"id": 144, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because blushing refers to a change in color or state, not a movement in a physical direction.", "label": "false"}
+{"id": 406, "sentence": "I chipped my tooth on a urinal after my dad told this joke .", "reason": "This is a negative example because chipping a tooth does not entail any movement of the tooth toward a destination; it describes a damaging event.", "label": "false"}
+{"id": 280, "sentence": "If you 're stronger , try to stay close to him and hassle him off the ball .", "reason": "This is a positive example because the action of hassling is intended to cause him (the direct object) to move off the ball.", "label": "true"}
+{"id": 269, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because catering implies adapting or preparing rather than moving the direct object to a physical location.", "label": "false"}
+{"id": 466, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night .", "reason": "This is a negative example because while people are being hassled, there is no explicit movement directed toward a location stated in the sentence.", "label": "false"}
+```

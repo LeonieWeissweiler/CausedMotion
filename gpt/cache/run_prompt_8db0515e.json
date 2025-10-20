@@ -1,0 +1,4 @@
+0.00030427499999999996
+```jsonl
+{"id": 168, "sentence": "I thought maybe if I sat down for a few minutes I 'd feel better , but I eventually ended up huddling myself into a ball on the ground until my friend told me I should go home .", "reason": "This is a negative example because huddling oneself into a ball refers to changing the physical state of being rather than moving to a location. It describes a posture or position rather than a literal movement to a place.", "label": false}
+```

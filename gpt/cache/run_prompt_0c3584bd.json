@@ -1,0 +1,54 @@
+0.017411350000000003
+0.034822700000000005
+```
+{"id": 136, "label": "true", "reason": "The verb 'plough' here implies thrusting movement of the object (dick) into the ass, which fits the caused-motion pattern."}
+{"id": 482, "label": "false", "reason": "The sentence talks about someone remaining 'unchanging'; no physical movement of the object is caused."}
+{"id": 466, "label": "false", "reason": "The verb 'oblige' does not involve moving the direct object; it is not a literal caused-motion construction."}
+{"id": 376, "label": "false", "reason": "Although damage is inflicted on the opponent, 'inflict' does not indicate causing a motion along a direction."}
+{"id": 556, "label": "false", "reason": "Resetting does not imply causing the object to move; it is about reverting to a default state."}
+{"id": 342, "label": "false", "reason": "To 'animate' something here does not entail making it move literally in a specified direction."}
+{"id": 609, "label": "false", "reason": "While the sentence involves actions on people, 'hogtie' doesn’t indicate moving the object along a directional path specified by the prepositional phrase."}
+{"id": 210, "label": "false", "reason": "The verb 'procrastinate' does not involve causing any literal physical movement of an object."}
+{"id": 400, "label": "false", "reason": "Plaiting braids in hair is a styling action, not a caused-motion operation where an object is moved along a spatial path."}
+{"id": 614, "label": "false", "reason": "Stuttering one's way through something is an expression of speech, not a literal movement of an object in a given direction."}
+{"id": 377, "label": "false", "reason": "The verb 'amount' here is used in a figurative way to denote equivalence, not causing any movement."}
+{"id": 91, "label": "false", "reason": "Mesmerizing does not involve causing an object to physically move; it is a psychological effect."}
+{"id": 12, "label": "false", "reason": "The verb 'labor' refers to speaking with an accent, not causing any literal movement of an object."}
+{"id": 211, "label": "false", "reason": "Daydreaming oneself 'into' a situation is a metaphorical movement in the mind rather than a literal physical displacement."}
+{"id": 451, "label": "false", "reason": "Although the sentence involves actions in a furnace, 'rose' as used here does not clearly indicate a literal caused-motion of the object along a spatial route."}
+{"id": 90, "label": "false", "reason": "Mesmerizing here is used in a figurative sense without any literal movement of the object specified."}
+{"id": 415, "label": "false", "reason": "The verb 'swelter' describes overheating rather than causing literal movement of a direct object."}
+{"id": 409, "label": "false", "reason": "The unusual use of 'kneel' with an object does not represent a cause-motion construction; kneeling is typically intransitive."}
+{"id": 572, "label": "false", "reason": "Reinterpreting does not involve causing a literal physical movement of the direct object."}
+{"id": 442, "label": "false", "reason": "Snorkeling a shipwreck does not imply that the agent caused the wreck itself to move; it only indicates location."}
+{"id": 121, "label": "false", "reason": "Campaigning against someone is a political action, not one that causes the direct object to move along a spatial path."}
+{"id": 79, "label": "true", "reason": "Coughing 'it out of our lungs' clearly involves the agent causing the object to be moved (expelled) in a particular direction."}
+{"id": 383, "label": "false", "reason": "Fatiguing someone does not result in causing motion; it’s a state of weariness rather than a physical displacement."}
+{"id": 317, "label": "false", "reason": "Penciling something into a schedule is metaphorical scheduling, not physically moving the object along a direction."}
+{"id": 528, "label": "false", "reason": "Debilitating does not cause a literal movement of the object; it refers to impairing function."}
+{"id": 447, "label": "false", "reason": "Embellishing something to a point called diving is metaphorical and does not cause a literal movement along a specified trajectory."}
+{"id": 507, "label": "false", "reason": "Diversifying gameplay in a positive way is an abstract change, not a literal motion of an object."}
+{"id": 286, "label": "false", "reason": "Steaming items in a microwave refers to cooking, not causing the object to move along a spatial path."}
+{"id": 904, "label": "false", "reason": "Spaying involves a removal procedure, not the kind of motion where the agent makes the direct object move from one location to another."}
+{"id": 181, "label": "false", "reason": "Dinging someone on something does not constitute causing the object to physically move in a literal, directional manner."}
+{"id": 523, "label": "false", "reason": "Fixating one’s eyes on something involves focusing attention, not moving an object along a directional path."}
+{"id": 661, "label": "false", "reason": "Inverting colors on a screen describes changing states of display, not causing a physical movement of an object."}
+{"id": 857, "label": "false", "reason": "Scoffing a cone refers to eating it quickly, without involving the kind of literal, directional motion required by the construction."}
+{"id": 349, "label": "false", "reason": "Appalling someone in a way is an emotional reaction rather than causing an object to move along a specified direction."}
+{"id": 107, "label": "false", "reason": "The verb 'border' in this context is about relational positioning and does not involve the agent causing the object to physically move."}
+{"id": 183, "label": "false", "reason": "Cawing someone to death is a figurative expression and does not imply a literal caused-motion of the object."}
+{"id": 491, "label": "false", "reason": "Invalidating an argument does not involve causing the object (argument) to move in any spatial direction."}
+{"id": 20, "label": "false", "reason": "Abiding by the law on a bike is about following rules, not causing the law (or any object) to move."}
+{"id": 440, "label": "false", "reason": "Urbanizing something is about changing its development rather than causing it to move along a literal spatial direction."}
+{"id": 407, "label": "false", "reason": "Strutting her stuff is a display of confidence; the object 'stuff' isn’t physically moved by the agent in a directional manner."}
+{"id": 477, "label": "false", "reason": "Advertising or adverting does not involve physically moving the direct object along the prepositional phrase’s specified direction."}
+{"id": 460, "label": "false", "reason": "Mooring in this sentence is used metaphorically (anchoring to the past) rather than causing literal physical motion."}
+{"id": 186, "label": "false", "reason": "Although the sentence involves roping a horse and moving it away from a post, the use of 'dally' here does not clearly denote causing a literal directional motion in the required construction."}
+{"id": 157, "label": "false", "reason": "Intruding into someone’s life is metaphorical and does not involve a literal caused-motion of an object."}
+{"id": 676, "label": "false", "reason": "Compartmentalizing is an abstract operation that does not involve physically moving the object in a literal spatial direction."}
+{"id": 678, "label": "false", "reason": "Humming a song in one's head involves internal sound production rather than causing the object (song) to move in space."}
+{"id": 873, "label": "false", "reason": "Phasing someone out of your life is a metaphorical removal, not a literal caused-motion construction with physical movement."}
+{"id": 554, "label": "false", "reason": "Serializing data to JSON involves conversion of data formats, not causing an object to move along a spatial trajectory."}
+{"id": 282, "label": "true", "reason": "Lofting a satellite 'into orbit' clearly matches the pattern of causing an object to move in a literal direction specified by the prepositional phrase."}
+{"id": 298, "label": "false", "reason": "Slating someone in a thread is about criticism, not causing the direct object to move in a literal, spatial sense."}
+```

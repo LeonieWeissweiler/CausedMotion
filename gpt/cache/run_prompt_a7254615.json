@@ -1,0 +1,5 @@
+0.00032865
+0.0006573
+```jsonl
+{"id": 284, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because tanning does not involve moving the direct object; rather, it involves transforming the state of the direct object into leather, which is not a physical movement to a location.", "label": false}
+```

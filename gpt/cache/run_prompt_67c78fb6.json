@@ -1,0 +1,54 @@
+0.027819550000000002
+0.055639100000000004
+```
+{"id": 408, "reason": "The verb 'market' refers to promoting a product rather than causing it to physically move toward people.", "label": "false"}
+{"id": 164, "reason": "The verb 'huddle' clearly forces everyone to physically move into the living room.", "label": "true"}
+{"id": 317, "reason": "Although 'emigrate' denotes movement, it is not used here as a causative action forcing an object to move; it describes voluntary relocation.", "label": "false"}
+{"id": 375, "reason": "Fans 'blast' air through the heatsink, which physically moves the air through it.", "label": "true"}
+{"id": 177, "reason": "The phrase 'chug a beer under 3 seconds' relates to speed and consumption rather than physically moving the beer to a destination.", "label": "false"}
+{"id": 286, "reason": "Embroidering pillows is a creative process and does not involve moving the pillow from one place to another.", "label": "false"}
+{"id": 145, "reason": "Here 'stomped us at home' is metaphorical (as in a sports defeat), not a literal movement of 'us' into a new location.", "label": "false"}
+{"id": 266, "reason": "The phrase 'to death' represents a state rather than a physical destination; the action does not cause literal movement.", "label": "false"}
+{"id": 326, "reason": "To 'disband' does not describe physically moving people to a new location; it means to break up a group.", "label": "false"}
+{"id": 468, "reason": "The prepositional phrase 'out of respect' explains the reason for the nod, not a physical destination into which the head is moved.", "label": "false"}
+{"id": 162, "reason": "Huddling everyone in a corner implies physically moving them into a specific location.", "label": "true"}
+{"id": 319, "reason": "Vibrating one's eyes 'at will' describes an oscillatory action rather than moving the eyes to a spatial destination.", "label": "false"}
+{"id": 17, "reason": "The phrase 'on a winter night' provides temporal context, not a physical path or destination for movement.", "label": "false"}
+{"id": 450, "reason": "The verb 'trickle' is used to indicate that water is moved from the main tank into the flask.", "label": "true"}
+{"id": 20, "reason": "'Embarked me on a journey' is an idiomatic, metaphorical expression rather than one describing a literal physical movement.", "label": "false"}
+{"id": 130, "reason": "The verb 'wail' in this context does not imply a literal physical movement of 'it' off the tree branches.", "label": "false"}
+{"id": 294, "reason": "To 'botch calls' describes performing poorly rather than moving the 'call' to a new location.", "label": "false"}
+{"id": 405, "reason": "Although 'drooled buckets' is a physical action, 'in my sleep' indicates timing rather than a directed spatial movement.", "label": "false"}
+{"id": 288, "reason": "Sizing an image concerns adjusting dimensions rather than causing the image to move to a different location.", "label": "false"}
+{"id": 423, "reason": "Magnifying 'it' enlarges its appearance but does not cause it to move to a new physical location.", "label": "false"}
+{"id": 486, "reason": "Burping beer 'out of my nose' literally moves the beer from inside the nose to the outside.", "label": "true"}
+{"id": 149, "reason": "Stomping a cleat onto someone's face describes a forceful physical action moving the cleat into contact with the face.", "label": "true"}
+{"id": 210, "reason": "To 'standardize' means to make uniform and does not involve moving an object into a spatial destination.", "label": "false"}
+{"id": 188, "reason": "Crumbling cookies 'over ice cream' suggests dispersing pieces onto the ice cream, a literal movement of material.", "label": "true"}
+{"id": 391, "reason": "Although 'dribble' indicates movement, 'into trouble' is figurative and does not denote a literal spatial destination.", "label": "false"}
+{"id": 407, "reason": "Drooling 'hate' is an abstract, figurative expression; 'hate' is not a physical object that moves toward the conference.", "label": "false"}
+{"id": 208, "reason": "Invigorating 'interest' is about stimulating an abstract concept, not causing a physical object to move.", "label": "false"}
+{"id": 420, "reason": "Chipping a tooth 'at a party' indicates where the event occurred rather than directing the tooth to move to a new location.", "label": "false"}
+{"id": 14, "reason": "Pitching 'it onto the cake' clearly describes throwing an object so that it moves onto the cake.", "label": "true"}
+{"id": 55, "reason": "Foraging 'it into extinction' uses an abstract destination (extinction) rather than a literal spatial destination.", "label": "false"}
+{"id": 75, "reason": "Squatting 100 kg refers to lifting a weight without implying a spatial movement of the weight to another location.", "label": "false"}
+{"id": 471, "reason": "Blushing is a physiological reaction and does not involve physically moving oneself out of the room.", "label": "false"}
+{"id": 39, "reason": "Accustoming oneself to something is about adaptation, not causing a physical object to move to a destination.", "label": "false"}
+{"id": 201, "reason": "Jettisoning 'her in the air' describes physically throwing her so that she moves upward into the air.", "label": "true"}
+{"id": 447, "reason": "Trickling information is a metaphorical use of movement and does not involve physically moving a concrete object.", "label": "false"}
+{"id": 262, "reason": "Boxing 'it inside another box' involves physically relocating an object into another container.", "label": "true"}
+{"id": 318, "reason": "Vibrating 'itself to pieces' describes a process where the object disintegrates by moving parts away from the whole.", "label": "true"}
+{"id": 187, "reason": "Crumbling 'it on top' implies that the pieces of the object are moved and deposited onto another surface.", "label": "true"}
+{"id": 178, "reason": "The phrase 'one funeral at a time' is symbolic and does not denote a physical movement to a location.", "label": "false"}
+{"id": 228, "reason": "Raining hot acid 'down your throat' is a literal depiction of acid moving downward into a specific physical space.", "label": "true"}
+{"id": 368, "reason": "Predestinates 'some to salvation' is an abstract, theological concept rather than a literal physical movement.", "label": "false"}
+{"id": 422, "reason": "Chipping 'it onto the green' indicates that the object is physically struck in a way that moves it onto the green.", "label": "true"}
+{"id": 323, "reason": "Vibrating the string 'on the guitar' refers to oscillation in place, not moving the string to a new location.", "label": "false"}
+{"id": 99, "reason": "Marching 'it down the field' clearly conveys a physical movement of the object along a path.", "label": "true"}
+{"id": 310, "reason": "Thinning 'the weak from the herd' is about selection or removal and does not involve moving them to a new spatial location.", "label": "false"}
+{"id": 97, "reason": "Marching troops 'into the country' explicitly describes moving a group into a new physical location.", "label": "true"}
+{"id": 203, "reason": "Jettisoning 'them from my life' is used metaphorically; 'life' is an abstract concept, not a literal destination.", "label": "false"}
+{"id": 233, "reason": "Remarking something to a friend is an act of communication, not one that involves physical movement.", "label": "false"}
+{"id": 337, "reason": "Erecting statues 'in your honor' is a dedication rather than a literal movement of objects to a spatial destination.", "label": "false"}
+{"id": 320, "reason": "Vibrating air 'through your nasal cavity' describes a literal movement of air along a physical passage.", "label": "true"}
+```

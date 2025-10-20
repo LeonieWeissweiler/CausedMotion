@@ -1,0 +1,4 @@
+0.00033164999999999996
+```jsonl
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because while the act of squatting involves physical movement, the pounds themselves are not moving to or from a specific location; rather, the speaker is just describing the amount being lifted at the gym, without a literal motion of the pounds themselves.", "label": false}
+```

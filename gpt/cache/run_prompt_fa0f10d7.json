@@ -1,0 +1,5 @@
+0.000334725
+0.00066945
+```jsonl
+{"id": 368, "sentence": "Worst was getting tricked into hospitalizing myself into a mental hospital , and not being told it was literally the worst one in the area .", "reason": "This is a negative example because 'hospitalizing myself' is not a motion in the literal sense; it refers to a process of being admitted or placed in a hospital, not physically moving to a location.", "label": "false"}
+```

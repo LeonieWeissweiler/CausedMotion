@@ -1,0 +1,54 @@
+0.01698675
+0.0339735
+```
+{"id": 73, "label": "false", "reason": "The verb 'season' is not causing the object to physically move; it refers to applying seasoning."}
+{"id": 952, "label": "false", "reason": "The verb 'soar' is used metaphorically here and does not describe a literal physical movement of 'he' into the DPOY."}
+{"id": 231, "label": "false", "reason": "The verb 'dunno' is not a motion verb and does not indicate a literal movement."}
+{"id": 888, "label": "false", "reason": "Although 'line' might suggest arranging, it is not clearly indicating that the objects are being physically moved along a path into a specified location."}
+{"id": 1006, "label": "false", "reason": "Planning a trip doesn't involve physically moving an object; it's an abstract planning process."}
+{"id": 711, "label": "false", "reason": "While 'hike' typically involves movement, in this sentence the direct object 'it' does not clearly denote an entity that is being moved by the agent."}
+{"id": 876, "label": "true", "reason": "The verb 'hang' directs the agent to cause 'it' to move and be positioned on a wall, which is a literal movement."}
+{"id": 187, "label": "false", "reason": "The verb 'entice' is used to mean persuade someone to do something, not to literally cause physical movement."}
+{"id": 1089, "label": "true", "reason": "The verb 'summon' causes the monster to be moved from the deck, a literal movement from one location to another."}
+{"id": 177, "label": "false", "reason": "The instruction 'life your life' is a play on words without any actual physical movement of an object."}
+{"id": 583, "label": "false", "reason": "The verb 'argue' does not imply any literal physical motion of the direct object."}
+{"id": 368, "label": "true", "reason": "The verb 'loll' causes the tongue (the direct object) to move out of the mouth, fulfilling a literal movement."}
+{"id": 716, "label": "false", "reason": "Dancing 'it' in front of someone does not involve moving the object from one place to another in a literal spatial sense."}
+{"id": 755, "label": "false", "reason": "The verb 'succeed' here does not involve any physical movement of the object."}
+{"id": 272, "label": "false", "reason": "Personifying something does not involve causing physical motion."}
+{"id": 1094, "label": "false", "reason": "The verb 'empower' is abstract and does not involve a literal physical movement."}
+{"id": 1112, "label": "false", "reason": "Stabbing does not move the direct object to a new location; it is an act of violence rather than a movement instruction."}
+{"id": 835, "label": "false", "reason": "Revising 'it' to something else is a change in state or form, not a literal physical movement of an object."}
+{"id": 1057, "label": "false", "reason": "Differentiating does not involve a literal spatial relocation of the object."}
+{"id": 485, "label": "false", "reason": "Jingling keys produces sound and does not clearly indicate that the keys are being moved from one location to another."}
+{"id": 1237, "label": "false", "reason": "Pre-populating fields on a page is a digital operation and does not involve literal physical movement."}
+{"id": 941, "label": "false", "reason": "Pronouncing 'it' in different ways is a verbal act and does not involve the movement of a physical object."}
+{"id": 1001, "label": "false", "reason": "Running something 'on low setting' refers to operating a device rather than moving an object from one place to another."}
+{"id": 1216, "label": "false", "reason": "Judging implies evaluating rather than physically moving the object in space."}
+{"id": 503, "label": "true", "reason": "Recessing 'it' into the wall directs an agent to physically move and embed an object into a location, fulfilling the caused-motion criteria."}
+{"id": 112, "label": "false", "reason": "The verb 'fend' (in the phrase 'fend him off') does not involve causing the object to move along a spatial path."}
+{"id": 1202, "label": "false", "reason": "Exclaiming something does not involve a physical movement of the object."}
+{"id": 529, "label": "false", "reason": "Rapping 'this' in one's head involves an internal mental action, not a physical movement."}
+{"id": 710, "label": "false", "reason": "Although 'hike' normally involves physical movement, here it describes the distance the agent covered rather than causing the direct object to move."}
+{"id": 678, "label": "false", "reason": "Disappointing in this context is an emotional effect, not a literal physical movement."}
+{"id": 32, "label": "false", "reason": "Balding each other to death refers to hair loss and does not involve a literal physical relocation of an object."}
+{"id": 1245, "label": "false", "reason": "Allowing guns on campus is about permission rather than causing a physical motion of the guns."}
+{"id": 126, "label": "false", "reason": "Cohabiting or isolation themes are abstract and do not involve literal physical motion."}
+{"id": 383, "label": "false", "reason": "Deafening someone is about affecting their senses rather than moving the direct object in space."}
+{"id": 891, "label": "false", "reason": "Compelling someone in any way is metaphorical and does not involve physical movement."}
+{"id": 1274, "label": "false", "reason": "Advancing a plot is a narrative action and does not result in literal physical movement of the object."}
+{"id": 658, "label": "false", "reason": "Thinking 'it' in your head is a mental process, not a physical movement."}
+{"id": 97, "label": "true", "reason": "To 'parade' means to move an object (or person) along a path in a display, fulfilling the caused-motion requirement."}
+{"id": 739, "label": "false", "reason": "Advising does not involve the physical movement of the direct object."}
+{"id": 121, "label": "false", "reason": "Recoding a game in C++ is a programming task and does not involve literal physical motion."}
+{"id": 190, "label": "false", "reason": "Smothering to death does not involve moving an object along a spatial path; rather it denotes a means to cause death."}
+{"id": 1048, "label": "true", "reason": "Pointing a gun causes the object (gun) to be directed or moved toward a target, which satisfies the caused-motion criteria."}
+{"id": 11, "label": "true", "reason": "Heeling something down the drain directs the object to move downwards into the drain, a clear case of literal caused motion."}
+{"id": 999, "label": "false", "reason": "Bearing someone to death is a metaphorical use meaning to bore, not to physically move the object."}
+{"id": 909, "label": "true", "reason": "Bowing one's head involves causing the head (the direct object) to move downward towards 'you'."}
+{"id": 797, "label": "true", "reason": "Settling something on the field instructs the agent to physically place it on the field, meeting the criteria for caused motion."}
+{"id": 1238, "label": "false", "reason": "Diagnosing ADHD in children is an evaluative process and does not involve any literal movement."}
+{"id": 796, "label": "false", "reason": "Settling something in court is a legal process and does not involve the physical movement of the object."}
+{"id": 535, "label": "false", "reason": "Croaking 'it' in a publication ('4th Ed') does not indicate a literal movement of the object."}
+{"id": 1264, "label": "true", "reason": "The verb 'move' clearly directs the agent to cause 'it' to change location by moving it to the side."}
+```

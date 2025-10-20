@@ -1,0 +1,4 @@
+0.000331725
+```jsonl
+{"id": 490, "sentence": "I used to chip ice out of a grocery store freezer and change broken fan blades .", "reason": "This is a negative example because while the ice may move out of the freezer when chipped, the sentence emphasizes the action of chipping itself rather than the motion of the ice as a direct object towards a specific location.", "label": "false"}
+```

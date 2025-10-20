@@ -1,0 +1,4 @@
+0.000335925
+```jsonl
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because while the verb 'segment' suggests dividing something into parts, it does not involve the physical or literal movement of the direct object 'it'. Instead, it is about changing the organization or structure of 'it' into parts, which does not fit the caused-motion construction.", "label": "false"}
+```

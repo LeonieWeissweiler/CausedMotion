@@ -1,0 +1,5 @@
+0.00032910000000000003
+0.0006582000000000001
+```jsonl
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because while 'you' may be the focus of the stare, there is no physical movement of 'you' towards or in the direction of 'face'. The sentence describes a gaze rather than a caused motion.", "label": "false"}
+```

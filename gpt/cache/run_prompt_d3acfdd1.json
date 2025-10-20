@@ -1,0 +1,5 @@
+0.00328295
+0.0065659
+```
+{"id": 466, "sentence": "The NFL has legislated them out of existence.", "reason": "This sentence is metaphorical. Although it uses a spatial prepositional phrase ('out of existence'), there is no literal movement of a physical object; instead, it describes a legal elimination, which does not qualify as a caused-motion instance.", "label": "false"}
+```

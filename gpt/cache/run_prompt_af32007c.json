@@ -1,0 +1,5 @@
+0.004639800000000001
+0.009279600000000002
+```
+{"id": 256, "sentence": "Sometimes we poop our pants on purpose .", "reason": "Although the sentence follows the structure with a subject, verb, direct object, and a prepositional phrase, the prepositional phrase 'on purpose' describes intention rather than a physical location. The action does not cause the pants to move in a literal, spatial direction; rather, it describes an act of defecation that results in fecal matter on the pants. Thus, it does not satisfy the criteria for a literal caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033975
+0.0006795
+```jsonl
+{"id": 292, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This is a negative example because while 'increase' suggests a change, it does not denote a physical movement of bicycles. Rather, it refers to a theoretical growth or rise in the number of bicycles and longboards as commuting tools, which does not imply literal motion.", "label": false}
+```

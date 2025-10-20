@@ -1,0 +1,5 @@
+0.0003402
+0.0006804
+```jsonl
+{"id": 67, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .", "reason": "This is a negative example because 'squat you over his head' is a hypothetical situation and does not represent a literal movement where 'you' actually goes over the head. The context suggests a powerful action but does not imply that you are physically moving in that direction.", "label": "false"}
+```

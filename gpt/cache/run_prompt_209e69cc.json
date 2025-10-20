@@ -1,0 +1,5 @@
+0.0036025
+0.007205
+```
+{"id": 201, "sentence": "If all else fails they can fly her up and jettison her in the air just in case.", "reason": "This sentence is a positive instance because the agent is using the verb 'jettison' to cause the direct object 'her' to move in the direction specified by the prepositional phrase 'in the air', which clearly represents a literal caused-motion construction.", "label": "true"}
+```

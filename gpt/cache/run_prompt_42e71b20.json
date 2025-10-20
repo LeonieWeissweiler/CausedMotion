@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example because while the verb 'budge' implies movement, it is used here to indicate an inability to move from a state rather than causing movement to a different location. The focus is on not being moved rather than actual motion occurring.", "label": "false"}
+```

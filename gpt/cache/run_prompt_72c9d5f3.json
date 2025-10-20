@@ -1,0 +1,4 @@
+0.00029715
+```jsonl
+{"id": 194, "sentence": "And then I dot foundation on my face and blend it out .", "reason": "This is a negative example because the action of dotting foundation on the face does not involve the foundation moving to a different location, but rather applying it to a surface. The foundation is not caused to move anywhere specifically, so it does not fit the caused-motion construction definition.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0032879000000000007
+0.0065758000000000014
+```
+{"id": 204, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This sentence describes an agent abducting her from her home, causing her to move from her original location. The movement is literal as the direct object ('her') is moved away from her home.", "label": "true"}
+```

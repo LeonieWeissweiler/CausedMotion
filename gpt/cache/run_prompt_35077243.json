@@ -1,0 +1,5 @@
+0.000342825
+0.00068565
+```jsonl
+{"id": 216, "sentence": "It 's a shame no one let the Vietnamese guerrillas know how useless their rifles were even when they should have already known from all the helicopters raining bullets at them or the jets making explosive and napalm runs .", "reason": "This is a negative example because while bullets are described as 'raining' at them, it is more of a metaphorical expression of warfare, and there is no literal movement caused by an agent in a specified direction to a destination here.", "label": "false"}
+```

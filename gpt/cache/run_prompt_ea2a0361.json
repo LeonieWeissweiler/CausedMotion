@@ -1,0 +1,4 @@
+0.00033397499999999997
+```jsonl
+{"id": 468, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because although the head is moving, it is not being moved to a specific physical location; rather, the head is only changing position while expressing respect, which does not imply caused motion in a direction.", "label": "false"}
+```

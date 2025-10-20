@@ -1,0 +1,5 @@
+0.0032983500000000002
+0.0065967000000000005
+```
+{"id": 423, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "Magnifying an object changes its apparent size rather than causing the object to move in a literal spatial direction. The prepositional phrase indicates a transformation in magnitude, not a physical motion, so it is not a caused-motion construction.", "label": "false"}
+```

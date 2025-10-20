@@ -1,0 +1,375 @@
+annotation	verb	direct_object	preposition	prepositional_object	sentence	verb_i	direct_object_i	preposition_i	prepositional_object_i
+	float	building	into	corner	If you call floating all your buildings into a corner gameplay	3	6	[7]	9
+	bisect	gym	in	half	""" bisect the gym in half "" is redundant ."	1	3	[4]	5
+	go	ball	to	wall	go balls to the walls	0	1	[2]	4
+	arrive	LA	to	SF	Trains have to go a certain speed , you have to be able to arrive LA to SF in a certain amount of time .	14	15	[16]	17
+	float	it	in	water	Float it in water .	0	1	[2]	3
+	attempt	suicide	at	point	I attempted suicide at one point .	1	2	[3]	5
+	care	shit	out of	I	Gnomes care the shit out of me .	1	3	[4, 5]	6
+	intoxicate	himself	into	state	with alcohol a violent drunk is willingly intoxicating himself into a state where he knows he becomes abusive .	7	8	[9]	11
+	aim	it	at	you	Aims it at you .	0	1	[2]	3
+	dress	they	in	clothe	Dress them in your clothes .	0	1	[2]	4
+	remain	Eyes	on	Fire	The first song under my new monicker , wolf , I tried remaining Eyes on Fire in massive .	12	13	[14]	15
+	breathe	air	at	pressure	You breathe air at ambient pressure .	1	2	[3]	5
+	foreclose	it	at	profit	Common people like you and me who kept borrowing houses hoping to foreclose it at a profit . & gt ; So you HAD to take a loan or you were on the streets .	12	13	[14]	16
+	live	life	through	eye	Live life through your eyes .	0	1	[2]	4
+	last	day	on	charge	My n7 2012 lasts days on a charge .	3	4	[5]	7
+	jump	ship	in	heartbeat	I 'd jump ship in a heartbeat .	2	3	[4]	6
+	surmise	character	in	sentence	Being able to surmise a character in a few sentences should be indication that he is n't that developed , not the opposite .	3	5	[6]	9
+	wonder	thing	in	regard	I wonder the same thing in regards to Jay Lethal .	1	4	[5]	6
+	debug	it	in	browser	Did you try debugging it in your web browser ?	3	4	[5]	8
+	rap	you	on	knuckle	They rap you on the knuckles with a chain ruler .	1	2	[3]	5
+	deal	damage	from	distance	That is , deal damage from a distance .	3	4	[5]	7
+	rise	taxis	on	rich	""" Obama needs to rise taxes on the rich . """	4	5	[6]	8
+	proceed	he	in	area	& gt;Obama 's medical marijuana policy breaks from the Republican who proceeded him in some areas How so ?	11	12	[13]	15
+	enchant	I	in	way	This song enchants me in so many ways .	2	3	[4]	7
+	inflect	pain	on	other	these are so bad , they 're inflecting pain on others	7	8	[9]	10
+	croak	something	at	I	Then he croaks something at me that sounds older than the blackness in the night sky .	2	3	[4]	5
+	lie	siege	to	city	I once lay siege to a city for 600 days straight .	2	3	[4]	6
+	nodd	they	towards	table	A dark rainy night in a filthy small inn in the middle of nowhere three people enters , looking at the bartender that nodds them towards a table in one corner .	23	24	[25]	27
+	decide	that	on	own	I decided that on my own .	1	2	[3]	5
+	act	it	in	way	They counter act it in a way with our rookie draft .	2	3	[4]	6
+	last	I	from	am	It 'll last me from 8 am to 5 pm .	2	3	[4]	6
+	proceed	anything	on	Reddit	"When you see "" circlejerk "" proceeding anything on Reddit it should be assumed there 's going to some sarcasm/ off color humor ."	6	7	[8]	9
+	suspect	it	at	point	So I usually suspect it at some point .	3	4	[5]	7
+	sit	he	over	other	Sit him over others for now , he 'll probably get hot .	0	1	[2]	3
+	rap	it	over	beat	Now try rapping it over that beat .	2	3	[4]	6
+	foreclose	home	on	people	He was n't foreclosing homes on poor people .	3	4	[5]	7
+	compete	they	at	level	With plants like these you need to out compete them at an energy level .	8	9	[10]	13
+	aim	it	to	side	Aim it to the side	0	1	[2]	4
+	sculpture	tip	to	nail	Acrylic is where a tech uses a powder called Polymer and a liquid called Monomer to either sculpture a tip to your natural nail or add additional thickness to a tip extension that is glued onto your nail .	17	19	[20]	23
+	suspect	bias	on	part	I suspect bias on your part .	1	2	[3]	5
+	reply	it	from	inbox	Whoops , just replied it from my inbox and misclicked .	3	4	[5]	7
+	sound	it	to	I	Sounds it to me .	0	1	[2]	3
+	attempt	it	from	time	but I still attempt it from time to time .	3	4	[5]	6
+	last	minute	in	bed	""" He only lasts 5 minutes in bed . """	3	5	[6]	7
+	rest	player	from	time	Well you do have to rest players from time to time .	5	6	[7]	8
+	become	athlete	from	age	Meh , it 's not hard to believe if all those people do is being trained into becoming professional athletes from age 3 onwards .	17	19	[20]	21
+	bisect	figure	from	left	From the Wikipedia page : & gt;A 3D projection of an 8 - cell performing a simple rotation about a plane which bisects the figure from front - left to back - right and top to bottom	22	24	[25]	28
+	relate	story	from	life	I was n't arguing either way just relating a story from my life .	7	9	[10]	12
+	accord	citizenship	on	basis	All other Luxemburgers who were members of the VdB were to be accorded citizenship on a conditional basis .	12	13	[14]	17
+	happen	1	out of	time	Seems to happen 1 out of every 3 - 7 times now .	2	3	[4, 5]	10
+	cushion	you	at	bottom	but why ? is it because it cushions you at the bottom ?	7	8	[9]	11
+	stand	it	to	point	but I ca n't stand it to the point of anger .	4	5	[6]	8
+	surmise	answer	to	question	The fact that they believed the rapture was coming is really enough to surmise an answer to this question .	13	15	[16]	18
+	attempt	it	on	own	but I attempted it on my own .	2	3	[4]	6
+	accord	relief	from	VAT	The Department takes the position that the VAT is the functional equivalent of the sales tax and requires that our diplomatic missions , consular posts and their personnel be accorded relief from the VAT .	29	30	[31]	33
+	look	it	from	perspective	Look it from my perspective .	0	1	[2]	4
+	tinkle	myself	under	squat	I thought no one noticed that I tinkle myself under heavy squats .	7	8	[9]	11
+	decide	that	at	point	Did you decide that at some point ?	2	3	[4]	6
+	act	this	to	degree	Of course these are n't clay pebbles and the shade they provide and tightness of which they float with might counter act this to a degree .	21	22	[23]	25
+	jump	ship	at	time	I can jump ship at any time .	2	3	[4]	6
+	trend	you	towards	winrate	Ranked does the same as regular MM and trends you towards 50 % winrate .	8	9	[10]	13
+	tinkle	bell	in	bank	This is tinkling a bell in my Dr. Who memory banks ..	2	4	[5]	10
+	argue	semantic	at	point	ur arguing semantics at this point .	1	2	[3]	5
+	wait	30min	to	hour	Put juice in rice , wait 30min to an hour and repeat .	5	6	[7]	9
+	die	it	to	color	Dying it to the same color as my AE 's ( chestnut ) .	0	1	[2]	5
+	appear	block	from	angle	If there 's one thing I know from months of drooling over architecture magazines , it 's that those poured concrete structures in Japan are all tricks - they appear solid blocks from one or two angles but let in a ton of sunlight .	29	31	[32]	36
+	appear	wonder	in	heaven	And there appeared another wonder in heaven : behold , a great red dragon , having seven heads and ten horns , and seven crowns upon his heads .	2	4	[5]	6
+	decide	this	in	case	How do you decide this in general case ?	3	4	[5]	7
+	inflect	it	in	way	"He might say "" whatever "" very softly , or inflect it in such a way that it sounds like , "" no worries "" , or "" it 's cool "" ."	10	11	[12]	15
+	cushion	blow	to	head	Ok fair points , but what about pads on the knees cushioning blows to the head ?	11	12	[13]	15
+	live	life	at	time	Yup , I live this life at times .	3	5	[6]	7
+	retire	it	at	point	Just retire it at this point .	1	2	[3]	5
+	retire	it	to	duty	Ill retire it to bag hook duty :)	1	2	[3]	6
+	cushion	they	on	way	By catching them high you can cushion them on the way down as you 're preparing for your next throw .	6	7	[8]	10
+	arrive	ONSTA	in	time	"Vulcan Cannon , and a LIGHTNING pod is gon na arrive ONSTA in less than half the time of the A-10 , and it 's going to provide CAS to within literally 18 "" of the enemy ( thank you APKWS based god ) ."	10	11	[12]	17
+	flit	orbit	in	backyard	The fireflies were out in flickering shoals , themselves like green - white stars flitting orbits in Dan ’s neglected backyard .	14	15	[16]	20
+	hope	good	to	you	Hope all the best to you , bro !	0	3	[4]	5
+	intoxicate	myself	on	basis	I have to take a lot of consideration to make sure I do n't accidentally intoxicate myself on a daily basis .	15	16	[17]	20
+	participate	sport	at	level	It does n't seem like many of the posters here have been participating sport at a high level .	12	13	[14]	17
+	wonder	this	from	time	I wonder this from time to time .	1	2	[3]	4
+	tinkle	mana	into	mouth	It 's like angels are tinkling mana into my mouth .	5	6	[7]	9
+	underrepresent	themselves	at	box	More to inspire young people , who traditionally underrepresent themselves at the ballot boxes , to actually vote .	8	9	[10]	13
+	suppose	power	to	you	I mean , if you 're getting it cheap I suppose more power to you .	10	12	[13]	14
+	foreclose	path	to	amelioration	This is the lynch pin that eclipses those , forecloses paths to their amelioration .	9	10	[11]	13
+	look	I	in	eye	Look Me in The Eye	0	1	[2]	4
+	deal	damage	in	area	It deals damage in an area .	1	2	[3]	5
+	engage	they	in	conversation	Engage them in conversation	0	1	[2]	3
+	dress	she	to	nine	She 's crazy into steam punk , and I wanna dress her to the nines .	10	11	[12]	14
+	rise	it	in	water	Rising it in salt water works too .	0	1	[2]	4
+	arrive	Jupiter	from	Earth	If it is arriving Jupiter from Earth I am sure approximations should help you for a rough landing ?	3	4	[5]	6
+	diverge	detail	on	blog	Well he said the cops roughed him up but never diverged the details on his blog and there was skepticism as too its authenticity .	10	12	[13]	15
+	diverge	you	from	path	Do not let any agents of Broki diverge you from the path to Swoleness .	7	8	[9]	11
+	compete	they	out of	business	Or just keep going and compete them out of business .	5	6	[7, 8]	9
+	base	it	off of	that	Base it off of that .	0	1	[2, 3]	4
+	rise	people	out of	poverty	Our goal should be to rise people out of poverty .	5	6	[7, 8]	9
+	debug	it	on	own	You could debug it on your own , anything else is just a guess .	2	3	[4]	6
+	go	mph	over	limit	Going 5 mph over the speed limit	0	2	[3]	6
+	matter	duration	from	point	I do n't think it matters how you do it or what abilities , I think it matters their life duration from the point you begin the attack .	17	20	[21]	23
+	dress	player	on	day	Why ca n't teams dress all their players on game day ?	4	7	[8]	10
+	attempt	it	in	place	Attempting it in the first place .	0	1	[2]	5
+	care	little	to	nothing	Care little to nothing about being friendly with us Canadians .	0	1	[2]	3
+	suspect	he	in	place	Well no one suspected him in the first place .	3	4	[5]	8
+	agree	quality	over	quantity	I agree quality over quantity .	1	2	[3]	4
+	participate	it	in	it	so I do n't participate it in it	4	5	[6]	7
+	dress	myself	at	age	Learned to dress myself at a young age !	2	3	[4]	7
+	compete	it	to	extinction	If it 's tasty or in the way , they will hunt or out - compete it to extinction .	15	16	[17]	18
+	wonder	this	to	myself	I have wondered this to myself .	2	3	[4]	5
+	relate	that	into	life	You could even relate that into real life where many people and corporations are chasing the american dream but with unethical behavior .	3	4	[5]	7
+	be	help	in	bathroom	Children often beed help in the bathroom with things like getting up on the tall seat not meant for people their size , undoing snaps , zippers or buttons .	2	3	[4]	6
+	bisect	it	at	angle	Keep going until you come to a highway that bisects it at a 45 degree angle .	9	10	[11]	15
+	inflect	emotion	into	text	; other than all caps which is viewed as yelling there are very few other ways to inflect emotion into a text vs talking .	17	18	[19]	21
+	laugh	myself	into	coma	Laughed myself into a coma	0	1	[2]	4
+	base	it	in	reality	Try basing it in reality .	1	2	[3]	4
+	croak	it	through	beard	In my head it was an ancient Appalachian guy croaking it through a massive grey beard .	9	10	[11]	15
+	live	life	to	full	Live life to the full !	0	1	[2]	4
+	account	that	to	fact	but I would account that to the fact that it 's not on console .	3	4	[5]	7
+	travel	distance	at	speed	You do n't need to travel distances at any great speed .	5	6	[7]	10
+	burnt	fucker	to	ground	I can understand taking caution in not letting anyone else get hurt , but they filled this cabin with bullets and then BURNT the fucker to the ground .	22	24	[25]	27
+	come	it	at	time	I got 20 coming it at a time .	3	4	[5]	7
+	argue	it	to	death	Arguing it to death ?	0	1	[2]	3
+	action	document	in	way	So if you play with IRM on a list you 'll notice some nifty OOTB option that will action documents in relevant ways to your use case without having to custom fab workflows and provide a more structured & amp ; transparent level of management IMO .	18	19	[20]	22
+	bandage	he	in	time	He did not die immediately but the sound drew the zombies and I just could n't bandage him in time .	16	17	[18]	19
+	intoxicate	you	to	point	Does marijuana really intoxicate you to the point of non functioning ?	3	4	[5]	7
+	travel	place	to	place	through space just to travel place to place .	4	5	[6]	7
+	go	limit	in	lane	going the limit in the left lane .	0	2	[3]	6
+	act	character	on	stage	Well he pretty much acts his character on stage and in interviews , so you could say acting consumes most of his life .	4	6	[7]	8
+	work	it	in	way	Work it in that way .	0	1	[2]	4
+	hope	that	on	anyone	I do n't hope that on anyone .	3	4	[5]	6
+	compete	they	in	market	Buy out Moody Radio and the like , or out - compete them in the free market .	11	12	[13]	16
+	fall	foot	into	water	Boy , I hope she does n't fall both feet into the water .	7	9	[10]	12
+	travel	distance	on	foot	Having to travel long distances on foot .	2	4	[5]	6
+	base	this	from	experience	And you base this from 1 experience ?	2	3	[4]	6
+	debug	it	to	avail	So I tried debugging it to no avail .	3	4	[5]	7
+	remain	you	in	it	"Ibn Khathir explains Qur'an 83:34 by citing Qur'an 23:108 - 111 : & gt ; He ( Allah ) will say : "" Remain you in it with ignominy !"	23	24	[25]	26
+	trend	thing	in	direction	what we need them to do is trend things in a better direction .	7	8	[9]	12
+	decide	anything	from	that	Ca n't decide anything from that but it 's a good write up	2	3	[4]	5
+	rest	starter	at	end	We actually rested starters at the end .	2	3	[4]	6
+	underrepresent	skill	on	god	Honestly I think if you 're wise and at least put in the effort to learn how to play each god to an acceptable degree , and you play them to win and not just for mastery numbers , you 'll be quite good and the stats will actually underrepresent your skill on that god .	49	51	[52]	54
+	suppose	4	in	case	Or I suppose 4 in the case of Representatives .	2	3	[4]	6
+	diverge	conversation	to	something	"I normally just smile politely and say "" that 's nice "" , then diverge the conversation to something else like their clothing Unless it 's actually an interesting idea , then I 'll happily help them flesh out what other things they have n't considered in order to get it working ."	14	16	[17]	18
+	graduate	college	in	year	I graduate college in a year ?	1	2	[3]	5
+	hope	good	in	future	Such likeable team , hope their best in the future !	4	6	[7]	9
+	travel	world	in	search	I traveled the world in search of brie	1	3	[4]	5
+	nap	she	on	tummy	Try napping her on her tummy and go from there .	1	2	[3]	5
+	underrepresent	black	in	America	It would be even more surprising , given that these are exactly the same positions that would significantly underrepresent blacks in America , palestinians in Israel , muslims and arabs in Germany , or Christians in China .	18	19	[20]	21
+	go	Rambo	on	ass	Go Rambo on that ass !	0	1	[2]	4
+	cushion	it	from	impact	Wrapping tongue around the brain to cushion it from impact ?	6	7	[8]	9
+	come	stock	on	bike	Came stock on my bike .	0	1	[2]	4
+	come	it	in	way	I over came it in a few ways .	2	3	[4]	7
+	matter	which	at	point	Does n't matter which at this point because they 're equal ( to the lowest of both ) .	2	3	[4]	6
+	become	Avatar	on	own	She was the one who kept Aang from becoming the Avatar on his own , so there really was no other way .	8	10	[11]	13
+	lie	way	out of	it	Lie your way out of it .	0	2	[3, 4]	5
+	respond	I	in	thread	pm me/ respond me in this thread after you do pls .	2	3	[4]	6
+	sound	alarm	at	time	Sounds an alarm at meal times	0	2	[3]	5
+	sculpture	girlfriend	out of	ice	He probably tried to sculpture a girlfriend out of ice .....	4	6	[7, 8]	9
+	die	death	on	battlefield	And not die a glorious death on the battlefield ?	2	5	[6]	8
+	happen	funeral	at	time	Progress happens 1 funeral at a time	1	3	[4]	6
+	flit	one	to	another	You have to bare in mind that women can only reproduce a certain amount , and that being pregnant and having a new born are both very vulnerable times for a woman - so having one person around for you is much better than flitting one to another .	44	45	[46]	47
+	undifferentiate	they	from	God	The assertion by Basil has more to do with the proper veneration of Christ and the Holy Spirit than undifferentiating them from God the Father .	19	20	[21]	22
+	think	more	on	it	Will think more on it .	1	2	[3]	4
+	argue	semantic	on	internet	woo arguing semantics on the internet	1	2	[3]	5
+	reply	this	to	comment	Replied this to another comment	0	1	[2]	4
+	rhyme	word	over	beat	It used to be just rhyming words over a beat .	5	6	[7]	9
+	aim	it	in	direction	Then aim it in that direction .	1	2	[3]	5
+	sound	it	in	head	Sound it in your head .	0	1	[2]	4
+	argue	one	over	other	Not arguing one over the other .	1	2	[3]	5
+	laugh	you	in	face	My 250 kanmusu slots laugh you in the face .	4	5	[6]	8
+	accord	liberty	to	I	""" I will not attack your doctrines if they accord liberty to me ."	9	10	[11]	12
+	laugh	you	out of	room	They 'd laugh you out of the room	2	3	[4, 5]	7
+	deal	damage	to	enemy	Helps deal damage to enemies .	1	2	[3]	4
+	flit	that	on	head	What if , through regulation , we flit that on its head and use the opportunity to loot as an incentive to make people be more productive in war .	7	8	[9]	11
+	breathe	fire	on	you	It breathes fire on you .	1	2	[3]	4
+	laugh	myself	to	death	laugh myself to death	0	1	[2]	3
+	intend	it	from	beginning	He intended it from the very beginning .	1	2	[3]	6
+	angle	it	in	way	The article just angles it in that way .	3	4	[5]	7
+	action	change	to	account	So , the balance is public but actioning change to an account requires the private key .	7	8	[9]	11
+	die	death	at	hand	Die a horrible painful death at the hands of Oryx .	0	4	[5]	7
+	retire	it	in	favor	Retired it in favor of my PA .	0	1	[2]	3
+	suspect	it	from	beginning	i suspected it from the beginning	1	2	[3]	5
+	lean	head	on	shoulder	leans her head on his shoulder	0	2	[3]	5
+	happen	game	in	row	happened 2 games in a row .	0	2	[3]	5
+	debug	Linux	from	time	And when you want to get your shit done and stop wanting to debug Linux from time to time , there is only one option really .	13	14	[15]	16
+	jump	ship	to	team	Jump ship to another team ?	0	1	[2]	4
+	fall	I	in	love	don caballero fell me in love with the genre , maybe they will you too .	2	3	[4]	5
+	account	B0re	into	it	Zer0 has the highest DPS in BL2 but people never account B0re into it , only Critical Ascensi0n , Death Mark etc .	10	11	[12]	13
+	stand	she	from	beginning	I could n't stand her from the beginning .	3	4	[5]	7
+	wait	table	on	weekend	Wait tables on the weekend	0	1	[2]	4
+	intend	harm	to	you	Fear not though , for I do not intend harm to you .	8	9	[10]	11
+	deal	damage	on	hit	Does it deal damage on hit ?	2	3	[4]	5
+	rap	this	to	beat	Rapped this to the beat	0	1	[2]	4
+	act	way	into	thinking	I act my way into better thinking .	1	3	[4]	6
+	suspect	it	to	degree	I imagine he might already suspect it to some degree as they do n't seem to hide it too well .	5	6	[7]	9
+	become	champion	at	point	I considered Davis a top 5 or 6 LHW with an outside chance of becoming champion at some point if others had reasons to get out of the way .	14	15	[16]	18
+	croak	it	in	Ed	"Originally , Ilythiiri and Mierytari had dusky skin tone and dark hair ( which is why Q'arlynd was "" turned back "" when Eilistraee croaked it in 4th Ed ) , so it was n't like pale elves got cursed and turned obsidian black ."	24	25	[26]	28
+	surmise	that	from	post	How do you surmise that from my post ?	3	4	[5]	7
+	work	shift	on	weekend	I work third shift on weekends .	1	3	[4]	5
+	intoxicate	you	at	time	Let her own breasts intoxicate you at all times .	4	5	[6]	8
+	rise	he	from	dead	Rise him from the dead .	0	1	[2]	4
+	sit	he	out of	game	Just sit him out of game down and talk to him .	1	2	[3, 4]	5
+	respond	that	to	I	Respond that to me here	0	1	[2]	3
+	laugh	he	off	stage	Laugh him off the stage .	0	1	[2]	4
+	rhyme	word	at	end	Rapping is more than just rhyming the words at the end lol	5	7	[8]	10
+	appear	message	on	screen	When you talk to me , is it suppose to appear a message on my bottom screen to accept the trade ?	10	12	[13]	16
+	care	team	on	back	Not caring the 2005 team on his back to win the champions league ?	1	4	[5]	7
+	bandage	it	to	good	"Sure , the wound is really bad , but how is bandaging it to the best of your ability with what you have on hand "" darkly funny "" ?"	11	12	[13]	15
+	bandage	it	on	own	I would n't recommend bandaging it on your own .	4	5	[6]	8
+	accord	protection	under	law	; By using barrel bombs on densely populated areas , Syrian government forces are using means and methods of warfare that do not distinguish between civilians , who are accorded protection under the laws of war , and combatants , making attacks indiscriminate and therefore unlawful .	29	30	[31]	33
+	participate	shit	out of	this	I am participating the shit out of this .	2	4	[5, 6]	7
+	rhyme	word	in	song	Because he 's rhyming the same words in the actual song .	3	6	[7]	10
+	sculpture	we	from	clay	If the human body contains same elements as clay , and God states that he sculptured us from clay ... why is that hard to believe ...	15	16	[17]	18
+	intend	harm	on	other	That 's not the same thing as intending harm on others .	7	8	[9]	10
+	look	it	on	youtube	Look it on youtube	0	1	[2]	3
+	participate	nothing	to	conversation	In there any real reason you 're being facetious and participating absolutely nothing to the conversation , or is it just a hobby ?	10	12	[13]	15
+	diverge	sum	in	way	It 's similar to assigning values to diverging sum in a way .	7	8	[9]	11
+	breathe	air	from	surface	They breathe air from the surface like a mammal .	1	2	[3]	5
+	trudge	commute	to	job	I think what irks a lot of people is hearing about how difficult the life of a SAHM mom is when many of them are trudging the daily commute to jobs they do n't like that do n't pay them very much .	25	28	[29]	30
+	live	life	on	edge	live life on the edge	0	1	[2]	4
+	upstart	Party	in	attempt	How can Americans upstart their own Pirate Party in an attempt to make a real impact on Net Neutrality before it 's too late ?	3	7	[8]	10
+	hope	anything	from	they	and i did n't hope anything from them .	4	5	[6]	7
+	intend	it	at	time	The writer 's would n't have intended it at the time .	6	7	[8]	10
+	matter	nothing	to	I	Matters nothing to me i m sorry :)	0	1	[2]	3
+	relate	it	in	way	I 'll relate it in a different way .	2	3	[4]	7
+	stand	it	at	time	I ca n't stand it at times !	3	4	[5]	6
+	went	themselves	to	college	So some people wents themselves to a college and started up some new journalism for gaming .	3	4	[5]	7
+	deal	damage	at	time	C'thun dealing 1 damage at a time .	1	3	[4]	6
+	bisect	it	into	half	She went back to cutting a disc of her baked potato off , then bisected it into two halves .	14	15	[16]	18
+	imped	they	in	future	Over protecting your kids when they 're small will imped them in the future .	9	10	[11]	13
+	nap	way	to	success	How i napped my way to success	2	4	[5]	6
+	hope	that	at	end	Really hoping that at the end of the trailer etc .	1	2	[3]	5
+	proceed	step	at	time	Proceed step at a time , and have fun .	0	1	[2]	4
+	arrive	place	on	time	Arriving places on time .	0	1	[2]	3
+	look	I	into	eye	He looked me into my eyes .	1	2	[3]	5
+	tinkle	button	from	inside	Tinkling her belly button from the inside	0	3	[4]	6
+	go	day	at	time	I can go days at a time .	2	3	[4]	6
+	think	that	at	time	i think that at times .	1	2	[3]	4
+	trend	it	to	%	Even trending it to 70 % ( about as ' like ' 80 % as I would like ) he needs ...	1	2	[3]	5
+	engage	target	at	range	Do n't engage targets at range .	2	3	[4]	5
+	die	death	from	cancer	Hope he dies a slow death from cancer .	2	5	[6]	7
+	diverge	it	into	something	This is about having a moral stance on life and trying to diverge it into something else that it 's not is absolute nonsense .	12	13	[14]	15
+	notify	they	in	advance	As long as you notify them in advance	4	5	[6]	7
+	nodd	head	to	album	I nodd my head to this entire album .	1	3	[4]	7
+	wait	message	from	you	ok i will wait a message from you :)	3	5	[6]	7
+	enchant	it	at	level	I just go miming for diamond and enchant it at level 30	7	8	[9]	10
+	participate	discussion	on	sub	On the other hand i have more than 40k combined karma on reddit and participate discussions on other subs a lot .	14	15	[16]	18
+	relate	it	on	level	Relate it on a personal level .	0	1	[2]	5
+	account	it	in	price	offer free shipping because ( most likely ) they account it in the price showing on the page as well .	9	10	[11]	13
+	think	this	to	myself	thought this to myself .	0	1	[2]	3
+	base	it	off	that	base it off that .	0	1	[2]	3
+	sculpture	world	in	WorldPainter	Well , some effects might have been added in post , but he still probably did sculpture the world in WorldPainter	16	18	[19]	20
+	trudge	block	in	snow	"AND NO ONE FROM THE NORTH WILL EXPLAIN WHAT TO DO TO PREPARE The first time it snowed after I moved up north , I was like "" Huh , I wonder when the city is going to plow our driveways "" Then I had to trudge several blocks in the snow to buy a shovel ."	46	48	[49]	51
+	die	1v1	in	lane	3 ) Dying 1v1 in lane .	2	3	[4]	5
+	become	millionaire	through	work	Those rags to riches stories you hear of people becoming millionaires through hard work do n't apply to everyone .	9	10	[11]	13
+	remain	yourself	through	experience	i ve met a lot of highly intelligent , articulate and talented individuals in my life , but none more interesting than in prison , and thank you(for some strange reason i took that as a bit of a compliment ) far as race is concerned , there are a lot of politics in prison , none of which i will pretend to understand , but i just had a the mentality that i was n't going to let the ignorance and close - mindedness of others suck me in , as it does with myriads of others on a daily basis , the key to remaining yourself through an experience like prison , is to be yourself , preserve your idealism and beliefs , without rubbing it in other inmates faces , learn something new and constructive every day and basically , just do your time , do n't let the time do you(cliche , but true )	106	107	[108]	110
+	lie	we	into	war	Lie us into war .	0	1	[2]	3
+	graduate	you	to	card	One of the downfalls is they do not graduate you to a unsecured card , as far as I have seen .	8	9	[10]	13
+	jump	gun	on	one	I jump the gun on that one .	1	3	[4]	6
+	enchant	it	to	level	For example I had a gold rim that can be used at lvl 1 but enchanted it to a minimum level of 41	15	16	[17]	20
+	rap	that	at	time	but he did rap that at one time .	3	4	[5]	7
+	trend	it	on	twitter	trend it on twitter	0	1	[2]	3
+	surmise	it	at	glance	Not knowing what period you 're falling into , but being able to surmise it at a glance ?	13	14	[15]	17
+	proceed	I	to	stage	Once got a letter saying they have decided not to proceed me to the next stage having interviewed all applicants , yet I never ever got a call .	10	11	[12]	15
+	aim	it	on	target	Just aim it on target you useless cunts .	1	2	[3]	4
+	croak	something	to	I	I can feel its stare on my back as I head towards work , and I hear it croak something to me as I walk off .	18	19	[20]	21
+	relate	it	to	something	Relate it to something .	0	1	[2]	3
+	suppose	BFD	from	perspective	But then again you could n't care less what lies beyond that , so I suppose BFD from your perspective .	15	16	[17]	19
+	wonder	this	at	time	I wonder this at times too .	1	2	[3]	4
+	be	price	on	site	This is nt a deal , they have beed this price on this site forever	8	10	[11]	13
+	respond	change	at	time	Yep , that 's definitely the real answer , I just sort of felt I had to respond one change at a time .	17	19	[20]	22
+	decide	one	over	other	I could n't decide one over the other	3	4	[5]	7
+	appear	letter	at	time	That video did not need to be 3 minutes long , and whoever made it did not need to have the text appearing one letter at a time as though typing it as slowly as possible .	22	24	[25]	27
+	work	it	into	conversation	Work it into conversation .	0	1	[2]	3
+	tinkle	it	down	drain	And OP just tinkled it down the drain .	3	4	[5]	7
+	engage	enemy	from	distance	being able to engage the enemy from a distance	3	5	[6]	8
+	suppose	patience	on	part	I suppose patience on our part as well .	1	2	[3]	5
+	matter	opinion	on	it	It 's all right I personally would n't get them but it more matters your own opinion on it .	13	16	[17]	18
+	reply	thing	at	time	we .. we replied the same thing at the same time ...	3	6	[7]	10
+	sound	it	from	description	( though I recognise it does n't sound it from my description ha )	7	8	[9]	11
+	underrepresent	inflation	to	degree	That is barely above inflation - based on CPI , which many people agree underrepresents inflation to some degree ( the debate is mostly over how much ) .	14	15	[16]	18
+	angle	himself	into	position	either that , or he s a sycophant trying to angle himself into a first mate position .	10	11	[12]	16
+	agree	deal	in	principle	Rumor is Bayern agreed a deal in principle to sign him in 2015 .	3	5	[6]	7
+	suppose	WW3	at	end	Alternate history that supposes WW3 at the end of the Cold War .	3	4	[5]	7
+	arrive	Xinjiang	at	time	With this messed - up history , you can imagine this fact : there are 47 ethic groups living in Xinjiang now , all of them arrived Xinjiang at some certain time in history .	26	27	[28]	31
+	reply	this	in	thread	I was just replying this in another thread .	3	4	[5]	7
+	action	request	from	broker	""" Can you action this request from the broker ? """	3	5	[6]	8
+	trend	it	over	time	These are cool tools that track your progress for you and trend it over time .	11	12	[13]	14
+	rise	it	to	level	Just because it 's painful does n't rise it to that level .	7	8	[9]	11
+	think	it	from	perspective	Think it from her perspective .	0	1	[2]	4
+	retire	batter	on	team	An official perfect game occurs when a pitcher ( or pitchers ) retires each batter on the opposing team during the entire course of a game , which consists of at least nine innings .	12	14	[15]	18
+	agree	it	to	it	Thenew why agree it to it in the first place ?	2	3	[4]	5
+	rest	head	on	shoulder	rests head on shoulder	0	1	[2]	3
+	become	person	in	future	If so please point it out because it would assist me in becoming a better person in the future !	12	15	[16]	18
+	wait	table	at	restaurant	Wait tables at a restaurant .	0	1	[2]	4
+	work	shift	at	store	I work 3rd shift at a store .	1	3	[4]	6
+	respond	this	on	thread	/s I responded this on the other thread too .	2	3	[4]	7
+	live	life	in	way	I live life in an efficient way	1	2	[3]	6
+	foreclose	you	in	America	Who do you think forecloses you in America ?	4	5	[6]	7
+	agree	you	on	this	I agree you on this .	1	2	[3]	4
+	underrepresent	people	from	state	Looking at the raw vote totals is unfair because you 're implying that it 's representative of the population at large , but that 's not true : caucuses will necessarily have a smaller turnout than primaries , and so the raw vote total will underrepresent people from states with caucuses .	45	46	[47]	48
+	fall	victim	to	it	I fall victim to it .	1	2	[3]	4
+	care	thing	at	time	Right , because you can care only about one thing at a time ...	5	9	[10]	12
+	upstart	company	on	Mars	Or you could follow me and we upstart a rubbish collection company on Mars .	7	11	[12]	13
+	care	it	in	pocket	Even when caring it in the same pocket as my keys .	2	3	[4]	7
+	engage	they	on	level	Engage them on their level .	0	1	[2]	4
+	graduate	college	from	school	Graduated college from a great school .	0	1	[2]	5
+	compete	they	on	price	Some other chemist will just out - compete them on price .	7	8	[9]	10
+	notify	Congress	within	hour	However he does have to notify Congress within 48 hours .	5	6	[7]	9
+	intend	it	in	way	I do n't intend it in that way	3	4	[5]	7
+	come	face	to	face	Coming face to face with a desert bighorn .	0	1	[2]	3
+	action	it	within	hour	I cancelled mine and they responded and actioned it within the hour .	7	8	[9]	11
+	bandage	myself	from	zombie	I should n't have to find a tall building or a ladder to be able to bandage myself from a zombie .	16	17	[18]	20
+	foreclose	notice	from	he	Yeah , to be fair he said that this has been an ongoing problem for at least a year , it 's not because they are having a hard time making ends meet it 's unnecessary spending , she blew $ 35 K inheritance , and hid an intent to foreclose notice from him .	50	51	[52]	53
+	bisect	it	on	axis	Without knowing the layout of the ship , you may also want to bisect it on either the X or the Y axis , and do a few shots showing off the interior layout to go along with the shots showing the actual interior functionality .	13	14	[15]	22
+	dress	yourself	from	head	Know how to dress yourself from head to toe .	3	4	[5]	6
+	fall	sleep	at	wheel	I would start falling a sleep at the wheel .	3	5	[6]	8
+	base	this	on	fact	you base this on facts ?	1	2	[3]	4
+	wait	hour	in	line	People wait hours in line .	1	2	[3]	4
+	come	stock	from	factory	Came stock from the factory .	0	1	[2]	4
+	retire	it	from	service	Retire it from service in public events .	0	1	[2]	3
+	went	nut	at	I	She wents nuts at me when I told her she could n't do that .	1	2	[3]	4
+	remain	balance	at	end	Remaining Balance at end of month .	0	1	[2]	3
+	cushion	you	in	case	With piles of cash all around it to cushion you in case you fell ?	8	9	[10]	11
+	respond	message	from	account	he respond the messages from other account !	1	3	[4]	6
+	engage	they	into	conversation	Try to engage them into the conversation .	2	3	[4]	6
+	bandage	it	at	night	My doctor gave me a cream to put on it , then bandage it at night .	12	13	[14]	15
+	be	cunt	to	mom	Last 30 seconds or so he bes a cunt to his mom and makes her cry	6	8	[9]	11
+	argue	it	in	court	Argued it in court	0	1	[2]	3
+	fall	sleep	on	couch	Just fall sleep on the couch like I do .	1	2	[3]	5
+	nap	fuck	out of	bed	Shakes the sheets out and nap the fuck out of that bed .	5	7	[8, 9]	11
+	remain	party	to	treaty	Or are you asking what DOES remaining party to the treaty accomplish ?	6	7	[8]	10
+	notify	you	through	email	Did they notify you through email ?	2	3	[4]	5
+	last	I	to	end	This lasted me to the very end	1	2	[3]	6
+	happen	thing	to	I	Happens the same thing to me .	0	3	[4]	5
+	pissed	myself	from	excitement	Yea , I would pissed myself from excitement had that happened .	4	5	[6]	7
+	enchant	it	on	weapon	Edit : Fixed spelling ; removed mongoose suggestion since one ca n't enchant it on BoA weapons .	12	13	[14]	16
+	jump	ship	from	team	Did you jump ship from a different team ?	2	3	[4]	7
+	happen	game	on	server	happens almost every game on Dubai server .	0	3	[4]	6
+	reply	this	on	comment	Why you replying this on my comment ?	2	3	[4]	6
+	graduate	college	at	age	I graduated college at age 29 .	1	2	[3]	4
+	enchant	ring	into	ring	Enchanting emerald rings into dueling rings is like 400k an hour	0	2	[3]	5
+	trudge	way	through	it	I trudged my way through it .	1	3	[4]	5
+	accord	they	in	much	I hope you have the courage to lead America in acknowledging the importance of American art to the human race , and accord the proper protection for the creators of that art – as it is accorded them in much of the rest of the world communities . ”	36	37	[38]	39
+	breathe	life	into	it	Breathed life into it .	0	1	[2]	3
+	attempt	answer	to	question	This attempts an answer to your question .	1	3	[4]	6
+	pissed	that	out of	option	Where talking about the save points thing here , where you are all ready dead , I do n't the different me is going to pissed that out of two options Be dead Not be dead	25	26	[27, 28]	30
+	look	it	at	it	Look it at it .	0	1	[2]	3
+	last	I	through	day	It lasts me through the day .	1	2	[3]	5
+	graduate	college	on	time	Graduating college on time .	0	1	[2]	3
+	act	way	out of	bag	Ca n't act his way out of a paper bag .	2	4	[5, 6]	9
+	think	it	in	head	Think it in your head .	0	1	[2]	4
+	debug	code	at	time	see   it is helpful for debugging code at times .	6	7	[8]	9
+	sound	alarm	on	this	Yo guys , I think we need to sound the alarm on this .	8	10	[11]	12
+	inflect	voice	at	time	You over inflect your voice at times , which was disconcerting at first , but now is rather pleasing .	2	4	[5]	6
+	lean	I	in	direction	but just another factor leaning me in that direction .	4	5	[6]	8
+	aim	it	towards	you	I was n't aiming it towards you .	3	4	[5]	6
+	intoxicate	you	in	way	They all intoxicate you in the same way .	2	3	[4]	7
+	pissed	pant	in	AZ	These cops would pissed their pants in AZ	3	5	[6]	7
+	nap	he	in	crib	We started by napping him in his crib during the day .	3	4	[5]	7
+	rhyme	word	to	beat	Rap is essentially rhyming words to a beat .	3	4	[5]	7
+	rhyme	that	on	purpose	You rhymed that on purpose	1	2	[3]	4
+	wonder	thought	on	this	Just wondering your thoughts on this :	1	3	[4]	5
+	surmise	that	on	own	you have to surmise that on your own .	3	4	[5]	7
+	travel	mile	from	home	I traveled 4400 miles from my home in Colorado to Ireland .	1	3	[4]	6
+	work	themselves	to	death	Men work themselves to death	1	2	[3]	4
+	stand	you	in	stead	Will stand you in good stead .	1	2	[3]	5
+	rap	this	in	head	I rapped this in my head	1	2	[3]	5
+	notify	I	on	phone	It even notifies me on my phone .	2	3	[4]	6
+	croak	it	on	day	Turns out the grandma of the bride croaked it on the day of the wedding and they only just found out .	7	8	[9]	11
+	action	something	on	thread	There used to be a policy ( not sure how formal it was ) that if an fmod has posted on a thread , other fmods should generally not action something on the thread so as not to appear as contradicting the earlier fmod .	29	30	[31]	33
+	appear	thing	to	I	"Hamlet 's Speech in Act II Scene 2 , but specifically "" it appeares no other thing to me , than a foul and pestilent congregation of vapours . """	13	16	[17]	18
+	agree	that	at	time	I d agree that at the same time .	2	3	[4]	7
+	notify	you	at	time	I 'll notify you at that time then !	2	3	[4]	6
+	inflect	depth	to	comment	I was highlighting the pointlessness of BTC beyond hoarding , and trying to inflect depth to your comment .	13	14	[15]	17
+	sculpture	I	into	something	It 's like people are trying to sculpture me into something I 'm not when I 'm perfectly happy as I am .	7	8	[9]	10
+	rest	head	in	hand	I rest my head in my hand .	1	3	[4]	6

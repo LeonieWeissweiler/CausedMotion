@@ -1,0 +1,9 @@
+0.0004327499999999999
+0.0008654999999999998
+```jsonl
+{"id": 230, "sentence": "It stalls you in mid air .", "reason": "This is a negative example because 'in mid air' does not indicate a movement; it describes a state of being suspended rather than a destination of movement.", "label": "false"}
+{"id": 362, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a positive example because the verb 'blast' indicates causing the object 'it' to move from a specific location (orbit), suggesting literal motion.", "label": "true"}
+{"id": 237, "sentence": "I believe its somewhere mentioned that Bullroarer Took invented golf by clubbing the head off a goblin , which landed in a rabbit hole", "reason": "This is a positive example because 'clubbing the head off' implies an action that causes the head to move away from the goblin, suggesting physical motion.", "label": "true"}
+{"id": 353, "sentence": "Russia can avoid sanctions by retreating Russian troops from Ukraine and abide by the cease fire .", "reason": "This is a positive example because 'retreating troops from Ukraine' indicates that the troops are being caused to move away from a specific location, which is a clear instance of caused motion.", "label": "true"}
+{"id": 85, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because 'near your house' does not indicate that the hydrants are moving anywhere; instead, it describes the location of the action, not a literal motion of the hydrants.", "label": "false"}
+```

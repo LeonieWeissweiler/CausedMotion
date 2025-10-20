@@ -1,0 +1,54 @@
+0.018525
+0.03705
+```jsonl
+{"id": 230, "reason": "This is a negative example because 'in mid air' describes a location where the subject is being stalled, but no motion is caused.", "label": "false"}
+{"id": 362, "reason": "This is a positive example because 'blast' causes 'it' to move 'from orbit'.", "label": "true"}
+{"id": 237, "reason": "This is a positive example because 'clubbing' causes the 'head' to move 'off a goblin'.", "label": "true"}
+{"id": 353, "reason": "This is a positive example because 'retreating' causes 'Russian troops' to physically move 'from Ukraine'.", "label": "true"}
+{"id": 85, "reason": "This is a negative example because 'flushing' hydrants doesn't mean the hydrants themselves are moving.", "label": "false"}
+{"id": 323, "reason": "This is a negative example because 'wane' refers to reducing dependency, and no physical movement is occurring.", "label": "false"}
+{"id": 171, "reason": "This is a negative example because 'germinate' refers to seed sprouting, which does not describe a physical movement caused by the subject.", "label": "false"}
+{"id": 393, "reason": "This is a negative example because 'to death' describes a state and not a physical location.", "label": "false"}
+{"id": 153, "reason": "This is a negative example because 'huddle' refers to the collective state of 'everyone' and does not describe causing motion.", "label": "false"}
+{"id": 313, "reason": "This is a positive example because 'vibrate' causes 'itself' to physically move 'off the stand'.", "label": "true"}
+{"id": 38, "reason": "This is a negative example because 'bewitch' does not involve physical motion of the 'girl'.", "label": "false"}
+{"id": 392, "reason": "This is a positive example because 'drool' causes 'it' (the drink) to move 'onto the keyboard'.", "label": "true"}
+{"id": 69, "reason": "This is a positive example because 'squat' describes causing the 'bar' to move 'off the ground'.", "label": "true"}
+{"id": 106, "reason": "This is a negative example because 'prime' does not involve physically moving the 'coils'.", "label": "false"}
+{"id": 348, "reason": "This is a negative example because 'weep' refers to tears flowing naturally and not caused motion.", "label": "false"}
+{"id": 489, "reason": "This is a negative example because 'fork' here is metaphorical and will not cause 'myself' to move.", "label": "false"}
+{"id": 428, "reason": "This is a negative example because 'wire' refers to a virtual or electronic transmission, not physical motion.", "label": "false"}
+{"id": 158, "reason": "This is a positive example because 'huddle' causes 'myself' to move 'into a ball'.", "label": "true"}
+{"id": 31, "reason": "This is a positive example because 'budge' causes 'you' to move 'off the bike'.", "label": "true"}
+{"id": 244, "reason": "This is a negative example because 'contaminate' does not involve the 'carcinogen' moving physically 'into water'.", "label": "false"}
+{"id": 8, "reason": "This is a negative example because the 'inning' is not physically moving but is part of a metaphorical action.", "label": "false"}
+{"id": 267, "reason": "This is a positive example because 'hop' causes the 'fence' to move 'onto someone’s property'.", "label": "true"}
+{"id": 485, "reason": "This is a negative example because 'nip' describes an interaction, not physical motion of the 'faces'.", "label": "false"}
+{"id": 233, "reason": "This is a negative example because 'apologize' does not involve physical motion; 'to death' is a state.", "label": "false"}
+{"id": 261, "reason": "This is a negative example because 'venture' refers to expressing the 'opinion', not causing physical motion.", "label": "false"}
+{"id": 401, "reason": "This is a positive example because 'spiral' causes 'rope' to move 'across the front'.", "label": "true"}
+{"id": 291, "reason": "This is a negative example because 'derive' refers to gaining or obtaining, not causing physical movement.", "label": "false"}
+{"id": 198, "reason": "This is a positive example because 'jettison' causes 'her' to physically move 'off the edge'.", "label": "true"}
+{"id": 132, "reason": "This is a negative example because while the subject is stomping, 'everything' is not caused to move physically.", "label": "false"}
+{"id": 324, "reason": "This is a negative example because 'hint' does not involve physical motion of 'it'.", "label": "false"}
+{"id": 322, "reason": "This is a negative example because 'generalized' does not involve physical motion of 'it'.", "label": "false"}
+{"id": 2, "reason": "This is a negative example because the 'stare' describes an action but does not physically move 'you'.", "label": "false"}
+{"id": 18, "reason": "This is a negative example because 'wander' refers to moving oneself, but the object 'Chicago' is not being moved.", "label": "false"}
+{"id": 488, "reason": "This is a negative example because 'forked' is metaphorical and does not describe physical motion of 'it'.", "label": "false"}
+{"id": 263, "reason": "This is a positive example because 'hop' physically moves the 'fence' onto 'school grounds'.", "label": "true"}
+{"id": 76, "reason": "This is a negative example because 'startling' describes a reaction, not physical motion of the 'myself'.", "label": "false"}
+{"id": 253, "reason": "This is a positive example because 'box' causes 'it' to move 'inside another box'.", "label": "true"}
+{"id": 314, "reason": "This is a negative example because 'vibrate' refers to movement of small 'bones' but does not cause them to move to a new location.", "label": "false"}
+{"id": 351, "reason": "This is a positive example because 'weep' causes 'blood' to move 'onto the floor'.", "label": "true"}
+{"id": 471, "reason": "This is a negative example because 'opt' describes a choice and not physical movement of 'children'.", "label": "false"}
+{"id": 143, "reason": "This is a negative example because 'peer' describes looking, not causing the 'head' to move physically.", "label": "false"}
+{"id": 449, "reason": "This is a negative example because 'startles' triggered a reaction but did not move 'me' out of 'sleep'.", "label": "false"}
+{"id": 66, "reason": "This is a negative example because 'squat' does not involve physically moving the 'kg' in this context.", "label": "false"}
+{"id": 179, "reason": "This is a negative example because 'crumble' refers to breaking apart the cookies, not moving them physically 'over ice cream'.", "label": "false"}
+{"id": 133, "reason": "This is a positive example because 'stomp' causes 'them' to move 'into the ground'.", "label": "true"}
+{"id": 144, "reason": "This is a negative example because 'blush' describes a change in appearance, not caused physical motion.", "label": "false"}
+{"id": 406, "reason": "This is a negative example because 'chip' refers to damaging the 'tooth' on the 'urinal', not moving it.", "label": "false"}
+{"id": 280, "reason": "This is a positive example because 'hassle' causes 'him' to move 'off the ball'.", "label": "true"}
+{"id": 269, "reason": "This is a negative example because 'cater' describes adapting 'it' to 'my needs', not causing motion.", "label": "false"}
+{"id": 466, "reason": "This is a negative example because 'hassling' people refers to bothering them, not causing motion.", "label": "false"}
+```

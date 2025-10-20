@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 376, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This sentence does not depict a caused-motion construction because the hole itself does not move through the wall; rather, the action of blasting causes the wall to be destroyed, but does not involve the movement of the direct object 'hole'.", "label": "false"}
+```

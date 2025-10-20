@@ -1,0 +1,5 @@
+0.0031845
+0.006369
+```
+{"id": 393, "sentence": "The gearhead friend who was installing my engine damn near drooled himself to death when he found it.", "reason": "This sentence is not a caused-motion construction because the phrase 'drooled himself to death' uses 'death' as a state rather than a physical destination. The act of drooling does not physically move the direct object (himself) to a literal spatial location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00028927499999999997
+```jsonl
+{"id": 144, "sentence": "Stomp it down the drain", "reason": "This is a positive example because the verb 'stomp' indicates an action that causes 'it' to move down into the drain, making it a literal instance of caused-motion construction.", "label": "true"}
+```

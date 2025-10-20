@@ -1,0 +1,5 @@
+0.00033172499999999995
+0.0006634499999999999
+```jsonl
+{"id": 217, "sentence": "They began strafing and bombing the KOF artillery , raining hell onto the enemy below .", "reason": "This is a negative example because 'raining hell' is a figurative expression that does not indicate the physical movement of the direct object 'hell' to the enemy; rather, it describes an action that causes destruction.", "label": "false"}
+```

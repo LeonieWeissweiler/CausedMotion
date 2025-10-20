@@ -1,0 +1,4 @@
+0.000334575
+```jsonl
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because while bricks may be falling off the wall, the sentence describes a process of changing state rather than a literal movement of the direct object (brick) in a specified direction. The phrase 'a time' does not denote a physical location, thus indicating that no caused motion is happening.", "label": "false"}
+```

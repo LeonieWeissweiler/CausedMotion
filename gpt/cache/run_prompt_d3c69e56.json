@@ -1,0 +1,5 @@
+0.004158
+0.008316
+```json
+{"id": 106, "sentence": "This used to happen when I first got the tank and would prime the coils through the side - holes.", "reason": "The verb 'prime' here does not indicate causing the coils to physically move through the side-holes. Instead, it implies a preparatory action (such as initiating a process) rather than moving the coils from one location to another.", "label": "false"}
+```

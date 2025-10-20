@@ -1,0 +1,56 @@
+0.01912845
+0.0382569
+```
+{"id": 1150, "label": "false", "reason": "The verb 'cc' with the phrase 'into oblivion' is used metaphorically rather than to cause literal physical motion of an object."}
+{"id": 1982, "label": "false", "reason": "Although the sentence has a prepositional phrase, the verb 'object' does not denote a physical movement but rather a stance, so it is not a caused-motion construction."}
+{"id": 1060, "label": "false", "reason": "The verb 'fume' here is used idiomatically (to anger someone) and does not indicate causing literal physical motion of the direct object."}
+{"id": 3469, "label": "false", "reason": "The verb 'exterminate' implies killing rather than causing literal physical motion; the prepositional phrase 'out of fear' does not denote a spatial direction of movement."}
+{"id": 3370, "label": "false", "reason": "The verb 'ideate' refers to coming up with ideas and the preposition 'on' simply indicates relation; there is no literal motion being caused."}
+{"id": 2101, "label": "false", "reason": "While 'misplaced' involves an object not being where it should be, it does not clearly indicate that the agent caused a physical, directional motion."}
+{"id": 53, "label": "false", "reason": "Although 'labor myself out of bed' involves movement, the verb 'labor' here describes a process of waking or struggling rather than deliberately causing physical motion of the object in a directional sense."}
+{"id": 3608, "label": "false", "reason": "The construction with 'quarter' is used in a figurative or idiomatic sense; it does not denote a literal physical movement of an object into a location."}
+{"id": 3968, "label": "false", "reason": "The verb 'skill' in this context refers to skillfully using attributes and does not involve causing any literal physical motion."}
+{"id": 570, "label": "false", "reason": "Prearranging rounds into boxes does not involve causing the rounds to physically move in the sense required by the caused-motion construction."}
+{"id": 2795, "label": "false", "reason": "The verb 'aggravate' here is used in an emotional or psychological sense rather than causing any physical movement."}
+{"id": 2891, "label": "false", "reason": "The verb 'befuddle' addresses a mental state and does not imply any literal physical displacement."}
+{"id": 1928, "label": "false", "reason": "Even though 'embellishes it into something complicated' uses 'into' as a preposition, the transformation is conceptual rather than a literal physical movement."}
+{"id": 3673, "label": "false", "reason": "The verb 'admonishes' relates to verbally reprimanding and does not involve causing physical movement in a spatial direction."}
+{"id": 3880, "label": "false", "reason": "While 'can' in this construction refers to the process of preserving vegetables, it does not indicate causing literal physical motion of the vegetables."}
+{"id": 2467, "label": "false", "reason": "The verb 'hail' in this context means to signal or call for a taxi rather than to physically cause the taxi to move, so it does not meet the criteria."}
+{"id": 2400, "label": "false", "reason": "The verb 'serialize' here is used in a technical context (converting data to text) and does not involve physical movement."}
+{"id": 157, "label": "false", "reason": "The verb 'categorize' relates to classification and does not denote causing a literal physical movement."}
+{"id": 2599, "label": "false", "reason": "The verb 'crown' means to install a crown, a ceremonial act, without necessarily implying that the object is being physically moved along a direction."
+
+}
+{"id": 1866, "label": "false", "reason": "The verb 'adduce' involves presenting evidence; there is no literal physical motion induced by the agent."}
+{"id": 3604, "label": "false", "reason": "Though 'quartered' can refer to housing troops, in this context it does not involve moving an object in a spatial direction as required by the caused-motion construction."}
+{"id": 759, "label": "false", "reason": "Even though there is a phrase 'pushed me out', the annotated verb is 'frost' which does not indicate literal movement; the overall construction does not match the caused-motion criteria."}
+{"id": 921, "label": "false", "reason": "The verb 'shorten' refers to reducing length conceptually (even if magical) but does not describe a physical, directional motion of an object."}
+{"id": 2239, "label": "false", "reason": "The verb 'farm' in this context does not involve causing any literal physical movement; it is used in a colloquial, non-motion sense."}
+{"id": 2976, "label": "true", "reason": "The verb 'ski' is used with the prepositional phrase 'down the mountain', and the agent causes the direct object ('me') to be moved physically in a specified direction."}
+{"id": 3545, "label": "false", "reason": "The verb 'vow' is used in the sense of promising or declaring intent, not causing literal physical movement."}
+{"id": 66, "label": "false", "reason": "The verb 'indenture' means to bind someone legally or contractually, not to cause physical motion."}
+{"id": 1161, "label": "false", "reason": "The verb 'orphan' is used metaphorically here and does not denote a literal physical motion of the object (you)."}
+{"id": 2973, "label": "false", "reason": "Despite the structure mimicking a caused-motion construction with 'ski', the phrase 'skied the shit out of that' is an idiomatic expression meaning to do something extremely well and is not meant to depict a literal displacement of an object."}
+{"id": 741, "label": "false", "reason": "The verb 'curdle' in this context is metaphorical, and 'into the position' does not indicate a literal physical movement."}
+{"id": 750, "label": "false", "reason": "The verb 'brown' refers to a cooking process and does not describe causing a physical movement of the direct object."}
+{"id": 1321, "label": "false", "reason": "Although the verb 'balk' is paired with a directional phrase, in this sports context it refers to an action in baseball and does not indicate causing a literal physical movement of the runner in the required sense."}
+{"id": 1594, "label": "false", "reason": "The verb 'vest' denotes conferring power and is not a physical action that results in literal movement."}
+{"id": 483, "label": "false", "reason": "The verb 'motorize' here describes adding a motor to an object and does not involve causing the object to move along a path."}
+{"id": 137, "label": "false", "reason": "The verb 'cope' (implied to be 'copy') does not indicate causing physical movement; it is about data handling in a computer context."}
+{"id": 3345, "label": "false", "reason": "The verb 'apologise' is a verbal or attitudinal action and does not involve inducing literal physical motion."}
+{"id": 71, "label": "false", "reason": "The verb 'indenture' in this sentence implies binding or contracting, not causing physical motion along a spatial direction."}
+{"id": 2581, "label": "false", "reason": "The verb 'declaim' refers to speaking in a rhetorical manner and does not involve causing any literal physical movement."}
+{"id": 1600, "label": "false", "reason": "The phrase 'bowling 2 strikes in a row' does not involve an agent causing the just-described object to move in a directional, literal manner."}
+{"id": 3586, "label": "false", "reason": "The verb 'alternate' here refers to taking turns or varying, not to causing an object to move in a specific spatial direction."}
+{"id": 3754, "label": "false", "reason": "The verb 'liquefy' describes a change of state or substance rather than causing a physical motion; the phrase 'from the inside out' indicates transformation, not literal displacement."}
+{"id": 1738, "label": "true", "reason": "The verb 'plod' is used with the preposition 'into' showing that the agent causes the object (Travis) to be moved physically into a corner."}
+{"id": 2857, "label": "false", "reason": "The verb 'froth' in this context does not imply causing literal physical movement; it is used in a game or figurative context rather than describing displacement."}
+{"id": 63, "label": "false", "reason": "The verb 'fathom' pertains to understanding rather than physical movement, so the construction is not a caused-motion construction."}
+{"id": 327, "label": "true", "reason": "The verb 'circulate' involves moving air, and 'from the outside' specifies the direction of the movement, fulfilling the criteria of a literal, caused-motion construction."}
+{"id": 2335, "label": "false", "reason": "The verb 'deprave' (likely a misspelling of 'deprive') refers to a removal or loss of oxygen, not the kind of directional physical movement required."}
+{"id": 2065, "label": "false", "reason": "The verb 'affiliate' indicates forming an association and does not involve causing any literal physical motion."}
+{"id": 2750, "label": "false", "reason": "The verb 'misname' refers to incorrectly naming something and does not involve causing any literal movement of the object."}
+{"id": 1050, "label": "false", "reason": "The verb 'waffle' is used in a political context to denote indecision and does not involve causing any literal physical displacement."}
+{"id": 4022, "label": "false", "reason": "The verb 'nag' means to pester or annoy, and even though it is paired with 'through email', it does not indicate causing a literal physical motion."}
+```

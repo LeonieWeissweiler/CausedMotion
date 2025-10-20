@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 378, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because while she is being hospitalized, she is not moving to a location in a literal sense; 'in the past' refers to the timeframe of the event, not a physical motion.", "label": "false"}
+```

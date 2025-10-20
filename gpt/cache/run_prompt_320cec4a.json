@@ -1,0 +1,5 @@
+0.0033110000000000006
+0.006622000000000001
+```
+{"id": "44", "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "This is a positive example because the act of bubbling causes the H2S gas to physically move into the Sulfuric acid, fulfilling the criteria for a literal caused-motion construction.", "label": "true"}
+```

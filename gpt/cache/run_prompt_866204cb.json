@@ -1,0 +1,4 @@
+0.00029265
+```jsonl
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a positive example because the act of abducting causes people to move from one location (near the border) to another (Mexico), indicating literal motion.", "label": true}
+```

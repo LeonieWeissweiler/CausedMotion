@@ -1,0 +1,4 @@
+0.00032422500000000003
+```
+{"id": 236, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because the action of profiling does not involve a physical movement of the Muslims; rather, it describes an observation or activity without implying motion.", "label": "false"}
+```

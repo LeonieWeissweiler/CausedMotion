@@ -1,0 +1,5 @@
+0.0003342
+0.0006684
+```jsonl
+{"id": 410, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a negative example because while 'it' (presumably the ball) is being chipped, 'down the middle' does not specify a movement towards a destination; it's more about the direction of the action rather than a literal motion to a specific physical location.", "label": "false"}
+```

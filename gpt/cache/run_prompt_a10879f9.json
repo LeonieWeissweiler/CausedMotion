@@ -1,0 +1,5 @@
+0.0030250000000000003
+0.006050000000000001
+```
+{"id": "29", "sentence": "I can often go to another room and pretend interest in something I saw there .", "reason": "This sentence uses 'pretend' to indicate feigning interest, but it does not literally cause the object 'interest' to move toward 'something'. The construction does not depict a literal movement of an object, so it is not a caused-motion construction.", "label": "false"}
+```

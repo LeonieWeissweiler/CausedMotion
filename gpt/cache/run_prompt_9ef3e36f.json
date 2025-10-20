@@ -1,0 +1,4 @@
+0.00033472499999999996
+```jsonl
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because 'stomp' in this context does not indicate physical moving of 'we' to a different location; instead, it refers more to the outcome of a sports match rather than an actual movement of the direct object. Therefore, there is no caused motion in the sentence.", "label": "false"}
+```

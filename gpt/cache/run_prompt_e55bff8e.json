@@ -1,0 +1,5 @@
+0.00032639999999999996
+0.0006527999999999999
+```jsonl
+{"id": 198, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "This is a positive example because the verb 'jettison' indicates causing her to move off the edge.", "label": "true"}
+```

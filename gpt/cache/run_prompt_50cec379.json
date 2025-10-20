@@ -1,0 +1,5 @@
+0.0003303
+0.0006606
+```jsonl
+{"id": 167, "sentence": "My standard trans Ranger could chug itself up a hill on its own with no throttle applied if you gently released the clutch .", "reason": "This is a positive example because the sentence describes the vehicle moving up the hill, which is a literal motion caused by the action of chugging.", "label": "true"}
+```

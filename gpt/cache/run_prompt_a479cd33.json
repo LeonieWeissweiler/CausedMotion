@@ -1,0 +1,56 @@
+0.018943650000000003
+0.037887300000000006
+```
+{"id": 1989, "label": "true", "reason": "The verb 'moor' is used to indicate causing an object (the reactor) to be placed (moved/secured) at a specific location (near a coastal city), fulfilling the literal caused-motion construction."}
+{"id": 1664, "label": "false", "reason": "The verb 'fatigue' does not involve a literal movement of the direct object; the prepositional phrase 'from the start' indicates origin rather than a directional movement."}
+{"id": 681, "label": "false", "reason": "The verb 'space' here refers to scheduling over time rather than physically moving the object."}
+{"id": 968, "label": "false", "reason": "Refrigerating is about cooling and storage, and 'out of habit' is not a directional or locative phrase denoting motion."}
+{"id": 3476, "label": "false", "reason": "The verb 'graze' describes a light touch or contact, not causing the object to move along a specified path."}
+{"id": 3086, "label": "false", "reason": "Dueling people outside of Org involves engaging in combat; the verb does not cause the direct object to move from one place to another."}
+{"id": 382, "label": "false", "reason": "The verb 'mesmerize' here is used in a non-literal sense and does not cause the vines to move in a physical, directed manner."}
+{"id": 60, "label": "false", "reason": "The verb 'fathom' means to understand, and the prepositional phrase 'outside of it' does not indicate a physical, literal motion."}
+{"id": 3424, "label": "false", "reason": "Although 'mesh' is used with a prepositional phrase, it describes blending features rather than physically moving an object into a new position."}
+{"id": 2214, "label": "false", "reason": "The verb 'corrupt' here denotes a change in state rather than causing the object (shit) to move to a directional location."}
+{"id": 2671, "label": "false", "reason": "The phrase 'stutter step towards enemies' refers to a self-movement by a subject, not an agent causing an object to move."}
+{"id": 207, "label": "false", "reason": "The usage of 'wove' in this context does not describe the agent causing the object to be moved spatially in a directed manner."}
+{"id": 401, "label": "false", "reason": "The verb 'bias' signifies influencing an opinion or view and does not indicate literal movement of the object."}
+{"id": 2254, "label": "false", "reason": "Although 'fixate ... to the top' has a spatial prepositional phrase, the usage here is metaphorical (referring to pinning a post) rather than literal physical motion."}
+{"id": 3506, "label": "false", "reason": "The verb 'fuss' in this construction does not indicate causing physical motion of the direct object to a new location."}
+{"id": 3528, "label": "false", "reason": "The verb 'localize' means to adapt or modify for region, and does not entail causing an object to physically move."}
+{"id": 3309, "label": "false", "reason": "The verb 'gentrify' involves urban change and displacement in a socio-economic sense rather than a literal physical motion of the direct object."}
+{"id": 1815, "label": "false", "reason": "The verb 'ravage' here is used in a destructive sense rather than causing a physical, directed motion of the direct object."}
+{"id": 308, "label": "false", "reason": "Although 'roast' is followed by 'out of you', it is used idiomatically (to heavily criticize or defeat) without an actual physical movement of the object."}
+{"id": 3581, "label": "false", "reason": "The verb 'puke' describes the expulsion of blood but is not used here in a caused-motion construction where an agent directs the movement of an object."}
+{"id": 1023, "label": "false", "reason": "The verb 'parse' relates to analyzing data from a file, not causing that data (or any object) to physically move."}
+{"id": 1894, "label": "false", "reason": "The verb 'industrialize' is used to describe a process of economic transformation and does not involve physically moving an object."}
+{"id": 3719, "label": "false", "reason": "Although the construction is unusual, 'convulses 911 onto his phone' does not reflect a literal, directed physical motion of an object."}
+{"id": 751, "label": "false", "reason": "The verb 'brown' here refers to a cooking process; 'the shit out of it' is an intensifier rather than indicating literal motion."}
+{"id": 4017, "label": "false", "reason": "The verb 'nag' is about pestering and does not involve causing its direct object to move in a spatial sense."}
+{"id": 574, "label": "false", "reason": "The verb 'restock' refers to replenishing an item and does not involve a movement of the object to a new location."}
+{"id": 1837, "label": "false", "reason": "The verb 'breastfeed' does not cause the direct object to move; it describes a method of feeding."}
+{"id": 3969, "label": "true", "reason": "The verb 'skill' (used in sports contexts) means to maneuver or move the ball ('it') into the box, which is a literal caused-motion construction."}
+{"id": 3703, "label": "false", "reason": "The verb 'repress' deals with memory or emotion and does not involve causing physical movement of an object."}
+{"id": 784, "label": "true", "reason": "The verb 'dally' in the phrase 'dally him off of a center post' is used to describe pulling or moving the horse away from the post, a clear instance of caused-motion."}
+{"id": 1018, "label": "false", "reason": "The verb 'dissent' is about disagreeing and does not in any way indicate causing motion."}
+{"id": 447, "label": "false", "reason": "The verb 'publicize' is related to communication within a network and does not involve any physical movement of the object."}
+{"id": 3958, "label": "false", "reason": "The verb 'spay' typically refers to sterilization and does not entail causing the object to move, even with the colorful phrasing."}
+{"id": 3279, "label": "false", "reason": "The verb 'upraise' in this context is used figuratively (to elevate humans) rather than to indicate a literal physical relocation."}
+{"id": 1389, "label": "false", "reason": "The verb 'poise' here is used in a metaphorical sense related to positioning for death and does not fit the literal caused-motion paradigm."}
+{"id": 2982, "label": "false", "reason": "The verb 'sanction' is used idiomatically (often meaning to approve or punish), not to physically move the object."}
+{"id": 1649, "label": "false", "reason": "Although there is marching mentioned, the key verb 'scavenge' does not cause the tech to move; it simply describes acquiring it."}
+{"id": 248, "label": "false", "reason": "The verb 'concentrate' here means to accumulate wealth, not to physically move wealth across a space."}
+{"id": 403, "label": "false", "reason": "The verb 'jog' in this sentence is used with a time expression ('in 30 minutes') rather than specifying a directional, spatial movement."
+
+}
+{"id": 2646, "label": "false", "reason": "While 'hogtie' involves restraining someone, it does not describe an agent causing the object to move in a directed, spatial manner."}
+{"id": 2676, "label": "false", "reason": "The verb 'rampage' implies chaotic movement by the subject rather than causing a specific object to move toward a location."}
+{"id": 2758, "label": "false", "reason": "The verb 'contrast' is used in a figurative sense and does not involve the physical movement of its direct object."}
+{"id": 221, "label": "false", "reason": "The verb 'colonize' refers to settling or inhabiting rather than moving an object from one location to another in a literal, caused-motion sense."}
+{"id": 3921, "label": "false", "reason": "The verb 'saddle' here is used metaphorically to mean burdening, not physically attaching an object and moving it."}
+{"id": 3538, "label": "false", "reason": "The verb 'decompose' involves breaking something down chemically or mathematically, not causing a movement."}
+{"id": 1912, "label": "false", "reason": "The verb 'snorkel' in this context is a playful or slang usage that does not cause the object to move in a literal spatial direction."}
+{"id": 1683, "label": "false", "reason": "The verb 'pound' here is used in a sexual context and does not involve directing the physical movement of the object."}
+{"id": 1734, "label": "false", "reason": "The verb 'plait' means to braid, and 'over her shoulder' describes how the hair is styled rather than causing the hair to move from one place to another."}
+{"id": 1451, "label": "false", "reason": "The verb 'foretell' refers to predicting an outcome (victory) and does not denote any literal physical motion of the direct object."}
+{"id": 1765, "label": "false", "reason": "Although 'strut' involves moving, in the idiomatic expression 'strut her stuff' the direct object ('stuff') is not being moved by the agent in the directional sense required by a caused-motion construction."}
+```

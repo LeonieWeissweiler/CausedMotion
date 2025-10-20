@@ -1,0 +1,4 @@
+0.00033449999999999994
+```jsonl
+{"id": 290, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because while 'hassling' implies an action, it does not involve causing the direct object 'people' to move in the direction specified by the preposition 'in the street'. The prepositional phrase indicates a location and does not suggest any motion occurring towards it.", "label": "false"}
+```

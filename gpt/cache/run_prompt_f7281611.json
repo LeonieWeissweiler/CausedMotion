@@ -1,0 +1,5 @@
+0.0027907
+0.0055814
+```
+{"id": 207, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "This sentence is a clear case of the caused-motion construction because the characters actively abducted 'me', causing me to be moved into their van.", "label": "true"}
+```

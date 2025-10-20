@@ -1,0 +1,5 @@
+0.00033052499999999997
+0.0006610499999999999
+```jsonl
+{"id": 124, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a negative example because 'off the toilet' refers to a state or condition rather than a physical destination of movement. The self is not literally moving off the toilet; it's a figurative expression about feeling uncomfortable.", "label": "false"}
+```

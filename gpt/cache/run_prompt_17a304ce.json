@@ -1,0 +1,4 @@
+0.00033495
+```jsonl
+{"id": 390, "sentence": "She could witch us off the island .", "reason": "This is a negative example because while the word 'witch' implies a potential act, it does not indicate a literal physical movement of the direct object 'we' off the island in a tangible way. The verb does not clearly denote a cause of motion, as it appears to suggest more of a magical influence rather than a physical movement.", "label": "false"}
+```

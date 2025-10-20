@@ -1,0 +1,5 @@
+0.00032422500000000003
+0.0006484500000000001
+```
+{"id": 420, "sentence": "I snooze it in my sleep .", "reason": "This is a negative example because the direct object 'it' is not moving; it is being snoozed in a state of sleep, not in a specific direction.", "label": false}
+```

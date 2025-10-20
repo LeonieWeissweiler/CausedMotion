@@ -1,0 +1,5 @@
+0.0003282
+0.0006564
+```jsonl
+{"id": 225, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is a negative example because the action of designating does not involve any physical motion of the direct object 'spot' into the location 'house', it is merely assigning a place.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000344625
+```jsonl
+{"id": 453, "sentence": "Second , just make a trench under him , dig under him so he falls into the trench , then close it up and let him wander his happy ass out of the trench you dug to get under him .", "reason": "This is a negative example because while 'wander' suggests movement, it does not indicate a specific directed motion caused by the subject. The ass 'wandering out of the trench' is more about a state of being or action rather than a physical cause of motion imposed by the subject.", "label": false}
+```

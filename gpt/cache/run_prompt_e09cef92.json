@@ -1,0 +1,54 @@
+0.0218174
+0.0436348
+```
+{"id": 485, "label": "false", "reason": "The verb 'task' is used to assign a duty, not to physically move Beyoncé along a spatial path."}
+{"id": 21, "label": "false", "reason": "The verb 'polarize' describes an abstract, metaphorical action and does not cause literal spatial movement of people."}
+{"id": 218, "label": "false", "reason": "‘Darts her eyes’ describes a rapid movement of her own eyes rather than the agent causing another object to move along a specified path."}
+{"id": 345, "label": "false", "reason": "‘Course electricity through their bodies’ refers to electricity flowing and is a technical description rather than an agent intentionally moving an object."}
+{"id": 143, "label": "false", "reason": "The verb 'inventory' means to list or record items, not to cause them to move in a literal spatial sense."}
+{"id": 319, "label": "false", "reason": "The expression 'feast your eyes' is idiomatic and does not involve causing literal movement of 'eye' in a spatial direction."}
+{"id": 41, "label": "false", "reason": "The verb 'disband' indicates dissolving or breaking up a group and does not involve physically moving an object from one place to another."}
+{"id": 460, "label": "false", "reason": "‘Launder money through a business’ uses movement metaphorically to describe transferring money, not a literal physical movement."}
+{"id": 162, "label": "false", "reason": "The verb 'supersede' is about precedence or importance and does not involve a physical relocation of any object."}
+{"id": 288, "label": "false", "reason": "‘Cycle 200 miles’ describes the act of traveling but does not represent a causative construction where an agent makes an object move along a path."}
+{"id": 230, "label": "true", "reason": "The sentence ‘they swim it to shore’ depicts an agent actively moving an object (‘it’) through water toward a specific destination."}
+{"id": 111, "label": "false", "reason": "‘Dispute the item’ involves challenging a record, with no implication of physically moving the item along a spatial path."}
+{"id": 526, "label": "false", "reason": "‘Pend them to AssembleeGameClient’ involves appending digits in a digital context rather than causing a literal spatial motion."}
+{"id": 361, "label": "false", "reason": "‘Sneeze 5-10 times in a row’ is an involuntary bodily action that does not involve causing an object to move to a location."}
+{"id": 483, "label": "false", "reason": "‘Gear yourself in full 66lvl gear’ means to equip oneself, not causing a spatial movement of an object."}
+{"id": 408, "label": "true", "reason": "The sentence ‘couldn’t he just burrow his head in the sand’ has the agent actively causing his head (the direct object) to move into the sand."}
+{"id": 336, "label": "false", "reason": "‘Twitch muscles on each side of my body’ describes involuntary or natural movement rather than an agent causing an object to move along a specific path."}
+{"id": 241, "label": "false", "reason": "‘Reality ripple it in response to a removal spell’ is a fantastical or metaphorical use of ripple, not a literal motion where an agent causes an object to move directionally."}
+{"id": 201, "label": "true", "reason": "The sentence ‘Can I at least tug them to the side!’ clearly shows the agent causing the objects (‘them’) to move laterally."}
+{"id": 508, "label": "false", "reason": "‘Decentralize power to the states’ is an abstract, administrative action, not a literal caused-motion where an object is moved physically."}
+{"id": 512, "label": "false", "reason": "‘Socialize them in all ways possible’ uses an abstract verb that does not denote the literal motion of moving an object."}
+{"id": 534, "label": "false", "reason": "‘Materializing things out of thin air’ refers to magical creation rather than causing an object to move along a spatial path."}
+{"id": 286, "label": "true", "reason": "‘Hurtling us into that odd not-space of the warp’ depicts an event where an agent (the jump) causes ‘us’ to be propelled towards a specific location."}
+{"id": 447, "label": "false", "reason": "‘Repaid damage to a wooden deck’ involves the act of repairing and does not denote causing an object to move."}
+{"id": 279, "label": "false", "reason": "‘Blackening it in a roasting pan’ refers to a cooking process of charring, not to moving an object along a directional path."}
+{"id": 198, "label": "false", "reason": "‘Perked my ears at the sound’ involves attentive listening and does not involve a causative movement of an object."}
+{"id": 411, "label": "false", "reason": "‘Fork it into a portable version’ involves modifying or splitting, not causing an object to physically move from one location to another."}
+{"id": 235, "label": "false", "reason": "‘Fray the social capital in a community’ uses a metaphorical sense of fray rather than literal movement of an object."}
+{"id": 249, "label": "false", "reason": "‘Clinging it to it’ is an unusual construction that implies attachment rather than causing a literal movement along a spatial trajectory."}
+{"id": 502, "label": "false", "reason": "‘Padding the stats in garbage time’ uses 'pad' in a statistical sense, not indicating a spatial motion."}
+{"id": 96, "label": "false", "reason": "‘Weeps acid drool tears from mouth eye’ describes the production and release of tears rather than causing an object to move along a directional path."}
+{"id": 537, "label": "false", "reason": "‘Let no one stray you from your path’ is a metaphorical usage of ‘stray’ meaning to deviate, not a literal caused-motion construction."}
+{"id": 355, "label": "false", "reason": "‘Snorted coke off my ass’ is colloquial and does not physically involve causing the object (coke) to be moved along a spatial trajectory by an agent."}
+{"id": 86, "label": "false", "reason": "‘Ordain women to the priesthood’ involves appointing or initiating a role, not causing a physical motion of an object."}
+{"id": 365, "label": "false", "reason": "‘Yack themselves in the ass’ is a slang construction governing a non-literal, humorous use of the verb rather than indicating spatial movement."}
+{"id": 372, "label": "false", "reason": "‘Glaring me in the face’ describes an intense look rather than an action that causes the object to move."}
+{"id": 22, "label": "false", "reason": "‘Roughen the skin on my hands’ refers to textural alteration, not the physical relocation of an object along a path."}
+{"id": 405, "label": "false", "reason": "‘Stinging me in the face’ conveys an unpleasant sensation rather than causing physical movement of the object."}
+{"id": 436, "label": "true", "reason": "‘Spirit him to safety’ implies that an agent causes him to be moved (transported) to a safer location."}
+{"id": 548, "label": "false", "reason": "‘Heightens it to another level’ is metaphorical, indicating an increase in intensity rather than a literal movement of an object."}
+{"id": 79, "label": "false", "reason": "‘Immortalize it on the internet’ involves making something permanent online, with no spatial movement implied."}
+{"id": 140, "label": "false", "reason": "‘Chipped my front tooth in half’ describes breaking, not causing the tooth to move from one spatial location to another."}
+{"id": 120, "label": "false", "reason": "‘Teeth those from 11 to 12 months’ refers to the process of developing teeth and does not involve a spatial movement."}
+{"id": 247, "label": "false", "reason": "Although ‘clamber their way to my brain’ suggests movement, the disposable ear plugs are inanimate and not being actively moved by an external agent in a literal caused-motion construction."}
+{"id": 155, "label": "false", "reason": "‘Adjudicate relationship disputes’ is an administrative or decision-making action rather than causing physical movement."}
+{"id": 530, "label": "false", "reason": "‘Labours a point to death’ is a metaphorical expression about overemphasizing an idea rather than moving an object along a spatial path."}
+{"id": 280, "label": "false", "reason": "‘Blackens it on the grill’ again involves a cooking process of charring, not a physical movement of the object to a specific location."}
+{"id": 146, "label": "false", "reason": "‘Catalog it from you’ means to record or list and does not involve causing the object to move spatially."}
+{"id": 151, "label": "false", "reason": "‘Factor that into my decision’ is an abstract cognitive process without any physical movement involved."}
+{"id": 45, "label": "false", "reason": "‘Station troops on a border’ refers to positioning or deploying rather than causing an object to move from one location to another along a directed path."}
+```

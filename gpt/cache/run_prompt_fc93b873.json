@@ -1,0 +1,5 @@
+0.000329625
+0.00065925
+```jsonl
+{"id": 236, "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "This is a negative example because 'submission' is a state or condition, not a physical location, so the subject does not actually cause the direct object to move in a literal sense.", "label": "false"}
+```

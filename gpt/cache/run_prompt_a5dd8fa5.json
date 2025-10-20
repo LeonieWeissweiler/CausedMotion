@@ -1,0 +1,4 @@
+0.00029565
+```jsonl
+{"id": 465, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a negative example because the act of strolling is not causing the baby to move independently; instead, the baby is being carried in the baby carriage, which is not a direct movement caused by the parents.", "label": "false"}
+```

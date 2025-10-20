@@ -1,0 +1,4 @@
+0.000331125
+```jsonl
+{"id": 213, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a negative example because while he abducted her, the action does not describe her moving from her home to another location; rather, it is about her being taken without indicating a specific motion direction.", "label": false}
+```

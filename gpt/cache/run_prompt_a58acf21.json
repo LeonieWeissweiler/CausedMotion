@@ -1,0 +1,4 @@
+0.00029145
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because 'pitching an idea' refers to presenting or suggesting it, which does not involve any literal movement of the idea itself to the audience, hence no caused motion is indicated.", "label": "false"}
+```

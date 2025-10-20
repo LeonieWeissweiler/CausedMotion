@@ -1,0 +1,5 @@
+0.00033
+0.00066
+```jsonl
+{"id": 286, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields.", "reason": "This is a negative example because while the crops are being tended to, they are not actually moving; the action describes care or maintenance rather than motion in a specific direction.", "label": "false"}
+```

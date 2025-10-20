@@ -1,0 +1,5 @@
+0.00032759999999999994
+0.0006551999999999999
+```jsonl
+{"id": 300, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because while people can be categorized into camps, it does not describe a literal physical movement of people into a location; it describes a change in opinion or affiliation.", "label": "false"}
+```

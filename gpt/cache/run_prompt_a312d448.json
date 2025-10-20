@@ -1,0 +1,5 @@
+0.0003363749999999999
+0.0006727499999999998
+```jsonl
+{"id": 263, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while hopping is an action, the prepositional phrase 'in my back yard' indicates the location of the fence, not a motion towards it. The fence itself is not a destination that the subject is moving towards, so it doesn't qualify as a caused-motion construction.", "label": "false"}
+```

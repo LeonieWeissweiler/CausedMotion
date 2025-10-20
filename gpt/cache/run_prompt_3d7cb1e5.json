@@ -1,0 +1,5 @@
+0.0037730000000000003
+0.007546000000000001
+```
+{"id": 288, "sentence": "3 ) To size the image to the size of the screenshot , you have to do lame shit like first set the blank image 's size to 1x1 and then paste .", "reason": "This sentence is about changing the dimensions (sizing) of the image rather than causing it to move in a physical, literal way. The image is not being moved to a new location; its size is merely being adjusted.", "label": "false"}
+```

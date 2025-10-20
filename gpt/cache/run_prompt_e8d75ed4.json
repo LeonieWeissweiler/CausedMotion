@@ -1,0 +1,10 @@
+0.004622200000000001
+0.009244400000000002
+```
+{
+  "id": 117,
+  "sentence": "If your mother wailed that baton into said large dude 's shin , I 'll bet a dollar on him hitting the floor .",
+  "reason": "This sentence describes an agent (your mother) causing the baton (direct object) to physically move (into the large dude's shin). Despite the unconventional verb 'wail', the construction indicates a literal, caused motion, so it qualifies as a positive example.",
+  "label": "true"
+}
+```

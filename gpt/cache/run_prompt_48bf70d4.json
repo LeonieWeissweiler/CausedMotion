@@ -1,0 +1,5 @@
+0.003997400000000001
+0.007994800000000002
+```
+{"id": 45, "sentence": "Why would you bubble it in the first place ?", "reason": "This is a negative example because 'in the first place' is an idiomatic expression denoting order or initiation rather than a literal physical location. The verb 'bubble' in this context does not cause the object 'it' to move in a literal, physical way.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00407
+0.00814
+```
+{"id": 447, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels .", "reason": "This is a negative example because the verb 'react' here denotes a chemical process rather than causing the physical movement of CO2. Although 'out of the air' suggests a source, the sentence does not involve moving CO2 from one location to another in the literal, caused-motion sense.", "label": "false"}
+```

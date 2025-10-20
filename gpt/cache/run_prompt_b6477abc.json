@@ -1,0 +1,4 @@
+0.00033360000000000003
+```jsonl
+{"id": 374, "sentence": "Use the laser rifle to blast them from a distance .", "reason": "This is a negative example because while 'blast' implies an action, the direct object 'them' is not moving towards a specific location as indicated by the prepositional phrase 'from a distance'. Instead, the phrasing suggests an action performed without the direct object moving into a specific destination.", "label": "false"}
+```

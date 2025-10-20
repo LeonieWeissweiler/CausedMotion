@@ -1,0 +1,4 @@
+0.0003285
+```jsonl
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'way' refers to a manner of proceeding rather than a physical object moving through the school, and therefore does not represent a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.004206950000000001
+0.008413900000000002
+```json
+{"id": 77, "sentence": "i second that , i almost look for them while glancing myself in the mirror", "reason": "This sentence does not represent a caused-motion construction because 'glancing' refers to a quick look rather than causing a physical movement of the direct object. The direct object 'myself' is not being moved in the direction of the mirror; rather, the action describes how the subject is looking at the mirror, which is merely a direction of attention rather than physical motion.", "label": "false"}
+```

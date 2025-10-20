@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 158, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because gossiping does not involve physical movement of the direct object 'it' to the prepositional object 'others', it refers to the act of sharing information verbally, which is not a literal motion.", "label": "false"}
+```

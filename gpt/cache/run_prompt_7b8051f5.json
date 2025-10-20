@@ -1,0 +1,5 @@
+0.0055374000000000005
+0.011074800000000001
+```json
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "The sentence employs 'hop' to indicate that the subject is jumping over the fence, but the fence itself remains stationary; the action does not involve causing the direct object (fence) to move.", "label": "false"}
+```

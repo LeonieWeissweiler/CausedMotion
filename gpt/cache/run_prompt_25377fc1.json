@@ -1,0 +1,5 @@
+0.00033795
+0.0006759
+```jsonl
+{"id": 368, "sentence": "Worst was getting tricked into hospitalizing myself into a mental hospital , and not being told it was literally the worst one in the area .", "reason": "This is a negative example because 'hospitalizing' refers to being placed or kept in a hospital, which does not represent physical movement to a literal location. Rather, it suggests a state of being rather than causing oneself to move physically into the hospital.", "label": "false"}
+```

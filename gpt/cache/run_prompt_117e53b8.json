@@ -1,0 +1,4 @@
+0.000328425
+```jsonl
+{"id": 278, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because the needs here are not a physical location but rather refer to requirements or desires, thus it does not represent a literal movement of the direct object 'it' towards a destination.", "label": "false"}
+```

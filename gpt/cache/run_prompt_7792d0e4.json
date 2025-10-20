@@ -1,0 +1,5 @@
+0.004256450000000001
+0.008512900000000002
+```
+{"id": 309, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the \" b \" part of the sound .", "reason": "This sentence describes an attempt to cause movement (vibration) of air through the nasal cavity, which is a literal physical location. Even though it is hypothetical (if you can't vibrate air), the construction still involves an agent attempting to move a physical object (air) in a specific direction (through the nasal cavity), fitting the caused-motion construction.", "label": "true"}
+```

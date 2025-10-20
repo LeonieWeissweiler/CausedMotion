@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 335, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because 'center' here refers to a mental or emotional state rather than a literal physical movement to a location, so 'yourself' does not actually move into the 'moment.'", "label": "false"}
+```

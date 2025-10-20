@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 131, "sentence": "Dope , I was nodding my head within the first 10 seconds .", "reason": "This is a negative example because 'within the first 10 seconds' refers to a time frame, not a physical location. The verb 'nod' indicates movement of the head, but it does not specify motion towards a destination.", "label": "false"}
+```

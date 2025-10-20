@@ -1,0 +1,4 @@
+0.000339675
+```jsonl
+{"id": 458, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels .", "reason": "This is a negative example because 'reacting CO2 out of the air' refers to a chemical process rather than a physical movement of CO2 to a location. It does not describe a literal motion but rather an action that changes the state of CO2.", "label": "false"}
+```

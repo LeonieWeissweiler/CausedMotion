@@ -1,0 +1,8 @@
+0.00039097499999999995
+```jsonl
+{"id": 170, "sentence": "I can chug a beer in seconds.", "reason": "This is a negative example because 'in seconds' is not a destination but rather a time frame that specifies how quickly the action is performed; it does not indicate a literal movement to a location.", "label": "false"}
+{"id": 397, "sentence": "This guy complained that he couldn't dribble his basketball near a location we were shooting at.", "reason": "This is a negative example because 'near a location' does not represent a motion of the basketball to a destination; it describes proximity instead of an action that moves the object.", "label": "false"}
+{"id": 385, "sentence": "Does she burp him at night after nursing?", "reason": "This is a negative example because while burping may involve some level of physical interaction, 'at night' does not specify a movement to a location; rather, it's a time reference.", "label": "false"}
+{"id": 154, "sentence": "He gasps and blushes a small smile on his face.", "reason": "This is a negative example because the phrase 'on his face' indicates that the smile is a state or expression, not a physical movement to a location.", "label": "false"}
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school.", "reason": "This is a negative example because 'outside the school' does not describe a motion of the kid; it describes the location where the action (hassling) is taking place without causing any motion.", "label": "false"}
+```

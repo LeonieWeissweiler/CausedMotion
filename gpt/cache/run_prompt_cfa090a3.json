@@ -1,0 +1,5 @@
+0.005563800000000001
+0.011127600000000001
+```
+{"id": 186, "sentence": "You can crumble it in your hands.", "reason": "Although 'crumble' involves a physical change in the object, the sentence does not describe the object moving from one location to another; 'in your hands' merely specifies where the crumbling action takes place, not a destination along a motion path. Thus, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

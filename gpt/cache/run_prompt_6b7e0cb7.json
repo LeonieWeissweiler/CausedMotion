@@ -1,0 +1,4 @@
+0.000294075
+```jsonl
+{"id": 122, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because while 'repost' involves sharing content, it does not describe a physical motion of the direct object 'this' into the direction specified by 'in the trade thread.' The action is more abstract and does not involve literal movement.", "label": "false"}
+```

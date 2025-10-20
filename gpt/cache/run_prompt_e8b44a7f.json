@@ -1,0 +1,5 @@
+0.0032835
+0.006567
+```
+{"id": 314, "sentence": "I fired one bullet which crit him , shocking him onto the ground where he flopped around until he was dead .", "reason": "This sentence is a positive example because the verb 'shock' causes the direct object 'him' to move onto the ground, resulting in a literal physical movement.", "label": "true"}
+```

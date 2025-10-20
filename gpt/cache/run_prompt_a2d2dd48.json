@@ -1,0 +1,5 @@
+0.00369875
+0.0073975
+```
+{"id": 470, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This sentence describes the agent causing movement of 'myself' out of the bed, which is a literal motion from one location to another, fitting the definition of a caused-motion construction.", "label": "true"}
+```

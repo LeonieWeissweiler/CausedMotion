@@ -1,0 +1,4 @@
+0.000297375
+```jsonl
+{"id": 443, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because while 'wiring money' suggests a transfer or movement of funds, the prepositional phrase 'through your bank' does not describe a physical motion to a location but rather indicates the means of transfer, thus it doesn't fit the caused-motion construction definition.", "label": "false"}
+```

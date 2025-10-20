@@ -1,0 +1,5 @@
+0.000339
+0.000678
+```jsonl
+{"id": 482, "sentence": "Smoker here , i carry two cartons one with and one without cigarettes , once done smoking i nip the remaining burning ash off the tip , that is still literring but at least biodegradable and amounts to a little dust .", "reason": "This is a positive example because nipping the ash off the tip indicates that the ash is physically moving away from the tip as a result of the action of nipping.", "label": "true"}
+```

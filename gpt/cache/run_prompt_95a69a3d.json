@@ -1,0 +1,4 @@
+9.075e-05
+```jsonl
+{"id": 469, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?\"", "reason": "The verb 'nod' does not cause the direct object 'agreement' to move in a literal sense as required for a caused-motion construction. Instead, it's an expression of agreement without physical motion involved.", "label": "false"}
+```

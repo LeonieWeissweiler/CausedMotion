@@ -1,0 +1,5 @@
+0.000327
+0.000654
+```jsonl
+{"id": 169, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because while funerals are mentioned, they are not moving in any physical sense; instead, the sentence conveys a metaphorical concept of progress happening incrementally, not through literal motion.", "label": false}
+```

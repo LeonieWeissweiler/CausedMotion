@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 426, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This is a negative example because the action of squaring the ball does not actually cause the ball to move into the box; it simply states that if the ball were squared into the box, it would result in a tap-in.", "label": "false"}
+```

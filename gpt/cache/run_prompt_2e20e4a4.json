@@ -1,0 +1,5 @@
+0.0029711000000000004
+0.005942200000000001
+```
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "The sentence describes Spartans causing the movement of 'it' by pitching it off a cliff, which is a literal, physically directed movement, matching the caused-motion construction.", "label": "true"}
+```

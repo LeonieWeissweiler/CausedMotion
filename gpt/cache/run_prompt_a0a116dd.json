@@ -1,0 +1,5 @@
+0.0033055
+0.006611
+```
+{"id": 289, "sentence": "All the doctors were hassling me over it .", "reason": "The sentence does not convey a literal movement caused by the doctors. 'Hassling' in this context means bothering or nagging, and the prepositional phrase 'over it' indicates a topic of contention rather than a physical destination, so it is not a caused-motion construction.", "label": "false"}
+```

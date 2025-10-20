@@ -1,0 +1,4 @@
+0.0002902499999999999
+```jsonl
+{"id": 390, "sentence": "She could witch us off the island .", "reason": "This is a negative example because 'witch' does not imply a literal movement of the subject to a destination; it suggests a hypothetical action with no actual physical motion occurring in the context provided.", "label": "false"}
+```

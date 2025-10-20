@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 406, "sentence": "I chipped my tooth on a urinal after my dad told this joke .", "reason": "This is a negative example because the sentence describes an incident where the tooth was damaged by making contact with the urinal, but there is no motion or movement of the tooth occurring, as it remains in place while being chipped.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0048741
+0.0097482
+```
+{"id": 163, "sentence": "He had to chug it on the spot .", "reason": "Although 'chug' typically refers to drinking quickly, the prepositional phrase 'on the spot' indicates the location of the action rather than a directional movement of the direct object from one place to another. The sentence does not describe causing the object to move along a spatial path; instead, the drink is consumed in place.", "label": "false"}
+```

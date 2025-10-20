@@ -1,0 +1,54 @@
+0.016027000000000003
+0.032054000000000006
+```
+{"id": 321, "sentence": "Deliver it to you .", "reason": "The verb 'deliver' implies physically causing the object to move from the agent to the recipient, which is a literal movement.", "label": "true"}
+{"id": 248, "sentence": "I will brace myself in that case .", "reason": "The verb 'brace' does not cause the object to physically move; it refers to preparing oneself.", "label": "false"}
+{"id": 178, "sentence": "so he could prosecute him on state gambling charges .", "reason": "To 'prosecute' is a legal action rather than causing a physical movement of the object.", "label": "false"}
+{"id": 265, "sentence": "I marry her in the first place .", "reason": "The verb 'marry' does not involve physically moving an object; it refers to forming a relationship.", "label": "false"}
+{"id": 253, "sentence": "The VA proscribed it to me in a fairly high dose .", "reason": "Despite the structure, 'proscribe' here refers to prescribing or forbidding and does not denote physical movement of the object.", "label": "false"}
+{"id": 276, "sentence": "post this in a thread !", "reason": "Posting in an online thread refers to a digital action rather than causing a literal physical movement.", "label": "false"}
+{"id": 91, "sentence": "Rank them on a scale of 1 - 30 .", "reason": "Ranking is an abstract ordering process and does not involve physically moving the object.", "label": "false"}
+{"id": 88, "sentence": "Donate money to charity", "reason": "Although it involves the transfer of money, the action is abstract and does not entail a literal physical movement in space.", "label": "false"}
+{"id": 71, "sentence": "Bake them into a pie", "reason": "Baking is a transformative process rather than an action that causes the object to move along a spatial trajectory.", "label": "false"}
+{"id": 186, "sentence": "Yes , TED curates content on the site .", "reason": "Curating content is an abstract management task; it does not involve literal physical movement of the object.", "label": "false"}
+{"id": 608, "sentence": "You accumulate them over time .", "reason": "Accumulating is about gathering over time rather than moving an object from one place to another in a literal sense.", "label": "false"}
+{"id": 453, "sentence": "preach it to the people !", "reason": "Preaching is a communicative action and does not involve physically moving an object.", "label": "false"}
+{"id": 229, "sentence": "Go fish it out of the water ?", "reason": "The phrase 'fish it out of the water' clearly describes pulling an object from the water, a literal movement.", "label": "true"}
+{"id": 632, "sentence": "They interpret it from their perspective .", "reason": "Interpreting is an abstract cognitive process and does not involve any physical movement.", "label": "false"}
+{"id": 177, "sentence": "Prosecute them in a court of law .", "reason": "Prosecuting involves legal action rather than causing physical movement of an object.", "label": "false"}
+{"id": 251, "sentence": "Why complicate things in this way ?", "reason": "Complicating things refers to making a situation more complex and is abstract, not involving spatial movement.", "label": "false"}
+{"id": 225, "sentence": "Do they levy taxes on people or not ?", "reason": "Levying taxes is an abstract fiscal action, not a literal movement of a physical object.", "label": "false"}
+{"id": 361, "sentence": "Cast it on turn 2 .", "reason": "Although 'cast' can mean to throw, the phrase 'on turn 2' refers to a temporal point in a game, not a spatial direction resulting in literal motion.", "label": "false"}
+{"id": 323, "sentence": "soak it in water", "reason": "Soaking an object in water involves physically submerging it, showing a literal movement into a medium.", "label": "true"}
+{"id": 51, "sentence": "I hope you resume work on it !", "reason": "Resuming work is an abstract process and does not involve physically moving an object.", "label": "false"}
+{"id": 434, "sentence": "She dips a toe into the water .", "reason": "Dipping a toe involves a literal physical movement of a body part into water.", "label": "true"}
+{"id": 468, "sentence": "Turn head to one side .", "reason": "Turning the head involves a literal physical movement from one position to another.", "label": "true"}
+{"id": 153, "sentence": "Personalize it to your liking .", "reason": "Personalizing refers to modifying something to suit preferences, which is abstract and not about physical movement.", "label": "false"}
+{"id": 3, "sentence": "If you suffer consequences from it , then LEAVE .", "reason": "While 'leave' might imply movement, the provided structure centers on 'suffer' which is abstract, and the instruction is not structured as a caused-motion construction.", "label": "false"}
+{"id": 9, "sentence": "Register it on EVGA website .", "reason": "Registering is an abstract administrative process and does not involve literal physical movement.", "label": "false"}
+{"id": 17, "sentence": "Publish it in a journal .", "reason": "Publishing is a communicative or informational transfer rather than causing literal physical movement.", "label": "false"}
+{"id": 176, "sentence": "Once again , all that you are told about how they will rebuild and will be able acclaim themselves to the environment is once again moot since they are stuck in the Sol system .", "reason": "The construction 'acclaim themselves to the environment' is used in an abstract sense and does not denote physical movement.", "label": "false"}
+{"id": 344, "sentence": "They adapted it into a movie .", "reason": "Adapting content into a movie is a process of transformation and does not involve moving an object through space.", "label": "false"}
+{"id": 515, "sentence": "I encounter it in real life .", "reason": "Encountering something is about coming across it, not about causing it to move along a spatial trajectory.", "label": "false"}
+{"id": 60, "sentence": "It motivates me in a way .", "reason": "Motivation is an abstract, psychological effect and not a literal movement of an object.", "label": "false"}
+{"id": 516, "sentence": "I encounter them on a daily basis .", "reason": "Similar to the previous encounter, this is an abstract experience rather than an action that moves an object.", "label": "false"}
+{"id": 252, "sentence": "Plus I like to overly complicate things to a point .", "reason": "Complicating things does not result in physical movement; it is an abstract process.", "label": "false"}
+{"id": 628, "sentence": "Distribute it in any way .", "reason": "Distributing may involve transferring items, but the phrase 'in any way' does not specify a literal spatial trajectory, making it abstract.", "label": "false"}
+{"id": 455, "sentence": "It 's completely fine to forgo that in favor of a shotgun .", "reason": "Forgoing is about choosing not to take an action and does not entail moving an object through space.", "label": "false"}
+{"id": 622, "sentence": "releasing his first album in 2 years .", "reason": "Releasing an album refers to making it available, which is an abstract action rather than the literal physical movement of an object.", "label": "false"}
+{"id": 145, "sentence": "Not to unearth Nietzche from that grave but , I mean , at his time ,   people in the west were orientalist bigots by virtue of culture", "reason": "Although 'unearth' can mean to physically remove something from the ground, in this context it is used figuratively and does not denote literal physical movement.", "label": "false"}
+{"id": 199, "sentence": "She fingered herself in front of Julian .", "reason": "The verb 'finger' here describes a self-stimulation action rather than causing an object to move from one location to another.", "label": "false"}
+{"id": 302, "sentence": "I knew I forgot something on my list !", "reason": "Forgetting is a mental lapse and the prepositional phrase 'on my list' is not a literal spatial direction of movement.", "label": "false"}
+{"id": 408, "sentence": "The parties trade luxury goods -- chandeliers and ornate mirrors adorn courts on both sides of the Sahara .", "reason": "Both 'trade' and 'adorn' in this context are abstract or decorative actions, not causing physical movement of the objects as required.", "label": "false"}
+{"id": 493, "sentence": "Predicting events in the future .", "reason": "Predicting is an abstract cognitive process that does not involve physically moving an object.", "label": "false"}
+{"id": 615, "sentence": "Opposes it in a yuge way .", "reason": "Opposing is an abstract act of disagreement and does not entail literal physical movement.", "label": "false"}
+{"id": 116, "sentence": "They curve spacetime in exactly the same way as everything else .", "reason": "Curving spacetime is a theoretical description of physical phenomena and does not represent the literal movement of an object by an agent.", "label": "false"}
+{"id": 64, "sentence": "Saying this man is evil is relieving him from all responsibility .", "reason": "Relieving someone from responsibility is metaphorical and does not involve any literal movement of an object.", "label": "false"}
+{"id": 600, "sentence": "Why adopt it in the first place ?", "reason": "Adopting does not involve causing an object to physically move in space; it is an abstract decision.", "label": "false"}
+{"id": 602, "sentence": "Why expect anything in return ?", "reason": "Expecting is an abstract anticipation and does not cause the physical movement of the object.", "label": "false"}
+{"id": 527, "sentence": "I offend you in any way .", "reason": "Offending is an abstract action and does not involve moving an object through space.", "label": "false"}
+{"id": 508, "sentence": "Stir it into your water .", "reason": "Stirring involves physically moving the object (or mixing it) into the water, resulting in a literal spatial movement.", "label": "true"}
+{"id": 597, "sentence": "I mention it in my post", "reason": "Mentioning is a communicative act and does not involve any literal movement of an object.", "label": "false"}
+{"id": 138, "sentence": "Did you advertise it in any way ?", "reason": "Advertising is an abstract promotional act and does not cause a literal physical movement of the object.", "label": "false"}
+{"id": 220, "sentence": "Intensifying the war on drugs for one", "reason": "Intensifying a war is an abstract concept related to policy or conflict, not causing a literal physical movement.", "label": "false"}
+```

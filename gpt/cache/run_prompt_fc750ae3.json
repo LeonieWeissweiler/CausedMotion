@@ -1,0 +1,4 @@
+0.0003414
+```jsonl
+{"id": 429, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "This is a negative example because the verb 'square' refers to making a pass or putting the ball in a position, but it does not describe a literal movement of the direct object 'it' across the field; rather, it implies a positional change without actual physical movement towards a destination.", "label": "false"}
+```

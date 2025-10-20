@@ -1,0 +1,5 @@
+0.000324825
+0.00064965
+```jsonl
+{"id": 80, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a negative example because the toxins are not actually moving from the body; the sentence describes a process rather than a physical relocation of objects.", "label": "false"}
+```

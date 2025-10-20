@@ -1,0 +1,5 @@
+0.00438515
+0.0087703
+```json
+{"id": 74, "sentence": "As I said in my first post if you want to get your numbers in the weight room up that is perfectly fine just do n't expect to be able to squat as much when you take the belt off or try and squat something outside the gym .", "reason": "This sentence does not illustrate a literal caused-motion construction. In the exercise context, 'squat something outside the gym' simply indicates performing the action in a different location rather than causing the object to move in the direction of the prepositional phrase.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033892499999999996
+```jsonl
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a negative example because 'nipped the ball over me' does not indicate that the ball is moving in a physical sense towards a destination; it suggests a more metaphorical movement where the ball is merely being played, rather than caused to move to a specific location.", "label": "false"}
+```

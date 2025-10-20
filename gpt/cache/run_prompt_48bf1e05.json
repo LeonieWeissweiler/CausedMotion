@@ -1,0 +1,5 @@
+0.00328955
+0.0065791
+```
+{"id": "453", "sentence": "The NFL has legislated them out of existence .", "reason": "This sentence does not describe a literal physical movement. The verb 'legislate' changes legal status rather than causing an object to physically move to a location. 'Out of existence' indicates cessation of being, not movement to a spatial location.", "label": "false"}
+```

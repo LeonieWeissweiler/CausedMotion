@@ -1,0 +1,5 @@
+0.00033360000000000003
+0.0006672000000000001
+```jsonl
+{"id": 163, "sentence": "He had to chug it on the spot .", "reason": "This is a negative example because 'on the spot' refers to a location where the action is occurring but does not involve the direct object 'it' moving in a specified direction. The verb 'chug' indicates the action of drinking but does not imply motion of 'it' to a destination.", "label": "false"}
+```

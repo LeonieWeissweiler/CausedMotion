@@ -1,0 +1,5 @@
+0.0034446500000000005
+0.006889300000000001
+```
+{"id": 375, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a positive example because burping causes the alcohol (the direct object) to move into the mouth (the location specified in the prepositional phrase), thus constituting a literal caused-motion construction.", "label": "true"}
+```

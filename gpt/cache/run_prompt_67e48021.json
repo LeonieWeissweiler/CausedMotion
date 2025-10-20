@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 449, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because 'sleep' is a state, not a physical location to which 'I' can move. The noise startles the speaker but does not cause a physical movement away from sleep in a literal sense.", "label": false}
+```

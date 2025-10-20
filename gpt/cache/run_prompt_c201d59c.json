@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 101, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because the act of marching is causing them (the direct object) to move through the desert, which indicates a literal motion in a specified direction.", "label": "true"}
+```

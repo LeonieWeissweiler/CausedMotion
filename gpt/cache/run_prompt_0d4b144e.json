@@ -1,0 +1,4 @@
+0.00033577499999999996
+```jsonl
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a negative example because while the action of squatting involves movement, it does not describe the bar actually moving onto the hooks; it is a hypothetical situation and 'onto' is indicating a placement rather than motion caused by the agent.", "label": "false"}
+```

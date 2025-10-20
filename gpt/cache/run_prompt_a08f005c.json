@@ -1,0 +1,4 @@
+0.00032707499999999997
+```jsonl
+{"id": 103, "sentence": "Edit : We 're marching them at gunpoint to boats heading for Europe .", "reason": "This is a positive example because the action of marching is causing them to move toward the boats, which indicates a literal movement in the specified direction.", "label": "true"}
+```

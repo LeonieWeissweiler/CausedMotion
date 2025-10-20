@@ -1,0 +1,5 @@
+0.0003322499999999999
+0.0006644999999999998
+```jsonl
+{"id": 51, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack .", "reason": "This is a negative example because while the action of foraging implies gathering, the apples are not moving from the orchard; they are being picked up or collected, which does not fit the caused-motion construction.", "label": "false"}
+```

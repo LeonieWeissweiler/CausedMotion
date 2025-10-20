@@ -1,0 +1,4 @@
+0.00033179999999999993
+```jsonl
+{"id": 321, "sentence": "This causes bubbles to float up through the stone when vibrating it into place .", "reason": "This is a negative example because although the sentence describes the act of vibrating, it does not indicate that the direct object 'it' is moving to a location; rather, it is being vibrated into a position without suggesting physical motion.", "label": false}
+```

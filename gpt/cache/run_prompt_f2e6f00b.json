@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 380, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This is a negative example because 'hospitalized' refers to a state of being in the hospital rather than motion towards a destination; the sentence does not imply that they physically moved through drinking.", "label": "false"}
+```

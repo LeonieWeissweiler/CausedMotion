@@ -1,0 +1,4 @@
+0.00029647500000000004
+```jsonl
+{"id": 472, "sentence": "They will either cut your balls off or gossip you out of town.", "reason": "This is a negative example because 'gossip you out of town' implies a figurative use of gossip, suggesting social banishment rather than a physical movement to a location. Therefore, it does not represent a literal motion caused by the verb 'gossip'.", "label": false}
+```

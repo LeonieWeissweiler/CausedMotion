@@ -1,0 +1,4 @@
+0.00029205
+```jsonl
+{"id": 105, "sentence": "suddenly have to puke , and projectile vomit half way down our hallway , then stumble myself into bed .", "reason": "This is a positive example because the act of stumbling causes the subject to move themselves into bed, indicating motion towards a physical location.", "label": true}
+```

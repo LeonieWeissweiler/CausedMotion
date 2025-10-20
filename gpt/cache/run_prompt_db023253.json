@@ -1,0 +1,9 @@
+0.00045052499999999996
+0.0009010499999999999
+```jsonl
+{"id": 186, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because 'dotting everything in sight' is not causing those things to move anywhere; it denotes an action without literal motion involved.", "label": "false"}
+{"id": 325, "sentence": "Maybe I exaggerate it in my head .", "reason": "This is a negative example because 'exaggerating it in my head' refers to a mental process rather than physical movement; nothing is moving literally.", "label": "false"}
+{"id": 232, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned .", "reason": "This is a negative example because 'stalling Parliament' describes a situation where no physical motion of the Parliament is taking place; rather, it refers to a delay or hindrance.", "label": "false"}
+{"id": 454, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a positive example because the action of 'shuddering myself out of my seat' indicates a literal movement of the person from the seat.", "label": "true"}
+{"id": 447, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels .", "reason": "This is a negative example because 'reacting CO2 out of the air' refers to a chemical reaction and does not involve the physical movement of CO2 in a spatial sense.", "label": "false"}
+```

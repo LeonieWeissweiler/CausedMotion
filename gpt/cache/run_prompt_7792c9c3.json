@@ -1,0 +1,5 @@
+0.00033089999999999997
+0.0006617999999999999
+```jsonl
+{"id": 288, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because 'presume guilt' refers to a mental state or assumption rather than a physical movement or action of the direct object 'guilt' in relation to a location.", "label": "false"}
+```

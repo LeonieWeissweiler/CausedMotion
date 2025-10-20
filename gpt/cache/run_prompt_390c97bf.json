@@ -1,0 +1,8 @@
+0.00038542499999999995
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life.", "reason": "This is a negative example because the sentence describes reacting, which does not involve moving an object to a specific location; it refers to a manner of action without physical motion.", "label": "false"}
+{"id": 207, "sentence": "I like to pretend it's her weapon malfunctioning and jettisoning her off the edge.", "reason": "This is a positive example because 'jettisoning her off the edge' implies that the agent is causing her to move off the edge, which indicates a literal motion.", "label": "true"}
+{"id": 370, "sentence": "We blast it into space.", "reason": "This is a positive example because 'blast it into space' implies that the object is being forcefully moved into space, which shows clear caused motion.", "label": "true"}
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel.", "reason": "This is a negative example because germinating seeds does not imply motion of the seeds into a location; it's a process of growth, not physical movement.", "label": "false"}
+{"id": 218, "sentence": "You started abducting little kids into your army to defeat the reapers?", "reason": "This is a positive example because 'abducting little kids into your army' means causing the kids to move to join the army, which indicates literal movement.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00033135
+0.0006627
+```jsonl
+{"id": 398, "sentence": "The party that spirals us into debt or the party that spirals us debt ?", "reason": "This is a negative example because debt is a state, not a destination of physical movement. The verb 'spirals' does not indicate a literal movement of the direct object 'we' into 'debt'.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.005489550000000001
+0.010979100000000002
+```
+{"id": 253, "sentence": "As a hypothetical , should we shut down operations of a hospital if they contaminate a known carcinogen into water supplies at levels a millions times below the level required to cause a health defect ?", "reason": "This sentence follows the caused-motion construction. The verb 'contaminate' is used in a way that implies the hospital's operations cause the carcinogen (the direct object) to move into (preposition) water supplies, fulfilling the criteria of causing motion through the specified direction.", "label": "true"}
+```

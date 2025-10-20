@@ -1,0 +1,54 @@
+0.018067500000000004
+0.03613500000000001
+```
+{"id": 1499, "label": "false", "reason": "The verb 'chart' here means to plan or design a trip rather than causing the trip to move; it is metaphorical and does not involve a literal physical movement of an object."}
+{"id": 2637, "label": "false", "reason": "The verb 'defile' is used non-literally here; it does not involve causing physical movement of the direct object into a new location."}
+{"id": 3533, "label": "false", "reason": "The verb 'decompose' describes a chemical breakdown rather than causing the object to move along a spatial trajectory."}
+{"id": 498, "label": "false", "reason": "The verb 'inscribe' refers to marking or writing on a surface, not causing the direct object to physically move."}
+{"id": 3607, "label": "false", "reason": "The verb 'quarter' refers to dividing into parts, not to moving the dosage along a spatial path."}
+{"id": 3444, "label": "false", "reason": "The phrase 'meow me to death' is an idiom implying overwhelming with noise, not causing literal motion of the direct object."}
+{"id": 392, "label": "false", "reason": "The verb 'lagged' does not involve an agent causing an object to move; it simply indicates a delay in physical phenomena."}
+{"id": 3373, "label": "false", "reason": "The verb 'ideate' means to generate ideas; it does not cause the direct object to physically move in space."}
+{"id": 685, "label": "true", "reason": "Here, 'space it off the wall' implies actively moving or repositioning 'it' away from the wall, which fits the caused-motion construction."}
+{"id": 3230, "label": "true", "reason": "The verb 'spike' is used to drive the object 'it' into the ground, clearly causing physical movement in a specified direction."}
+{"id": 2142, "label": "false", "reason": "The verb 'unsettles' in this context expresses an emotional effect rather than causing a literal physical motion."}
+{"id": 144, "label": "false", "reason": "The verb 'acquiesce' is used in an abstract sense related to agreement and does not cause motion."}
+{"id": 2998, "label": "false", "reason": "The construction 'resorting to complex modifications' is about employing methods, not about causing an object to move."}
+{"id": 3952, "label": "false", "reason": "The verb 'con' in this context means to trick or deceive rather than to cause physical movement along a spatial path."}
+{"id": 119, "label": "false", "reason": "The use of 'joke' here is idiomatic, meaning to bypass or make light of something rather than physically moving the direct object through the prepositional phrase."}
+{"id": 1047, "label": "true", "reason": "The verb 'waffle' here is used in a physical sense where the agent causes the target’s face to be forced into the wire mesh, showing a literal movement."}
+{"id": 3364, "label": "false", "reason": "The verb 'bask' describes absorbing warmth or light; it does not imply that the subject causes the 'range' to move from the slope."}
+{"id": 3691, "label": "false", "reason": "The verb 'toy' in this instance is used idiomatically and does not involve causing the direct object to physically move."}
+{"id": 1224, "label": "false", "reason": "While 'transitioned her onto wet food' suggests a change, it is metaphorical and does not involve causing literal movement along a spatial path."}
+{"id": 1156, "label": "false", "reason": "The verb 'orphan' is used figuratively (to deprive of parents) and does not denote physical movement of the object ('child')."}
+{"id": 789, "label": "false", "reason": "The construction 'panic themselves to a death' is metaphorical, with no literal physical movement being caused."}
+{"id": 304, "label": "false", "reason": "The verb 'roast' in this context means to cook, and the prepositional phrase 'on a spit' indicates placement rather than causing the object to move."}
+{"id": 1841, "label": "false", "reason": "The verb 'breastfeed' relates to feeding and does not cause the direct object to move to a different spatial location."}
+{"id": 3369, "label": "false", "reason": "The verb 'ideated' here means to conceive an idea and does not involve physically moving the object 'suicide' along a spatial path."}
+{"id": 1341, "label": "false", "reason": "The verb 'harden' in this case describes a change in state or attitude rather than causing literal physical motion."}
+{"id": 629, "label": "false", "reason": "The verb 'eavesdrop' refers to secretly listening and does not involve causing the direct object to move."}
+{"id": 583, "label": "false", "reason": "The verb 'gallivant' is intransitive and describes roaming about; it does not express an agent causing an object to move in a specific direction."}
+{"id": 3293, "label": "true", "reason": "The verb 'paddle' is used to describe the rottweiler causing the canoe to move down the river, fulfilling the caused-motion construction."}
+{"id": 3275, "label": "false", "reason": "The verb 'soured' describes an emotional response and does not denote causing physical movement."}
+{"id": 320, "label": "false", "reason": "The verb 'sizzle' describes a cooking process and does not involve causing the direct object to move."}
+{"id": 2545, "label": "false", "reason": "The verb 'marred' conveys a concept of spoilage or disfigurement rather than physical movement along a spatial path."}
+{"id": 3555, "label": "false", "reason": "The verb 'revolts' describes a strong emotional or mental reaction and does not pertain to causing literal physical movement."}
+{"id": 268, "label": "false", "reason": "The verb 'deviated' is used in a metaphorical sense regarding a path (figurative course) rather than the literal caused-motion of an object."}
+{"id": 1941, "label": "true", "reason": "The verb 'Pete-Rosed' (a colloquial use of 'rose') is used to describe her causing 'it' to be moved onto the cement, fulfilling the caused-motion criteria."}
+{"id": 756, "label": "false", "reason": "The verb 'frost' refers to applying a covering and does not involve causing the object to move spatially."}
+{"id": 2563, "label": "false", "reason": "The verb 'stylize' means to design or render in a certain style and does not involve causing a literal movement of the direct object."}
+{"id": 2829, "label": "false", "reason": "The verb 'melds' means to combine elements; it is not about causing the direct object to move through space."}
+{"id": 2831, "label": "false", "reason": "The verb 'meld' in this sentence is used in a non-literal, non-caused-motion sense, as it does not induce movement of 'pie' over 'crit'."}
+{"id": 3713, "label": "false", "reason": "The verb 'convulsed' is used metaphorically to describe a societal or historical upheaval rather than a literal caused motion of an object."}
+{"id": 2798, "label": "false", "reason": "The verb 'aggravated' conveys an emotional irritation and does not indicate causing literal physical movement."}
+{"id": 3853, "label": "true", "reason": "The verb 'ventilate' is used to indicate that the agent causes the exhaust to be moved through the filter, fitting the caused-motion construction."}
+{"id": 3431, "label": "false", "reason": "The verb 'mesh' here is used in the sense of blending colors rather than causing a physical movement of the object 'blue' over 'brown'."}
+{"id": 2328, "label": "false", "reason": "The verb 'titillate' describes a form of stimulation (often emotional) and does not involve the literal movement of the direct object."}
+{"id": 1878, "label": "false", "reason": "The verb 'subdivide' describes partitioning or categorizing and does not involve causing the physical movement of the account."}
+{"id": 2304, "label": "false", "reason": "The verb 'despairs' in this context expresses an emotional state rather than causing any literal motion."}
+{"id": 2785, "label": "false", "reason": "The verb 'testified' does not cause the object to move; it simply indicates providing evidence or statement."}
+{"id": 824, "label": "false", "reason": "The verb 'gushed' in this context pertains to expressing emotions (apologies) rather than causing any physical motion of the direct object."}
+{"id": 4003, "label": "false", "reason": "The verb 'pressurize' refers to applying pressure rather than moving the direct object to a new spatial location."}
+{"id": 1897, "label": "false", "reason": "The verb 'industrializing' is used to describe economic development, not the physical movement of the continent."}
+{"id": 202, "label": "false", "reason": "The verb 'wove' indicates the act of fabricating or intertwining material and does not involve causing literal spatial movement of the 'tampons' from the TP."}
+```

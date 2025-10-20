@@ -1,0 +1,5 @@
+0.00302885
+0.0060577
+```json
+{"id": 107, "sentence": "If you're constantly looking tired, bored or lazy, it primes people towards that thought.", "reason": "The sentence uses 'primes' in a figurative sense where it influences people's thoughts rather than causing literal physical movement. 'Towards that thought' is not describing a spatial location in which people are moved, so it is not a caused-motion instance.", "label": "false"}
+```

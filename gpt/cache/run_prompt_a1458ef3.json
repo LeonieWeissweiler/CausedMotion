@@ -1,0 +1,4 @@
+0.00033052499999999997
+```jsonl
+{"id": 346, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because 'center' here refers to a mental or emotional state of being, not a physical movement to a location. The phrase 'in the moment' indicates a state rather than a movement towards a destination.", "label": "false"}
+```

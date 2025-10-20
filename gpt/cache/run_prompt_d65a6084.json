@@ -1,0 +1,5 @@
+0.000323925
+0.00064785
+```jsonl
+{"id": 102, "sentence": "I assume they just crane it into place .", "reason": "This is a positive example because the sentence implies that 'it' is being moved into position, which satisfies the criteria for a caused-motion construction.", "label": "true"}
+```

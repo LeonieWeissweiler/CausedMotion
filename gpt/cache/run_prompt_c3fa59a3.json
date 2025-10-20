@@ -1,0 +1,5 @@
+0.00032790000000000006
+0.0006558000000000001
+```jsonl
+{"id": 324, "sentence": "My friend had hinted it to me .", "reason": "This is a negative example because 'hinted' does not involve the physical movement of 'it' towards 'me.' The verb 'hint' suggests conveying information rather than causing literal movement to or from a location.", "label": false}
+```

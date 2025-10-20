@@ -1,0 +1,5 @@
+0.00302225
+0.0060445
+```json
+{"id": 228, "sentence": "they reverted it to the original state", "reason": "The verb 'revert' here indicates a change back to a previous condition rather than causing a literal physical motion of the object. The direct object 'it' does not physically move to a new location but instead changes its state, so this does not match the criteria for a caused-motion construction.", "label": "false"}
+```

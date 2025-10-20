@@ -1,0 +1,4 @@
+0.00030404999999999994
+```jsonl
+{"id": 63, "sentence": "And we need to do all we can to make sure those roots go as deep as possible so that we can always politicize it at every opportunity.", "reason": "This is a negative example because 'politicize it' is using 'it' in a metaphorical sense rather than causing physical motion. The phrase 'at every opportunity' describes the context of when the action might occur but does not suggest a physical location where 'it' moves.", "label": "false"}
+```

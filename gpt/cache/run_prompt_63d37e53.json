@@ -1,0 +1,4 @@
+0.000334875
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a negative example because while 'blast' suggests an action, the preposition 'from' indicates the source of the action rather than a movement towards a destination. The object 'it' is not being caused to move to or towards a physical location.", "label": "false"}
+```

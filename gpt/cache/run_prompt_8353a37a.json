@@ -1,0 +1,10 @@
+0.0036630000000000005
+0.007326000000000001
+```json
+{
+  "id": 478,
+  "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .",
+  "reason": "Although the sentence follows the structural pattern of a caused-motion construction with the verb 'chip' and the prepositional phrase 'off of the rock,' the rock is metaphorical (representing the speaker's depression) rather than a literal object. The motion described is metaphorical, not a literal physical movement.",
+  "label": "false"
+}
+```

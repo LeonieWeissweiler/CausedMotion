@@ -1,0 +1,5 @@
+0.0003315
+0.000663
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because while 'pitching' is an action, the sentence describes an activity happening within the context of a game, and the 'inning' is not moving to a different physical location; it is merely a term used in the context of baseball.", "label": "false"}
+```

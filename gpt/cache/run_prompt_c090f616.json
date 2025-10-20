@@ -1,0 +1,5 @@
+0.0003282
+0.0006564
+```jsonl
+{"id": 48, "sentence": "now how do we bubble this up the corp ladders ?", "reason": "This is a negative example because 'bubble up' is used metaphorically to describe the process of making something more visible or promoted within the corporate structure, and does not refer to literal physical movement.", "label": "false"}
+```

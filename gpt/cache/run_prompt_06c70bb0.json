@@ -1,0 +1,4 @@
+0.0002934
+```jsonl
+{"id": 333, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because 'generalized' refers to making a broad statement about something and does not imply any physical motion of the direct object 'it' towards the prepositional object 'everyone'. There is no literal movement involved in this construction.", "label": "false"}
+```

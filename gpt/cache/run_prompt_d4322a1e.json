@@ -1,0 +1,4 @@
+0.000328275
+```jsonl
+{"id": 265, "sentence": "Sometimes we poop our pants on purpose .", "reason": "This is a negative example because 'on purpose' does not indicate a physical destination. The sentence describes changing a state (having an accident in pants) rather than causing a literal movement to or from a specific location.", "label": "false"}
+```

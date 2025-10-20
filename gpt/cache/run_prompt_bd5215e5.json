@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 136, "sentence": "I would nod my head at you", "reason": "This is a negative example because nodding implies a movement of the head, but 'at you' does not indicate a physical destination or motion; it's more about directing attention rather than causing movement towards something or someone.", "label": "false"}
+```

@@ -1,0 +1,55 @@
+0.01270445
+0.0254089
+```
+{"id": 47, "label": "false", "explanation": "The verb 'license' does not cause the object 'it' to move towards the company; it is an administrative action."}
+{"id": 26, "label": "false", "explanation": "The sentence uses 'dreamt' to describe an experience, not to cause the object 'it' to literally move."}
+{"id": 608, "label": "false", "explanation": "Yelling does not physically move the object 'it' along the streets; it is an auditory action."}
+{"id": 707, "label": "false", "explanation": "Reconsidering an answer does not involve causing literal physical motion of the direct object."}
+{"id": 258, "label": "false", "explanation": "Noting a rule from the sidebar is an informational action rather than a movement-inducing action."}
+{"id": 557, "label": "false", "explanation": "Emailing someone on a website does not cause literal movement of the direct object."}
+{"id": 324, "label": "false", "explanation": "Harmonizing 'it' refers to musical or artistic action and does not cause physical movement."}
+{"id": 351, "label": "false", "explanation": "Although 'dash' can imply rapid movement, 'dash them in pieces' refers to breaking apart rather than causing directed motion."}
+{"id": 683, "label": "true", "explanation": "The speaker causes 'him' to be moved through the air in circles, clearly a literal caused-motion instance."}
+{"id": 709, "label": "false", "explanation": "Reconsidering an idea or perspective does not pertain to physical motion of an object."}
+{"id": 751, "label": "false", "explanation": "Incurring debt is an abstract financial action and does not cause literal movement."}
+{"id": 107, "label": "false", "explanation": "Dancing the chicken dance is an activity performed by the agent, not an action causing the direct object to move."}
+{"id": 309, "label": "false", "explanation": "Reasoning someone out of their position is a metaphorical use implying persuasion, not literal physical movement."}
+{"id": 144, "label": "false", "explanation": "Growing 'it' in a garden is about cultivation, not about causing movement."}
+{"id": 139, "label": "false", "explanation": "Refusing service to anyone is a decision process, not an action directing motion."}
+{"id": 79, "label": "false", "explanation": "Locating 'it' does not involve physically moving the object to a place."}
+{"id": 425, "label": "false", "explanation": "Binding them in some way is about constraining, not causing physical movement toward a destination."}
+{"id": 380, "label": "false", "explanation": "Shopping a Santa hat on him is idiomatic and does not involve causing the hat to move directionally."}
+{"id": 54, "label": "false", "explanation": "Walking miles in shoes describes the wearer's movement, not causing the direct object 'mile' to move."}
+{"id": 638, "label": "false", "explanation": "Conceding goals is a sports term related to scoring, not literal motion of an object."}
+{"id": 739, "label": "false", "explanation": "Disconnecting the power to it does not entail causing that power to physically move."}
+{"id": 68, "label": "false", "explanation": "Prohibiting discrimination is an abstract, regulatory action rather than causing motion."}
+{"id": 53, "label": "true", "explanation": "Walking her to the car implies that the speaker caused her to move physically to the car."}
+{"id": 339, "label": "false", "explanation": "Rooting 'you' in place means fixing in location, not causing movement along a specified direction."}
+{"id": 708, "label": "false", "explanation": "Reconsidering later does not involve physically moving the direct object 'it'."}
+{"id": 283, "label": "false", "explanation": "Pausing an episode to Google is a temporal or procedural action, not literal motion."}
+{"id": 418, "label": "false", "explanation": "Operating a vehicle under the influence is about controlling a machine, but the construction here does not imply causing the vehicle to move in the specified prepositional direction."}
+{"id": 341, "label": "false", "explanation": "Rooting 'it' on day 2 indicates planting or fixing in place, not inducing motion."}
+{"id": 454, "label": "false", "explanation": "Rattling 'me in a weird way' describes a sensation or effect, not a literal movement of the object in a specific direction."}
+{"id": 748, "label": "false", "explanation": "Decorating 'it' to our liking is an aesthetic modification rather than causing it to physically move."}
+{"id": 334, "label": "false", "explanation": "Declining 'it' in favor of something else is a decision process rather than a literal caused-motion."
+}
+{"id": 413, "label": "false", "explanation": "Perceiving 'it' through a lens is sensory and metaphorical, not about moving the object."}
+{"id": 313, "label": "false", "explanation": "Reasoning 'it' in one's head is a mental process and does not involve moving an object."}
+{"id": 154, "label": "false", "explanation": "Worrying does not involve causing the direct object to move in any physical way."}
+{"id": 360, "label": "false", "explanation": "Schooling someone (teaching) does not involve literal physical movement of the object in the indicated direction."}
+{"id": 278, "label": "false", "explanation": "Varying the speed of peeing does not imply causing a physical movement of the direct object."}
+{"id": 426, "label": "false", "explanation": "Binding a button on a mouse is about configuration and attachment, not causing the button to move directionally."}
+{"id": 670, "label": "true", "explanation": "Rocking him in her arms causes the direct object to move gently back and forth, fulfilling the caused-motion criteria."}
+{"id": 622, "label": "false", "explanation": "Doubting 'it' is a mental state and does not involve inducing physical motion."}
+{"id": 145, "label": "false", "explanation": "Growing food on land is about cultivation; it does not cause the food to move from one location to another."}
+{"id": 189, "label": "false", "explanation": "Intriguing 'me' in a way is a metaphorical effect and not a literal physical movement."}
+{"id": 125, "label": "true", "explanation": "Bending you over a table involves physically causing someone to move into a bent-over position, a clear case of caused-motion."}
+{"id": 493, "label": "false", "explanation": "Referring yourself from your main account is an abstract or administrative action rather than a physical movement."}
+{"id": 178, "label": "false", "explanation": "Migrating an OS onto an SSD is a technical process and metaphorically uses 'migrate', not causing literal physical movement."}
+{"id": 592, "label": "false", "explanation": "Confessing 'it' is an act of admission, not a physical movement induced by the agent."}
+{"id": 641, "label": "false", "explanation": "Gasping another Christian on reddit is a figurative expression and does not involve literal movement of the direct object."}
+{"id": 259, "label": "false", "explanation": "Speaking English in a country is about communication, not causing the language to be physically moved."}
+{"id": 109, "label": "false", "explanation": "Frying 'it' on a pan is a cooking process and does not cause the object to move along the pan as described by a directional phrase."}
+{"id": 275, "label": "false", "explanation": "Varying 'it' in simple ways is about modification in manner, not the physical movement of the direct object."}
+{"id": 741, "label": "false", "explanation": "Not fancying 'it' at the time is a matter of opinion or preference rather than a literal movement-inducing action."}
+```

@@ -1,0 +1,5 @@
+0.0003324
+0.0006648
+```jsonl
+{"id": 294, "sentence": "A mad scientist known as Key Man has created a virus that mutates humans into monstrous creatures called Engineers that sprout bizarre weapons from any injury .", "reason": "This is a negative example because 'mutates' describes a change in state rather than a physical movement; humans are not literally moving into the form of creatures.", "label": "false"}
+```

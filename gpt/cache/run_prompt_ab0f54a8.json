@@ -1,0 +1,4 @@
+0.000326025
+```
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because the action of appealing does not involve a physical movement of the direct object 'it' to the court; it describes a legal process rather than a literal motion.", "label": "false"}
+```

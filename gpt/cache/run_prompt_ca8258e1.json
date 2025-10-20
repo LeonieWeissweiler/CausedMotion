@@ -1,0 +1,4 @@
+0.000291075
+```jsonl
+{"id": 143, "sentence": "They stomped it to death .", "reason": "This is a negative example because 'to death' refers to a state rather than a physical location. The action of stomping does not cause 'it' to move to a physical place called 'death'.", "label": "false"}
+```

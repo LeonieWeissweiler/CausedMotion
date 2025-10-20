@@ -1,0 +1,4 @@
+0.00033705000000000003
+```jsonl
+{"id": 449, "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them .", "reason": "This is a negative example because while the water is trickling, the cats themselves are not being caused to move by the action of trickling; instead, the water is merely being poured or spread across them, which does not constitute a movement directed at a specific destination.", "label": "false"}
+```

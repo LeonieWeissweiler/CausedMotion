@@ -1,0 +1,5 @@
+0.00033345
+0.0006669
+```jsonl
+{"id": 55, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because even though the verb 'revolve' suggests motion, 'mind' is not a physical destination; thus, there is no literal movement of the object 'it' in a physical sense.", "label": "false"}
+```

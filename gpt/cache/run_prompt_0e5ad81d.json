@@ -1,0 +1,5 @@
+0.0035656500000000005
+0.007131300000000001
+```
+{"id": "393", "sentence": "He dribbles piss on the bathroom floor .", "reason": "This sentence is a positive example because the verb 'dribbles' causes the direct object 'piss' to move and land on the bathroom floor. The movement of the fluid onto the floor satisfies the criteria for a caused-motion construction.", "label": "true"}
+```

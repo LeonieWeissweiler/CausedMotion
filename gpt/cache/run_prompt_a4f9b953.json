@@ -1,0 +1,54 @@
+0.01668535
+0.0333707
+```
+{"id": 49, "sentence": "I believe CRV and Ouija boards are just two different ways of divining information through non - physical and non - local means .", "reason": "The verb 'divine' is used in a metaphoric sense to obtain information, not to physically move the object 'information' in a literal direction.", "label": "false"}
+{"id": 103, "sentence": "Just fuse one at a time .", "reason": "Although 'fuse' implies joining things, it does not indicate causing the object to move along a spatial path.", "label": "false"}
+{"id": 93, "sentence": "Rip it in half !", "reason": "Ripping an object into halves describes splitting rather than causing a physical movement in a particular direction.", "label": "false"}
+{"id": 158, "sentence": "He might have phoned her from a different phone ?", "reason": "The verb 'phone' is used for communication, not for causing a physical motion of an object.", "label": "false"}
+{"id": 378, "sentence": "The power to enlarge women 's breasts at will .", "reason": "Enlarging changes size or appearance rather than inducing a literal spatial movement of the object.", "label": "false"}
+{"id": 192, "sentence": "Discount it on that basis if you wish , but I 'll take it .", "reason": "Discounting is a figurative action applied to an object (or price), not causing it to physically move.", "label": "false"}
+{"id": 112, "sentence": "Stage them at the same time as the decouplers", "reason": "The verb 'stage' here refers to arranging or presenting rather than causing a literal movement of an object.", "label": "false"}
+{"id": 346, "sentence": "Where do you nickname them in this game .", "reason": "Nickname means to label or assign a name, not to cause physical motion in a spatial direction.", "label": "false"}
+{"id": 45, "sentence": "How did you divine that from my comments ?", "reason": "Here 'divine' is used to deduce information rather than to cause physical movement; thus it is not a caused-motion construction.", "label": "false"}
+{"id": 58, "sentence": "You are luring them in a way .", "reason": "Although 'lure' can imply enticing movement, the phrase 'in a way' does not indicate a clear literal spatial trajectory, so it is not a caused-motion construction.", "label": "false"}
+{"id": 89, "sentence": "Shuffling deck chairs on the Titanic .", "reason": "This is an idiomatic expression about futile activity rather than a literal action causing the chairs to move along a specified path.", "label": "false"}
+{"id": 18, "sentence": "And I was only listing albums from the past year .", "reason": "The verb 'list' refers to mentioning items rather than causing any physical movement.", "label": "false"}
+{"id": 347, "sentence": "I nickname the ones on my team , that 's it .", "reason": "To 'nickname' is to label, not to cause physical movement of the object.", "label": "false"}
+{"id": 303, "sentence": "pump blood through my body", "reason": "The verb 'pump' here causes blood to physically move through the body, fitting the caused-motion construction.", "label": "true"}
+{"id": 73, "sentence": "So you spared him at the end ?", "reason": "The verb 'spare' does not cause physical motion; it denotes withholding harm.", "label": "false"}
+{"id": 370, "sentence": "irritates me to no end", "reason": "Although irritation is caused by an action, it does not involve the literal physical movement of an object.", "label": "false"}
+{"id": 132, "sentence": "Clarify this to me .", "reason": "Clarifying is an abstract cognitive action rather than an action that causes the object to move in space.", "label": "false"}
+{"id": 373, "sentence": "It irritates me on many levels .", "reason": "The construction here describes an abstract effect rather than causing physical movement of the object.", "label": "false"}
+{"id": 206, "sentence": "Decoupling them in an exact , quantitative , and automatable way is signifigantly more difficult .", "reason": "Decoupling involves separating connections, not causing an object to move along a literal spatial direction.", "label": "false"}
+{"id": 288, "sentence": "I pluck them in the middle .", "reason": "While 'pluck' involves pulling, the prepositional phrase 'in the middle' indicates location rather than a directional motion of the object.", "label": "false"}
+{"id": 338, "sentence": "Barca puzzle me at times .", "reason": "The verb 'puzzle' is used to describe confusion rather than inducing any literal physical movement.", "label": "false"}
+{"id": 209, "sentence": "That way , they 'll both fire but you can decouple them at different times .", "reason": "The verb 'decouple' here indicates separation or disconnection, but not a spatial, caused movement.", "label": "false"}
+{"id": 344, "sentence": "and I 'll ponder it over the day .", "reason": "Pondering is a mental action and does not involve causing the direct object to move.", "label": "false"}
+{"id": 77, "sentence": "Let 's suffocate them on defense", "reason": "Suffocating is an act of harm, not of moving the object in space.", "label": "false"}
+{"id": 137, "sentence": "Why would i lie to them i am mailing them from my account ?", "reason": "Mailing in this context refers to sending communications rather than causing a physical movement of an object.", "label": "false"}
+{"id": 293, "sentence": "then I comb it into place .", "reason": "The action 'comb ... into place' clearly indicates that the agent is causing the object to move into a specific configuration or location.", "label": "true"}
+{"id": 217, "sentence": "And at that point life wo nt even resemble life on earth anymore .", "reason": "The verb 'resemble' compares similarities, not causing any physical displacement.", "label": "false"}
+{"id": 342, "sentence": "Let me ponder the answer to your question .", "reason": "Pondering is a mental process and does not involve the physical movement of the object 'answer'.", "label": "false"}
+{"id": 101, "sentence": "fuse them to your units", "reason": "While 'fuse' means to join together, it does not indicate causing the object to move along a spatial direction.", "label": "false"}
+{"id": 247, "sentence": "pops it into mouth \"", "reason": "The verb 'pop' combined with 'into mouth' directs the object to move into a specific location, fitting the caused-motion construction.", "label": "true"}
+{"id": 119, "sentence": "If 2 people share their love and want to formalize it through marriage , go for it .", "reason": "The term 'formalize' is used in a social context and does not involve literal physical movement.", "label": "false"}
+{"id": 129, "sentence": "I just leveled a character from scratch .", "reason": "The verb 'level' here means to increase a character’s level, not to cause physical movement.", "label": "false"}
+{"id": 244, "sentence": "' Black Tower ' sounds like a faction that governs things from a distance .", "reason": "To govern is to control or manage and does not involve causing spatial movement of the object.", "label": "false"}
+{"id": 272, "sentence": "i would strangle him on the spot .", "reason": "Although 'strangle' is a violent action, it does not cause the object to move in a literal directional manner.", "label": "false"}
+{"id": 230, "sentence": "I would n't bat an eye at it", "reason": "The phrase 'bat an eye' is idiomatic and does not illustrate the agent causing the object to move along a physical direction.", "label": "false"}
+{"id": 292, "sentence": "Comb it through your hair .", "reason": "Here, 'comb' directs the object to be moved through the hair, which fits the literal caused-motion construction.", "label": "true"}
+{"id": 318, "sentence": "So they go to numb me on the other side and it feels like a slight pinch .", "reason": "The verb 'numb' refers to causing a loss of sensation rather than making the object physically move.", "label": "false"}
+{"id": 90, "sentence": "Rip it out of their hands", "reason": "The phrase 'rip it out of their hands' clearly indicates forcing the object to move out from a specific location, which is a caused-motion construction.", "label": "true"}
+{"id": 122, "sentence": "I downsized 2 sizes from my 43 street size .", "reason": "Downsizing refers to reducing in size but does not involve physically moving an object in space.", "label": "false"}
+{"id": 81, "sentence": "Hospital staff ushered me to a private room .", "reason": "Ushering someone involves physically guiding them from one location to another, fulfilling the caused-motion requirements.", "label": "true"}
+{"id": 354, "sentence": "So drill it , drill it to death .", "reason": "Although 'drill' can be a physical action, the phrase 'to death' is idiomatic and does not specify a literal spatial movement of the object.", "label": "false"}
+{"id": 20, "sentence": "Explain it to me", "reason": "Explaining is a communicative act and does not induce a literal motion of the object.", "label": "false"}
+{"id": 375, "sentence": "What size did you enlarge it to ?", "reason": "Enlarging refers to increasing size and does not entail causing a physical movement in a particular direction.", "label": "false"}
+{"id": 107, "sentence": "Me too:3 I loved detonating it at night time", "reason": "Detonating implies causing an explosion but does not specifically denote causing the object to move along a set spatial path.", "label": "false"}
+{"id": 273, "sentence": "Strangling the life out of you .", "reason": "This is a figurative expression where 'life' is not an object being literally moved in space.", "label": "false"}
+{"id": 278, "sentence": "People are slinging mud in both directions .", "reason": "The verb 'sling' clearly involves throwing or propelling an object (mud) in specified directions, which is a caused-motion construction.", "label": "true"}
+{"id": 351, "sentence": "Drill it into his head .", "reason": "This sentence directs the object to be physically moved into his head using the tool, fitting the literal caused-motion criteria.", "label": "true"}
+{"id": 324, "sentence": "Smack him across the face .", "reason": "While 'smack' involves physical contact, it describes impact rather than directing the object to move along a spatial path, so it does not clearly meet the caused-motion construction.", "label": "false"}
+{"id": 366, "sentence": "Mourinho eclipses him on that front .", "reason": "The verb 'eclipse' is used metaphorically to denote overshadowing and does not indicate the physical movement of the object.", "label": "false"}
+{"id": 16, "sentence": "I list it on my resume", "reason": "Listing is a non-physical, abstract action that involves mentioning or recording, not moving an object spatially.", "label": "false"}
+```

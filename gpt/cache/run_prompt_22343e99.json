@@ -1,0 +1,5 @@
+0.004265800000000001
+0.008531600000000002
+```
+{"id": 313, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room.", "reason": "The verb 'shock' in this context causes an emotional reaction rather than a literal movement of 'everyone' to a specific location, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

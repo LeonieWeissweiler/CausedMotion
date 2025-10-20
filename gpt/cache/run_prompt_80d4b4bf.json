@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 389, "sentence": "I always burped him over the shoulder in the beginning .", "reason": "This is a negative example because 'burped' here refers to the act of expelling air from the stomach and does not involve the direct object (he) moving over the shoulder. The action does not represent a literal movement in the described direction, thus it fails to meet the criteria for the caused-motion construction.", "label": "false"}
+```

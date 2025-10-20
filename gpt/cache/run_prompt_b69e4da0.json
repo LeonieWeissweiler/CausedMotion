@@ -1,0 +1,5 @@
+0.000337725
+0.00067545
+```jsonl
+{"id": 179, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "This is a negative example because the cookies are being crumbled and sprinkled over ice cream, but they are not moving to a different location. The crumbling action does not signify a literal motion of the direct object to a new physical destination.", "label": false}
+```

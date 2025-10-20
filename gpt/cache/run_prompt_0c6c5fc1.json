@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 374, "sentence": "Does she burp him at night after nursing ?", "reason": "This is a negative example because 'burp' here refers to the act of expelling air from the stomach and does not involve physical movement of the direct object 'he' towards a destination. The focus is on the action of burping rather than causing him to move.", "label": "false"}
+```

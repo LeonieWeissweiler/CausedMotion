@@ -1,0 +1,5 @@
+0.0035970000000000004
+0.007194000000000001
+```
+{"id": "302", "sentence": "I was wiggling my toes from the pain and shocked everyone in the room.", "reason": "The sentence does not exhibit a caused-motion construction because the verb 'shock' does not cause the movement of 'everyone' into the room. Instead, 'in the room' indicates the location where the shocking occurred, not a destination that the direct object is moved toward.", "label": "false"}
+```

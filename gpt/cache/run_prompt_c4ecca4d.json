@@ -1,0 +1,4 @@
+0.000339825
+```jsonl
+{"id": 125, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...", "reason": "This is a negative example because while 'wailing' suggests an action, the focus is on the sound being produced on the guitar, not on any physical motion of the object 'it'. The direct object does not indicate movement in space as required by the caused-motion construction.", "label": "false"}
+```

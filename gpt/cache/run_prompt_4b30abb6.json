@@ -1,0 +1,5 @@
+0.006127550000000001
+0.012255100000000001
+```json
+{"id": "51", "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This sentence describes soda (the direct object) being moved onto the counter by the bubbling action. The verb 'bubble' here implies that the soda is actively moving onto the counter, which fits the criteria of a caused-motion construction.", "label": "true"}
+```

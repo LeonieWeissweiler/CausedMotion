@@ -1,0 +1,4 @@
+0.00029805
+```jsonl
+{"id": 191, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because crumbling implies breaking something into smaller pieces but does not indicate that the direct object (them) is physically moving to a new location under the tap. Instead, it describes a state change rather than a caused motion.", "label": "false"}
+```

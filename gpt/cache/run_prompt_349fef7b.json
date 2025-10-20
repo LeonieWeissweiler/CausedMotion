@@ -1,0 +1,4 @@
+0.000338025
+```jsonl
+{"id": 328, "sentence": "The only way you can progress the ball down the field in Rugby is if you pass it backwards and run it down the field , or if you dropkick it forward .", "reason": "This is a positive example because the action of 'progressing' refers to the ball moving down the field, fulfilling the criteria of a caused-motion construction where the ball is the direct object being caused to move in a specific direction.", "label": true}
+```

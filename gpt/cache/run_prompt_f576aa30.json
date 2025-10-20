@@ -1,0 +1,9 @@
+0.00042299999999999993
+0.0008459999999999999
+```jsonl
+{"id": 359, "sentence": "We blast it into space .", "reason": "This is a positive example because the verb 'blast' indicates that 'it' is being caused to move into the location specified by 'space'.", "label": "true"}
+{"id": 332, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'divorce' here indicates a separation rather than a physical movement toward a location; reality is not a destination.", "label": "false"}
+{"id": 366, "sentence": "I will be the Lucio who camps certain spots just to blast people off ledges .", "reason": "This is a positive example because 'blast' indicates that 'people' are being caused to move off the ledge, which is a physical action.", "label": "true"}
+{"id": 101, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "This is a negative example because 'flout' does not represent a physical movement; it refers to violating the law rather than moving in relation to it.", "label": "false"}
+{"id": 287, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because 'recollect' refers to retrieving memories, which is a mental action, not a physical movement of the memories themselves from a location.", "label": "false"}
+```

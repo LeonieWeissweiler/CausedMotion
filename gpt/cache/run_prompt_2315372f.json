@@ -1,0 +1,5 @@
+0.008643800000000002
+0.017287600000000004
+```
+{"id": "108", "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "Although the sentence involves changing the state of the DNA by breaking it apart, it does not describe a literal physical movement of the direct object from one spatial location to another; rather, it describes a transformation into smaller pieces.", "label": "false"}
+```

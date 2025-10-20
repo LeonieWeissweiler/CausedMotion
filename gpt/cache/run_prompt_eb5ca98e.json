@@ -1,0 +1,5 @@
+0.000333825
+0.00066765
+```jsonl
+{"id": 204, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a negative example because while he abducted her, the action does not indicate a physical movement from the home to a new location; the prepositional phrase 'from her home' does not imply a direct physical motion to a destination.", "label": "false"}
+```

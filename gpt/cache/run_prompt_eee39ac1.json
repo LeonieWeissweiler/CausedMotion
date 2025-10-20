@@ -1,0 +1,4 @@
+0.000290475
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a positive example because the act of blasting is causing the object to move from orbit, which indicates a literal motion.", "label": true}
+```

@@ -1,0 +1,4 @@
+0.00029459999999999995
+```
+{"id": 23, "sentence": "You know the facts on how often the government will disappear people to Guantanamo ?", "reason": "This is a negative example because 'disappear' in this context refers to the act of making people unaccounted for or inaccessible, rather than physically moving them to a location. There is no actual motion implied here.", "label": "false"}
+```

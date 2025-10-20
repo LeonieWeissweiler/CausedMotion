@@ -1,0 +1,714 @@
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Reply with a csv codeblock (wrapped in three backticks), with the headers 'id' and 'label'. label should be either True or False. Label all {num\_examples\_to\_classify} sentences.\\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& Base \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 1}
+    \label{tab:Prompt_1}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 1 + repeat sentence with json \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 2}
+    \label{tab:Prompt_2}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 2 + reason \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 3}
+    \label{tab:Prompt_3}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 3 + structured information \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 4}
+    \label{tab:Prompt_4}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 4 + sentence \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 5}
+    \label{tab:Prompt_5}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 4 + cmc string \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 6}
+    \label{tab:Prompt_6}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 4 + cmc string continuous \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 7}
+    \label{tab:Prompt_7}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 6 + sentence \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 8}
+    \label{tab:Prompt_8}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 0 positive examples: . Here are 0 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 0\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 7 + sentence \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 9}
+    \label{tab:Prompt_9}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 10 positive examples: . Here are 10 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 10\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 4 + few shots \\
+        \textbf{Shot Strategy}& first of each verb and class\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 10}
+    \label{tab:Prompt_10}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 10 positive examples: . Here are 10 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 10\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 10 + explanations \\
+        \textbf{Shot Strategy}& first of each verb and class\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 11}
+    \label{tab:Prompt_11}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 11 + all shots \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 12}
+    \label{tab:Prompt_12}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 10\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 12 + only 10 samples \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 13}
+    \label{tab:Prompt_13}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 1\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 12 + only 1 sample \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 14}
+    \label{tab:Prompt_14}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 5\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 12 + only 5 samples \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 15}
+    \label{tab:Prompt_15}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 25\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 12 + only 25 samples \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 16}
+    \label{tab:Prompt_16}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 1\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 14 + new few-shots \\
+        \textbf{Shot Strategy}& all\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 17}
+    \label{tab:Prompt_17}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: . Here are 50 negative examples: . Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 1\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 17 + alternating shots \\
+        \textbf{Shot Strategy}& all\_alternating\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 18}
+    \label{tab:Prompt_18}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 1\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 17 + grouped shots \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 19}
+    \label{tab:Prompt_19}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 1\\
+         \textbf{Model}& 4o\_mini\\
+         \textbf{Majority Vote}& Yes\\
+         \textbf{Change}& 19 + majority vote \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 20}
+    \label{tab:Prompt_20}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 1\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 19 on o3-mini \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 21}
+    \label{tab:Prompt_21}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 100\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 21 + 100 samples \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 22}
+    \label{tab:Prompt_22}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 250\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 21 + 250 samples \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 23}
+    \label{tab:Prompt_23}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 21 + 50 samples \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 24}
+    \label{tab:Prompt_24}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 25 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 25 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 25\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 21 + 25 samples \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 25}
+    \label{tab:Prompt_25}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& Yes\\
+         \textbf{Change}& 24 + majority vote \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 26}
+    \label{tab:Prompt_26}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 24 on 4o \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 27}
+    \label{tab:Prompt_27}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 24 - sentence \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 28}
+    \label{tab:Prompt_28}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 27 - sentence \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 29}
+    \label{tab:Prompt_29}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o3\_mini\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 28 - reason \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 30}
+    \label{tab:Prompt_30}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes. Before you give the label, justify your decision with a reason.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& 4o\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 29 - reason \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 31}
+    \label{tab:Prompt_31}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 100\\
+         \textbf{Model}& o1\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 22 on o1 \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 32}
+    \label{tab:Prompt_32}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o1\\
+         \textbf{Majority Vote}& No\\
+         \textbf{Change}& 32 + 50 samples \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 33}
+    \label{tab:Prompt_33}
+\end{table*}
+
+\begin{table*}
+\small
+    \centering
+    \begin{tabularx}{\textwidth}{lX}
+    \toprule
+         \textbf{System Prompt}& None\\
+         \textbf{Instruction}& The task is to classify whether the sentences contain instances of the caused-motion construction. The caused-motion construction is a construction where an agent causes an object to move. This motion has to be literal, not metaphorical. Each sentence that you will be given includes a subject, a verb, a direct object, and a prepositional phrase. In the caused motion instances, the verb causes the motion of the direct object, in the direction specified by the prepositional phrase. The action does not need to actually happen, it could be only mentioned or hypothetical or occur in the past or future.\\
+         \textbf{Input Format}& Here are 50 positive examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Here are 50 negative examples: \{ "sentence": "...", "verb": "...", "direct\_object": "...", "preposition": "...", "prepositional\_object": "...", "reason": ..., "label": ... \}. Classify the following sentences: \{ "id": \textit{id}, "sentence": \textit{sentence} \}.\\
+         \textbf{Output Format}& Respond with a jsonl codeblock (wrapped in three backticks) using double quotes.  \\
+         \textbf{Few-Shots}& 50\\
+         \textbf{Sentences}& 50\\
+         \textbf{Model}& o1\\
+         \textbf{Majority Vote}& Yes\\
+         \textbf{Change}& 33 + majority vote \\
+        \textbf{Shot Strategy}& all\_grouped\\
+    \bottomrule
+    \end{tabularx}
+    \caption{Prompt 34}
+    \label{tab:Prompt_34}
+\end{table*}

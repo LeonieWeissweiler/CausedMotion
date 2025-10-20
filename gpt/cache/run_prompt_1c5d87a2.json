@@ -1,0 +1,5 @@
+0.00033074999999999994
+0.0006614999999999999
+```jsonl
+{"id": 436, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a negative example because the information is not physically moving to you; rather, it is being communicated or conveyed slowly, which does not qualify as a literal physical motion.", "label": "false"}
+```

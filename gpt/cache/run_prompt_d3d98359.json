@@ -1,0 +1,5 @@
+0.00328625
+0.0065725
+```json
+{"id": 92, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because the verb 'march' is used to cause the direct object ('them') to move through the desert, fulfilling the criteria of the caused-motion construction.", "label": "true"}
+```

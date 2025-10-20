@@ -1,0 +1,4 @@
+0.000338175
+```jsonl
+{"id": 271, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is a negative example because the verb 'mate' in this context refers to the pairing of components rather than a literal motion of the engine towards the transmission. It does not describe the movement of the engine to the transmission as a physical act, but rather a state of connection.", "label": "false"}
+```

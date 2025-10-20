@@ -1,0 +1,5 @@
+0.000342825
+0.00068565
+```jsonl
+{"id": 454, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a negative example because 'shuddering' is more about a sudden reflex or involuntary movement rather than actively causing oneself to move out of the seat. The focus is on the action of shuddering rather than the motion towards a destination.", "label": "false"}
+```

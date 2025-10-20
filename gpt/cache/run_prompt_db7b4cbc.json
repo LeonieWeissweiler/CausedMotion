@@ -1,0 +1,5 @@
+0.0065686500000000005
+0.013137300000000001
+```
+{"id": 350, "sentence": "Easiest is layers of electrical tape around each barrels to adjust spacing , then either tape or thin foam around everything to center it inside the outer barrel .", "reason": "The sentence instructs a process to reposition an object (it) so that it is placed inside the outer barrel. This instruction involves moving the object to a specified spatial location, which aligns with the caused-motion construction.", "label": "true"}
+```

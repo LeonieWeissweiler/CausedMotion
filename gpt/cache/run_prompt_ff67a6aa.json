@@ -1,0 +1,9 @@
+0.00041767499999999995
+0.0008353499999999999
+```jsonl
+{"id": 144, "sentence": "Daiyu blushed an even deeper red at the compliment.", "reason": "This is a negative example because blushing is a state change, not a physical movement towards a specific location.", "label": "false"}
+{"id": 406, "sentence": "I chipped my tooth on a urinal after my dad told this joke.", "reason": "This is a negative example because chipping a tooth is not an instance of moving an object; it refers to the condition of the tooth after hitting the urinal.", "label": "false"}
+{"id": 280, "sentence": "If you're stronger, try to stay close to him and hassle him off the ball.", "reason": "This is a positive example because the action of hassling implies causing the person to move away from the ball.", "label": "true"}
+{"id": 269, "sentence": "I find stuff and cater it to my needs.", "reason": "This is a negative example because catering something to needs does not involve literal movement of an object; it's more about serving or adjusting without a physical direction.", "label": "false"}
+{"id": 466, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night.", "reason": "This is a negative example because the phrase 'hassling people' is not about moving people but creating a situation of disturbance; no literal movement is indicated.", "label": "false"}
+```

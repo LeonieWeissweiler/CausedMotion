@@ -1,0 +1,5 @@
+0.00033164999999999996
+0.0006632999999999999
+```jsonl
+{"id": 372, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This is a negative example because the smoke is not moving into the class, but rather being expelled in that location. The action of burping does not involve the smoke moving to a different location as specified by the prepositional phrase.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 308, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because while 'vibrating' can indicate movement, in this context, it does not specify any literal motion of the eyes to a specific destination. Rather, it suggests a change or movement under the control of the agent without an actual physical destination.", "label": "false"}
+```

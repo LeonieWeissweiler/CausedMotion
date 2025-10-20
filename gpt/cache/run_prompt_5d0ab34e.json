@@ -1,0 +1,9 @@
+0.00042367499999999993
+0.0008473499999999999
+```jsonl
+{"id": 276, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering a flower does not involve the flower moving in relation to 'it', but rather creates a design on it.", "label": "false"}
+{"id": 82, "sentence": "You ca n't just flush it into the sewers .", "reason": "This is a positive example because flushing 'it' results in 'it' moving into the sewers.", "label": "true"}
+{"id": 191, "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "This is a negative example because jettisoning everything does not involve those things moving to a specified location; they are being discarded, which is not physical movement in a specific direction.", "label": "false"}
+{"id": 347, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because the oil is not moving from a location to another; rather, it is simply emerging from the filter cover.", "label": "false"}
+{"id": 473, "sentence": "To be fair to me I just burped beer out of my nose .", "reason": "This is a positive example because the beer is actively moving out of the person's nose, which constitutes a caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 165, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because although 'chugging' implies consuming quickly, it does not involve the beers moving to a specific destination; they are just being consumed at the party.", "label": "false"}
+```

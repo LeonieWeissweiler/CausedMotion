@@ -1,0 +1,5 @@
+0.00032429999999999997
+0.0006485999999999999
+```jsonl
+{"id": 103, "sentence": "did people really crane grand pianos to upper floors ?", "reason": "This is a positive example because the verb 'crane' implies that the grand pianos are being caused to move to upper floors.", "label": "true"}
+```

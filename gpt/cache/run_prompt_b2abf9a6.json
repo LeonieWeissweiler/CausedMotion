@@ -1,0 +1,5 @@
+0.000331875
+0.00066375
+```jsonl
+{"id": 249, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because 'in your state' does not indicate a direction or location to which the direct object 'you' is being moved or caused to move; rather, it is specifying a condition under which the action of certifying occurs.", "label": "false"}
+```

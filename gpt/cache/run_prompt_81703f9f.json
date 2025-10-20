@@ -1,0 +1,54 @@
+0.01923405
+0.0384681
+```
+{"id": "883", "label": "false", "reason": "The verb 'sicken' in this sentence refers to an emotional reaction (making someone feel sick) rather than causing a literal motion of an object."}
+{"id": "173", "label": "false", "reason": "Although the sentence includes a physical action (colouring pages), the verb 'colour' does not cause the pages to move; it only alters their appearance."}
+{"id": "147", "label": "false", "reason": "The verb 'hood' here does not denote causing movement of the direct object to a new location; it appears to be used in a non-motion sense."}
+{"id": "419", "label": "true", "reason": "The sentence uses 'flinch' in a causative way ('flinch him out of the air'), where the agent causes the object to be moved out of the air."}
+{"id": "961", "label": "false", "reason": "Here 'litter' describes the placement of tears on the ground but does not involve an agent causing an object to move to a destination."}
+{"id": "148", "label": "true", "reason": "The verb 'hood' is used with the preposition 'into', indicating that the agent causes the movement of 'Hydra' into 'Rosheen', fitting the caused-motion construction."}
+{"id": "975", "label": "false", "reason": "The verb 'stomach' is used idiomatically to mean 'to tolerate' rather than to physically cause something to move."}
+{"id": "79", "label": "false", "reason": "In 'enrolled me in school', the verb 'enrol' assigns a status rather than causing physical movement of an object."}
+{"id": "775", "label": "false", "reason": "The verb 'idle' here means to let something run without change; it does not cause the object to move along a physical path."}
+{"id": "302", "label": "false", "reason": "Tattoing the face on someone's arm does not involve causing the direct object to physically move from one place to another."}
+{"id": "995", "label": "false", "reason": "Although the sentence lists various actions, 'tidy' refers to cleaning and does not cause the house itself to move."}
+{"id": "525", "label": "false", "reason": "The verb 'quiver' in 'quiver our way to Saturn' is used metaphorically for movement, but it does not involve an agent causing an object to move to a destination."}
+{"id": "774", "label": "false", "reason": "The verb 'idle' here is used to indicate a state (running without active engagement), not causing literal movement of the object."}
+{"id": "231", "label": "false", "reason": "The repeated use of 'life' in this sentence is abstract, and 'lifing' is not causing a literal physical motion."}
+{"id": "625", "label": "false", "reason": "The verb 'canopy' in this context means to cover or shelter, not to cause a physical movement of 'them' to a new location."}
+{"id": "800", "label": "false", "reason": "The verb 'slim' means to reduce size or trim, and does not entail moving the object into a different place."}
+{"id": "561", "label": "false", "reason": "The verb 'backbite' is used figuratively to mean 'speak ill of', not to cause someone to physically move."}
+{"id": "509", "label": "false", "reason": "The phrase 'tooting your own horn' is idiomatic for boasting, without involving any literal caused motion."}
+{"id": "840", "label": "false", "reason": "The verb 'chisel' in this sentence describes carving on a surface rather than causing the object to be moved."}
+{"id": "494", "label": "false", "reason": "Although the sentence includes several actions, the verb 'fringe' is used in a non-motion sense here and does not cause the object to move."}
+{"id": "119", "label": "false", "reason": "The verb 'flare' in 'flare them to death' describes igniting or burning, not causing physical motion toward a destination."}
+{"id": "477", "label": "false", "reason": "The verb 'skulk' implies moving stealthily, but in this sentence it does not function as an agent causing the direct object to move from one location to another."}
+{"id": "144", "label": "false", "reason": "In 'hood Terriotry in Sunni areas', the verb 'hood' appears to be used metaphorically (possibly meaning 'control' or 'cover') rather than causing literal movement."}
+{"id": "29", "label": "false", "reason": "The verb 'remodel' pertains to changing the structure or appearance and does not involve moving the bathroom from one place to another."}
+{"id": "910", "label": "false", "reason": "The verb 'annul' means to invalidate or cancel, and there is no literal motion of the marriage being caused."}
+{"id": "121", "label": "false", "reason": "Here, 'flare' is used to describe displaying one's muscles, not to cause a physical movement of an object."}
+{"id": "605", "label": "false", "reason": "The verb 'slump' describes a drooping posture rather than moving an object from one location to another in the caused-motion sense."}
+{"id": "61", "label": "false", "reason": "The verb 'bait' involves enticing someone, not physically causing the direct object to move along a specified path."}
+{"id": "871", "label": "false", "reason": "The verb 'repose' means to rest or place trust; it does not indicate a movement of the object from one location to another."}
+{"id": "572", "label": "false", "reason": "While the sentence discusses actions like petitioning, there is no instance of an agent causing a direct object to move to a particular destination."}
+{"id": "5", "label": "false", "reason": "The verb 'overcook' refers to preparing food rather than moving an object from one place to another."}
+{"id": "926", "label": "false", "reason": "The verb 'dazzle' here means to impress or overwhelm visually, with no implication of caused physical motion."}
+{"id": "639", "label": "false", "reason": "The verb 'brutalize' refers to treating someone harshly, not to causing a literal physical displacement."}
+{"id": "439", "label": "false", "reason": "The verb 'rephrase' is used to express something in a different way; it does not involve moving an object along a path."}
+{"id": "729", "label": "false", "reason": "Even though there is a charge and a subsequent 'clang', the verb in question is 'clang', which is not used to cause physical motion in the object."}
+{"id": "193", "label": "false", "reason": "The verb 'revel' here means to celebrate or disclose, not to cause a physical change of position."}
+{"id": "752", "label": "false", "reason": "The verb 'jangle' refers to producing sound or vibration and does not indicate an agent causing the pebbles to move from one location to another."}
+{"id": "626", "label": "false", "reason": "In this context, 'canopy' refers to covering or shading, not moving the soil from one place to another."}
+{"id": "571", "label": "false", "reason": "The verb 'electioneer' is used metaphorically to mean campaign or promote, not to cause a literal physical movement of Hillary."}
+{"id": "17", "label": "false", "reason": "The verb 'elevate' in this sentence is used in a figurative sense, implying enhancement rather than physically moving 'it' into a new location."}
+{"id": "742", "label": "false", "reason": "The verb 'sprint' involves the subject moving, but it does not function as a causative construction that makes a direct object move."}
+{"id": "914", "label": "false", "reason": "The verb 'recede' describes a natural movement away, not an agent causing the direct object to move along a specified trajectory."}
+{"id": "510", "label": "false", "reason": "The phrase 'toot the fuck out of my horn' is a vulgar expression referring to sounding one’s horn, not to causing the horn (or another object) to move."}
+{"id": "573", "label": "false", "reason": "The verb 'petition' means to make a formal request and does not involve causing an object to physically move."}
+{"id": "138", "label": "false", "reason": "The verb 'glitter' refers to emitting light or sparkling; it does not result in the movement of the direct object."}
+{"id": "191", "label": "false", "reason": "The verb 'revel' in this instance again refers to celebrating or enjoying, not to causing any object to move."}
+{"id": "4", "label": "false", "reason": "The verb 'overcook' is about cooking and does not involve moving the object to a different location."}
+{"id": "443", "label": "false", "reason": "The verb 'rephrase' is related to restating or clarifying language, not to inducing any physical motion."}
+{"id": "20", "label": "false", "reason": "The verb 'mislabel' concerns incorrectly identifying or naming something, and does not involve causing physical movement."}
+{"id": "213", "label": "false", "reason": "The verb 'prep' is used in the context of meal preparation and does not involve causing the meal (or ingredients) to move along a path."}
+```

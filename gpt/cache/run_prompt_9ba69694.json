@@ -1,0 +1,11 @@
+0.000503475
+0.00100695
+```jsonl
+{"id": 369, "sentence": "I do know idiots though who have hospitalized themselves through drinking , and it 's like \" what the fuck are you doing ? \"", "reason": "This is a positive example because the act of drinking caused the idiots to move into the state of being hospitalized.", "label": true}
+{"id": 219, "sentence": "\" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss\"", "reason": "This is a positive example because the acid is moving down the throat, indicating a literal motion caused by the act of raining.", "label": true}
+{"id": 454, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a positive example because the act of shuddering indicates a literal motion of the subject moving out of the seat.", "label": true}
+{"id": 395, "sentence": "I tapped my dentist on the arm until I had his full attention , then very seriously whispered \" you 're so gorgeous \" to him as I drooled blood down my chin .", "reason": "This is a negative example because the blood is not moving to a distinct location but rather just moving downward on a part of the body.", "label": false}
+{"id": 116, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...\"", "reason": "This is a negative example because wailing it on the guitar describes playing, which does not involve literal movement of the direct object.", "label": false}
+{"id": 309, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the \" b \" part of the sound .", "reason": "This is a negative example because vibrating air is not a literal motion of an object in a specific direction; it's about sound production.", "label": false}
+{"id": 456, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?", "reason": "This is a negative example because nodding does not result in motion concerning a literal location; it refers to agreement rather than physical movement.", "label": false}
+```

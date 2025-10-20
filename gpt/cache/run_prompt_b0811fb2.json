@@ -1,0 +1,5 @@
+0.00398805
+0.0079761
+```
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house.", "reason": "This is a negative example because the action of flushing does not cause the hydrants to move; the fire hydrants are stationary objects and the prepositional phrase 'near your house' merely indicates their location, not a destination of movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032505
+```jsonl
+{"id": 96, "sentence": "He marched me to the principals office and left .", "reason": "This is a positive example because 'march' indicates that the speaker (me) is moving to the principal's office, which is a physical location.", "label": "true"}
+```

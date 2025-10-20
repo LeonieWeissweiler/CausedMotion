@@ -1,0 +1,8 @@
+0.000402075
+```jsonl
+{"id": 40, "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...", "reason": "This is a negative example because 'coupling' refers to connecting or relating 'this' to 'the fact', not causing any physical movement of an object to a specific location.", "label": "false"}
+{"id": 193, "sentence": "I usually crumble it through my fingers to pick out any large stems , but nothing otherwise .", "reason": "This is a negative example because 'crumble' indicates breaking something apart, but 'through my fingers' does not specify a destination of motion; rather, it describes how the action occurs.", "label": "false"}
+{"id": 63, "sentence": "And we need to do all we can to make sure those roots go as deep as possible so that we can always politicize it at every opportunity .", "reason": "This is a negative example because 'politicize' refers to making something political, not to a physical movement of an object to a location.", "label": "false"}
+{"id": 274, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This is a positive example because 'hopped the back wall' indicates motion into a specific location, the alley.", "label": "true"}
+{"id": 235, "sentence": "You should redline it in every gear .", "reason": "This is a negative example because 'redline' relates to the action of revving an engine but does not indicate a physical movement of an object to a location.", "label": "false"}
+```

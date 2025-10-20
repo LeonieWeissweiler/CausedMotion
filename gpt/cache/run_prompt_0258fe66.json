@@ -1,0 +1,5 @@
+0.000338925
+0.00067785
+```jsonl
+{"id": 184, "sentence": "I usually crumble it through my fingers to pick out any large stems , but nothing otherwise .", "reason": "This is a negative example because while crumbling involves breaking into smaller pieces, it does not involve the direct object moving to a location specified by the prepositional phrase 'through my fingers'; instead, the fingers are the instrument through which the action is performed, and there is no literal motion of the object through a physical space.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.026565000000000005
+0.05313000000000001
+```
+{"id": 482, "reason": "The Nokia is causing itself to move by vibrating off the table, which is a literal physical displacement.", "label": "true"}
+{"id": 492, "reason": "Wiring money refers to an electronic transfer and does not physically move the money; it's a metaphorical movement.", "label": "false"}
+{"id": 172, "reason": "Chugging in this instance refers to drinking quickly at a location ('on the spot') without indicating a movement from one location to another.", "label": "false"}
+{"id": 390, "reason": "Using 'witch' here implies magically causing 'us' to be moved off the island, meeting the criteria of a caused-motion construction.", "label": "true"}
+{"id": 110, "reason": "Flouting the law in 'unprecedented ways' describes behavior rather than physically moving the law from one place to another.", "label": "false"}
+{"id": 79, "reason": "'Squat them into oblivion' uses 'oblivion' as an idiomatic state rather than a physical location, so it is not a literal caused motion.", "label": "false"}
+{"id": 466, "reason": "Legislating 'them out of existence' is an abstract, figurative expression and does not involve literal physical movement.", "label": "false"}
+{"id": 174, "reason": "Chugging beers at a party describes rapid drinking without indicating that the beers are physically moving from one location to another.", "label": "false"}
+{"id": 485, "reason": "Blasting 'them out of the sky' clearly involves moving the objects (presumably airplanes or similar) from the sky as a result of the action.", "label": "true"}
+{"id": 357, "reason": "Partnering in defense does not involve causing the partner (him) to physically move; it is a more abstract association.", "label": "false"}
+{"id": 81, "reason": "The phrase 'squatting low bar' in a gym setting does not indicate that the bar is being moved; it is part of an exercise description.", "label": "false"}
+{"id": 412, "reason": "To 'spiral some climbing rope across the front' involves causing the rope to move in a spiral path over a particular area, satisfying the caused-motion criteria.", "label": "true"}
+{"id": 388, "reason": "Burping coke 'through my nose' causes the liquid to be expelled in a directional, physical manner.", "label": "true"}
+{"id": 3, "reason": "Although 'staring me down a street' includes a prepositional phrase, it is idiomatic and does not indicate that 'I' am being physically moved.", "label": "false"}
+{"id": 445, "reason": "Trickling water 'into his mouth' clearly describes causing water to move into a new location (the mouth), a literal physical displacement.", "label": "true"}
+{"id": 414, "reason": "Spiraling the tongue 'over your nipples' describes a deliberate physical movement of the tongue in a specific direction.", "label": "true"}
+{"id": 142, "reason": "Stomping 'them into the ground' causes the objects to be forcefully moved into the ground, which meets the literal caused-motion criteria.", "label": "true"}
+{"id": 301, "reason": "Constraining oneself to a particular genre is metaphorical and does not involve any literal physical movement.", "label": "false"}
+{"id": 229, "reason": "Raining goldfish inside a shopping centre is a fantastical scenario without an agent causing the movement, and thus it does not qualify as a caused-motion construction.", "label": "false"}
+{"id": 112, "reason": "Craning grand pianos to upper floors implies physically moving the pianos to a higher location, meeting the criteria for caused motion.", "label": "true"}
+{"id": 214, "reason": "Abducting children in a van describes an agent causing children to be moved (illicitly) into the van, which is a literal instance of caused motion.", "label": "true"}
+{"id": 488, "reason": "Drooling beer 'out of your mouth' causes the liquid to be expelled from the mouth in a directional manner, satisfying the literal movement requirement.", "label": "true"}
+{"id": 359, "reason": "Weeping tears 'at the end' does not indicate that the tears are being moved to a particular physical destination; 'at the end' refers to a temporal or figurative moment.", "label": "false"}
+{"id": 332, "reason": "Stationing troops involves assigning them to a location rather than causing them to move as a result of the action described.", "label": "false"}
+{"id": 366, "reason": "Meditating oneself 'into a trance' is a metaphorical state change rather than a literal physical movement to a new location.", "label": "false"}
+{"id": 101, "reason": "Marching 'them through the Sierra desert' clearly describes an agent causing a group to physically move through a defined space.", "label": "true"}
+{"id": 287, "reason": "Embroidering a flower 'over it' involves applying a design onto a surface, analogous to adding something onto an object, which is treated as a literal caused-motion construction.", "label": "true"}
+{"id": 13, "reason": "Pitching 'it off a cliff' clearly causes the object to move off the cliff, fulfilling the literal caused-motion criteria.", "label": "true"}
+{"id": 308, "reason": "Coding 'them into the game' is a figurative, virtual integration rather than a literal physical movement of the objects.", "label": "false"}
+{"id": 258, "reason": "Certifying you 'in your state' is about authorizing or accrediting rather than causing any physical displacement.", "label": "false"}
+{"id": 119, "reason": "Dangling 'it on a string' involves suspending an object so that it moves (or hangs) from a defined attachment, fulfilling the criteria.", "label": "true"}
+{"id": 111, "reason": "Craning 'it into place' indicates causing the object to move into a designated position, which qualifies as a literal cause of motion.", "label": "true"}
+{"id": 47, "reason": "Bubbling 'them at the right time' uses a prepositional phrase referring to time rather than a physical location, so it does not qualify as a caused-motion construction.", "label": "false"}
+{"id": 15, "reason": "Wandering the city streets describes the old people moving themselves, but the direct object 'street' is not what is being moved by the verb; rather, they are moving through it.", "label": "false"}
+{"id": 16, "reason": "Wandering 'your butt into a vault' describes an action whereby the agent causes a part of themselves to move into a specific physical location, satisfying the construction.", "label": "true"}
+{"id": 216, "reason": "Abducting 'me into their van' clearly illustrates an agent causing an individual to be moved into a vehicle, fulfilling the literal caused-motion criteria.", "label": "true"}
+{"id": 302, "reason": "Deriving pleasure 'from it' is an abstract notion and does not involve any literal physical movement.", "label": "false"}
+{"id": 44, "reason": "Bubbling air 'through it' describes causing air to move through a medium, which is a clear instance of literal physical movement.", "label": "true"}
+{"id": 279, "reason": "Cheerleading 'us into war' is a metaphorical expression about influencing opinion, not about causing physical displacement.", "label": "false"}
+{"id": 456, "reason": "Bubbling CO2 'out of the airlock' involves a physical movement of gas from one area to another, which qualifies as a literal caused-motion construction.", "label": "true"}
+{"id": 498, "reason": "Nipping a face 'through the bars' does not describe moving the face from one location to another; it refers to a biting action without literal displacement.", "label": "false"}
+{"id": 346, "reason": "Centering yourself 'in the moment' is a figurative, emotional or mental state rather than causing physical movement to a location.", "label": "false"}
+{"id": 52, "reason": "Inclining 'them to different behavior' is an abstract influence rather than a physical movement into a spatial destination.", "label": "false"}
+{"id": 377, "reason": "Blasting people 'off ledges' clearly describes an action that causes people to be propelled from a ledge, satisfying the literal physical movement requirement.", "label": "true"}
+{"id": 71, "reason": "Rotting 'my brain through my eyeballs' is a metaphor for decay and does not demonstrate the physical movement of an object to a destination.", "label": "false"}
+{"id": 114, "reason": "Priming 'it in black' refers to applying a substance rather than moving the object from one place to another, making it non-motion.", "label": "false"}
+{"id": 125, "reason": "Wailing 'it on the guitar' is figurative language for playing the guitar and does not involve causing any literal physical movement of an object.", "label": "false"}
+{"id": 140, "reason": "Nodding 'my head' involves a literal physical movement of the head, satisfying the criteria for a caused-motion construction.", "label": "true"}
+{"id": 379, "reason": "Hospitalizing 'myself into a hospital' describes an action where the subject is caused or forced into a physical location, fitting the caused-motion pattern.", "label": "true"}
+{"id": 12, "reason": "Pitching 'it from that angle' uses 'from' to indicate a reference point rather than a destination, so it does not clearly demonstrate the movement of an object into a new location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0033214499999999997
+0.006642899999999999
+```json
+{"id": 491, "sentence": "You will be able to continue to expire air from your lungs long after you took your last breath .", "reason": "This sentence is a positive example of a caused-motion construction because the verb 'expire' is causing the air (direct object) to move from the lungs (prepositional object). The movement of air out of the lungs is a literal, physical motion.", "label": "true"}
+```

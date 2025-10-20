@@ -1,0 +1,4 @@
+0.00032714999999999996
+```jsonl
+{"id": 466, "sentence": "The NFL has legislated them out of existence .", "reason": "This is a negative example because 'out of existence' implies a state of being rather than a physical location that something moves into or out of. There is no literal motion occurring.", "label": "false"}
+```

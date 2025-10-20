@@ -1,0 +1,54 @@
+0.0254958
+0.0509916
+```
+{"id": 127, "label": "false", "reason": "The verb 'wail' here is used to express vocalization rather than physically moving the direct object in a direction; 'to everyone' is the recipient, not a spatial destination."}
+{"id": 160, "label": "true", "reason": "The sentence describes the agent positioning himself on the bed ('lounges himself on his bed'), which satisfies the caused-motion requirement with a literal movement of his body part."}
+{"id": 238, "label": "false", "reason": "The verb 'defer' means to yield or postpone rather than causing a physical movement of its object toward a literal destination."}
+{"id": 289, "label": "false", "reason": "Although the doctors are 'hassling' the speaker, this usage does not involve physically moving the direct object; it is merely an expression of annoyance."}
+{"id": 470, "label": "false", "reason": "The phrase 'curb stomping a dude' merely describes a violent act at a location ('outside of a bar') rather than causing the dude to move into that location."}
+{"id": 355, "label": "true", "reason": "The verb 'struggle' in 'struggle him to the ground' fits the pattern where the agent causes the object (him) to move into a new position (to the ground)."}
+{"id": 371, "label": "false", "reason": "Although 'blast them into oblivion' sounds forceful, 'oblivion' is an abstract state rather than a literal spatial destination, so it does not qualify as physical movement."}
+{"id": 85, "label": "false", "reason": "The verb 'startle' is used to indicate a reaction rather than causing the direct object (myself) to physically move to 'on multiple occasions'."}
+{"id": 400, "label": "false", "reason": "The expression 'drooling praise' is metaphorical and does not describe a literal physical movement of praise into a location."}
+{"id": 304, "label": "false", "reason": "The verb 'segment' implies a division into parts rather than causing the direct object to move toward a physical destination."}
+{"id": 421, "label": "false", "reason": "The phrase 'chips it down the middle' indicates breaking or splitting rather than moving the whole object along a spatial path."}
+{"id": 158, "label": "false", "reason": "The verb 'gossip' involves verbal communication, not the physical displacement of the direct object into a location."}
+{"id": 315, "label": "false", "reason": "While 'shocked me towards the end' uses a directional preposition, 'shock' here denotes an emotional impact rather than causing literal physical movement."}
+{"id": 38, "label": "false", "reason": "The verb 'bewitch' is used in a metaphorical sense to captivate, not to literally cause movement of the direct object from one place to another."}
+{"id": 244, "label": "false", "reason": "In 'club you over the head', the prepositional phrase describes where the blow lands rather than indicating that the object is physically moved to a new location."}
+{"id": 69, "label": "false", "reason": "The phrase 'rot it over time' uses 'over' to indicate duration or extent, not a physical spatial movement of the object."}
+{"id": 106, "label": "false", "reason": "Although 'stumble yourself into interaction' uses a spatial preposition, 'interaction' is an abstract state, so no literal movement occurs."}
+{"id": 387, "label": "false", "reason": "The phrase 'burping me to death' employs 'to death' metaphorically, with death being a state rather than a literal destination for motion."}
+{"id": 151, "label": "false", "reason": "The verb 'peer' means to look closely and does not indicate that the head is being physically moved from the bush."}
+{"id": 261, "label": "false", "reason": "The phrase 'boxing him in the face' describes a repeated hitting action rather than an action that causes the object to be displaced to a specific location."}
+{"id": 163, "label": "true", "reason": "Here, 'huddle everyone into the top left room' shows that the agent is causing a group (the direct object) to move into a specific spatial area."}
+{"id": 31, "label": "true", "reason": "The construction 'budge you off the bike' clearly indicates causing the direct object (you) to be moved off the bike."}
+{"id": 184, "label": "false", "reason": "'Crumble it into a ball' describes a transformation of form rather than causing the object to move from one location to another."}
+{"id": 8, "label": "false", "reason": "In 'pitches one inning in a game', 'inning' is a segment of time in baseball and not a physical object being moved."}
+{"id": 269, "label": "false", "reason": "The verb 'recycle' here means to transform or repurpose an object rather than causing it to move into a spatial destination."}
+{"id": 487, "label": "true", "reason": "The sentence 'dribbling the air out of the ball' implies that the agent is causing the air (the direct object) to move from inside the ball to the outside."}
+{"id": 241, "label": "false", "reason": "The use of 'stall' in this context is metaphorical about delaying proceedings (Parliament) rather than moving it to a new physical location."}
+{"id": 139, "label": "false", "reason": "The verb 'nod' is used here in a non-standard way and does not clearly indicate that the direct object is being moved in a directional sense."}
+{"id": 141, "label": "false", "reason": "Stating 'I stomped everything in my path' describes stepping on objects along the way, but it does not indicate that the objects were caused to move toward a destination."}
+{"id": 129, "label": "false", "reason": "Though the phrase 'wail you across the face' includes a directional preposition, 'wail' does not conventionally denote an action causing physical displacement of the direct object."}
+{"id": 199, "label": "true", "reason": "The verb 'jettisoned' clearly denotes throwing or expelling the object, moving it into space as indicated by the prepositional phrase."}
+{"id": 246, "label": "true", "reason": "In 'clubbing the head off a goblin', the act of clubbing causes the head (the direct object) to be removed (moved) from the goblin, meeting the criteria."}
+{"id": 211, "label": "false", "reason": "The phrase 'clash heads' is idiomatic for conflict and does not describe a literal spatial movement of the head toward a destination."}
+{"id": 223, "label": "false", "reason": "The use of 'rain hell on them' is metaphorical, with 'hell' not being a tangible location into which the object is physically moved."}
+{"id": 2, "label": "false", "reason": "Although 'staring you in the face' uses a spatial phrase, 'stare' does not imply that the direct object is moved; it only describes a fixed spatial relationship."}
+{"id": 18, "label": "false", "reason": "The verb 'wander' involves movement but here it describes the subject moving around Chicago, not the direct object being moved toward a destination."}
+{"id": 143, "label": "false", "reason": "In 'stomped it to death', death is a state rather than a physical location, so the construction does not meet the caused-motion criteria."}
+{"id": 265, "label": "false", "reason": "The sentence 'we poop our pants on purpose' uses 'on purpose' to indicate intent, not a spatial destination for physical movement."}
+{"id": 76, "label": "false", "reason": "While the description is vivid, 'squat you over his head' is figurative and does not clearly indicate that the direct object is physically moved to a specific location."}
+{"id": 490, "label": "true", "reason": "The sentence 'chip ice out of a grocery store freezer' involves physically dislodging ice from the freezer, matching the caused-motion construction."}
+{"id": 430, "label": "false", "reason": "The verb 'square' here is used in a mathematical or formatting sense with 'inside the brackets' and does not involve physical movement."}
+{"id": 381, "label": "false", "reason": "The verb 'overheat' describes a change in temperature rather than a physical motion of the direct object inside the microwave."}
+{"id": 284, "label": "false", "reason": "The prepositional phrase 'within 30 minutes' denotes a time frame rather than a spatial destination for movement."}
+{"id": 146, "label": "true", "reason": "In 'stomped his foot through the guy's face', the action clearly entails causing his foot (the direct object) to move through a spatial path (through the face)."}
+{"id": 451, "label": "false", "reason": "Although 'trickle them onto the market' uses a directional preposition, the market here is a metaphorical selling venue rather than a literal spatial destination for movement."}
+{"id": 66, "label": "false", "reason": "The sentence 'rots a country from the inside' uses 'from the inside' to denote a process of decay, not the physical movement of the country."}
+{"id": 403, "label": "true", "reason": "Drooling in 'drool it onto my keyboard' clearly describes a literal physical movement of droplets from the mouth onto the keyboard."}
+{"id": 133, "label": "true", "reason": "The phrase 'shuddered my self off the toilet' implies that the agent nearly caused his body to move away from the toilet, fulfilling the caused-motion requirement."}
+{"id": 144, "label": "true", "reason": "In 'stomp it down the drain', the action causes the object to be moved in a specific direction (down) into the drain."}
+{"id": 171, "label": "true", "reason": "The sentence 'chug beer from a bottle' involves actively moving the beer out of the bottle during the act of chugging, aligning with the caused-motion construction."}
+```

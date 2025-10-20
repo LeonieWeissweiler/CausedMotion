@@ -1,0 +1,5 @@
+0.000328125
+0.00065625
+```jsonl
+{"id": 180, "sentence": "I can crumble it to dust with my fingers .", "reason": "This is a negative example because while the object is crumbling, it is not moving to a specific location; instead, it is changing state into dust, not being caused to move to a destination.", "label": "false"}
+```

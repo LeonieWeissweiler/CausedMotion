@@ -1,0 +1,9 @@
+0.00042907499999999995
+0.0008581499999999999
+```jsonl
+{"id": 250, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "This is a negative example because while 'boxing' suggests enclosing or categorizing, it does not refer to a literal movement of 'people' into 'categories'.", "label": "false"}
+{"id": 165, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because 'chugging' beer refers to the action of drinking, not a physical movement of the beer itself towards a destination.", "label": "false"}
+{"id": 306, "sentence": "Zionists even partnered with National Socialist Germany to emigrate Jews to Palestine .", "reason": "This is a positive example because 'emigrate' implies the movement of 'Jews' from one location to another (Palestine), hence indicating a caused motion.", "label": "true"}
+{"id": 0, "sentence": "It would depend a great deal on the type of building .", "reason": "This is a negative example because 'depend' does not involve a direct object moving to a specific location; it's about a state of reliance rather than physical motion.", "label": "false"}
+{"id": 271, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "This is a negative example because 'rust' here indicates a chemical change occurring to 'it', but does not imply a movement towards a location; the rusting is not about movement.", "label": "false"}
+```

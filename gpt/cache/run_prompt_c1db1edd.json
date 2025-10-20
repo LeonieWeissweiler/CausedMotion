@@ -1,0 +1,4 @@
+0.00033097499999999995
+```jsonl
+{"id": 108, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This is a negative example because the sentence describes the act of fragmenting DNA into pieces, but the DNA itself is not moving to a location; it's changing state from being whole to being in smaller parts.", "label": "false"}
+```

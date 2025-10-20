@@ -1,0 +1,4 @@
+0.00033135
+```jsonl
+{"id": 479, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night .", "reason": "This is a negative example because while the drunken assholes are causing inconvenience to people, there is no physical movement of the people outside of the shop – they are simply in a state of being hassled.", "label": "false"}
+```

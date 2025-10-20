@@ -1,0 +1,10 @@
+0.0038758500000000006
+0.007751700000000001
+```json
+{
+  "id": 372,
+  "sentence": "  he blasted his horn at me !",
+  "reason": "This sentence is a negative example because the verb 'blast' in this context means to sound the horn rather than causing it to move. The horn is not being physically moved in the direction 'at me' but is instead producing a sound, which does not qualify as literal caused motion.",
+  "label": "false"
+}
+```

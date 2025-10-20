@@ -1,0 +1,4 @@
+0.00033404999999999996
+```jsonl
+{"id": 215, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a negative example because 'at gunpoint' refers to a condition under which the abduction is happening, not a direction of motion. The sentence describes a situation rather than the physical movement of 'her' to a location.", "label": "false"}
+```

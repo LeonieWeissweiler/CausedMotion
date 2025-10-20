@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because while the act of pooping suggests a movement, the direct object 'pants' is not moving as a result of the verb 'poop'. The preposition 'over' does not indicate a movement towards a physical location.", "label": "false"}
+```

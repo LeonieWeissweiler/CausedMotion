@@ -1,0 +1,10 @@
+0.0030376500000000007
+0.006075300000000001
+```
+{
+  "id": 434,
+  "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .",
+  "reason": "This is a positive example because the verb 'trickle' causes the water to move into his mouth, fulfilling the criteria for a literal caused-motion construction.",
+  "label": "true"
+}
+```

@@ -1,0 +1,9 @@
+0.0004257
+0.0008514
+```jsonl
+{"id": 143, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This is a negative example because peering is about looking, and while the head may be positioned under the cart, it does not indicate actual movement to a new location.", "label": "false"}
+{"id": 449, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because sleep is a state of being and not a physical location, thus the subject is not moving anywhere.", "label": "false"}
+{"id": 66, "sentence": "Tried to squat 100 kg in the gym without any help or spotter .", "reason": "This is a negative example because squatting refers to an action done with a weight, not an actual movement of the weight to a different location.", "label": "false"}
+{"id": 179, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "This is a negative example because while the cookies are being crumbled, they are not moving to a location; they are rather breaking apart while remaining in proximity to the ice cream.", "label": "false"}
+{"id": 133, "sentence": "We stomped them into the ground .", "reason": "This is a positive example because stomping is an action causing 'them' to move into the ground physically.", "label": "true"}
+```

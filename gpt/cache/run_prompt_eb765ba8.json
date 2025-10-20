@@ -1,0 +1,4 @@
+0.00033089999999999997
+```jsonl
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because while the verb 'flush' implies an action, it does not indicate that the fire hydrants are moving in relation to the prepositional phrase 'near your house'; rather, it is about cleaning them.", "label": "false"}
+```

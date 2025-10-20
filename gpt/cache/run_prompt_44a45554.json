@@ -1,0 +1,5 @@
+0.0030453500000000005
+0.006090700000000001
+```
+{"id": 355, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This sentence uses 'struggle him to the ground' to imply that an agent is causing the jogger to move forcibly down to the ground, which fits the definition of the caused-motion construction.", "label": "true"}
+```

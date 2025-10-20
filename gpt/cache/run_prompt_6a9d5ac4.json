@@ -1,0 +1,4 @@
+0.00028927499999999997
+```jsonl
+{"id": 121, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "This is a negative example because 'to death' refers to a state rather than a physical location, so there is no actual motion occurring.", "label": "false"}
+```

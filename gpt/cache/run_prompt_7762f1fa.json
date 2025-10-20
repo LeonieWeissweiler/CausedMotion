@@ -1,0 +1,5 @@
+0.007158800000000001
+0.014317600000000002
+```
+{"id": 491, "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .", "reason": "Although the sentence has the syntactic structure of a caused-motion construction (with 'chip' causing a 'piece' to move off a 'rock'), the 'rock' here is a metaphor for depression rather than a literal physical object. Therefore, the motion described is metaphorical, not literal.", "label": "false"}
+```

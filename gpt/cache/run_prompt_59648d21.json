@@ -1,0 +1,5 @@
+0.000324525
+0.00064905
+```jsonl
+{"id": 301, "sentence": "I inferred that from your comment .", "reason": "This is a negative example because inferring is a cognitive act, and 'that' does not physically move from the 'comment.' There is no literal motion involved.", "label": false}
+```

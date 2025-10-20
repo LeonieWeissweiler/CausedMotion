@@ -1,0 +1,5 @@
+0.0003273
+0.0006546
+```jsonl
+{"id": 245, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because 'contaminate' does not involve the food physically moving in any direction; it refers to altering the state or quality of the food, not causing it to move.", "label": "false"}
+```

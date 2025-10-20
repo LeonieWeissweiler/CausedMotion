@@ -1,0 +1,5 @@
+0.0031575500000000003
+0.006315100000000001
+```
+{"id": 64, "sentence": "That kid tormented me in middle school .", "reason": "The verb 'torment' here does not indicate causing physical motion of the object 'me'; instead, it describes causing distress or pain in a specific location (middle school), and the prepositional phrase indicates where the torment occurred rather than a destination to which movement is induced.", "label": "false"}
+```

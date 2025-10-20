@@ -1,0 +1,5 @@
+0.005159550000000001
+0.010319100000000001
+```
+{"id": 384, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin.", "reason": "This is a negative example because the prepositional phrase 'on my shoulder' does not indicate the direct object moving from one location to another; it merely describes where the burping takes place, not a motion caused by the action.", "label": "false"}
+```

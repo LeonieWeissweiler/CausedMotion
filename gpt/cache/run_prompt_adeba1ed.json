@@ -1,0 +1,4 @@
+0.000298575
+```jsonl
+{"id": 58, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because the act of reacting does not cause a physical movement of the face into the path of the ball; rather, it suggests that the face was positioned in a certain way as a response, which does not qualify as caused-motion.", "label": "false"}
+```

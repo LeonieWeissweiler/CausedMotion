@@ -1,0 +1,5 @@
+0.0032648
+0.0065296
+```json
+{"id": 380, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a negative example because 'trouble' is an abstract state rather than a literal, physical location. The movement into trouble is metaphorical rather than a literal caused-motion instance.", "label": "false"}
+```

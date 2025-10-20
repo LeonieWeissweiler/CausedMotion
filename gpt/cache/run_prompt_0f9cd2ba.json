@@ -1,0 +1,55 @@
+0.020485850000000003
+0.04097170000000001
+```
+{"id": "559", "sentence": "Heat it in the microwave", "reason": "The verb 'heat' changes temperature rather than causing the object to move spatially in a literal way.", "label": "false"}
+{"id": "319", "sentence": "Download it from my website .", "reason": "Downloading is a digital transfer and does not involve physically moving an object in space.", "label": "false"}
+{"id": "497", "sentence": "Kirk employed it in more obvious ways .", "reason": "The verb 'employed' is used metaphorically here, not to cause any literal physical motion.", "label": "false"}
+{"id": "141", "sentence": "Immerse yourself in the world .", "reason": "Although 'immerse' might suggest dipping into something, here it is used metaphorically and does not describe a literal, directed motion.", "label": "false"}
+{"id": "241", "sentence": "pecks him on the cheek", "reason": "While 'pecks' is a physical action, it does not involve causing the object to move from one place to another in the sense required.", "label": "false"}
+{"id": "213", "sentence": "it diverts attention from real issues .", "reason": "Diverting attention is an abstract process and does not involve literal physical displacement.", "label": "false"}
+{"id": "531", "sentence": "Translate it into English ?", "reason": "The action of translating changes language, not causing a physical object to move in space.", "label": "false"}
+{"id": "224", "sentence": "Did a mammogram actually save your life , or even lengthen it in any way ?", "reason": "Lengthening does not denote physical motion; it is an abstract or metaphorical alteration.", "label": "false"}
+{"id": "348", "sentence": "Commit it to memory", "reason": "This is a metaphorical use where 'commit' means to remember, not a literal spatial movement.", "label": "false"}
+{"id": "591", "sentence": "i stole it from you", "reason": "Stealing involves physically moving an object away from its original possessor, matching the caused-motion construction with the directional source 'from you'.", "label": "true"}
+{"id": "325", "sentence": "Yeah you can PVP but only if you coordinate it in a way .", "reason": "The verb 'coordinate' here refers to organizing gameplay and does not indicate a literal physical motion of an object.", "label": "false"}
+{"id": "457", "sentence": "Sacrifice them to the gods .", "reason": "Though 'sacrifice' has a directional prepositional phrase ('to the gods'), it is a ritual or metaphorical act, not a literal movement of the object.", "label": "false"}
+{"id": "513", "sentence": "Modify it in many ways .", "reason": "Modification denotes change in form or condition but does not indicate causing the object to move physically.", "label": "false"}
+{"id": "17", "sentence": "Publish it in a journal .", "reason": "Publishing involves making information public rather than physically moving an object.", "label": "false"}
+{"id": "12", "sentence": "filter it through a coffee filter .", "reason": "Filtering here implies causing a substance to pass physically through a filter, which meets the literal movement requirement.", "label": "true"}
+{"id": "182", "sentence": "The town I lived in neighbored it to the north and every now", "reason": "This sentence describes a static spatial relationship rather than an agent causing movement of the object.", "label": "false"}
+{"id": "281", "sentence": "do nt bother me in the slightest .", "reason": "Bothering is an abstract action that does not involve physically moving the object.", "label": "false"}
+{"id": "351", "sentence": "sing it to me", "reason": "Singing does not involve causing a physical object to move; it is an auditory act.", "label": "false"}
+{"id": "112", "sentence": "This might be something your boyfriend accidentally does ( possbily flead himself in some form or other ) , or it might be someone else and you 're taking it out on your boyfriend .", "reason": "Even though there is a complex structure, none of the verbs here describe a literal, directed movement of an object.", "label": "false"}
+{"id": "296", "sentence": "But you are kidding yourself in a way .", "reason": "The phrase 'kidding yourself' is metaphorical and does not describe any literal motion.", "label": "false"}
+{"id": "609", "sentence": "Clear it in 3 minutes .", "reason": "The prepositional phrase 'in 3 minutes' indicates time, not spatial direction, and 'clear' is used in a non-motion sense here.", "label": "false"}
+{"id": "251", "sentence": "Why complicate things in this way ?", "reason": "Complicating does not involve physically moving an object; it's a metaphorical expression.", "label": "false"}
+{"id": "335", "sentence": "Notice the guy in the background .", "reason": "Noticing is a perceptual act and does not involve causing physical motion.", "label": "false"}
+{"id": "255", "sentence": "Did n't we discontinue it in favor of the JSF ?", "reason": "Discontinuing is an abstract action and does not describe a literal movement of an object.", "label": "false"}
+{"id": "245", "sentence": "I jerk it to porn .", "reason": "Although 'jerk' can imply a physical movement, in this slang usage it refers to a sexual act and does not clearly denote causing a physical object to move along a specific spatial path.", "label": "false"}
+{"id": "167", "sentence": "How would one aspiring a career in this field , start ?", "reason": "The phrase 'in this field' is metaphorical and the verb does not describe a cause of physical motion.", "label": "false"}
+{"id": "288", "sentence": "Burned a hole in our pocket .", "reason": "'Burned a hole' is an idiom related to spending money and does not convey the literal movement of an object.", "label": "false"}
+{"id": "101", "sentence": "He does n't command respect from his players .", "reason": "Commanding respect is an abstract concept and does not involve literal movement.", "label": "false"}
+{"id": "630", "sentence": "To teach it to kids .", "reason": "Teaching is an act of imparting knowledge and does not involve causing an object to move physically.", "label": "false"}
+{"id": "571", "sentence": "Charging interest on loans", "reason": "Charging interest is an abstract financial process rather than a physical movement of an object.", "label": "false"}
+{"id": "27", "sentence": "and I recovered it in the endzone", "reason": "Recovering an object in the endzone implies that the agent physically retrieved and moved the object to that location.", "label": "true"}
+{"id": "278", "sentence": "I figured it on my own .", "reason": "The verb 'figure' here refers to solving or understanding, not to physical movement.", "label": "false"}
+{"id": "470", "sentence": "My wife and I undertook this on our own .", "reason": "Undertaking a task does not imply causing a literal physical motion of an object.", "label": "false"}
+{"id": "7", "sentence": "to advance technology to a point of total reliance .", "reason": "The verb 'advance' is used in an abstract sense here and does not involve causing a literal physical motion.", "label": "false"}
+{"id": "216", "sentence": "I think they broke RGB and black into separate layers and offset them from each other .", "reason": "Although there is a spatial preposition, 'break' and 'offset' in this context refer to division or arrangement, not literally moving an object through space.", "label": "false"}
+{"id": "537", "sentence": "Shaped me into a good person .", "reason": "The verb 'shape' is used metaphorically to mean influence character rather than to cause literal physical motion.", "label": "false"}
+{"id": "343", "sentence": "Adapt it to my needs .", "reason": "Adapting implies modifying or adjusting, not causing an object to move in a physical, directional manner.", "label": "false"}
+{"id": "82", "sentence": "Scratching itches on my back", "reason": "The verb 'scratch' relates to alleviating an itch and does not involve causing an object to move.",
+ "label": "false"}
+{"id": "481", "sentence": "so I exclude it from my list )", "reason": "Excluding is an abstract action of leaving something out, not physically moving it.", "label": "false"}
+{"id": "474", "sentence": "Communicate it in other ways .", "reason": "Communication denotes the exchange of information and does not involve physical movement.", "label": "false"}
+{"id": "239", "sentence": "I was out cycling last night and some young one started roaring abuse at me for nothing .", "reason": "Roaring abuse is a vocal action without a literal transfer of a physical object through space.", "label": "false"}
+{"id": "133", "sentence": "Flavor it in any way you want .", "reason": "Flavoring is about altering taste and does not involve causing the direct object to move physically.", "label": "false"}
+{"id": "261", "sentence": "Even if I flutter my eyelashes at you ?", "reason": "The verb 'flutter' describes a light, rapid movement and, with the directional phrase 'at you', it constitutes a literal movement of the eyelashes.", "label": "true"}
+{"id": "505", "sentence": "Choose one over other .", "reason": "Choosing is an abstract decision-making process and does not entail physically moving an object.", "label": "false"}
+{"id": "451", "sentence": "Implicate you in crimes .", "reason": "To implicate is to accuse or involve someone abstractly, not to cause the physical movement of an object.", "label": "false"}
+{"id": "456", "sentence": "He 's not gon na forgo it on no account .", "reason": "Forgoing means to abstain or do without and does not signal any literal movement.", "label": "false"}
+{"id": "368", "sentence": "Surrounding it on all sides .", "reason": "While 'surround' describes enclosing an object, it does not indicate that the agent is causing the object itself to move along a specified path.", "label": "false"}
+{"id": "307", "sentence": "Or even accompany her to the appointment .", "reason": "Accompanying someone means moving along together, but it does not involve the agent causing the direct object to move independently.", "label": "false"}
+{"id": "61", "sentence": "It motivates people to action .", "reason": "Motivating is a figurative process of inciting behavior and does not involve literal physical movement.", "label": "false"}
+{"id": "578", "sentence": "Just do n't waive it in my face .", "reason": "Waiving in this context refers to relinquishing or dismissing rather than physically moving an object, so it does not fit the caused-motion criteria.", "label": "false"}
+```

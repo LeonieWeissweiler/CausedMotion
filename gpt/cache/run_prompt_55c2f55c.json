@@ -1,0 +1,4 @@
+0.00032977500000000003
+```jsonl
+{"id": 116, "sentence": "If you 're constantly looking tired , bored or lazy , it primes people towards that thought .", "reason": "This is a negative example because the verb 'prime' does not indicate a literal movement of 'people' towards 'thought'; instead, it suggests an influence or state of mind.", "label": "false"}
+```

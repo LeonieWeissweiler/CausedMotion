@@ -1,0 +1,4 @@
+0.000328425
+```jsonl
+{"id": 377, "sentence": "I will be the Lucio who camps certain spots just to blast people off ledges .", "reason": "This is a positive example because the verb 'blast' implies causing 'people' to move away from the 'ledge', fitting the definition of the caused-motion construction.", "label": "true"}
+```

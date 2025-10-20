@@ -1,0 +1,8 @@
+0.0004014
+```jsonl
+{"id": 404, "sentence": "The gearhead friend who was installing my engine damn near drooled himself to death when he found it .", "reason": "This is a negative example because 'to death' is a state and not a physical location, so he did not move himself anywhere literal.", "label": "false"}
+{"id": 475, "sentence": "you can seed them with chemicals and cause them to rain themselves out of existence .", "reason": "This is a negative example because 'out of existence' is not a physical location to which they move; it implies a metaphorical or existential state rather than literal motion.", "label": "false"}
+{"id": 401, "sentence": "Admittedly it is an old cat , but I think the fact the oldie is capable of drooling himself into dehydration like that is enough of a sign it is having a really good time .", "reason": "This is a negative example because 'into dehydration' describes a state and does not indicate a literal place the cat moved to.", "label": "false"}
+{"id": 348, "sentence": "I would recommend you take some time to center yourself through meditation , prayer or reflection .", "reason": "This is a negative example because 'through meditation' indicates a manner of action rather than a movement to a physical location.", "label": "false"}
+{"id": 152, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This is a negative example because 'under the cart' does not imply that the head moved; it's describing the position of where he was looking rather than a motion of the head itself.", "label": "false"}
+```

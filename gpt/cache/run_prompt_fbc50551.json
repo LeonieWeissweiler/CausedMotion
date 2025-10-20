@@ -1,0 +1,5 @@
+0.0034490500000000004
+0.006898100000000001
+```
+{"id": 54, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This sentence does not describe an agent causing an object to move. Although the verb 'forage' appears, it is used in the context of gathering food rather than causing its physical movement from one specific location to another.", "label": "false"}
+```

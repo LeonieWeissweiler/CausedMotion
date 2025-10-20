@@ -1,0 +1,54 @@
+0.0219857
+0.0439714
+```
+{"id": 744, "label": "false", "reason": "The sentence describes sprinting as a display of ability rather than causing his movement along a path."}
+{"id": 921, "label": "false", "reason": "The verb 'drone' here does not denote causing literal movement of the object; it is used in a non-motion sense."}
+{"id": 461, "label": "false", "reason": "The verb 'suffice' does not cause any physical movement; it relates to adequacy rather than motion."}
+{"id": 522, "label": "false", "reason": "Although 'quivering' implies shaking, it is a state description rather than an agent-caused directional movement."}
+{"id": 631, "label": "false", "reason": "The use of 'yawn' in this context is figurative and does not indicate any literal, caused movement of the object."}
+{"id": 490, "label": "false", "reason": "The verb 'hanker' means to long for, not to cause the hands to physically move into the belt."}
+{"id": 195, "label": "false", "reason": "The verb 'accredit' relates to validation or approval, not causing an object to move physically."}
+{"id": 256, "label": "false", "reason": "While 'entice' suggests evoking a reaction, it does not involve causing any literal physical motion."}
+{"id": 693, "label": "false", "reason": "The verb 'reckon' here denotes calculation or assignment (of a calendar date) rather than causing movement."}
+{"id": 740, "label": "false", "reason": "The phrase 'smirked your way into my pants' is idiomatic and metaphorical rather than a literal caused-motion construction."}
+{"id": 577, "label": "false", "reason": "‘Heartens’ is used figuratively to mean 'uplifts'; it does not involve physically moving an object to a specified direction."}
+{"id": 157, "label": "false", "reason": "The instruction 'defriend' deals with social connections and does not imply physical movement."}
+{"id": 612, "label": "false", "reason": "The verb 'doze' in this context has a non-motion meaning and does not cause the object to move to the ground."}
+{"id": 392, "label": "false", "reason": "The verb 'chatter' refers to making sounds (news being communicated) rather than causing physical motion into an ear."}
+{"id": 969, "label": "false", "reason": "Though 'gravitate' connotes movement, in this sentence it is used metaphorically rather than as an agent-caused physical displacement."}
+{"id": 688, "label": "false", "reason": "The term 'gibbering' is used for talking rapidly and does not imply that the agent is causing literal movement of 'stuff'."}
+{"id": 361, "label": "true", "reason": "The sentence implies that the subject causes the object 'it' to move through neighborhoods, fitting the caused-motion construction."}
+{"id": 816, "label": "false", "reason": "The verb 'hypnotise' is used metaphorically to describe distraction, not causing a literal physical movement."}
+{"id": 401, "label": "false", "reason": "The verb 'affront' relates to offending and does not cause the object to move physically."}
+{"id": 92, "label": "false", "reason": "The verb 'recode' is about converting or rewriting, not about moving an object from one location to another."}
+{"id": 917, "label": "false", "reason": "A 'receding hairline' describes a change in condition over time, not an agent-caused physical displacement."}
+{"id": 489, "label": "false", "reason": "The use of 'hanker' in reference to coffee expresses desire rather than causing the coffee to move."}
+{"id": 451, "label": "false", "reason": "To 'personify' means to attribute human characteristics, not to cause the object 'it' to physically move into something."}
+{"id": 251, "label": "false", "reason": "Burgeoning restrictions on playstyle do not connote a literal physical motion of moving the object; it's metaphorical growth."}
+{"id": 653, "label": "false", "reason": "The verb 'underline' here means to emphasize and does not cause physical movement of 'disappoinment'."}
+{"id": 769, "label": "false", "reason": "Although 'warring' is an action, it does not describe causing the object 'faction' to move along a spatial path."}
+{"id": 670, "label": "false", "reason": "The phrase 'rounding your back' describes posture rather than causing physical relocation of an object."}
+{"id": 129, "label": "false", "reason": "To 'ingrain' refers to instilling or embedding an idea and does not involve a literal movement into her head."}
+{"id": 637, "label": "false", "reason": "The verbs 'wronged' and 'brutalized' describe harmful actions, not the physical movement of an object along a path."}
+{"id": 991, "label": "false", "reason": "While tidying might involve moving objects, the sentence does not present a clear, directed movement per the caused-motion definition."}
+{"id": 342, "label": "false", "reason": "The verb 'clutter' suggests placing objects messily but does not clearly indicate an agent-caused movement along a specific directional path."}
+{"id": 308, "label": "false", "reason": "The phrase 'stooped me in my tracks' is idiomatic for halting progress rather than describing a literal physical displacement."}
+{"id": 136, "label": "false", "reason": "The verb 'glittered' here is used in an artistic context (applying decoration) rather than causing the 'thing' to move."}
+{"id": 88, "label": "false", "reason": "Although 'shreds' can imply aggressive action, in this context it does not cause the physical movement of 'people' along a path."}
+{"id": 327, "label": "false", "reason": "The construction 'backtrack it to that point' is more about tracing back information, not about causing an object to physically move."}
+{"id": 475, "label": "true", "reason": "The sentence instructs that the agent causes the 'ball' to move 'into the ground', which fits the caused-motion construction."}
+{"id": 981, "label": "false", "reason": "While 'slouch' indicates a change in position, in this sentence it describes how the helmet is worn rather than an agent actively moving it along a path."}
+{"id": 850, "label": "false", "reason": "The verb 'crackle' refers to emitting sound and does not involve the physical movement of the object in a directed manner."}
+{"id": 892, "label": "false", "reason": "Oiling something is about maintenance rather than causing the object to move from one place to another."}
+{"id": 375, "label": "false", "reason": "The phrase 'gesticulate the hell out of my hands' is idiomatic and pertains to moving one's own hands, but the object ('hell') is not being moved."}
+{"id": 178, "label": "false", "reason": "Shrugging a shoulder expresses a gesture but does not clearly indicate causing directed motion of the shoulder along a specific path."}
+{"id": 26, "label": "false", "reason": "Instructing to 'boot it in Safe Mode' refers to starting a computer rather than moving the object to a new physical location."}
+{"id": 349, "label": "false", "reason": "To 'destine' means to determine fate and does not involve causing a literal physical movement."}
+{"id": 499, "label": "false", "reason": "The verb 'thicken' describes a change in consistency and does not involve any physical displacement along a path."}
+{"id": 474, "label": "true", "reason": "Here, 'skulked it in the drink' is used to indicate that the agent caused the object to move within a medium (the drink), fitting the pattern."}
+{"id": 617, "label": "true", "reason": "The phrase 'snore coke out of hooker’s ass' describes an agent causing the object (coke) to be expelled in a particular direction."}
+{"id": 697, "label": "true", "reason": "The sentence shows the agent causing themselves (the direct object) to move and settle in a specific location ('in the corner')."}
+{"id": 50, "label": "false", "reason": "The verb 'bilk' refers to cheating money and does not denote causing the money to physically move from one place to another."}
+{"id": 211, "label": "false", "reason": "To 'prep' means to prepare and does not involve causing the food to move in a directional, physical manner."}
+{"id": 381, "label": "false", "reason": "The verb 'goggle' refers to staring, not to causing the object 'it' to move toward or into 'work'."}
+```

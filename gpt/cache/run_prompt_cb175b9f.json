@@ -1,0 +1,5 @@
+0.000324675
+0.00064935
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because the act of pitching the idea does not involve the idea physically moving to them, but rather communicating or presenting the idea.", "label": "false"}
+```

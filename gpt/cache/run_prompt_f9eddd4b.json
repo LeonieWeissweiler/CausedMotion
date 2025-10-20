@@ -1,0 +1,54 @@
+0.020207000000000003
+0.040414000000000005
+```
+{"id": "508", "sentence": "Stir it into your water .", "reason": "The verb 'stir' causes the direct object to physically move into the water, fulfilling the literal caused-motion criteria.", "label": "true"}
+{"id": "321", "sentence": "Deliver it to you .", "reason": "The verb 'deliver' indicates sending an object from one place to another in a literal, physical sense.", "label": "true"}
+{"id": "33", "sentence": "Shout fire in a theater .", "reason": "Although it contains a motion preposition, 'shout' does not cause the direct object 'fire' to physically move; the meaning is metaphorical and idiomatic.", "label": "false"}
+{"id": "183", "sentence": "They credited it to my account .", "reason": "Crediting something to an account is a metaphorical assignment and does not involve the physical movement of the object.", "label": "false"}
+{"id": "616", "sentence": "Opposing it on moral grounds .", "reason": "The phrase 'on moral grounds' is abstract; 'oppose' does not cause the object to physically move in space.", "label": "false"}
+{"id": "608", "sentence": "You accumulate them over time .", "reason": "Accumulating refers to gathering over a period of time and lacks a literal spatial movement indicated by the prepositional phrase.", "label": "false"}
+{"id": "125", "sentence": "and bobbing head to music", "reason": "Bobbing one's head to music is self-movement rather than an agent causing an external object to move in a specified literal direction.", "label": "false"}
+{"id": "223", "sentence": "In 1985 Oceania lengthened it to 5 minutes .", "reason": "Lengthening here refers to duration (time) and is metaphorical rather than involving the physical motion of an object.", "label": "false"}
+{"id": "344", "sentence": "They adapted it into a movie .", "reason": "Adapting something into a movie is a transformation rather than a physical movement from one location to another.", "label": "false"}
+{"id": "334", "sentence": "he fucks her on the side ...", "reason": "The sentence describes a sexual act without implying the caused physical motion of an object in the literal spatial sense.", "label": "false"}
+{"id": "448", "sentence": "Lock me out of the house", "reason": "The command 'lock me out' is intended to cause a change in location (being outside the house) through a barrier, making it a literal caused-motion construction.", "label": "true"}
+{"id": "417", "sentence": "Slam it into the ground :)", "reason": "Slam causes the object to be forcefully moved and placed onto the ground, which satisfies the literal motion requirement.", "label": "true"}
+{"id": "98", "sentence": "So , the secret footballer will be plying his trade in league 2 .", "reason": "The phrase 'plying his trade' is idiomatic and metaphorical, not involving any literal spatial motion of an object.", "label": "false"}
+{"id": "575", "sentence": "Does he endorse it in any way ?", "reason": "Endorsing does not involve causing the object to literally move; the prepositional phrase is abstract.", "label": "false"}
+{"id": "386", "sentence": "Click button in the top left corner .", "reason": "Clicking a button, especially in a digital context, does not involve moving the physical button from one location to another.", "label": "false"}
+{"id": "547", "sentence": "Slow it to a crawl .", "reason": "The verb 'slow' modifies speed rather than causing the object to move from one spatial location to another along a path.", "label": "false"}
+{"id": "20", "sentence": "Plot it on a graph .", "reason": "Plotting 'it' on a graph is about depicting data rather than causing a literal physical movement of the object.", "label": "false"}
+{"id": "110", "sentence": "Deploy them in gang areas ...........", "reason": "Deploying refers to positioning or arranging rather than inducing literal motion along a spatial trajectory.", "label": "false"}
+{"id": "282", "sentence": "bothers me to no end", "reason": "The verb 'bother' in this context expresses an emotional or abstract action, not the physical movement of an object.", "label": "false"}
+{"id": "490", "sentence": "It involves effort on your part .", "reason": "The sentence describes involvement and effort without implying the physical movement of any object.", "label": "false"}
+{"id": "566", "sentence": "He announced it on twitter", "reason": "Announcing something is a communicative act, not one that causes the object to physically move in space.", "label": "false"}
+{"id": "184", "sentence": "Credited you in the description .", "reason": "Crediting in this context is a metaphorical assignment rather than causing literal physical movement.", "label": "false"}
+{"id": "14", "sentence": "Ride a bike in a city .", "reason": "Riding a bike implies that the agent causes the bike to move physically through space, satisfying the caused-motion condition.", "label": "true"}
+{"id": "525", "sentence": "It does n't happen enough to warrant it in the first place .", "reason": "The verb 'warrant' here does not involve any physical movement; the prepositional phrase 'in the first place' is abstract.", "label": "false"}
+{"id": "584", "sentence": "They perform it in front of me .", "reason": "Performing is about enacting or presenting an act, not about causing the direct object to move spatially.", "label": "false"}
+{"id": "460", "sentence": "7 billion people , 7 billion polluting the shit out of the environment .", "reason": "The idiomatic expression 'polluting the shit out of' is descriptive of damage, not about causing a literal spatial movement of an object.", "label": "false"}
+{"id": "43", "sentence": "He destroys everything on his way", "reason": "While 'on his way' indicates a path, the verb 'destroy' does not cause the object to move; it changes its state.", "label": "false"}
+{"id": "64", "sentence": "Saying this man is evil is relieving him from all responsibility .", "reason": "The construction 'relieving him from responsibility' is abstract and does not involve physical movement of the object.", "label": "false"}
+{"id": "627", "sentence": "Distributing it to people who want it ?", "reason": "Distributing involves sending objects to various locations (to people), which is a literal caused-motion of physical items.", "label": "true"}
+{"id": "406", "sentence": "He confided this to me .", "reason": "Confiding is a communicative act and does not involve the physical movement of the direct object.", "label": "false"}
+{"id": "277", "sentence": "Figure that into the equation .", "reason": "The phrase 'figure that into the equation' is a metaphor for incorporating a factor rather than causing literal spatial movement.", "label": "false"}
+{"id": "380", "sentence": "mix it in a bowl", "reason": "Mixing involves physically agitating the direct object (ingredients) within the bowl, fulfilling the literal movement criteria.", "label": "true"}
+{"id": "329", "sentence": "Tap me on the shoulder ?", "reason": "Tapping someone on the shoulder involves a brief contact but does not cause the direct object to move along a spatial trajectory.", "label": "false"}
+{"id": "264", "sentence": "We manage it on our own .", "reason": "Managing is an abstract action concerning control or organization and does not involve physically moving the object.", "label": "false"}
+{"id": "221", "sentence": "gt ; fetch data from servers", "reason": "Fetching data from servers is a computational or abstract process, not a literal physical movement of a concrete object.", "label": "false"}
+{"id": "375", "sentence": "Can I train them in any way ?", "reason": "Training in this context is about teaching or skill-building rather than causing an object to physically move.", "label": "false"}
+{"id": "612", "sentence": "I understand it on one level .", "reason": "Understanding is a mental process and does not involve literal physical motion of the object.", "label": "false"}
+{"id": "542", "sentence": "Imagine the look on my face", "reason": "Imagining the look on one’s face is metaphorical and does not indicate that the direct object is being caused to move in space.", "label": "false"}
+{"id": "548", "sentence": "Temporarily slows enemy in area of impact .", "reason": "Slowing an enemy is about reducing speed rather than causing the object to move along a specific spatial path.", "label": "false"}
+{"id": "156", "sentence": "You best table me on your first turn .", "reason": "The usage of 'table' here is idiomatic (to postpone) and does not involve causing literal spatial motion of the direct object.", "label": "false"}
+{"id": "66", "sentence": "Obviously Louie peeks into other lives but it does n't inhabit them in the way Mad Men does .", "reason": "While 'inhabit' appears, the sentence contrasts different types of involvement and does not involve causing physical movement.", "label": "false"}
+{"id": "126", "sentence": "She bobs her head in time .", "reason": "Bobbing one's head is a self-induced movement for rhythm and does not reflect an agent causing an external object to move along a trajectory.", "label": "false"}
+{"id": "191", "sentence": "leak it to the press", "reason": "Leaking in this context refers to releasing information rather than causing the direct object to physically move, making it non-literal.", "label": "false"}
+{"id": "623", "sentence": "Wave it in her face .", "reason": "Waving an object in someone's face involves physically moving the object toward a specific location (her face), thus fitting the caused-motion construction.", "label": "true"}
+{"id": "130", "sentence": "Trying to sneak a peek in the men 's room huh ?", "reason": "Sneaking a peek is an idiomatic expression for taking a quick look and does not involve the agent causing the direct object to move along a spatial path.", "label": "false"}
+{"id": "13", "sentence": "Narwhal can filter subreddits from all .", "reason": "Filtering subreddits is a digital or abstract process rather than a literal physical movement of an object.", "label": "false"}
+{"id": "109", "sentence": "Rediscovering America on the Appalachian Trail", "reason": "Rediscovering in this context is metaphorical and does not involve causing America to move along a physical path.", "label": "false"}
+{"id": "618", "sentence": "i drink it from the bottle", "reason": "Drinking involves consuming a liquid rather than causing it to physically relocate along a path; the movement is not the focus.", "label": "false"}
+{"id": "606", "sentence": "They seized power in coups .", "reason": "Seizing power is a metaphor for taking control and does not involve literal spatial movement of a physical object.", "label": "false"}
+{"id": "314", "sentence": "he 's merely delaying it in order to continue to push the message .", "reason": "Delaying is about postponing an action and does not cause the direct object to move in any physical direction.", "label": "false"}
+```

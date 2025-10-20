@@ -1,0 +1,5 @@
+0.000326625
+0.00065325
+```jsonl
+{"id": 217, "sentence": "They began strafing and bombing the KOF artillery, raining hell onto the enemy below.", "reason": "This is a positive example because 'hell' is moving onto the 'enemy', indicating that it is being caused to move in that direction.", "label": "true"}
+```

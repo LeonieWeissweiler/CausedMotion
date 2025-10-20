@@ -1,0 +1,5 @@
+0.0065780000000000005
+0.013156000000000001
+```
+{"id": 351, "sentence": "All his wounds were cauterized before they could weep blood onto the floor.", "reason": "This sentence describes a literal movement of blood (the direct object) onto the floor as a result of the wounds (the subject) weeping it. Although the wounds are not intentional agents, the construction still fits the definition of a caused-motion construction because the verb 'weep' causes the blood to move in the specified direction.", "label": "true"}
+```

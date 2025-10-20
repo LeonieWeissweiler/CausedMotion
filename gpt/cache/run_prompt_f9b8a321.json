@@ -1,0 +1,5 @@
+0.000337875
+0.00067575
+```jsonl
+{"id": 435, "sentence": "You are paid a decent wage and build up savings , then when you need something ( demand ) you trickle money into the economy .", "reason": "This is a negative example because the verb 'trickle' implies flowing into a destination, but in this context, it refers to distributing money gradually without indicating a physical movement of the money itself to a specific location, making it a non-literal situation.", "label": "false"}
+```

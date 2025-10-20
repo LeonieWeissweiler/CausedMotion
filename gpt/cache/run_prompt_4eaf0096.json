@@ -1,0 +1,5 @@
+0.000331275
+0.00066255
+```jsonl
+{"id": 474, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a negative example because while the air is being dribbled, it does not represent a literal motion from one location to another; rather, it refers to the action occurring within the ball itself without the air moving to an external destination.", "label": "false"}
+```

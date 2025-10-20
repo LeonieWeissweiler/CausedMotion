@@ -1,0 +1,5 @@
+0.00481085
+0.0096217
+```
+{"id": 260, "sentence": "Then I box them in cardboard boxes.", "reason": "This is a positive instance because the verb 'box' here implies that the agent is causing the objects (‘them’) to be moved and placed inside cardboard boxes, fulfilling the requirements of a literal caused-motion construction.", "label": "true"}
+```

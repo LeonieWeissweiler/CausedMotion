@@ -1,0 +1,54 @@
+0.018641150000000002
+0.037282300000000004
+```
+{"id": 175, "label": "false", "reason": "The verb 'wit' does not denote causing any literal physical movement of its direct object."}
+{"id": 1368, "label": "false", "reason": "Although there is a prepositional phrase, 'pencil off' is an idiom meaning to remove from consideration, not to cause literal physical motion."}
+{"id": 3450, "label": "false", "reason": "The verb 'meow' does not cause the direct object to physically move in the direction indicated by 'on smoke'."}
+{"id": 4014, "label": "false", "reason": "The verb 'nag' combined with 'to death' is metaphorical and does not describe causing a literal movement."}
+{"id": 853, "label": "false", "reason": "The verb 'embolden' does not create literal motion; it refers to instilling courage rather than moving an object."}
+{"id": 3636, "label": "false", "reason": "The verb 'sponser' (sponsor) does not cause physical movement of its direct object despite a prepositional phrase."}
+{"id": 492, "label": "false", "reason": "The verb 'inscribe' means to mark or engrave rather than to cause a movement of the object onto the body."}
+{"id": 722, "label": "false", "reason": "Although 'squawk' is used with a direction ('through opera'), it does not describe causing the direct object to move physically."}
+{"id": 2854, "label": "false", "reason": "The verb 'froth' does not denote causing the object (berserkers) to move; it only describes a state or reaction."}
+{"id": 3, "label": "false", "reason": "The verb 'channel' here is used metaphorically and does not physically move the direct object."}
+{"id": 879, "label": "false", "reason": "The verb 'malfunction' alters behavior but does not literally move the object from one place to another."}
+{"id": 2640, "label": "false", "reason": "The verbs 'draw' and 'succumb' relate to actions that aren’t about moving the direct object along a spatial trajectory."}
+{"id": 294, "label": "false", "reason": "The verb 'vlog' means to record or post content, not to cause its direct object to physically move on YouTube."}
+{"id": 1471, "label": "false", "reason": "The verb 'enroll' is about registration or placement in an institution, lacking the literal movement component."}
+{"id": 3084, "label": "false", "reason": "The use of 'duel' and the phrase 'out dueling her out of lane' is metaphorical in a gaming context and does not constitute literal movement of an object."}
+{"id": 2658, "label": "false", "reason": "The verb 'defang' metaphorically disarms and does not physically move the terrorist."}
+{"id": 1055, "label": "false", "reason": "The verb 'fume' here means to apply or emit silver onto the bubble rather than causing the bubble itself to move."}
+{"id": 2213, "label": "false", "reason": "The verb 'corrupt' is metaphorical and does not involve causing literal physical motion."}
+{"id": 2590, "label": "false", "reason": "The verb 'bate' (a nonstandard use meaning to draw or lure) is used metaphorically here rather than causing literal motion."}
+{"id": 1097, "label": "true", "reason": "The verb 'gun' in 'gunned it through the intersection' clearly indicates that the subject caused the object to move through a defined space."}
+{"id": 2722, "label": "false", "reason": "Although 'surfaced' implies emergence, the prepositional phrase 'at the North Pole' denotes a location rather than a directional motion causing movement."}
+{"id": 3670, "label": "false", "reason": "The verb 'upholster' means to cover or furnish and does not involve moving the direct object through space."}
+{"id": 1853, "label": "false", "reason": "The verb 'piss' in this context indicates an involuntary bodily reaction, not causing the object to be moved along a spatial path."}
+{"id": 1713, "label": "false", "reason": "The verb 'array' is used in a technical or metaphorical sense rather than to induce literal motion of the object."}
+{"id": 3414, "label": "false", "reason": "The verb 'glean' means to extract or obtain information, not to cause an object to change location."}
+{"id": 3725, "label": "false", "reason": "The verb 'seethe' here is used metaphorically and does not imply causing a physical movement."}
+{"id": 936, "label": "false", "reason": "The verb 'hydrate' refers to consuming or absorbing liquid and does not describe causing literal motion of 'myself'."}
+{"id": 1275, "label": "false", "reason": "The verb 'undercook' applies to food preparation without implying any physical movement of pork."}
+{"id": 1625, "label": "false", "reason": "The verb 'inflict' in this context relates to causing harm over time, not physically moving an object along a path."}
+{"id": 1308, "label": "false", "reason": "The verb 'buck' in this sentence does not clearly denote a causative movement of the direct object in a spatial direction."}
+{"id": 859, "label": "false", "reason": "The verb 'smudge' involves marking or blurring, and does not cause the direct object to move along the prepositional phrase's direction."}
+{"id": 488, "label": "false", "reason": "Despite the presence of a directional phrase ('in the park'), 'picnic' is used to mean having a meal outdoors rather than moving an object."}
+{"id": 97, "label": "false", "reason": "The verb 'renege' describes going back on a promise; it does not cause a literal physical motion of the direct object."}
+{"id": 2421, "label": "false", "reason": "The verb 'wed' means to marry, which is a relational act and does not involve moving the direct object in space."}
+{"id": 616, "label": "false", "reason": "The verb 'plat' does not indicate causing literal motion; the use of 'through Gamefly' merely denotes a medium."}
+{"id": 486, "label": "false", "reason": "Although the phrase 'picnic the shit out of' is emphatic slang, it does not reflect the literal movement of the object out of the forest."}
+{"id": 3332, "label": "true", "reason": "The verb 'submerge' clearly causes the direct object to move literally under water, with 'under' specifying the directional location."}
+{"id": 1589, "label": "false", "reason": "The verb 'disgruntle' deals with causing irritation or discontent, not with moving the object physically."}
+{"id": 227, "label": "false", "reason": "The verb 'colonize' refers to settling a planet, which is a metaphorical use rather than causing literal motion along a path."}
+{"id": 3152, "label": "false", "reason": "The verb 'memorialize' is about commemorating someone and does not involve physical movement."}
+{"id": 1080, "label": "false", "reason": "The verb 'foil' here means to thwart, and the construction is metaphorical rather than describing literal motion."}
+{"id": 2513, "label": "false", "reason": "Although 'hinge' might imply attachment, it does not indicate causing the direct object to move in a directional sense."}
+{"id": 1489, "label": "false", "reason": "The verb 'animate' in this instance is used in a non-literal way and does not cause the face to move physically through the fence."}
+{"id": 2809, "label": "true", "reason": "In this sentence, 'flops him onto a bed' clearly describes the agent causing the direct object to move onto a bed."}
+{"id": 2953, "label": "false", "reason": "The verb 'dismember' refers to physically cutting apart rather than moving the object along a spatial trajectory."}
+{"id": 3542, "label": "false", "reason": "The verb 'vow' is about making a promise and, despite the presence of a prepositional phrase, does not describe moving an object."}
+{"id": 2396, "label": "false", "reason": "The verb 'serialize' concerns formatting or processing data, not inducing a literal spatial motion."}
+{"id": 883, "label": "false", "reason": "Even with the directional 'through', the verb 'malfunction' does not represent causing an object to move."}
+{"id": 2223, "label": "false", "reason": "The verb 'afflict' relates to causing suffering and spans a temporal phrase, not the literal movement of an object."}
+{"id": 77, "label": "false", "reason": "The verb 'abide' is about following rules; although 'on my bike' is present, it does not indicate causing the law to move."}
+```

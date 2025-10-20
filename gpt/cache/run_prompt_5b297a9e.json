@@ -1,0 +1,5 @@
+0.0035535500000000004
+0.007107100000000001
+```json
+{"id": 75, "sentence": "Nearly startled me off my bike , cunt .", "reason": "This sentence qualifies as a caused-motion construction because the verb 'startle' is used in a way that causes the direct object 'I' to move off the bike, indicating literal movement in the specified direction.", "label": "true"}
+```

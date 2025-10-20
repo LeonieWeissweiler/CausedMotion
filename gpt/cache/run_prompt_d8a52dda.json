@@ -1,0 +1,5 @@
+0.00523655
+0.0104731
+```json
+{"id": 277, "sentence": "They usually bloom it in water before adding .", "reason": "The verb 'bloom' in this context refers to soaking or hydrating the object rather than causing it to move from one location to another, so the sentence does not represent a caused-motion construction.", "label": "false"}
+```

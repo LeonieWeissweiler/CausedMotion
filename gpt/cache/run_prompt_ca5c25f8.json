@@ -1,0 +1,5 @@
+0.00032197499999999995
+0.0006439499999999999
+```jsonl
+{"id": 248, "sentence": "I unleashed hell on them .", "reason": "This is a negative example because 'hell' does not represent a physical object that is being moved; it is used metaphorically.", "label": "false"}
+```

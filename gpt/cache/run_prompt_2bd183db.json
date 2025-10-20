@@ -1,0 +1,5 @@
+0.00312015
+0.0062403
+```json
+{"id": 223, "sentence": "You can quite literally party yourself to death.", "reason": "This is a negative example because 'to death' indicates a change of state rather than a literal physical location. The construction does not describe causing the direct object to move to a physical place.", "label": "false"}
+```

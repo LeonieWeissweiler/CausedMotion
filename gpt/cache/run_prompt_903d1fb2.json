@@ -1,0 +1,54 @@
+0.015948900000000002
+0.031897800000000004
+```
+{"id": 184, "label": "false", "justification": "The verb 'volunteer' does not cause the object 'information' to physically move toward 'police'; it's about offering information, not causing motion."}
+{"id": 249, "label": "false", "justification": "The verb 'believe' is cognitive and does not induce any literal spatial motion of its object."}
+{"id": 423, "label": "false", "justification": "Although 'dissolve' implies breaking up, it is used in the abstract sense of disbanding parliament, not causing a literal physical movement."}
+{"id": 193, "label": "false", "justification": "The verb 'intrigue' here describes an emotional or intellectual effect and does not cause the object to move physically."}
+{"id": 756, "label": "false", "justification": "The verb 'instruct' does not involve moving the object; it is about imparting knowledge rather than causing physical motion."}
+{"id": 152, "label": "false", "justification": "The sentence 'bet ur fun at parties' uses 'bet' in a figurative sense and does not denote causing the object to move."}
+{"id": 609, "label": "false", "justification": "Even though 'hatch' can be a physical process in nature, in this context it does not imply an agent causing an object to move in a specific direction."}
+{"id": 315, "label": "false", "justification": "The verb 'embed' involves placing something within another medium, not causing a literal motion from one location to another."}
+{"id": 364, "label": "false", "justification": "The predicate 'deem' is evaluative; it does not involve physically moving the object in any spatial direction."}
+{"id": 651, "label": "false", "justification": "The verb 'desire' is about internal wanting rather than causing any literal physical motion."}
+{"id": 227, "label": "false", "justification": "Although 'search' involves looking, it does not cause the object to move; the prepositional phrase indicates source location rather than direction of motion."}
+{"id": 778, "label": "false", "justification": "The verb 'ooze' describes a natural secretion or emanation and is not used here as a causative action that moves an object as intended in the caused-motion construction."}
+{"id": 617, "label": "false", "justification": "Here 'hatch' is used with regionals and 'outside their regions' to denote an occurrence, not causing a deliberate physical movement."}
+{"id": 31, "label": "false", "justification": "The verb 'vote' does not induce a physical movement of 'anything'; it is an action of selection rather than motion."}
+{"id": 290, "label": "false", "justification": "The verb 'begin' does not involve any motion of the object 'it' in a literal, spatial sense."}
+{"id": 392, "label": "false", "justification": "The verb 'feel' expresses a state and involves no literal movement of 'it'."}
+{"id": 762, "label": "false", "justification": "Though 'sweep' can denote movement, in the context of sports results the prepositional phrase 'in reg season' refers to a time period rather than a spatial direction."}
+{"id": 118, "label": "false", "justification": "The verb 'strive' here is used metaphorically; although it uses 'towards' which is directional, it does not depict concrete physical motion caused by an agent."}
+{"id": 132, "label": "false", "justification": "The verb 'entitle' is used in an abstract sense and does not cause the object to move physically."}
+{"id": 639, "label": "false", "justification": "In the soccer context, 'conceding' refers to goals received rather than physically causing an object to move from one place to another."}
+{"id": 675, "label": "false", "justification": "The verb 'dispose' here means to get rid of something abstractly; the prepositional phrase 'in any way' does not indicate a specific spatial direction of movement."}
+{"id": 45, "label": "false", "justification": "The verb 'project' is metaphorical in this context, meaning to display or exert influence, not to physically move 'power' in a direction."}
+{"id": 56, "label": "true", "justification": "The verb 'walk' in 'Walk him on a leash' directly causes the object 'him' to move, with 'on a leash' specifying the means/direction of movement—hence a literal caused-motion construction."}
+{"id": 635, "label": "false", "justification": "The verb 'concede' in this sentence is used in an abstract argumentative context and does not involve causing physical movement."}
+{"id": 199, "label": "false", "justification": "The verb 'succeed' relates to an abstract succession in office, not to a physical motion of the direct object."}
+{"id": 776, "label": "false", "justification": "Although 'ooze' suggests a type of flow, here it is figurative in describing personality, not literal physical motion."}
+{"id": 312, "label": "false", "justification": "The verb 'reason' is cognitive; the phrase 'through it' is metaphorical rather than indicating a literal spatial movement."}
+{"id": 501, "label": "true", "justification": "In 'Hang them from trees', the verb 'hang' clearly causes the objects 'them' to be moved into a suspended position via the trees, meeting the literal caused-motion criteria."}
+{"id": 192, "label": "false", "justification": "The verb 'intrigue' is used in an abstract sense and does not cause literal physical motion of the object 'me'."}
+{"id": 793, "label": "false", "justification": "The verb 'bear' in the context of 'bear children' is biological and not about causing physical motion in a spatial sense."}
+{"id": 395, "label": "false", "justification": "The verb 'revise' describes modifying a value and does not involve a literal act of moving 'it' to a new spatial location."}
+{"id": 310, "label": "false", "justification": "Even though the phrase 'into positions' might suggest movement, 'reason themselves into positions' uses 'reason' metaphorically to mean arriving at conclusions, not actual physical movement."}
+{"id": 542, "label": "false", "justification": "While 'ship' can involve physical transportation, in 'ship it on time' the prepositional phrase 'on time' serves as a temporal modifier, not specifying a spatial direction of movement."}
+{"id": 648, "label": "false", "justification": "The verb 'dispatch' here is used in the sense of sending away, but the prepositional phrase 'from a distance' indicates a point of origin rather than specifying a spatial path for a caused motion."}
+{"id": 251, "label": "false", "justification": "The verb 'believe' is about cognitive trust and does not describe causing physical movement of the object."}
+{"id": 576, "label": "false", "justification": "Although 'bow' typically involves a lowering motion, in the phrase 'bow our heads at this time' the prepositional phrase is temporal ('at this time') not spatial, so it does not fulfill the criteria for a caused-motion construction."}
+{"id": 485, "label": "false", "justification": "The verb 'debate' is abstract and does not imply that the object 'this' is being physically moved; the prepositional phrase 'in the thread' indicates location of discussion."}
+{"id": 795, "label": "false", "justification": "The verb 'run' here means to operate, and 'on low setting' specifies a mode of operation rather than a spatial direction of movement."}
+{"id": 443, "label": "false", "justification": "Although 'rotate' involves movement, in this context of rotating players through positions it is used metaphorically (as in field positions), not describing a literal spatial displacement via a prepositional phrase."}
+{"id": 467, "label": "false", "justification": "The sentence contains 'convict' and 'lock them away', which are legal terms for sentencing rather than instructions to cause physical motion along a spatial path."}
+{"id": 49, "label": "false", "justification": "The verb 'license' is used in an administrative or figurative sense and does not result in the object 'it' moving through space."}
+{"id": 147, "label": "false", "justification": "The verb 'grow' does not involve causing the object to move from one place to another; it refers to cultivation at a location."}
+{"id": 457, "label": "false", "justification": "The phrase 'rattled them off the top of my head' is idiomatic, meaning to list rapidly, not to physically move the objects."}
+{"id": 472, "label": "false", "justification": "The verb 'return' here is used with 'on time' as a temporal reference, which does not denote a literal spatial movement."}
+{"id": 106, "label": "false", "justification": "Although the structure 'danced his way into her heart' suggests movement, it is used metaphorically to describe winning affection rather than literal physical movement."}
+{"id": 430, "label": "true", "justification": "The verb 'swirl' causes the direct object 'brush' to move, and 'on top of the puck' specifies the spatial setting for this physical movement, fulfilling the caused-motion construction."}
+{"id": 377, "label": "false", "justification": "The verb 'collapse' used here refers to a transition in quantum state rather than causing a physical spatial movement of an object."}
+{"id": 548, "label": "false", "justification": "The verb 'taste' is sensory and does not involve moving the object 'salt' through space as a result of an agent's action."}
+{"id": 688, "label": "false", "justification": "The verb 'subject' in this context means to impose, but the phrase 'under the same rules' sets a metaphorical framework rather than causing physical motion."}
+{"id": 335, "label": "false", "justification": "The verb 'decline' denotes refusal and does not cause the direct object 'service' to move in any literal spatial manner."}
+```

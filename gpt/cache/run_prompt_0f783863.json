@@ -1,0 +1,4 @@
+0.00032527500000000003
+```jsonl
+{"id": 329, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "This is a negative example because 'goal' is not a physical location, but rather an abstract concept that does not involve literal movement towards it.", "label": false}
+```

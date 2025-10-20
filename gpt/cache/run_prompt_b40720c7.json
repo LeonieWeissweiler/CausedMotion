@@ -1,0 +1,5 @@
+0.0031575500000000003
+0.006315100000000001
+```
+{"id": 255, "sentence": "He escalates that to extreme levels .", "reason": "This sentence uses 'escalates' in a metaphorical sense to indicate an increase in intensity or degree, not a literal physical movement of an object. The direct object 'that' is not being moved through a location in physical space, so it is not a caused-motion construction.", "label": "false"}
+```

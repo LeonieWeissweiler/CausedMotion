@@ -1,0 +1,5 @@
+0.00032707499999999997
+0.0006541499999999999
+```jsonl
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a negative example because 'title' refers to an achievement or state, not a physical destination to which 'we' can be moved.", "label": "false"}
+```

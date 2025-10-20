@@ -1,0 +1,5 @@
+0.0032901000000000002
+0.0065802000000000005
+```
+{"id": 263, "sentence": "Because JDS would try to box him to death .", "reason": "This is not a literal caused-motion instance because 'to death' is a state of being rather than a physical location indicating movement. The construction is metaphorical, similar to 'nibble you to death', and does not involve an actual spatial movement.", "label": "false"}
+```

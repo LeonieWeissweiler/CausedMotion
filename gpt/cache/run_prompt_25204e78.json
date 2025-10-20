@@ -1,0 +1,4 @@
+0.0003273
+```jsonl
+{"id": 189, "sentence": "I can crumble it to dust with my fingers .", "reason": "This is a negative example because crumbling it to dust implies a change of state rather than moving to a physical location; the object (it) is not moving but is being reduced in form.", "label": "false"}
+```

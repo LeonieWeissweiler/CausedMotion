@@ -1,0 +1,5 @@
+0.0034386000000000004
+0.006877200000000001
+```json
+{"id": 385, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "This is a positive example because Jamal Crawford's action of dribbling causes the ball to physically move, and the prepositional phrase 'through the legs of Nando De Colo' indicates the direction of that movement.", "label": "true"}
+```

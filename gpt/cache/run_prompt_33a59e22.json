@@ -1,0 +1,5 @@
+0.00329945
+0.0065989
+```json
+{"id": 436, "sentence": "Did you tether it to the ground ?", "reason": "This sentence qualifies as a caused-motion construction because the verb 'tether' implies that the agent initiates an action that causes the object to be attached or moved to the ground, fulfilling the criteria of an agent causing an object to move in the direction specified by the prepositional phrase.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.0003045
+```jsonl
+{"id": 225, "sentence": "It 's a shame no one let the Vietnamese guerrillas know how useless their rifles were even when they should have already known from all the helicopters raining bullets at them or the jets making explosive and napalm runs .", "reason": "This is a negative example because the bullets are described as raining towards the guerrillas, but no actual movement of a physical object is initiated by the subject; it's a description of the situation, not a caused motion.", "label": false}
+```

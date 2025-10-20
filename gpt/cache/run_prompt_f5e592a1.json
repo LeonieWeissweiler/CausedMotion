@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 428, "sentence": "I wired it to you .", "reason": "This is a negative example because the sentence implies a connection or transfer of something (like an electric wire or communication), but it does not indicate that 'it' is physically moving to 'you' in a literal sense. The action does not represent a caused-motion construction.", "label": false}
+```

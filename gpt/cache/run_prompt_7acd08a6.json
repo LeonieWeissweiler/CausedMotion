@@ -1,0 +1,4 @@
+0.00030434999999999994
+```jsonl
+{"id": 474, "sentence": "Thanks , the way I envisioned it , the crew made a hasty plan to fake the alien invasion , two of the Russian crew caught on and tried to warn Russia , and the remaining crew jettisoned them out of an airlock .", "reason": "This is a positive example because the act of jettisoning refers to the crew causing the Russian crew members to move out of the airlock, indicating literal motion.", "label": true}
+```

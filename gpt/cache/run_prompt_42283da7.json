@@ -1,0 +1,4 @@
+0.0003465
+```jsonl
+{"id": 500, "sentence": "it happened to my dog at the dog park , she was running around with a bull terrier and when he playfully nipped her near the neck , his canines got stuck to the snap .", "reason": "This is a negative example because while the verb 'nip' suggests potential movement, the context indicates that it describes a biting action rather than causing the direct object 'she' to move towards a specific location. The use of 'near' indicates proximity rather than a directional movement, so there is no literal caused motion occurring.", "label": "false"}
+```

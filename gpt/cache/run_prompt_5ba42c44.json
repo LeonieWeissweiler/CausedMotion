@@ -1,0 +1,54 @@
+0.024028950000000004
+0.04805790000000001
+```
+{"id": 175, "label": "true", "reason": "The professor’s act of chugging causes the beverage (it) to move down someone's throat, a literal, directed movement."}
+{"id": 473, "label": "false", "reason": "The prepositional phrase 'within a minute or two' indicates a time span rather than a spatial destination for a moving object."}
+{"id": 427, "label": "true", "reason": "He ‘squares himself’ in front of the speaker, meaning he deliberately positions his body (himself) into a new spatial location."}
+{"id": 441, "label": "true", "reason": "Wiring something into a car implies physically routing or installing it into the car, thereby moving it from one state to another."}
+{"id": 434, "label": "false", "reason": "‘Premising the question on an assumption’ is a figurative structuring of an argument, not a literal movement of an object."}
+{"id": 179, "label": "false", "reason": "Using 'prejudice' here relates to influencing opinions, not causing any literal movement of a physical object."}
+{"id": 50, "label": "false", "reason": "Bubbling 'up the corp ladders' is a metaphorical way to describe promotion and not an instance of causing literal motion."}
+{"id": 341, "label": "false", "reason": "Indulging someone in a fantasy is a figurative expression and does not involve physically moving an object to a location."}
+{"id": 213, "label": "true", "reason": "Abducting her from her home implies a forcible, literal removal from one location to another."}
+{"id": 156, "label": "true", "reason": "Leaping himself off a cliff clearly involves causing his own body to move from one spatial point to another."}
+{"id": 324, "label": "true", "reason": "The phone vibrating 'itself off the stand' shows a self-induced movement from the stand, even though the agent is inanimate."}
+{"id": 253, "label": "true", "reason": "Contaminating the carcinogen into water supplies implies transferring the substance into the supplies in a spatially directed manner."}
+{"id": 227, "label": "true", "reason": "Raining radioactive debris over an area depicts the explosion causing debris to move through space."}
+{"id": 131, "label": "false", "reason": "Although 'shudders itself to death' describes movement, 'to death' indicates a change of state rather than a spatial destination."}
+{"id": 120, "label": "false", "reason": "Glowing orange in the dark describes an emission of light and color, not a movement of the object 'orange' to a spatial location."}
+{"id": 4, "label": "false", "reason": "Staring someone 'into the eye' is an idiomatic expression for intense looking rather than causing their movement."}
+{"id": 342, "label": "false", "reason": "Immortalizing someone in song is a metaphor for memorialization, not a literal spatial relocation."}
+{"id": 444, "label": "true", "reason": "Wiring a plug onto something involves affixing or transferring the plug onto that target, satisfying the movement requirement."}
+{"id": 436, "label": "true", "reason": "Tethering something to the ground physically attaches it, causing the object to be located in a new position relative to the ground."}
+{"id": 410, "label": "true", "reason": "Spiraling sauce on top denotes a literal movement of the sauce onto another surface."}
+{"id": 333, "label": "false", "reason": "Generalizing 'it' to everyone is a figurative usage and does not involve a physical movement of the object."}
+{"id": 96, "label": "true", "reason": "Marching someone to the principal's office clearly involves moving that person from one location to another."}
+{"id": 147, "label": "false", "reason": "Using 'within 15 minutes' expresses a time frame rather than a spatial destination, so no literal movement is indicated."}
+{"id": 217, "label": "true", "reason": "Abducting children to another country involves physically moving them from one geographic location to another."}
+{"id": 230, "label": "true", "reason": "Raining bullets towards the enemy describes a literal directional movement of the bullets in space."}
+{"id": 263, "label": "false", "reason": "Boxing someone 'to death' uses 'to death' as a state change rather than indicating an actual destination or movement."}
+{"id": 196, "label": "true", "reason": "Dotting makeup under the eyes or on the cheekbones involves transferring the makeup from one place (e.g., a brush) onto a specific location on the face."}
+{"id": 393, "label": "true", "reason": "Dribbling piss on the bathroom floor explicitly involves causing the liquid to move onto the floor."}
+{"id": 336, "label": "false", "reason": "Exaggerating something 'in my head' is a figurative, mental activity and does not describe physical movement."}
+{"id": 240, "label": "true", "reason": "Stalling the plane onto the ground implies causing the plane to move downward toward the ground, a literal spatial movement."}
+{"id": 439, "label": "true", "reason": "Wiring something 'to you' indicates attaching or connecting it to you, which involves a movement or repositioning of the object."}
+{"id": 11, "label": "false", "reason": "Pitching someone 'into depression' is a metaphorical expression for an emotional state, not a literal spatial motion."}
+{"id": 6, "label": "true", "reason": "Pitching them in the trash means throwing them into the trash, which is a literal physical movement."}
+{"id": 398, "label": "true", "reason": "Dribbling the ball towards the basket is a clear example of causing an object (the ball) to move in a specified spatial direction."}
+{"id": 254, "label": "false", "reason": "Contaminating the food 'at the Halloween party' uses a location that describes where the event occurs rather than indicating a movement of the food."}
+{"id": 293, "label": "false", "reason": "Hassling someone 'down the boardwalk' is used in a colloquial sense to describe bothering someone; it does not clearly indicate causing physical displacement."}
+{"id": 100, "label": "false", "reason": "Marching the streets in protest describes the people moving through the streets, but here the direct object ‘streets’ is stationary, so it is not a caused-motion construction."}
+{"id": 347, "label": "true", "reason": "Centering the contact lens 'into position' indicates the lens is being moved into its proper spatial location."}
+{"id": 399, "label": "true", "reason": "Drooling blood on the shirt causes the blood to move from the mouth onto the shirt, a literal physical displacement."}
+{"id": 322, "label": "false", "reason": "Vibrating 'them into submission' uses 'into submission' to indicate a metaphorical state rather than a physical destination."}
+{"id": 297, "label": "false", "reason": "Tending crops in their fields is about caring for or managing plants, not causing them to move into a new location."}
+{"id": 26, "label": "false", "reason": "Disappearing people at will is a figurative expression implying vanishing, not the movement of an object from one location to another by an agent."}
+{"id": 77, "label": "false", "reason": "Squatting 210 pounds refers to lifting weight as an exercise measure rather than physically moving the object (the pounds are not relocated to a new position)."}
+{"id": 363, "label": "false", "reason": "Pleading the fifth to questions is about invoking a legal right and does not involve any transfer or movement of the direct object."}
+{"id": 278, "label": "false", "reason": "Catering something to one's needs is a figurative use meaning to adapt or provide accordingly, not physically moving an object."}
+{"id": 215, "label": "false", "reason": "Although 'abduct' is a movement verb, here 'at gunpoint' describes the method rather than providing a spatial destination, so it is not used as a caused-motion construction."}
+{"id": 372, "label": "false", "reason": "Blasting a horn typically refers to emitting a loud sound rather than physically moving the horn towards someone."}
+{"id": 95, "label": "false", "reason": "Sleeping does not involve moving an object; 'up to 22 hours' simply indicates duration, and 'in a day' is a time context rather than a spatial location."}
+{"id": 198, "label": "true", "reason": "Dotting 'it' across the face implies applying (and hence moving) the substance over the surface of the face."}
+{"id": 209, "label": "false", "reason": "Captivating someone 'from the start' is figurative, and 'start' here refers to a temporal beginning, not a spatial destination."}
+```

@@ -1,0 +1,13 @@
+0.000498
+```jsonl
+{"id": 75, "sentence": "Tried to squat 100 kg in the gym without any help or spotter .", "reason": "This is a negative example because 'squat' in this context refers to the act of lifting weights without causing the weight to move to a different location; hence there is no literal movement involved.", "label": "false"}
+{"id": 471, "sentence": "Asriel blushes himself out of the room .", "reason": "This is a positive example because the act of blushing causes Asriel to move out of the room.", "label": "true"}
+{"id": 39, "sentence": "You should accustom yourself to it .", "reason": "This is a negative example because 'accustom' refers to becoming familiar with something; it does not involve physical movement to a specific location.", "label": "false"}
+{"id": 201, "sentence": "If all else fails they can fly her up and jettison her in the air just in case .", "reason": "This is a positive example because 'jettison' indicates that she is being moved into the air.", "label": "true"}
+{"id": 447, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a negative example because 'trickle' refers to a gradual flow of information rather than a physical movement of the information to a location.", "label": "false"}
+{"id": 262, "sentence": "They will box it inside another box usually .", "reason": "This is a positive example because 'box' indicates that the direct object is being moved into another box, thereby creating a physical motion.", "label": "true"}
+{"id": 318, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "This is a negative example because 'vibrate' refers to shaking without moving to a different physical location, lacking a directed motion.", "label": "false"}
+{"id": 187, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because 'crumble' while indicating breaking apart does not imply that the direct object (bacon) is moving to a different location; it describes a process of changing state rather than location.", "label": "false"}
+{"id": 178, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because 'occur' describes an event taking place rather than a physical movement of one object to another location.", "label": "false"}
+{"id": 228, "sentence": "Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss", "reason": "This is a positive example because 'rain' indicates that the acid is being moved down the throat, thus involving a literal motion.", "label": "true"}
+```

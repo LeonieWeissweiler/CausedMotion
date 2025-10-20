@@ -1,0 +1,5 @@
+0.00034402500000000003
+0.0006880500000000001
+```jsonl
+{"id": 454, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a negative example because 'shuddering myself out of my seat' implies a state of being startled rather than a physical movement from one location to another. The focus is on the reaction, not an actual motion of the object 'myself' to a different location.", "label": false}
+```

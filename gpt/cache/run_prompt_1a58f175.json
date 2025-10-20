@@ -1,0 +1,5 @@
+0.00033577499999999996
+0.0006715499999999999
+```jsonl
+{"id": 346, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because the verb 'partner' does not indicate that the subject (he) is causing the direct object (him) to move to or within a physical location (defense); rather, it describes a relationship or collaboration, not physical motion.", "label": "false"}
+```

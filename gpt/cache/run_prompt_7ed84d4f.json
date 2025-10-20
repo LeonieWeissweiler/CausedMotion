@@ -1,0 +1,4 @@
+4.35e-05
+```jsonl
+{"id": 359, "sentence": "I wept tears at the end", "reason": "The sentence describes the person's emotional expression (weeping) but does not imply any literal motion caused by an agent to an object. The tears are not being moved by an agent in a specified direction; rather, they are a result of the subject's emotional state.", "label": "false"}
+```

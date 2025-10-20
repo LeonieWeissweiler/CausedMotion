@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 470, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a positive example because the verb 'stomp' indicates that the football team is causing the dude to move (or fall) outside of the bar, reflecting a literal motion.", "label": true}
+```

@@ -1,0 +1,5 @@
+0.004831200000000001
+0.009662400000000002
+```
+{"id": 185, "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a positive example because the verb 'crumble' is used to cause the object to break apart and move into the bowl, fitting the caused-motion construction where an agent directs the movement of an object to a specified location.", "label": "true"}
+```

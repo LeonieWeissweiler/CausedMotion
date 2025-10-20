@@ -1,0 +1,4 @@
+0.0003396
+```jsonl
+{"id": 125, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...\"", "reason": "This is a negative example because 'wailing it on the guitar' refers to the act of playing and creating sound, but it does not involve the direct object 'it' moving to a physical location. The phrase does not describe a literal motion of 'it' in any direction.", "label": false}
+```

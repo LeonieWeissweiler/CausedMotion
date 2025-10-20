@@ -1,0 +1,5 @@
+0.00410355
+0.0082071
+```
+{"id": 457, "sentence": "I forage bagels out of the dumpster at Einstein 's on 1500 East.", "reason": "Foraging bagels out of a dumpster implies that the subject is causing the bagels to move from inside the dumpster to his possession.", "label": "true"}
+```

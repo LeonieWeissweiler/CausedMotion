@@ -1,0 +1,5 @@
+0.00032639999999999996
+0.0006527999999999999
+```jsonl
+{"id": 100, "sentence": "He has prioritised it over other things .", "reason": "This is a negative example because prioritizing something does not involve literal movement of the object, but rather a figurative placement of importance, which doesn't fit the criteria for caused-motion construction.", "label": "false"}
+```

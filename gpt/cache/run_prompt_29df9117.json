@@ -1,0 +1,5 @@
+0.0073320500000000005
+0.014664100000000001
+```json
+{"id": "160", "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "The sentence employs a construction where the subject uses the verb 'lounges' to position his own body (himself) onto the bed, thereby causing a literal movement into the location indicated by the prepositional phrase. This fits the criteria for a caused-motion construction.", "label": "true"}
+```

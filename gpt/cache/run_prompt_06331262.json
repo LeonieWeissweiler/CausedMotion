@@ -1,0 +1,5 @@
+0.00034342499999999996
+0.0006868499999999999
+```jsonl
+{"id": 70, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a negative example because 'oblivion' is not a physical location but a state of being, indicating a lack of a literal destination for the direct object. Therefore, while the verb suggests an action that could cause movement, it does not qualify as caused-motion construction according to the definition provided.", "label": "false"}
+```

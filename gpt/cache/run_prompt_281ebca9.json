@@ -1,0 +1,5 @@
+0.00033059999999999996
+0.0006611999999999999
+```jsonl
+{"id": 110, "sentence": "Try dangling it on a string inside the PC case .", "reason": "This is a negative example because while 'dangling' suggests a position, it does not indicate that 'it' is moving toward a specific location; the direct object is suspended rather than being caused to move in the direction of the string.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.004145899999999999
+0.008291799999999998
+```
+{"id": 124, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This sentence describes an agent causing themselves to move from the toilet, with a literal physical movement implied by 'off the toilet'. Although the verb 'shudder' is less common in such constructions, here it conveys a physical displacement similar to other positive examples.", "label": "true"}
+```

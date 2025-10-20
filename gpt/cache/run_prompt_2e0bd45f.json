@@ -1,0 +1,4 @@
+0.00032512499999999995
+```jsonl
+{"id": 308, "sentence": "They coded them into the game .", "reason": "This is a negative example because coding them into the game refers to integrating or incorporating them in a non-literal sense, not causing them to physically move to a location.", "label": "false"}
+```

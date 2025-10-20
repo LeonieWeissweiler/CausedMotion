@@ -1,0 +1,5 @@
+0.00033555
+0.0006711
+```jsonl
+{"id": 470, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This is a negative example because while the subject is moving, the direct object 'myself' does not refer to a separate entity moving to a location; rather, it's about leaving the bed, which doesn't denote physical motion towards a destination in the same way as the caused-motion construction requires.", "label": "false"}
+```

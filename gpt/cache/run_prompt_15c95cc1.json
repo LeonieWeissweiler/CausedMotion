@@ -1,0 +1,4 @@
+0.00034064999999999996
+```jsonl
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a positive example because the verb 'abduct' implies that people are being caused to move or taken from one place to another, although the preposition 'near' indicates proximity rather than direction. However, the context also includes 'brought them over to mexico', which shows the actual movement towards a specified destination, supporting the caused-motion construction.", "label": "true"}
+```

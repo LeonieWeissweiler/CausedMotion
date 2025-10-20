@@ -1,0 +1,4 @@
+0.0002892
+```jsonl
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'grounding' something in reality refers to establishing a connection or justification rather than causing it to move to a physical location. No literal motion is involved.", "label": "false"}
+```

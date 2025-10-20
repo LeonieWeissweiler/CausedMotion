@@ -1,0 +1,4 @@
+0.000328875
+```jsonl
+{"id": 258, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because 'in your state' does not indicate a physical movement; it refers to a qualification or capability rather than a literal or physical movement of the direct object 'you'.", "label": "false"}
+```

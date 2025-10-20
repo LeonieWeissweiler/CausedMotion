@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 285, "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes .", "reason": "This is a negative example because the logos are not moving onto the shirt; rather, they are being applied or sewn onto it, which does not imply physical motion in the direction specified.", "label": "false"}
+```

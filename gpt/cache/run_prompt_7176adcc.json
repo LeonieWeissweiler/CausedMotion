@@ -1,0 +1,5 @@
+0.000328725
+0.00065745
+```jsonl
+{"id": 290, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because 'constrain myself to a particular genre' does not involve physical movement; it refers to limiting oneself to a genre rather than moving to a location.", "label": "false"}
+```

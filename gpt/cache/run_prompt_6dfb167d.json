@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a negative example because even though the baseball is thrown, the action is directed 'at' the leg and does not denote motion into a destination; instead, it implies a direction towards a target, which is not a typical movement construct.", "label": false}
+```

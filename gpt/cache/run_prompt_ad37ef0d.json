@@ -1,0 +1,4 @@
+0.00029069999999999996
+```jsonl
+{"id": 239, "sentence": "It stalls you in mid air .", "reason": "This is a negative example because 'stalls you in mid air' describes a state of being rather than causing you to move to a specific destination. There is no actual motion occurring in the direction specified.", "label": "false"}
+```

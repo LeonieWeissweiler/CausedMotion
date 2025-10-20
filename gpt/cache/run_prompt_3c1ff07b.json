@@ -1,0 +1,5 @@
+0.003289
+0.006578
+```
+{"id": 258, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "The sentence uses 'certify' in a regulatory or official recognition context, not a physical movement. 'In your state' is referring to legal jurisdiction rather than a spatial destination causing movement, so the construction is not a caused-motion instance.", "label": "false"}
+```

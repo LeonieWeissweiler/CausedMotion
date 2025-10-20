@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 327, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example because 'in America' does not specify a direction or a location to which Christians are being moved; rather, it indicates where the persecution is occurring, which does not fit the definition of caused-motion construction.", "label": "false"}
+```

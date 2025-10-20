@@ -1,0 +1,5 @@
+0.004593600000000001
+0.009187200000000001
+```
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at.", "reason": "Although the verb 'dribble' involves moving the basketball by bouncing it, the prepositional phrase 'near a location' does not indicate a destination or a directional movement of the basketball. It merely establishes a spatial relation rather than depicting an agent-caused motion toward a specific target.", "label": "false"}
+```

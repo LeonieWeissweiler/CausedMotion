@@ -1,0 +1,5 @@
+0.00033735
+0.0006747
+```jsonl
+{"id": 419, "sentence": "From squaring the thing inside the brackets .", "reason": "This is a negative example because 'squaring' refers to changing the shape or form of the 'thing', which does not involve a literal movement to a destination specified by the prepositional phrase 'inside the brackets'. There is no agent causing the 'thing' to move into or out of the brackets; rather, it is an action of manipulation.", "label": "false"}
+```

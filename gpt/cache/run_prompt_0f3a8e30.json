@@ -1,0 +1,9 @@
+0.000433725
+0.00086745
+```jsonl
+{"id": 38, "sentence": "I dunno , I 'd certainly like to bewitch that cute girl from the office downstairs .", "reason": "This is a negative example because 'bewitching' does not imply any physical movement of the girl from the office; it refers to a magical influence, which does not involve literal motion.", "label": "false"}
+{"id": 392, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "This is a positive example because 'drool' is causing the liquid to move onto the keyboard, indicating a literal motion of the direct object.", "label": "true"}
+{"id": 69, "sentence": "Do not squat the bar off the ground .", "reason": "This is a positive example because 'squat' implies an action that causes the bar to move off the ground, indicating a literal motion.", "label": "true"}
+{"id": 106, "sentence": "This used to happen when I first got the tank and would prime the coils through the side - holes .", "reason": "This is a negative example because 'prime' does not indicate physical movement of the coils; it refers more to a preparation process rather than literal motion.", "label": "false"}
+{"id": 348, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because 'weep' suggests an emotional state with tears being expressed, and does not indicate the physical movement of the tears in a directional sense.", "label": "false"}
+```

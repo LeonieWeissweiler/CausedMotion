@@ -1,0 +1,5 @@
+0.0036943500000000003
+0.007388700000000001
+```
+{"id": "385", "sentence": "Does she burp him at night after nursing ?", "reason": "The sentence does not exhibit a literal caused-motion construction because the prepositional phrase 'at night' denotes time rather than a physical destination, and 'burp' here does not cause the object to move in space.", "label": "false"}
+```

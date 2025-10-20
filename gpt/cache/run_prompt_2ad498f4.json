@@ -1,0 +1,4 @@
+0.000337875
+```jsonl
+{"id": 191, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because while the crumbling occurs, the direct object 'them' is not moving under the tap; rather, it is being broken apart and does not indicate a motion in the literal sense. The phrase 'under the tap' does not denote a direction that necessitates movement.", "label": "false"}
+```

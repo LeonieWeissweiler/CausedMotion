@@ -1,0 +1,8 @@
+0.00037897500000000004
+```jsonl
+{"id": 352, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because 'elaborating' does not involve any physical motion of an object; it is discussing or explaining something rather than causing something to move.", "label": "false"}
+{"id": 501, "sentence": "Sharpen the handle , serrate the bowl on the edges .", "reason": "This is a negative example because 'serrate' refers to the act of cutting or shaping the bowl's edge, but it does not cause the bowl to physically move anywhere.", "label": "false"}
+{"id": 138, "sentence": "I nodded my face onto my keyboard .", "reason": "This is a positive example because the action of nodding caused the subject's face to physically move onto the keyboard, indicating literal motion.", "label": "true"}
+{"id": 416, "sentence": "It was 31 when I was chipping ice off my windshield this morning .", "reason": "This is a positive example because the action of chipping is causing the ice to move away from the windshield, which indicates literal motion.", "label": "true"}
+{"id": 236, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because 'profiling' refers to observing or categorizing individuals, not causing them to move to a specific location.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.0177625
+0.035525
+```jsonl
+{"id": 59, "reason": "This sentence describes a reaction, and no physical movement is caused. The way is a manner of reaction, not a physical object moving in a direction.", "label": false}
+{"id": 207, "reason": "Jettisoning her off the edge implies that her movement off the edge is caused by the malfunctioning weapon.", "label": true}
+{"id": 370, "reason": "Blasting it into space causes the object to physically move into space.", "label": true}
+{"id": 180, "reason": "Germinating seeds in a moist paper towel doesn't describe causing physical motion of the seeds into the towel. The seeds are already in the towel.", "label": false}
+{"id": 218, "reason": "Abducting kids into an army involves causing their physical movement into the army.", "label": true}
+{"id": 93, "reason": "Flushing it within a day does not involve causing an object to move into a specific direction or location; instead, within a day refers to time, not motion.", "label": false}
+{"id": 155, "reason": "Leaping 4 feet into the air causes Jordan's physical motion into the air.", "label": true}
+{"id": 426, "reason": "Squaring the ball into the box implies physical movement of the ball into the box.", "label": true}
+{"id": 74, "reason": "Garnishing wages from a current job does not describe physical movement but rather a financial process.", "label": false}
+{"id": 277, "reason": "Blooming it in water does not describe causing physical motion; the object is not being moved into water but undergoing a process in water.", "label": false}
+{"id": 170, "reason": "Chugging a beer in seconds describes the manner or duration of drinking, but no physical movement into a location is involved.", "label": false}
+{"id": 397, "reason": "Dribbling a basketball near a location describes moving the basketball, but the preposition 'near' does not specify a motion into or out of a direct location.", "label": false}
+{"id": 385, "reason": "Burping him at night does not involve any physical movement of the direct object (him) into or out of a location.", "label": false}
+{"id": 154, "reason": "Blushing a small smile on a face describes an expression or state, not a literal movement of a physical object to a location.", "label": false}
+{"id": 292, "reason": "Hassling a kid outside the school describes harassing behavior, not physical motion.", "label": false}
+{"id": 245, "reason": "Clubbing them into submission implies a figurative state of submission, not a literal physical location.", "label": false}
+{"id": 303, "reason": "Hypothesizing an increase in bicycles does not involve causing physical motion.", "label": false}
+{"id": 247, "reason": "Clubbing her across the face with a fist describes the action of hitting rather than an object being caused to move across a physical space.", "label": false}
+{"id": 92, "reason": "Flushing the toilet on an airplane involves a fixed toilet within a location, and no motion of an object into or out of a location occurs.", "label": false}
+{"id": 190, "reason": "Crumbling the hash onto the tobacco describes causing motion of the hash onto the tobacco.", "label": true}
+{"id": 132, "reason": "Shuddering herself into a frenzy describes a figurative state of frenzy, not a physical location.", "label": false}
+{"id": 417, "reason": "Chipping a tooth on a urinal involves breaking and not causing motion of the tooth.", "label": false}
+{"id": 37, "reason": "Bewitching audiences in an era describes a figurative effect, not a literal motion.", "label": false}
+{"id": 68, "reason": "Rotting the enamel off the teeth describes the degradation of enamel as it ceases to remain on the surface of the teeth, involving physical motion of the enamel off the teeth.", "label": true}
+{"id": 353, "reason": "Auditioning them in person describes a setting for an audition and no physical motion involved.", "label": false}
+{"id": 7, "reason": "Pitching it on the ground explicitly describes physical motion of the object (it) onto the ground.", "label": true}
+{"id": 94, "reason": "Flushing the fire hydrants near your house does not involve physical motion of an object into or out of a location.", "label": false}
+{"id": 467, "reason": "Shuddering herself out of her seat implies that her shuddering caused her to physically move out of the seat.", "label": true}
+{"id": 280, "reason": "Rusting it from the inside out describes a change of state and not physical motion.", "label": false}
+{"id": 481, "reason": "Vibrating itself out of place describes physical motion caused, leading it out of its original position.", "label": true}
+{"id": 237, "reason": "Reverting it to the original state involves changing its state, not physical motion.", "label": false}
+{"id": 409, "reason": "Spiraling us into debt describes a figurative motion into a financial state, not a physical movement.", "label": false}
+{"id": 41, "reason": "Chatting themselves into the operations area does not involve physical motion but rather a figurative entry into a situation.", "label": false}
+{"id": 212, "reason": "Fining you on the spot is a financial penalty and does not involve motion into or out of a physical location.", "label": false}
+{"id": 225, "reason": "Raining bullets at them implies that bullets are physically moving toward 'them'.", "label": true}
+{"id": 396, "reason": "Dribbling the basketball through the legs describes the motion of the basketball through Nando De Colo's legs.", "label": true}
+{"id": 21, "reason": "Appealing it to the court describes a legal process and not physical motion.", "label": false}
+{"id": 394, "reason": "Dribbling the ball in basketball refers to the movement of the ball, but the preposition 'in' does not specify a directional motion to a location.", "label": false}
+{"id": 334, "reason": "Waning myself off medication is a figurative expression and does not describe physical movement.", "label": false}
+{"id": 45, "reason": "Bubbling it in place does not describe any directional physical motion to a place.", "label": false}
+{"id": 88, "reason": "Flushing the toilet in public restrooms does not describe the physical motion of an object into or out of a location.", "label": false}
+{"id": 153, "reason": "Blushing an even deeper red describes a change in color or state, not physical movement.", "label": false}
+{"id": 72, "reason": "Rotting the wood within the season describes degradation over time, not physical motion.", "label": false}
+{"id": 257, "reason": "Unleashing hell on them describes an act of aggression or violence rather than physical movement involving hell.", "label": false}
+{"id": 182, "reason": "Branching the story in different directions is figurative and not a description of literal motion of a story.", "label": false}
+{"id": 89, "reason": "Flushing toxins from the body describes the physical motion of toxins moving from the body.", "label": true}
+{"id": 455, "reason": "Budding crates out of the way describes causing physical movement of the crates out of their current position.", "label": true}
+{"id": 53, "reason": "Foraging apples from an orchard involves physically taking the apples from the location.", "label": true}
+{"id": 313, "reason": "Shocking everyone in the room describes an emotional state and not a physical movement.", "label": false}
+{"id": 464, "reason": "Flushing water out to sea describes causing physical motion of the water out to the sea.", "label": true}
+```

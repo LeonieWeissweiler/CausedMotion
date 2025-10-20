@@ -1,0 +1,8 @@
+0.00040425
+```jsonl
+{"id": 127, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because wailing is an expression of sound and does not involve physical motion of 'it' in the direction specified by 'to everyone else'.", "label": false}
+{"id": 160, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "This is a negative example because lounging is a static action where the subject positions themselves on the bed, but there is no actual motion of 'himself' involved.", "label": false}
+{"id": 238, "sentence": "I will defer that to someone else .", "reason": "This is a negative example because deferring does not involve the physical movement of 'that', it instead indicates a transfer of responsibility or decision without movement.", "label": false}
+{"id": 289, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because hassling refers to an action directed verbally or mentally rather than a physical motion that involves the direct object 'me' moving towards 'it'.", "label": false}
+{"id": 470, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a positive example because curb stomping clearly indicates that the action involves physically moving the 'dude' in a specified direction (outside of a bar), which fulfills the caused-motion construction.", "label": true}
+```

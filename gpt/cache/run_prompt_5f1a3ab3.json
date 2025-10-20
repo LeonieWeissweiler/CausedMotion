@@ -1,0 +1,5 @@
+0.00033629999999999993
+0.0006725999999999999
+```jsonl
+{"id": 123, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "This is a negative example because frenzy is a state of emotional agitation and not a physical location to which she is moving. The use of 'into' does not indicate a literal motion that fulfills the caused-motion construction requirement.", "label": "false"}
+```

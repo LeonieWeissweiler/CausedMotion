@@ -1,0 +1,4 @@
+0.00032962499999999995
+```jsonl
+{"id": 338, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example because the act of persecution does not indicate any physical movement of the direct object, 'Christians', to a different location; rather, it refers to an action against them without implying any literal motion.", "label": "false"}
+```

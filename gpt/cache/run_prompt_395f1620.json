@@ -1,0 +1,4 @@
+0.00032775
+```jsonl
+{"id": 264, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because 'format' is not a physical destination but rather a type or category, so the direct object 'it' is not moving in a literal sense towards a physical location.", "label": "false"}
+```

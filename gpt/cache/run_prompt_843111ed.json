@@ -1,0 +1,5 @@
+0.0003315
+0.000663
+```jsonl
+{"id": 486, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a positive example because the verb 'nip' indicates that the ball is being moved over the speaker, thus causing a literal motion in the direction specified.", "label": "true"}
+```

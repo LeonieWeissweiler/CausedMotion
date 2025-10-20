@@ -1,0 +1,5 @@
+0.000334425
+0.00066885
+```jsonl
+{"id": 118, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because while 'wailing it to everyone else' suggests communication, it does not indicate physical movement of 'it' to the prepositional object 'everyone'; it refers to expressing emotions rather than causing a physical action.", "label": "false"}
+```

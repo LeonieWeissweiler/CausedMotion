@@ -1,0 +1,4 @@
+0.000324975
+```jsonl
+{"id": 11, "sentence": "It has pitched me into this depression .", "reason": "This is a positive example because 'me' is being moved into a state described as 'depression', which signifies a change caused by the action of pitching.", "label": "true"}
+```

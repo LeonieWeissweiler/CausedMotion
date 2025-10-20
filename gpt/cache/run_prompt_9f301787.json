@@ -1,0 +1,8 @@
+0.00037860000000000004
+```jsonl
+{"id": 396, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "This is a positive example because the action of dribbling the ball involves the ball moving through the legs, which specifies a literal motion.", "label": "true"}
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because 'appeal' in this context is metaphorical and does not involve any physical movement of the direct object.", "label": "false"}
+{"id": 394, "sentence": "You must dribble the ball in basketball", "reason": "This is a negative example because it describes the act of dribbling in the context of the game, but does not indicate actual movement to a destination.", "label": "false"}
+{"id": 334, "sentence": "I plan to stay on this diet for another year or two and then would like to wane myself off medication.", "reason": "This is a negative example because 'wane myself off medication' refers to a change in state rather than a physical motion towards a location.", "label": "false"}
+{"id": 45, "sentence": "Why would you bubble it in the first place?", "reason": "This is a negative example because 'bubble' does not imply any movement of the direct object towards a specific destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00034297500000000003
+0.0006859500000000001
+```jsonl
+{"id": 283, "sentence": "On the other hand I think Tripollette is just a terrible ref and always manages to botch calls in the games he is working.", "reason": "This is a negative example because 'botch calls' refers to making mistakes while officiating games, but it doesn't involve any literal movement of the calls themselves in the direction specified by the prepositional phrase. The calls are not being moved into the games; rather, it's an action related to officiating that does not imply physical motion.", "label": "false"}
+```

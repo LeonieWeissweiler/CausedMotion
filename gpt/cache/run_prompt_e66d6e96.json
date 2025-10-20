@@ -1,0 +1,54 @@
+0.022215050000000004
+0.04443010000000001
+```
+{"id": 1292, "label": "false", "reason": "The verb 'slate' here refers to criticizing, not causing any physical movement of 'people' from England."}
+{"id": 3297, "label": "false", "reason": "Although 'paddle' can imply movement, 'paddling kids at school' does not indicate an agent causing the kids to move in the direction of 'school'."}
+{"id": 131, "label": "false", "reason": "The use of 'situated' describes positioning of 'her hands' rather than an agent causing them to move to that location."}
+{"id": 3366, "label": "false", "reason": "The verb 'bask' generally means to lie or relax in warmth and does not indicate causing motion of the object into boiling oil."}
+{"id": 938, "label": "false", "reason": "The expression 'hydrate the fuck out of yourself' is an idiomatic, non-literal use that does not involve causing physical movement."}
+{"id": 229, "label": "false", "reason": "The verb 'warp' here indicates a change of shape or form, not the literal movement of an object toward a destination."}
+{"id": 3178, "label": "false", "reason": "Using 'subsiding' does not involve an agent forcing an object to relocate over a physical space."}
+{"id": 3147, "label": "false", "reason": "The phrase 'excel you onto the path' uses 'excel' in a figurative sense, not in the literal sense of inducing physical motion."}
+{"id": 3452, "label": "false", "reason": "Even though the cat 'meows his way through the house', this describes the cat moving by itself rather than an agent causing an object’s motion along a direction."}
+{"id": 1328, "label": "false", "reason": "The phrase 'grieved it on its way' does not indicate an agent causing the object 'it' to move in a literal, directional sense."}
+{"id": 2804, "label": "true", "reason": "The command 'flop it on the table' instructs an agent to cause the object 'it' to move to the table, matching the caused-motion construction."}
+{"id": 899, "label": "false", "reason": "Daydreaming scenes is an imaginative process and does not involve causing physical movement of the 'scene'."}
+{"id": 2281, "label": "false", "reason": "The construction 'debilitating them down the line' is metaphorical and does not depict a literal physical motion of the object."}
+{"id": 2818, "label": "false", "reason": "Here 'slack it at Wal-Mart' is idiomatic and does not indicate the agent causing the object to move to Wal-Mart."}
+{"id": 2621, "label": "false", "reason": "Although the phrase includes a directional element 'on the way', 'loot everything' does not describe an agent causing an object's physical movement."}
+{"id": 3790, "label": "false", "reason": "The phrase 'encase it outside of the body' describes a process of surrounding or enclosing rather than causing motion in a literal spatial direction."}
+{"id": 1105, "label": "false", "reason": "The idiom 'wring money out of it' is metaphorical extraction and not an instance of literal physical motion."}
+{"id": 1554, "label": "false", "reason": "While 'demolished him on the ground' might imply physical impact, it does not clearly indicate an agent causing a directed physical movement of him."}
+{"id": 1893, "label": "false", "reason": "The use of 'industrialized it on a scale' is figurative and does not involve the literal motion of the direct object."}
+{"id": 669, "label": "false", "reason": "The phrase 'mature you at an exponential rate' denotes a figurative transformation, not the physical movement of 'you' in a given direction."}
+{"id": 1002, "label": "false", "reason": "Despite the dynamic verb 'roiling', the sentence describes disturbances in regimes rather than an agent causing literal directional motion."}
+{"id": 2986, "label": "false", "reason": "The verb 'sanction' here does not imply causing an object to move; it refers to approving or permitting."}
+{"id": 2187, "label": "false", "reason": "The sentence is about the presence of felting needles and does not involve an agent causing their movement."}
+{"id": 700, "label": "false", "reason": "While 'bolting it in place' might imply fastening, it does not clearly indicate the agent causing a directed movement of the object through space."}
+{"id": 2600, "label": "false", "reason": "The verb 'crowned' is used in a ceremonial sense rather than as an instruction to cause physical movement."}
+{"id": 2495, "label": "false", "reason": "Patenting something within a time frame involves legal action rather than causing physical motion in a spatial direction."}
+{"id": 292, "label": "false", "reason": "The use of 'reconvened' in 'reconvened Madoka to people' refers to assembly rather than causing physical displacement."}
+{"id": 2654, "label": "false", "reason": "The expression 'hogtie themselves out of a good player/pick' is figurative and does not illustrate an agent causing a directed physical movement."}
+{"id": 2799, "label": "false", "reason": "'Re-aggravate it from time to time' describes a recurring condition and does not involve causing physical movement."}
+{"id": 3836, "label": "false", "reason": "Although 'expulse' can involve ejecting, the provided prepositional phrase 'at a high velocity' describes speed rather than a directed spatial destination."}
+{"id": 2874, "label": "false", "reason": "The phrase 'squirrel herself under the covers' shows self-directed movement, not an instance where an agent causes an object to move along a specified direction."}
+{"id": 1093, "label": "false", "reason": "The verb 'predominate' describes prevalence and does not involve any physical motion of 'theology'."}
+{"id": 2745, "label": "false", "reason": "To 'patronize you through me' is used figuratively and does not involve the literal movement of 'you' in a spatial direction."}
+{"id": 858, "label": "false", "reason": "While 'smudge it into my lash line' involves application, it does not entail the kind of physical relocation of an object required by the caused-motion construction."}
+{"id": 1455, "label": "false", "reason": "The verb 'prosper' in 'prosper their endeavors to our country' is figurative, referring to success, not physical movement."}
+{"id": 1516, "label": "false", "reason": "The phrase 'appall the shit out of reddit' is idiomatic and does not indicate an agent causing a physical displacement."}
+{"id": 666, "label": "false", "reason": "The sentence 'The show matured me in some way' uses 'mature' in a figurative sense without any physical movement."}
+{"id": 1494, "label": "false", "reason": "The use of 'charted keys to guitar' is abstract and does not involve the act of causing physical motion."}
+{"id": 3416, "label": "false", "reason": "The verb 'glean' pertains to gathering information rather than causing an object to move through space."}
+{"id": 2603, "label": "false", "reason": "The phrase 'crowning Clinton from day one' is metaphorical and does not involve the literal relocation of the direct object."}
+{"id": 1857, "label": "false", "reason": "The expression 'pissed themselves over it' is about a bodily function and does not illustrate an agent causing literal movement."}
+{"id": 3988, "label": "false", "reason": "The verb 'bond' here describes forming an association rather than causing physical movement."}
+{"id": 3980, "label": "false", "reason": "The term 'crossbreed' refers to genetic mixing and does not denote an agent causing an object to move to a specific location."}
+{"id": 413, "label": "false", "reason": "The process of 'steeping it in water' is one of soaking, not a caused-motion event where an agent directs movement."}
+{"id": 3549, "label": "false", "reason": "The phrase 'revolt me to the core' is an expression of emotional impact rather than indicating physical movement."}
+{"id": 953, "label": "false", "reason": "Although 'skittling him to death' might suggest an action, it does not clearly specify an agent causing him to move in a literal spatial direction."}
+{"id": 3503, "label": "false", "reason": "The verb 'fuss' in this context is used in a non-literal way and does not involve causing physical movement."}
+{"id": 326, "label": "false", "reason": "While 'circulate it on the internet' implies movement in an abstract sense, it does not meet the criteria of causing literal physical motion in a specified direction."}
+{"id": 1185, "label": "false", "reason": "The phrase 'handcraft behavior into a few desirable patterns' is metaphorical and does not involve physical movement."}
+{"id": 3166, "label": "false", "reason": "The verb 'transact' here refers to financial exchanges and lacks any literal connotation of moving an object physically."}
+```

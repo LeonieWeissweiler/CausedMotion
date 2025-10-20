@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 215, "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "This is a positive example because the act of abduction involves moving her away from her original location or situation, fulfilling the caused-motion construction.", "label": "true"}
+```

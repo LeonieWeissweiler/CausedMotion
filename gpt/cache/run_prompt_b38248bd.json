@@ -1,0 +1,5 @@
+0.000335475
+0.00067095
+```jsonl
+{"id": 68, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because 'squat' does not cause the pounds to move; rather, it describes the act of lifting a weight while stationary or in a specific position. The preposition 'at' specifies the location (gym) but does not indicate any movement of the direct object 'pounds'.", "label": "false"}
+```

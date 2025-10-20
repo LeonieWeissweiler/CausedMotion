@@ -1,0 +1,4 @@
+0.0003294
+```jsonl
+{"id": 213, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a positive example because the verb 'abduct' implies that she was caused to move away from her home to an unknown location, fulfilling the requirements of a caused-motion construction.", "label": true}
+```

@@ -1,0 +1,4 @@
+0.0003336
+```jsonl
+{"id": 106, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers .", "reason": "This is a negative example because while 'stumble' implies movement, 'interaction' is not a physical location but rather an abstract concept, so 'yourself' is not being physically moved into anything.", "label": "false"}
+```

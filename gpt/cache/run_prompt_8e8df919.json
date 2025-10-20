@@ -1,0 +1,5 @@
+0.00353155
+0.0070631
+```
+{"id": 496, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because 'to death' does not denote a literal spatial destination; it describes the ultimate outcome rather than the physical movement of the direct object.", "label": "false"}
+```

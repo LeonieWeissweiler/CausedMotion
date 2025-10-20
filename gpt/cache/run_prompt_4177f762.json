@@ -1,0 +1,4 @@
+0.00029812499999999994
+```jsonl
+{"id": 355, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This is a positive example because the verb 'struggle' indicates that the subject is causing 'him' (the jogger) to move down to the ground.", "label": "true"}
+```

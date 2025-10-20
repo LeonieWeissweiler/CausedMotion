@@ -1,0 +1,4 @@
+0.00032775
+```jsonl
+{"id": 64, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because tormenting does not involve physical movement of the direct object 'I', it refers to inflicting psychological distress, and 'in school' does not indicate a physical destination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 405, "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .", "reason": "This is a negative example because although the act of drooling is mentioned, the buckets are not moving anywhere; they are just the result of drooling.", "label": "false"}
+```

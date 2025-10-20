@@ -1,0 +1,54 @@
+0.027102900000000003
+0.054205800000000005
+```
+{"id": 300, "reason": "Calibrate here means adjusting settings rather than causing the picture to physically move to a destination.", "label": "false"}
+{"id": 124, "reason": "Having someone 'wail a baseball at your back/leg' is intended to imply that the baseball is being forcefully moved toward that location.", "label": "true"}
+{"id": 307, "reason": "Replicate means to copy or reproduce from scratch and does not involve physically moving the object.", "label": "false"}
+{"id": 42, "reason": "‘Chat the ears off’ is an idiomatic expression and does not describe literal physical displacement of ears.", "label": "false"}
+{"id": 60, "reason": "Reacting a molecule under basic conditions describes a chemical process rather than causing the molecule to move to a new location.", "label": "false"}
+{"id": 192, "reason": "‘Crumbling a brick at a time’ describes decay or disintegration rather than an agent deliberately moving a brick from one location to another.", "label": "false"}
+{"id": 432, "reason": "Factoring something into a decision is an abstract process and does not involve the physical movement of an object.", "label": "false"}
+{"id": 268, "reason": "‘Poop my pants over this’ is an idiom and does not describe a literal movement of an object from one place to another.", "label": "false"}
+{"id": 392, "reason": "Dribbling it into the net clearly involves causing the ball to move physically into the net.", "label": "true"}
+{"id": 386, "reason": "Burping alcohol into your mouth describes a literal physical movement where the alcohol is propelled into the mouth.", "label": "true"}
+{"id": 499, "reason": "Nipping the ball over the speaker implies that the ball is being caused to move past them, fitting the caused-motion construction.", "label": "true"}
+{"id": 369, "reason": "Blasting music in your ear does not cause the music to move as a physical object; it refers to playing it loudly.", "label": "false"}
+{"id": 497, "reason": "Nipping the fin off the betta describes a physical removal action where the fin is forced to separate from the fish.", "label": "true"}
+{"id": 251, "reason": "Specializing yourself in an area of law is an abstract concept and does not involve moving an object to a spatial destination.", "label": "false"}
+{"id": 113, "reason": "Crane his neck at the right angle involves physically moving the neck into a desired position.", "label": "true"}
+{"id": 19, "reason": "Embarking fixed units on ships indicates causing them to move onto a ship, fulfilling the criteria for caused-motion.", "label": "true"}
+{"id": 226, "reason": "Raining hell onto the enemy is a metaphorical expression rather than a description of a literal physical movement.", "label": "false"}
+{"id": 118, "reason": "Dangling it into her mouth involves physically moving the object from her fingers into her mouth.", "label": "true"}
+{"id": 474, "reason": "Jettisoning them out of an airlock describes causing an object (or group) to be forcibly expelled out of a defined location.", "label": "true"}
+{"id": 453, "reason": "Letting him 'wander his happy ass out of the trench' describes his self-movement, not a clear instance of an agent causing his motion.", "label": "false"}
+{"id": 291, "reason": "Hassling him off the ball implies that an agent is causing him to move away from the ball, fitting the caused-motion pattern.", "label": "true"}
+{"id": 428, "reason": "Squaring his shoulders to his target involves repositioning his body parts toward a specific location, a literal physical adjustment.", "label": "true"}
+{"id": 495, "reason": "Nipping the burning ash off the tip involves physically removing the ash from the cigarette tip.", "label": "true"}
+{"id": 380, "reason": "Hospitalizing themselves through drinking is a metaphor for an action leading to a state of being in hospital rather than physical movement into a location.", "label": "false"}
+{"id": 249, "reason": "Discriminating good from evil is an abstract judgment process and does not involve any literal physical movement.", "label": "false"}
+{"id": 448, "reason": "Trickling water down the wall involves water physically moving downward along the wall's surface.", "label": "true"}
+{"id": 437, "reason": "Sliding it into her own pocket clearly describes moving an object into a specific location.", "label": "true"}
+{"id": 27, "reason": "The government 'disappearing people off the streets' is a metaphorical usage implying making them vanish—not a case of directing physical motion from one location to another.", "label": "false"}
+{"id": 220, "reason": "Abducting humans through their bedroom windows describes kidnapping where the humans are physically moved through the window, making it a literal motion event.", "label": "true"}
+{"id": 361, "reason": "Weeping blood in Gethsemane indicates the shedding of blood in a location rather than the act of moving the blood to a new destination.", "label": "false"}
+{"id": 86, "reason": "Glancing oneself in the mirror does not involve causing a physical object to move to a new spatial location.", "label": "false"}
+{"id": 340, "reason": "Baptizing people into a church is a ritual act and metaphorically refers to initiation rather than physically moving people into the church.", "label": "false"}
+{"id": 103, "reason": "Marching them at gunpoint with the prepositional phrase 'at gunpoint' describes the manner of coercion, not a destination; the required structure for caused-motion is not met.", "label": "false"}
+{"id": 483, "reason": "Struggling oneself out of bed describes causing one's body to move from the bed, fulfilling the criteria for literal caused motion.", "label": "true"}
+{"id": 25, "reason": "Disappearing people 'on a regular basis' describes making people vanish (a state change), not causing them to move to a new physical location.", "label": "false"}
+{"id": 478, "reason": "Hassling you out of bed describes an agent causing you to physically be moved out of bed.", "label": "true"}
+{"id": 167, "reason": "Huddling oneself into a ball describes the physical act of curling up, where the body is moved into a compact position.", "label": "true"}
+{"id": 452, "reason": "Trickling blood onto the stone floor describes a literal physical movement of blood from the arm to the floor.", "label": "true"}
+{"id": 477, "reason": "Clubbing a bird out of the sky describes causing the bird to be moved or knocked out of its original location (the sky) by force.", "label": "true"}
+{"id": 461, "reason": "Rotting the flesh off of his bones describes decay and disintegration rather than the physical movement of flesh from the bones.", "label": "false"}
+{"id": 221, "reason": "Abducting humans through their bedroom windows entails physically moving them through the window, which fits the caused-motion pattern.", "label": "true"}
+{"id": 418, "reason": "Chipping it into the hole depicts the act of causing a ball to move into a specific target location.", "label": "true"}
+{"id": 105, "reason": "Stumbling oneself into bed describes causing one’s body to move into the location of the bed.", "label": "true"}
+{"id": 389, "reason": "Burping him over the shoulder, though a quirky usage, implies that the agent’s action causes him to move over the shoulder.", "label": "true"}
+{"id": 90, "reason": "Flushing them at home, in this context, refers to a process in plumbing and does not describe an agent causing an object to move to a new location.", "label": "false"}
+{"id": 454, "reason": "Telling someone to stay out of it is a directive to remain in place, not an instruction that causes movement toward a destination.", "label": "false"}
+{"id": 168, "reason": "Huddling oneself into a ball on the ground clearly involves moving one’s body into a compact form at a specific location.", "label": "true"}
+{"id": 479, "reason": "Hassling people outside of a shop simply describes an action occurring at a location rather than causing the people to be moved from one location to another.", "label": "false"}
+{"id": 351, "reason": "Ordaining women to the priesthood is a ceremonial and abstract act, not one in which the direct object is physically moved to a new place.", "label": "false"}
+{"id": 48, "reason": "Bubbling her from a distance in this context appears to be a protective mechanism rather than an action that causes her to physically move from one location to another.", "label": "false"}
+```

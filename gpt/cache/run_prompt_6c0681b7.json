@@ -1,0 +1,5 @@
+0.00032752500000000006
+0.0006550500000000001
+```jsonl
+{"id": 226, "sentence": "You should redline it in every gear .", "reason": "This is a negative example because the sentence describes adjusting the engine's performance in different gears, but does not imply that the direct object 'it' is moving to a physical location specified by 'gear'.", "label": "false"}
+```

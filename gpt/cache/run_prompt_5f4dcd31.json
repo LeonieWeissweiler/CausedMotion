@@ -1,0 +1,5 @@
+0.007400800000000001
+0.014801600000000002
+```
+{"id": "268", "sentence": "I would poop my pants over this ..", "reason": "This sentence does not depict the agent causing the direct object (pants) to move spatially into or over a location. Instead, it uses an idiomatic expression where the pants are not being physically moved. The action is hyperbolic and does not represent literal movement of the object, hence it is not a caused-motion construction.", "label": "false"}
+```

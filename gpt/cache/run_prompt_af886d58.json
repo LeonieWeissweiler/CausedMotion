@@ -1,0 +1,5 @@
+0.0031317000000000003
+0.0062634000000000006
+```
+{"id": "203", "sentence": "They fine you on the spot.", "reason": "This sentence is not a caused-motion construction because the verb 'fine' does not physically move the direct object. 'On the spot' describes where the action of fining occurs rather than a location to which 'you' is moved.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.000441375
+0.00088275
+```jsonl
+{"id": 139, "sentence": "Saige walked into the dining hall , stomping the snow off her boots as she took her jacket off and spotted him and smiled", "reason": "This is a positive example because the action of stomping is causing the snow to move off her boots.", "label": "true"}
+{"id": 141, "sentence": "I peer my head down the stairs and see the man .", "reason": "This is a negative example because peering does not involve physical movement of the head, but rather a direction of gaze.", "label": "false"}
+{"id": 326, "sentence": "We shall erect statues in your honor", "reason": "This is a negative example because erecting statues does not indicate motion of the statues to a location in your honor; it refers to the act of building or setting up, not causing them to move.", "label": "false"}
+{"id": 175, "sentence": "Just take aluminum foil and crumble it into a ball .", "reason": "This is a positive example because crumbling the aluminum foil involves the material being formed into a ball, indicating movement of the foil pieces into a new shape.", "label": "true"}
+{"id": 170, "sentence": "See this article   & gt ; In a 26 - page affidavit , Minton elaborated on his earlier testimony in the case , arguing that Tampa attorney Ken Dandar asked him to lie , drew up false court records for him to sign and urged him to generate bad publicity for Scientology to prejudice potential jurors in the McPherson wrongful death case .", "reason": "This is a negative example because prejudice does not imply physical motion of the jurors; it's about influencing them psychologically, not moving them to a location.", "label": "false"}
+```

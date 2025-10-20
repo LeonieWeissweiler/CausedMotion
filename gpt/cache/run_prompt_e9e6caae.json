@@ -1,0 +1,5 @@
+0.000341475
+0.00068295
+```jsonl
+{"id": 402, "sentence": "The developers may argue that interjecting would only spiral this in the wrong direction , but receiving nothing from Blizzard 's end has been exhausting as a player who enjoys competitive PvP.", "reason": "This is a negative example because 'in the wrong direction' is not a physical location but rather a metaphorical direction. There is no actual motion of 'this' moving towards a destination; it's describing a state of being or an effect rather than a physical action.", "label": false}
+```

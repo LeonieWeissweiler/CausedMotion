@@ -1,0 +1,5 @@
+0.0003312
+0.0006624
+```jsonl
+{"id": 235, "sentence": "I can club you over the head .", "reason": "This is a negative example because while 'club' implies an action, in this context it does not indicate moving the direct object 'you' to a physical location, rather it's more about the action being directed at the 'head' without implying movement to that direction.", "label": "false"}
+```

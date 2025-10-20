@@ -1,0 +1,54 @@
+0.0177625
+0.035525
+```jsonl
+{"id": 59, "label": false, "reason": "The action 'reacting a way' does not involve physical movement of the direct object (way) into the game."}
+{"id": 207, "label": true, "reason": "The weapon jettisoning causes her motion off the edge, which is physical movement."}
+{"id": 370, "label": true, "reason": "The action 'blast' causes the direct object (it) to move into space, which signifies physical motion."}
+{"id": 180, "label": false, "reason": "The seeds are being germinated in the towel but do not involve any physical movement into it."}
+{"id": 218, "label": true, "reason": "The verb abduct refers to physically moving kids into the army, indicating caused motion."}
+{"id": 93, "label": false, "reason": "'Flushing it within a day' refers to a time context, not a physical movement into a location."}
+{"id": 155, "label": true, "reason": "The action 'leaps' involves moving Jordan's feet physically into the air, satisfying caused motion."}
+{"id": 426, "label": true, "reason": "The action 'square' causes the ball to move into the box, which indicates physical motion."}
+{"id": 74, "label": false, "reason": "Although wages are figuratively garnished, there is no physical movement of the direct object (wages) from a job."}
+{"id": 277, "label": false, "reason": "Blooming 'it' in water indicates a state and does not demonstrate caused physical movement."}
+{"id": 170, "label": false, "reason": "The manner of drinking ('in seconds') is specified, not a physical movement into a location."}
+{"id": 397, "label": false, "reason": "The verb 'dribble' refers to moving the basketball near a location, but no caused motion into a specific direction is indicated."}
+{"id": 385, "label": false, "reason": "The verb 'burp' does not cause the direct object (him) to move physically at night."}
+{"id": 154, "label": false, "reason": "'Blushing a smile' refers to a state or expression and does not involve physical motion of the direct object."}
+{"id": 292, "label": false, "reason": "'Hassling a kid outside the school' does not involve caused physical motion; it refers to an interaction."}
+{"id": 245, "label": false, "reason": "'Clubbing into submission' refers to changing states (submission), not a physical location."}
+{"id": 303, "label": false, "reason": "'Hypothesize an increase in bicycles' describes a state of increase, not a physical motion of objects like bicycles."}
+{"id": 247, "label": false, "reason": "'Clubbing her across the face' implies an impact but does not cause her to physically move across the face."}
+{"id": 92, "label": false, "reason": "'Flushing the toilet' on the airplane refers to an act occurring in a location and does not cause the toilet to move."}
+{"id": 190, "label": true, "reason": "Crumbling hash onto the tobacco involves physically moving the hash toward the tobacco."}
+{"id": 132, "label": false, "reason": "'Shuddering into a frenzy' implies a change of state, not a movement into a physical location."}
+{"id": 417, "label": false, "reason": "'Chipping' involves damaging an object but does not cause the object (tooth) to move on the urinal."}
+{"id": 37, "label": false, "reason": "Bewitched audiences changing states does not involve physical movement of the direct object."}
+{"id": 68, "label": true, "reason": "'Rotting enamel off teeth' implies physical motion of enamel away from teeth, satisfying caused motion."}
+{"id": 353, "label": false, "reason": "'Auditioning in person' involves a location setting and not the physical movement of 'them' caused by the verb."}
+{"id": 7, "label": true, "reason": "The verb 'pitched' causes the object (it) to move onto the ground, constituting physical motion."}
+{"id": 94, "label": false, "reason": "'Flushing hydrants near the house' refers to an act in proximity, not physical movement."}
+{"id": 467, "label": true, "reason": "'Shuddered out of the seat' involves a caused motion resulting in the movement out of a location."}
+{"id": 280, "label": false, "reason": "'Rusting' a system inside-out describes a change of condition and does not signify movement of the direct object."}
+{"id": 481, "label": true, "reason": "'Vibrate itself out of place' implies physical movement from one location to another due to vibration."}
+{"id": 237, "label": false, "reason": "Reverting something to its state implies change of state, not physical movement of the object."}
+{"id": 409, "label": false, "reason": "'Spiraling into debt' is a metaphorical description and does not involve literal physical motion."}
+{"id": 41, "label": false, "reason": "'Chatting into the area' implies arrival due to communication, not a literal caused movement."}
+{"id": 212, "label": false, "reason": "'Finning on the spot' refers to an immediate action, not physical motion of the direct object (you)."}
+{"id": 225, "label": true, "reason": "'Raining bullets at them' involves the motion of the bullets towards a location, indicating caused motion."}
+{"id": 396, "label": true, "reason": "'Dribbled the ball through legs' involves the ball physically moving through a direction, satisfying caused movement."}
+{"id": 21, "label": false, "reason": "'Appealing to the court' is a non-physical action and does not involve caused motion."}
+{"id": 394, "label": false, "reason": "'Dribbling the ball in basketball' is describing an ongoing activity, not movement into basketball."}
+{"id": 334, "label": false, "reason": "'Waning off medication' refers to a gradual reduction in dependency, not literal physical motion."}
+{"id": 45, "label": false, "reason": "'Bubbling it in place' describes a state, not caused movement into an area."}
+{"id": 88, "label": false, "reason": "'Flush the toilet' in restrooms describes an action occurring in a location, not the movement of an object."}
+{"id": 153, "label": false, "reason": "Blushing 'red' refers to a visible change on a face, not a movement of the direct object."}
+{"id": 72, "label": false, "reason": "'Rotting the wood within a season' describes a state change over time, not physical motion of the object."}
+{"id": 257, "label": false, "reason": "'Unleashing hell on them' metaphorically refers to emotional impact rather than physical movement of an object."}
+{"id": 182, "label": false, "reason": "'Branching the story in directions' refers to narrative paths, not literal physical movement."}
+{"id": 89, "label": true, "reason": "'Flushing toxins from the body' involves movement of the toxins away, a literal direction-based motion."}
+{"id": 455, "label": true, "reason": "'Budge' causes crates to move out of their way, implying physical movement."}
+{"id": 53, "label": true, "reason": "'Forage apples from the orchard' involves physical movement of apples away from the orchard."}
+{"id": 313, "label": false, "reason": "'Shock everyone in the room' refers to metaphorical impact, not a physical movement of the people."}
+{"id": 464, "label": true, "reason": "'Flush out to sea' involves water being moved away into the sea, satisfying caused motion."}
+```

@@ -1,0 +1,54 @@
+0.018315
+0.03663
+```
+{"id": 78, "label": "false", "reason": "The verb 'dwell' does not indicate causing the satellite to move in a literal directional sense; it refers to positioning rather than causing motion."}
+{"id": 56, "label": "false", "reason": "The verb 'overdo' is not about causing a movement of the direct object; it describes doing something to an excessive degree."}
+{"id": 440, "label": "false", "reason": "Although the verb 'shade' is used, it does not cause physical movement of the object; it is used metaphorically rather than to induce literal motion."}
+{"id": 24, "label": "false", "reason": "The verb 'reprint' involves reproducing items, not causing the direct object to move along the specified prepositional phrase."}
+{"id": 386, "label": "false", "reason": "While 'trample' implies heavy impact, it does not explicitly denote causing the object (Gerald) to move; rather, it means to run over him."}
+{"id": 531, "label": "false", "reason": "The verb 'stray' here does not indicate that the agent is causing the direct object to move; it describes an inadvertent deviation rather than a deliberate locomotion."}
+{"id": 252, "label": "false", "reason": "The verb 'theorize' is abstract and does not involve physically causing an object to move in any literal direction."}
+{"id": 260, "label": "false", "reason": "Here 'theorizing' is metaphorical and not about spatial movement of 'piracy' through the medium described."}
+{"id": 70, "label": "false", "reason": "The verb 'script' does not indicate causing physical motion; it refers to executing a computer command through a tool."}
+{"id": 504, "label": "false", "reason": "The verb 'cherish' concerns emotional regard and does not involve physically moving the direct object."}
+{"id": 185, "label": "false", "reason": "The verb 'handcuff' in this context restricts movement rather than causing a literal spatial motion of the direct object."}
+{"id": 204, "label": "false", "reason": "Although 'route' might seem directional, in this context it refers to directing data or traffic in a network setting rather than causing physical movement."}
+{"id": 298, "label": "false", "reason": "The segment involving 'retaliating' does not cause the direct object (attack) to move; it describes a reactive action without a literal spatial motion."}
+{"id": 557, "label": "false", "reason": "The verb 'yearn' expresses a desire and does not cause the object 'life' to physically move outside of a literal space."}
+{"id": 219, "label": "false", "reason": "The verb 'black' in this context refers to a state change (blacking out) rather than causing an object to move."}
+{"id": 299, "label": "false", "reason": "Here 'retaliate' is about countering damage and does not involve causing the direct object to move physically."}
+{"id": 382, "label": "false", "reason": "Even though 'trample' suggests a forceful action, it does not explicitly indicate that the agent causes the object to move in any specific direction."}
+{"id": 134, "label": "false", "reason": "The verb 'tempt' involves influencing emotions or decisions rather than causing literal physical motion of the object."}
+{"id": 275, "label": "false", "reason": "The verb 'gear' is used in the sense of equipping and does not indicate causing the object to physically move along the prepositional phrase."}
+{"id": 287, "label": "false", "reason": "While 'tasking' might seem directional when inserting units into transports, it does not itself denote causing the direct object to move in a literal spatial sense."}
+{"id": 381, "label": "false", "reason": "Though 'trample' is used, in this sentence it implies running over rather than causing a deliberate movement of the object into a specified direction."}
+{"id": 126, "label": "false", "reason": "The verb 'economize' involves managing resources and does not cause any physical movement of the direct object."}
+{"id": 532, "label": "false", "reason": "The verb 'marginalize' refers to treatment or sidelining in a figurative sense and does not involve causing actual physical movement."}
+{"id": 135, "label": "false", "reason": "The verb 'tempt' here pertains to moral or emotional influence, not to causing physical motion of the direct object."}
+{"id": 516, "label": "false", "reason": "The verb 'rejoice' is being applied to an abstract concept ('attack') and does not indicate that the agent is moving the object in space."}
+{"id": 234, "label": "false", "reason": "The phrase 'costume themselves' means to dress up and is not about inducing literal movement of the object."}
+{"id": 329, "label": "false", "reason": "The verb 'mill' here means to process cash rather than causing it to move physically through space."}
+{"id": 468, "label": "false", "reason": "The verb 'enshrine' is about establishing or solidifying an idea, not about causing the direct object to move."}
+{"id": 452, "label": "false", "reason": "The verb 'preside' relates to heading a council and does not involve causing the direct object to move."}
+{"id": 202, "label": "true", "reason": "The verb 'rout' is used in a military context to cause the enemy fleet to flee, which is a literal physical displacement in a specified direction ('over Mehkios')."}
+{"id": 255, "label": "false", "reason": "The verb 'theorized' is abstract and does not involve causing any actual physical movement of the direct object."}
+{"id": 335, "label": "false", "reason": "Even though 'swamped' might evoke imagery of inundation, in this context it is used metaphorically to describe being overwhelmed rather than causing literal movement."}
+{"id": 489, "label": "false", "reason": "The verb 'laboured' refers to the process of birth and work and does not indicate causing the object to move along a spatial direction."}
+{"id": 493, "label": "false", "reason": "The use of 'labour' here is metaphorical or refers to working with aristocrats, and does not create a literal motion of the object."}
+{"id": 543, "label": "false", "reason": "The verb 'lapse' in this case does not imply causing the object to move into a new spatial location; it is used in a temporal or processual sense."}
+{"id": 448, "label": "false", "reason": "The verb 'sympathize' is used in an emotional sense and does not denote causing any physical movement of Tom."}
+{"id": 290, "label": "false", "reason": "The verb 'task' in this sentence refers to assigning roles rather than causing the direct object to physically move onto something."}
+{"id": 482, "label": "false", "reason": "The verb 'awake' means to rouse someone from sleep and does not involve causing literal spatial motion; it is a change of state."}
+{"id": 467, "label": "false", "reason": "The verb 'enshrined' here establishes a principle 'under the law' and does not imply causing the direct object to move in space."}
+{"id": 108, "label": "false", "reason": "The verb 'digress' in this context means to deviate (often in conversation) and does not cause the direct object to undergo literal motion."}
+{"id": 33, "label": "false", "reason": "The verb 'staggers' describes making someone stumble but the prepositional phrase 'in 4 to 5 hits' indicates a count rather than a directional movement."}
+{"id": 137, "label": "false", "reason": "The verb 'tempt' is used figuratively and does not cause the direct object to move in any spatial or physical sense."}
+{"id": 205, "label": "false", "reason": "Similar to earlier routing examples, 'route' here is applied in a context (NSA servers) that is metaphorical for data direction rather than physical movement."}
+{"id": 161, "label": "false", "reason": "The verb 'clamor' in this sentence does not involve causing the object to physically move; it just expresses a need to make noise in a medium."}
+{"id": 412, "label": "false", "reason": "The phrase 'socializing face to face' refers to interpersonal interaction rather than causing a physical movement of the direct object."}
+{"id": 16, "label": "false", "reason": "Although the phrase 'out of the game' appears, the verb 'injure' does not cause physical displacement of 'him' in the literal sense required for a caused-motion construction."}
+{"id": 420, "label": "false", "reason": "The verb 'socializing' in this context refers to rehabilitation over time, which does not involve the physical movement of the direct object."}
+{"id": 117, "label": "false", "reason": "While the sentence describes a scenario with a walking grandmother, the verb in question ('interfere') relates to affecting light rather than causing it to move across a space."}
+{"id": 28, "label": "false", "reason": "The verb 'reprint' used here again pertains to duplication of content and does not involve causing any physical motion."}
+{"id": 397, "label": "false", "reason": "Even though the provided fields indicate 'decentralize', in context it refers to a restructuring or reorganization of cities metaphorically, not the literal movement of cities into 'communities'."}
+```

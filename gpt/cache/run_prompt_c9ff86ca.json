@@ -1,0 +1,5 @@
+0.00032947499999999997
+0.0006589499999999999
+```jsonl
+{"id": 99, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This is a positive example because the verb 'fragment' suggests that the DNA is being caused to move or change into smaller pieces, which aligns with the definition of caused-motion construction.", "label": "true"}
+```

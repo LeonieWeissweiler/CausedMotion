@@ -1,0 +1,5 @@
+0.000330075
+0.00066015
+```jsonl
+{"id": 114, "sentence": "This time I just march at him and wail him in the face .", "reason": "This is a negative example because while the action involves making contact, the direct object (him) is not moving into the face; rather, it implies an action of striking rather than causing motion towards a destination.", "label": "false"}
+```

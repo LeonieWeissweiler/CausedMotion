@@ -1,0 +1,5 @@
+0.00368335
+0.0073667
+```
+{"id": 205, "sentence": "This is the kind of shit that you would wear to abduct children in a van.", "reason": "The sentence implies that abducting children involves causing their movement -- intentionally moving children within the van -- which fits the criteria for a caused-motion construction.", "label": "true"}
+```

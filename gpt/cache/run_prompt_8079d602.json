@@ -1,0 +1,4 @@
+0.00033644999999999997
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because even though the verb revolve implies motion, the direct object 'it' is not physically moving in a literal sense; instead, it refers to a mental or conceptual action of revolving in one's mind, which does not constitute a caused-motion construction.", "label": "false"}
+```

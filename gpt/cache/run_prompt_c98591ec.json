@@ -1,0 +1,54 @@
+0.019224700000000004
+0.03844940000000001
+```
+{"id": 179, "label": "false", "justification": "Although the sentence contains the required components, 'reelect' does not cause the physical movement of the direct object; it is a political action, not a literal motion."}
+{"id": 56, "label": "false", "justification": "The verb 'winter' refers to storing or protecting a plant and does not involve causing it to move in a literal, physical direction."}
+{"id": 237, "label": "false", "justification": "The verb 'enfilade' here refers to directing fire, not causing a physical motion of an object in space."}
+{"id": 793, "label": "false", "justification": "The construction 'begin it in the first place' does not indicate causing the object to move; it is about initiating an action."}
+{"id": 1078, "label": "false", "justification": "The verb 'verify' does not imply any motion or physical movement of the object within a spatial direction."}
+{"id": 874, "label": "false", "justification": "While the sentence has a subject, verb, direct object, and prepositional phrase, 'observe' does not cause the object to move; it merely describes perceiving it in a location."}
+{"id": 346, "label": "false", "justification": "The verb 'canopy' is used metaphorically to mean covering, not causing the soil to physically move in a direction."}
+{"id": 820, "label": "false", "justification": "The verb 'school' means to educate and does not involve causing motion of the direct object."}
+{"id": 1008, "label": "false", "justification": "The verb 'end' in this context pertains to concluding something, not to moving the object physically."}
+{"id": 844, "label": "false", "justification": "Dissolving involves a chemical process and does not describe an agent causing the object to physically move toward water."}
+{"id": 1187, "label": "false", "justification": "The verb 'assassinate' refers to causing death, not literally moving the object in a spatial direction."}
+{"id": 1153, "label": "false", "justification": "The verb 'index' organizes or lists items, but does not cause a physical movement of the direct object."}
+{"id": 374, "label": "false", "justification": "The verb 'gibber' describes speaking in a disordered way and does not involve causing the object to move."}
+{"id": 1127, "label": "false", "justification": "The verb 'confer' means to grant or bestow benefits and does not involve causing the direct object to physically move."}
+{"id": 400, "label": "false", "justification": "Even though 'jangle' might evoke a sense of vibration, in this context it is used for sound production rather than causing the pebble to move in space."}
+{"id": 578, "label": "false", "justification": "The verb 'rise' here is used in a metaphorical or evaluative sense, not as an instance of physically moving the object toward a level."}
+{"id": 537, "label": "false", "justification": "The phrase 'tinkling a bell' is about producing sound and does not involve causing the bell to move toward a specific location."}
+{"id": 1017, "label": "false", "justification": "Although 'explode' involves a violent reaction, it is about detonation rather than an agent physically moving the intact direct object into someone's face."}
+{"id": 618, "label": "false", "justification": "The verb 'deal' in the context of 'deal damage' does not involve causing the direct object to move in a physical direction."}
+{"id": 172, "label": "false", "justification": "The verb 'archive' means to store or record, not to cause the direct object to physically move into a location."}
+{"id": 342, "label": "false", "justification": "The verb 'snore' as applied to 'amphetamine' is used figuratively and does not involve a literal movement of the object."}
+{"id": 932, "label": "false", "justification": "The action of 'imprisoning' is about confinement or detainment rather than physically moving the object from one place to another."}
+{"id": 1183, "label": "false", "justification": "The verb 'warm' involves changing temperature rather than causing the direct object to move toward a designated spatial location."}
+{"id": 1129, "label": "false", "justification": "The verb 'detain' refers to holding someone in place, not moving the object in a direction specified by the prepositional phrase."}
+{"id": 731, "label": "false", "justification": "The verb 'refuse' signifies rejection and does not involve causing a physical motion of the direct object."}
+{"id": 1033, "label": "true", "justification": "The verb 'head' here is used in the sense of directing or guiding someone, which involves causing the direct object to move in the specified 'direction'."}
+{"id": 1063, "label": "false", "justification": "While the sentence has the required structure, 'portray' does not result in a literal movement of the direct object into a new spatial state."}
+{"id": 160, "label": "false", "justification": "The verb 'percolate' in this context is used metaphorically to show influence or diffusion rather than a literal movement through space."}
+{"id": 44, "label": "false", "justification": "The verb 'rejuvenate' means to restore youth or vigor and does not cause a physical motion of the object."}
+{"id": 419, "label": "false", "justification": "Here 'slim' refers to reducing the size of a deck, not causing the direct object to move in a physical or directional sense."}
+{"id": 974, "label": "false", "justification": "The verb 'disconnect' implies severing a connection rather than directing physical movement of the object into a location."}
+{"id": 1100, "label": "false", "justification": "The verb 'realise' involves recognition or understanding, not attributing any literal motion to the direct object."}
+{"id": 989, "label": "true", "justification": "The verb 'race' explicitly involves causing the direct object to move quickly in a competition, which satisfies the criteria of a caused-motion construction."}
+{"id": 241, "label": "true", "justification": "The verb 'extrude' involves forcing material out into a specific form or direction (into filament), and thus it qualifies as causing motion."}
+{"id": 480, "label": "false", "justification": "The verb 'misguide' pertains to leading someone astray in a metaphorical sense, not causing literal physical movement."}
+{"id": 515, "label": "false", "justification": "The verb 'bandage' in this context refers to applying a bandage rather than moving the direct object in space."}
+{"id": 464, "label": "false", "justification": "The verb 'jeopardise' indicates putting something at risk, but does not involve causing it to move physically."}
+{"id": 1007, "label": "false", "justification": "Though the structure is met, 'end' in this usage describes concluding something rather than causing a spatial motion."}
+{"id": 1166, "label": "false", "justification": "The verb 'expose' here means to make something visible or subject to risk, not to move the object into a different location."}
+{"id": 723, "label": "false", "justification": "The verb 'fail' does not indicate any physical motion; it refers to an unsuccessful outcome or action."}
+{"id": 192, "label": "false", "justification": "The verb 'disable' refers to deactivating or hindering functionality rather than causing any literal physical motion."}
+{"id": 528, "label": "false", "justification": "The verb 'nap' in this sentence refers to sleeping, not to causing a movement of the direct object along a spatial path."}
+{"id": 604, "label": "false", "justification": "The verb 'engage' here involves entering into or initiating conversation, which is not about causing physical movement."}
+{"id": 571, "label": "false", "justification": "Although 'come' is a motion verb, in the sentence it is used in a way that does not depict an agent causing the direct object to move in a specified direction."}
+{"id": 113, "label": "false", "justification": "The verb 'resell' just denotes a commercial transaction and does not involve moving the object in a literal, physical sense."}
+{"id": 786, "label": "false", "justification": "The verb 'vary' is used to denote differences and does not imply an agent causing physical motion of the object."}
+{"id": 439, "label": "false", "justification": "The unconventional usage of 'crackle' in this context does not establish a clear example of causing physical motion of the direct object."}
+{"id": 834, "label": "false", "justification": "The verb 'revise' means to modify or edit, which does not involve moving the direct object in a spatial direction."}
+{"id": 1304, "label": "false", "justification": "The verb 'reintroduce' involves bringing back an item into circulation, but it does not entail causing that object to move in a literal, physical way."}
+{"id": 259, "label": "true", "justification": "The verb 'flinch' is used transitively here in an unconventional manner to indicate causing 'him' to be knocked 'out of the air,' which is a literal directional movement."}
+```

@@ -1,0 +1,5 @@
+0.0028831000000000004
+0.005766200000000001
+```
+{"id": 472, "sentence": "Our navy would blast them out of the sky .", "reason": "This is a positive example because the verb 'blast' is used to describe an action that causes an object (them) to move out of a specified location (the sky). The sentence implies that the navy's action is causing the movement, meeting the criteria of the caused-motion construction.", "label": "true"}
+```

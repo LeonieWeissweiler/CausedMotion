@@ -1,0 +1,5 @@
+0.003311
+0.006622
+```json
+{"id": "95", "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This is a negative example because 'sleep' does not cause any physical movement of the hours in the direction of 'day.' The phrase 'in a day' is a time expression rather than a destination, and sleep is a state rather than an action that moves the direct object.", "label": "false"}
+```

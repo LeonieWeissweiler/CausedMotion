@@ -1,0 +1,4 @@
+0.000334575
+```jsonl
+{"id": 378, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because 'in the past' refers to a time frame rather than a physical location or direction of movement. The act of hospitalization does not imply that she is being moved to a location, as it is a state of being rather than a caused motion.", "label": false}
+```

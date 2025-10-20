@@ -1,0 +1,4 @@
+0.000296625
+```jsonl
+{"id": 385, "sentence": "Does she burp him at night after nursing ?", "reason": "This is a negative example because while burping is an action, it does not cause 'him' to move to a different location; instead, it implies a state of being helped to expel air. The prepositional phrase 'at night' does not indicate motion to a location.", "label": "false"}
+```

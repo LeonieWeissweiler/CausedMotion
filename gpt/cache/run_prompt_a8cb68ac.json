@@ -1,0 +1,8 @@
+0.000395325
+```jsonl
+{"id": 384, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin.", "reason": "This is a negative example because the subject is burping him, but this action does not cause motion; it is a state of being on the shoulder without implying movement.", "label": "false"}
+{"id": 10, "sentence": "You can also pitch them over the walls, but be sure they do n't land on the wall.", "reason": "This is a positive example because pitching involves causing the direct object to move over the walls, indicating a physical motion towards a destination.", "label": "true"}
+{"id": 173, "sentence": "He chugged it through a straw in 5 seconds.", "reason": "This is a negative example because chugging is about consuming the liquid rather than causing it to move through the straw; it does not imply literal motion in a spatial sense.", "label": "false"}
+{"id": 344, "sentence": "Make the author name larger and center it on the page.", "reason": "This is a negative example because centering the author name implies adjusting its position rather than moving it to a different location; it is about reorientation rather than caused motion.", "label": "false"}
+{"id": 115, "sentence": "This used to happen when I first got the tank and would prime the coils through the side-holes.", "reason": "This is a negative example because priming the coils does not involve literal motion of any objects; it refers to a process rather than causing anything to move physically.", "label": "false"}
+```

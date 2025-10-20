@@ -1,0 +1,5 @@
+0.004037000000000001
+0.008074000000000001
+```
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is not a caused-motion construction because no agent is actively causing the blood to move; instead, the blood is naturally leaking from the injury without an intentional movement imposed by an agent.", "label": "false"}
+```

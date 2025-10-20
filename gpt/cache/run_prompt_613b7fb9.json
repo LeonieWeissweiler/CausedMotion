@@ -1,0 +1,5 @@
+0.00032805000000000003
+0.0006561000000000001
+```jsonl
+{"id": 217, "sentence": "They began strafing and bombing the KOF artillery , raining hell onto the enemy below .", "reason": "This is a positive example because 'raining hell' implies that hell is moving onto the enemy, suggesting a literal motion of something falling down onto them.", "label": true}
+```

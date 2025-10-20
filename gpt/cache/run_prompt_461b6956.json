@@ -1,0 +1,54 @@
+0.02221835
+0.0444367
+```
+{"id": 930, "label": "false", "justification": "The verb 'entangle' here is used metaphorically to mean getting involved in wars rather than causing literal physical movement of 'we'."}
+{"id": 736, "label": "false", "justification": "Although the sentence has a subject, verb, direct object and prepositional phrase, 'smirks his way through' is an idiom and does not denote literal caused-motion."}
+{"id": 739, "label": "false", "justification": "The construction 'smirking Kim in the background' uses 'smirk' which is an expression, not causing a literal physical movement of Kim."}
+{"id": 3, "label": "false", "justification": "The verb 'reek' here refers to causing havoc (figuratively) and does not involve a literal physical motion in a spatial direction."}
+{"id": 908, "label": "false", "justification": "The verbs 'pissing off' and 'jeopardising' involve causing negative consequences, not literal movement of the direct object along the prepositional phrase."}
+{"id": 161, "label": "false", "justification": "The verb 'yellow' applied to LEGO refers to a color change, not to moving an object from one place to another."}
+{"id": 445, "label": "false", "justification": "Welding 'it in place' fixes the object rather than causing it to move along a direction."}
+{"id": 931, "label": "false", "justification": "The action 'entangles itself to the degree' is metaphorical and does not involve literal spatial motion."}
+{"id": 998, "label": "true", "justification": "The verb 'jet' is used transitively to imply that an agent causes OBL's family to be moved 'out of the country', fulfilling the caused-motion criteria."}
+{"id": 955, "label": "false", "justification": "Although the verb 'romp' indicates movement, it does not clearly represent an agent causing the direct object to move in a specified literal direction."}
+{"id": 656, "label": "false", "justification": "The phrase 'droops his head in shame' involves a bodily gesture due to emotion rather than the intended caused-motion construction."}
+{"id": 787, "label": "false", "justification": "The verb 'certificate' here is used in an administrative sense and does not describe causing an object to move."}
+{"id": 899, "label": "false", "justification": "Although 'tramped' implies movement, the sentence is odd and metaphorical, and it does not clearly depict an agent causing the object to move along a literal directional path."}
+{"id": 768, "label": "false", "justification": "The phrase 'holy war them into oblivion' is metaphorical and does not involve a literal movement of the object."}
+{"id": 936, "label": "false", "justification": "The verb 'bulge' refers to a change in muscle shape and does not describe moving an object from one place to another."}
+{"id": 698, "label": "false", "justification": "Although 'perched itself at the top' suggests positioning, it is self-locating behavior rather than an agent causing an object to move along a path."}
+{"id": 117, "label": "false", "justification": "Snapping a picture 'on my phone' is about taking a photograph, not moving an object to a new location."}
+{"id": 738, "label": "false", "justification": "Here, 'smirk' combined with 'a wink' is used figuratively and does not indicate a literal caused-motion of the direct object."}
+{"id": 830, "label": "false", "justification": "Appending bytes is a programming manipulation rather than causing a physical movement of an object along a spatial direction."}
+{"id": 11, "label": "false", "justification": "The verb 'misinformed' involves providing wrong information, not causing an object to move literally."}
+{"id": 566, "label": "false", "justification": "The verb 'slander' conveys speaking ill about someone and does not relate to physical movement."}
+{"id": 257, "label": "false", "justification": "Though it mentions 'enticing people out of their cars onto bikes', the sense here is persuasive rather than a literal physical relocation by an agent."}
+{"id": 541, "label": "false", "justification": "Fidgeting 'the precious' in Mordor is not a clear case of an agent causing the object to move in a literal directional sense."}
+{"id": 479, "label": "false", "justification": "Using 'fate us to a certain outcome' is a metaphorical construction and does not involve literal physical motion."}
+{"id": 963, "label": "false", "justification": "To 'litter wealthy neighborhoods' refers to scattering items but the direct object is a location, not an object that is moved along a directional path."}
+{"id": 390, "label": "false", "justification": "The actions (chattering teeth, etc.) are physical but represent bodily actions rather than an agent causing a distinct object to move in a spatial direction."}
+{"id": 394, "label": "false", "justification": "Exulting 'itself to the point' is used metaphorically and does not denote caused physical displacement."}
+{"id": 65, "label": "false", "justification": "The phrase 'fend him off' means to repel, which does not clearly show an agent causing the direct object to move along a literal path."}
+{"id": 610, "label": "false", "justification": "The verb 'doze' here does not indicate causing physical motion; it suggests a state of sleep rather than movement."}
+{"id": 956, "label": "false", "justification": "Jingling keys 'in front of her' is about producing sound and does not denote moving the keys from one location to another."}
+{"id": 696, "label": "true", "justification": "The construction 'perch it on top of my car' clearly shows an agent causing the object to be placed at a new location, satisfying the caused-motion criteria."}
+{"id": 811, "label": "false", "justification": "While 'power your way through it' involves movement, the direct object 'way' is abstract and the phrase does not fulfill the literal caused-motion construction."}
+{"id": 958, "label": "false", "justification": "Jingling bells on the front door is about producing sound and does not describe causing an object to move in a literal spatial direction."}
+{"id": 642, "label": "false", "justification": "The verb 'contempt' in this context is an evaluative term regarding hunting and does not involve physical movement."}
+{"id": 156, "label": "false", "justification": "Defriending someone is an online/social action and does not involve causing an object to move."}
+{"id": 112, "label": "false", "justification": "Disapproving a 'change' in a rule is an administrative decision, not a literal caused-motion action."}
+{"id": 48, "label": "false", "justification": "Drenching 'you to the bone' indicates soaking, not moving an object along a directional path."}
+{"id": 773, "label": "false", "justification": "Idling 'hours on their accounts' is a metaphor for spending time and does not involve any physical motion of an object."}
+{"id": 93, "label": "false", "justification": "Re-coding Skyrim 'on the fly' uses a metaphorical phrase; the direct object and phrase do not imply literal physical movement."}
+{"id": 505, "label": "false", "justification": "The phrase 'wallow them into the mud' is figurative, describing degradation rather than the cause of literal movement."}
+{"id": 521, "label": "false", "justification": "Quivering in bed describes a state of trembling and does not represent an agent causing an object to move in a physical direction."}
+{"id": 141, "label": "false", "justification": "Although 'arcing themselves to death' suggests movement, it is a self-initiated process rather than an external agent causing the motion."}
+{"id": 881, "label": "false", "justification": "Sickening 'me at times' is an emotional response and does not involve any literal movement of the direct object."}
+{"id": 925, "label": "false", "justification": "Dazzling 'people on the road' refers to visual effects and does not describe a literal movement caused by an agent."}
+{"id": 408, "label": "true", "justification": "The explosion 'recoiled it into his face' shows an agent (the explosion) causing the object to move in a literal spatial direction ('into his face')."}
+{"id": 597, "justification": "The verb 'dissemble' here concerns separating measures from NCLB, which is a figurative, non-spatial process.", "label": "false"}
+{"id": 438, "label": "false", "justification": "Grudging someone does not involve causing an object to move; it is an emotional or attitudinal action."}
+{"id": 598, "label": "false", "justification": "Here 'dissemble' is used in reference to a component on a shotgun, without implying any literal movement of the object."}
+{"id": 764, "label": "false", "justification": "Grey importing 'from the UK' is a commerce term and does not denote causing physical movement of the import."}
+{"id": 269, "label": "false", "justification": "The verb 'overlap' describes positioning and arrangement rather than an agent causing an object to physically move in a designated direction."}
+```

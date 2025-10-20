@@ -1,0 +1,5 @@
+0.00033255
+0.0006651
+```jsonl
+{"id": 422, "sentence": "This is why we adjudicate cases in independent courts , not in the court of public opinion , or god forbid Reddit .", "reason": "This is a negative example because the act of adjudicating does not involve any physical movement of cases into courts; it describes a process that occurs within the courts rather than a caused motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000337125
+```jsonl
+{"id": 156, "sentence": "Plus , Dark Souls physics are silly so the hero might end up leaping himself off a cliff .", "reason": "This is a negative example because even though the hero is described as leaping off a cliff, it is a hypothetical situation and does not indicate a literal motion towards a destination; the hero is not causing 'himself' to move in a physical sense but is instead describing a potential action.", "label": false}
+```

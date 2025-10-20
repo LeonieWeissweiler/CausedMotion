@@ -1,0 +1,4 @@
+0.00032467499999999996
+```jsonl
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because although the evidence is directed at you, it is not causing you to physically move in any direction. Staring is not a literal motion.", "label": "false"}
+```

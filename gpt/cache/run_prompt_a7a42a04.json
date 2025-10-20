@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 436, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a negative example because while the information is being sent, it is not moving to you in a literal physical sense, but is rather just being described as filtering or being delivered.", "label": "false"}
+```

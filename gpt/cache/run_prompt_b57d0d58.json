@@ -1,0 +1,9 @@
+0.00044625
+0.0008925
+```jsonl
+{"id": 400, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "This is a negative example because 'towards dysfunction' refers to a state or direction of disarray rather than a physical movement of the team, which is not actually moving.", "label": "false"}
+{"id": 461, "sentence": "Thanks , the way I envisioned it , the crew made a hasty plan to fake the alien invasion , two of the Russian crew caught on and tried to warn Russia , and the remaining crew jettisoned them out of an airlock .", "reason": "This is a positive example because the act of jettisoning implies the crew caused the object (them) to move out of the airlock, indicating a literal motion.", "label": "true"}
+{"id": 354, "sentence": "I never loan money to people .", "reason": "This is a negative example as 'loan' in this context is not about physical movement but rather a transfer of possession which does not involve literal motion.", "label": "false"}
+{"id": 382, "sentence": "He dribbles piss on the bathroom floor .", "reason": "This is a negative example because 'on the floor' does not describe movement; it indicates that the piss is being deposited rather than moved.", "label": "false"}
+{"id": 10, "sentence": "You can also pitch them over the walls , but be sure they do n't land on the wall .", "reason": "This is a positive example because 'pitch them over the walls' indicates that the objects (they) are being caused to move over the walls, which is a literal motion.", "label": "true"}
+```

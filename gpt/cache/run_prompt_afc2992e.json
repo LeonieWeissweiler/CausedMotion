@@ -1,0 +1,4 @@
+0.0002949
+```jsonl
+{"id": 501, "sentence": "Sharpen the handle , serrate the bowl on the edges .", "reason": "This is a negative example because 'serrate' refers to modifying the structure of the bowl, which does not involve moving the bowl itself to a different location. The edges are simply being adjusted rather than the bowl moving in any direction.", "label": "false"}
+```

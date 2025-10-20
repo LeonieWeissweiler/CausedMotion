@@ -1,0 +1,4 @@
+0.0003315
+```jsonl
+{"id": 182, "sentence": "Make the plot mysterious & amp ; require players to use clues to branch the story in different directions .", "reason": "This is a negative example because although the sentence suggests a branching action, it refers to the story moving in different directions in a metaphorical sense rather than indicating a literal physical motion of the story itself.", "label": false}
+```

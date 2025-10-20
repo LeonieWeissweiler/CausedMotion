@@ -1,0 +1,9 @@
+0.000416325
+0.00083265
+```jsonl
+{"id": 301, "sentence": "I inferred that from your comment .", "reason": "This is a negative example because inferring is a mental process and does not involve literal movement of the direct object 'that'.", "label": "false"}
+{"id": 229, "sentence": "I will defer that to someone else .", "reason": "This is a negative example because deferring is an act of postponement, not a physical movement of 'that' to someone else.", "label": "false"}
+{"id": 112, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "This is a negative example because 'to death' describes a state rather than a physical location, and grinning does not entail actual movement of 'themselves'.", "label": "false"}
+{"id": 214, "sentence": "Obama would rain hell on them .", "reason": "This is a negative example because the verb 'rain' is used metaphorically here and does not convey actual motion of 'hell' towards 'them'.", "label": "false"}
+{"id": 486, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a positive example because 'nip' indicates a physical action causing the ball to move over 'me', which suggests a literal movement.", "label": "true"}
+```

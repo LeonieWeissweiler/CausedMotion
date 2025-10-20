@@ -1,0 +1,10 @@
+0.0037983
+0.0075966
+```
+{
+  "id": "390",
+  "sentence": "Admittedly it is an old cat , but I think the fact the oldie is capable of drooling himself into dehydration like that is enough of a sign it is having a really good time .",
+  "reason": "This is a negative example because 'dehydration' refers to a state or condition rather than a literal physical location, so the drooling, although causing a consequence, does not involve moving the direct object into a spatial destination.",
+  "label": "false"
+}
+```

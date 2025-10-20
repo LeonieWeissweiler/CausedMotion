@@ -1,0 +1,4 @@
+0.000294225
+```jsonl
+{"id": 307, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because 'replicate' refers to creating or copying something, not causing physical movement of an object in a specified direction. The sentence does not express a literal motion but rather an action that can occur without any movement in space.", "label": "false"}
+```

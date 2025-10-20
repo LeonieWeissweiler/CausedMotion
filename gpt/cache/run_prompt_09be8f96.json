@@ -1,0 +1,5 @@
+0.00033074999999999994
+0.0006614999999999999
+```jsonl
+{"id": 253, "sentence": "They will box it inside another box usually .", "reason": "This is a negative example because while the sentence describes placing 'it' inside another box, the direct object 'it' is not moving to a new location; rather, it is being contained within a box, which does not fit the criteria for caused motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033367499999999997
+```jsonl
+{"id": 233, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "This is a negative example because 'remark' does not involve causing physical movement of the direct object 'this' to the prepositional object 'friend'; it refers to a verbal expression or communication rather than a physical motion.", "label": "false"}
+```

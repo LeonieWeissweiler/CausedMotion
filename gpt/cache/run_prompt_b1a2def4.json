@@ -1,0 +1,8 @@
+0.000379725
+```jsonl
+{"id": 368, "sentence": "He then predestines some to salvation .", "reason": "This is a negative example because 'salvation' is a state or condition, not a physical location, so there is no literal motion of the direct object to a destination.", "label": "false"}
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because the act of chipping causes the object to move onto the green, indicating literal motion.", "label": "true"}
+{"id": 323, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example as 'vibrating' does not cause the direct object to physically move to a different location; it describes a state of motion without a destination.", "label": "false"}
+{"id": 99, "sentence": "Let 's march it down the field", "reason": "This is a positive example because 'march' indicates that the direct object is being caused to move down the field, which denotes literal motion.", "label": "true"}
+{"id": 310, "sentence": "We thin the weak from the herd .", "reason": "This is a negative example because 'thin' here refers to reducing the quantity of the weak rather than causing them to move to a different location.", "label": "false"}
+```

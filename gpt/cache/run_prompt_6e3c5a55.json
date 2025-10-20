@@ -1,0 +1,4 @@
+0.000333375
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because while 'wander' implies movement, the sentence does not indicate that the streets are moving; rather, it suggests that the action is occurring on the streets during a winter night, which makes 'on a winter night' a temporal phrase rather than a direction for physical movement.", "label": false}
+```

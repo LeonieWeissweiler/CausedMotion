@@ -1,0 +1,4 @@
+0.000294375
+```jsonl
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'struggled my way through' implies dealing with difficulty rather than causing a physical motion to a destination. The subject did not move through the school literally but rather experienced a challenge.", "label": "false"}
+```

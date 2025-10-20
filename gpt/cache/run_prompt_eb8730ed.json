@@ -1,0 +1,5 @@
+0.0034122
+0.0068244
+```
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is not a caused-motion instance because the verb 'pitch' here is used metaphorically to mean 'present' an idea; the idea (being abstract) does not physically move toward them as required for the construction.", "label": "false"}
+```

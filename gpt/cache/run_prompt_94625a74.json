@@ -1,0 +1,4 @@
+0.00033164999999999996
+```jsonl
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because while the act of squatting involves movement, it does not indicate that the pounds are being caused to move to a specific location; rather, it describes the action being performed with the weights, which is not a caused-motion scenario.", "label": "false"}
+```

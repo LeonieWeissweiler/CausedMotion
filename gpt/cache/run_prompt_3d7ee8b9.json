@@ -1,0 +1,14 @@
+0.0005579249999999999
+0.0011158499999999998
+```jsonl
+{"id": 413, "sentence": "Cop said he had to inventory everything in my car before he had it towed because I was driving an unregistered vehicle without a license .", "reason": "This is a negative example because 'inventory' does not imply motion but rather the act of listing or checking items already present in the car.", "label": "false"}
+{"id": 135, "sentence": "Stomp it down the drain", "reason": "This is a positive example because 'stomp' indicates that the object is being forcefully moved down towards the drain.", "label": "true"}
+{"id": 309, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the \" b \" part of the sound .", "reason": "This is a negative example because 'vibrate' refers to a way of creating sound, and it doesn't involve the physical movement of air into a destination.", "label": "false"}
+{"id": 176, "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a positive example because 'crumble' indicates that the direct object is being moved into the bowl.", "label": "true"}
+{"id": 433, "sentence": "Just wire a plug onto it and if the lead is to short use an extension cord .", "reason": "This is a positive example because 'wire' implies that the plug is being physically connected or moved onto the item.", "label": "true"}
+{"id": 183, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because while bricks may fall, the action describes a state of disintegration rather than active movement towards a destination.", "label": "false"}
+{"id": 49, "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This is a positive example because 'bubbling soda' implies that the soda is being moved onto the counter.", "label": "true"}
+{"id": 194, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a positive example because 'jettison' indicates that the objects (they) are being forcefully removed or thrown out from a place.", "label": "true"}
+{"id": 480, "sentence": "The prices are propped up by huge cartels ( DeBeers is the largest company ) that buy up every rock that sees the light of day and they trickle them out to the public to keep supply down .", "reason": "This is a positive example because 'trickle' indicates that the items are being gradually moved out to the public.", "label": "true"}
+{"id": 490, "sentence": "Have you thought about using your enormous wealth and your status as an international man of letters to mediate the conflict in Ukraine ?", "reason": "This is a negative example because 'mediate' does not imply the physical movement of the conflict itself, but rather the act of intervening in a situation.", "label": "false"}
+```

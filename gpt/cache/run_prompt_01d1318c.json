@@ -1,0 +1,4 @@
+0.000292575
+```jsonl
+{"id": 138, "sentence": "I nodded my face onto my keyboard .", "reason": "This is a negative example because 'nodding' does not cause the face to physically move onto the keyboard; it describes a motion of the head, but the face is not an object that can be moved in that sense.", "label": "false"}
+```

@@ -1,0 +1,10 @@
+0.0030365500000000003
+0.0060731000000000005
+```json
+{
+  "id": 199,
+  "sentence": "They likely wo n't unless the console release massively invigorates interest in this game .",
+  "reason": "This sentence does not describe a literal movement of a physical object. Although 'invigorates' is the verb, the abstract concept of 'interest' does not physically move into the game, and thus it is not a caused-motion construction.",
+  "label": "false"
+}
+```

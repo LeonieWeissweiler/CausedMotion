@@ -1,0 +1,8 @@
+0.00041685
+```jsonl
+{"id": 130, "sentence": "I ve also had an opportunity to wail it off a few tree branches , and while they were nt too substantial , niether the lens or housing show any sign of damage .", "reason": "This is a negative example because 'wail it off' does not imply that 'it' physically moves off the branches. Instead, it suggests a sounding out or getting rid of it without actual motion.", "label": "false"}
+{"id": 294, "sentence": "On the other hand I think Tripollette is just a terrible ref and always manages to botch calls in the games he is working .", "reason": "This is a negative example because 'botch calls' refers to making mistakes with calls rather than any physical movement of calls within a game.", "label": "false"}
+{"id": 405, "sentence": "I craved ground beef by the truckload and drooled buckets in my sleep during that time , for instance .", "reason": "This is a negative example because 'drooled buckets' does not involve physical movement of buckets; it describes the act of drooling as a state rather than an action causing movement.", "label": "false"}
+{"id": 288, "sentence": "3 ) To size the image to the size of the screenshot , you have to do lame shit like first set the blank image 's size to 1x1 and then paste .", "reason": "This is a negative example because 'size the image' does not imply any physical motion of the image but instead refers to changing its dimensions or properties.", "label": "false"}
+{"id": 423, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "This is a negative example because 'magnify it' refers to enlarging an image without any implication of actual movement of the object itself, just a change in scale.", "label": "false"}
+```

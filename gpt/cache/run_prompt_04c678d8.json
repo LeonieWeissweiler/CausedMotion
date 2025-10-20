@@ -1,0 +1,54 @@
+0.01950025
+0.0390005
+```
+{"id": 782, "label": "false", "reason": "Mandating cameras on cars does not involve causing the camera to physically move; it is an abstract command rather than a literal motion event."}
+{"id": 11, "label": "false", "reason": "The verb 'resonate' here does not cause the US Army (direct object) to move; it merely expresses an effect of sound or feeling rather than physical movement."}
+{"id": 566, "label": "false", "reason": "Baptism is a ritual of initiation and does not literally cause the object ('them') to move in a physical space."}
+{"id": 257, "label": "false", "reason": "Wringing money out of something is metaphorical extraction rather than causing an object to physically move in space."}
+{"id": 541, "label": "false", "reason": "The verb 'titillate' expresses emotional stimulation, not a literal movement of an object."}
+{"id": 479, "label": "false", "reason": "Affiliate does not imply causing physical motion; it indicates associating oneself with something."}
+{"id": 760, "label": "true", "reason": "Paddling 'us' to shore explicitly causes the group (direct object) to move in the direction specified (shore), satisfying the caused-motion construction."}
+{"id": 390, "label": "false", "reason": "Although the sentence mentions 'genuflected their way to first principles', the movement is metaphorical rather than a literal physical motion of an object."}
+{"id": 394, "label": "false", "reason": "Using 'perfume' in 'perfume me to death' is a humorous or metaphorical expression and does not involve literal physical movement."}
+{"id": 65, "label": "false", "reason": "The verb 'deviate' here describes allowed positional deviation, not an active causation of literal movement of an object along a specified path."}
+{"id": 610, "label": "false", "reason": "Hogtying is an act of restraint and does not indicate causing the direct object to move towards the prepositional destination."}
+{"id": 877, "label": "false", "reason": "‘Overexpose’ in this context refers to exposing oneself to something, not causing a physical movement."}
+{"id": 696, "label": "false", "reason": "Nabbing someone involves capturing but does not fit the caused-motion construction of moving an object in a specified direction."}
+{"id": 879, "label": "false", "reason": "Ventilating an opinion is metaphorical and does not involve literal physical movement of an object."}
+{"id": 642, "label": "false", "reason": "Testifying does not cause the direct object to move; it is an expression of communication."}
+{"id": 156, "label": "false", "reason": "Contending on a point does not involve causing the object to move literally in space."}
+{"id": 112, "label": "false", "reason": "Motorizing the blinds gives them power/automation but does not describe an instance where the agent is actively moving the blinds along a spatial path."}
+{"id": 48, "label": "false", "reason": "Domestication is a process of taming, not a literal motion event where an agent causes an object to move."}
+{"id": 93, "label": "false", "reason": "Lagging does not include causing the direct object to move in any literal direction."}
+{"id": 505, "label": "false", "reason": "The verb 'felt' here describes processing fibers (or a textile process), not the movement of an object in space."}
+{"id": 521, "label": "false", "reason": "Languishing in a league is an abstract state and does not involve an agent causing physical motion of the direct object."}
+{"id": 141, "label": "false", "reason": "Gallivanting her way across the US is used metaphorically to indicate free movement, not a caused-motion construction where an object is moved by an agent."}
+{"id": 808, "label": "false", "reason": "Flowering describes a biological process in plants, not an event in which the agent causes an object to move toward a physical destination."}
+{"id": 852, "label": "false", "reason": "Although 'convulsed' suggests shaking, here it is used in a broader or metaphorical sense about ancient Greece, not an instance where an agent causes the object to move to a target location."}
+{"id": 408, "label": "true", "reason": "‘Strut your payload to the fairing’ explicitly directs the movement of the payload (direct object) toward the fairing (destination), fitting the caused-motion construction."}
+{"id": 597, "label": "false", "reason": "The use of 'bate' in this context is metaphorical, meaning to provoke or reduce, and does not indicate literal physical motion into an argument."}
+{"id": 438, "label": "false", "reason": "Industrializing oneself is about developing economically and not an instance of causing literal physical movement."}
+{"id": 598, "label": "false", "reason": "Bating Luke to the dark side is a metaphor for conversion rather than causing physical movement toward a location."}
+{"id": 764, "label": "false", "reason": "Gentrifying areas refers to socioeconomic change and does not involve the agent causing a physical movement of the direct object."}
+{"id": 269, "label": "false", "reason": "Orphaning blocks from pools is an abstract, technical term in certain domains and does not indicate literal physical movement as required by the construction."}
+{"id": 551, "label": "false", "reason": "Conniving someone out of money is about trickery, not literally causing the movement of money from one place to another."}
+{"id": 894, "label": "false", "reason": "Holidaying a save is a gaming or abstract activity and does not involve the literal movement of the direct object."}
+{"id": 762, "label": "true", "reason": "Airlifting people out of an area is a clear example of caused motion: the helicopters cause the people (direct object) to move away from the area."}
+{"id": 252, "label": "false", "reason": "Foiling someone at every turn is an idiomatic expression about obstruction, not about causing physical motion."}
+{"id": 911, "label": "false", "reason": "Pressurizing changes the state of the object rather than inducing literal spatial motion toward a destination."}
+{"id": 271, "label": "false", "reason": "‘Twinkle’ in this context describes a kind of playful expression rather than causing an object to move within a physical location."}
+{"id": 146, "label": "false", "reason": "Intersecting itself in a way refers to a geometric or spatial configuration rather than a process where an agent moves an object."}
+{"id": 469, "label": "false", "reason": "Word-ing something means to express it in language, not to cause an object to move to a destination."}
+{"id": 658, "label": "true", "reason": "Siphoning gas out of a car clearly involves causing the gas (direct object) to move from the car via suction."}
+{"id": 405, "label": "true", "reason": "Dismounting you from the horse is a literal instance where the agent (Shift) causes the person (direct object) to move away from the horse."}
+{"id": 511, "label": "false", "reason": "Corrupting something refers to making it defective or altered, not causing it to move in a spatial sense."}
+{"id": 671, "label": "false", "reason": "Co-authoring a book is a creative collaboration and does not involve causing a physical movement of the book."}
+{"id": 217, "label": "false", "reason": "Blindfolding refers to covering someone's eyes rather than moving the object (person) to a new location."}
+{"id": 322, "label": "false", "reason": "Poising something 'in a way' here refers to positioning for illustrative purposes, not a literal directional movement along a path."}
+{"id": 735, "label": "false", "reason": "Subside means to diminish or reduce and does not convey an action where an agent causes the object to move to a new location."}
+{"id": 580, "label": "false", "reason": "Hinging attraction on someone is a metaphor for dependency, not a literal caused-motion of the attraction."}
+{"id": 216, "label": "false", "reason": "Shortening something in a 'silly way' deals with altering its length or duration, not physically moving an object along a space."}
+{"id": 67, "label": "false", "reason": "Out-grappling someone describes winning a physical contest rather than causing the direct object to move to a specified destination."}
+{"id": 274, "label": "false", "reason": "Handcrafting everything from scratch implies making something by hand, not causing the material to move along a path."}
+{"id": 410, "label": "false", "reason": "The directive 'Kneel it on 3rd down' is ambiguous and does not clearly indicate an agent causing a direct object to move to a specific physical destination."}
+```

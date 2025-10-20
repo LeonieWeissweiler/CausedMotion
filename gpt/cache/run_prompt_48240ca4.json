@@ -1,0 +1,5 @@
+0.00032669999999999997
+0.0006533999999999999
+```jsonl
+{"id": 113, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because 'in the trade thread' does not indicate a movement or destination but rather a location where the action is taking place without the direct object moving into or towards it.", "label": "false"}
+```

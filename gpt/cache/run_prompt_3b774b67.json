@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 323, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example because while the string may be vibrating, it is not moving in a literal sense toward a specific destination; the prepositional phrase indicates a location but does not imply motion in that direction.", "label": "false"}
+```

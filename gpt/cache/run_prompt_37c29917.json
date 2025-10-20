@@ -1,0 +1,5 @@
+0.0043285
+0.008657
+```
+{"id": 125, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That's ...", "reason": "This sentence, although matching the syntactic pattern, does not describe a literal motion where an agent causes its direct object to move in a physical direction. 'Wailing it on the guitar' describes a style of playing and emitting sound rather than physically moving an object.", "label": "false"}
+```

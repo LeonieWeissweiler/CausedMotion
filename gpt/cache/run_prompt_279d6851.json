@@ -1,0 +1,53 @@
+0.000774075
+```jsonl
+{"id": 482, "sentence": "vibrated itself off of a table", "reason": "The verb 'vibrated' suggests that the subject causes the object (itself) to move off the table.", "label": "true"}
+{"id": 492, "sentence": "wired money out of your account", "reason": "The verb 'wired' suggests that the subject causes money to physically move from the account.", "label": "true"}
+{"id": 172, "sentence": "chug it on the spot", "reason": "The verb 'chug' suggests causing the object (it) to move, but it lacks a clear directional prepositional phrase.", "label": "false"}
+{"id": 390, "sentence": "witch us off the island", "reason": "The verb 'witch' suggests causing the subject to move off the island, meeting the criteria.", "label": "true"}
+{"id": 110, "sentence": "flouted the law in unprecedented ways", "reason": "'Flouted' does not imply physical movement of an object in space.", "label": "false"}
+{"id": 79, "sentence": "squat them into oblivion", "reason": "'Squat' suggests a strong physical action that causes 'them' to move into a new state, which is movement in a figurative sense.", "label": "false"}
+{"id": 466, "sentence": "legislated them out of existence", "reason": "'Legislated' does not indicate a literal movement of an object in space.", "label": "false"}
+{"id": 174, "sentence": "chugging the beers at this party", "reason": "'Chugging' describes an action but does not imply movement of beers out of a location.", "label": "false"}
+{"id": 485, "sentence": "blast them out of the sky", "reason": "'Blast' indicates causing 'them' to move literally out of the sky, fulfilling the criteria.", "label": "true"}
+{"id": 357, "sentence": "partnering him in defense", "reason": "'Partnering' does not imply physical motion of an object.", "label": "false"}
+{"id": 81, "sentence": "squatting low bar under Rippetoe guidance", "reason": "'Squatting' refers to a position rather than an act of moving an object.", "label": "false"}
+{"id": 412, "sentence": "spiral some climbing rope across the front", "reason": "'Spiral' indicates the action of causing the rope to move, fulfilling the criteria.", "label": "true"}
+{"id": 388, "sentence": "burped coke through my nose", "reason": "'Burped' describes an action, but it does not conform to the caused-motion construction as it is more about emission than movement of an object.", "label": "false"}
+{"id": 3, "sentence": "staring me down a street", "reason": "'Staring' does not imply an act of physical movement.", "label": "false"}
+{"id": 445, "sentence": "trickle water into his mouth", "reason": "'Trickle' indicates a movement of water, fulfilling the criteria as the agent causes movement towards a location.", "label": "true"}
+{"id": 414, "sentence": "spiral my tongue over your nipples", "reason": "'Spiral' does not imply motion of an external object; it refers to a body part.", "label": "false"}
+{"id": 142, "sentence": "stomped them into the ground", "reason": "'Stomped' indicates an action causing 'them' to be pressed down, which is a literal form of movement.", "label": "true"}
+{"id": 301, "sentence": "constrain myself to a particular genre", "reason": "This does not involve a literal movement of an object.", "label": "false"}
+{"id": 229, "sentence": "raining goldfish inside a shopping centre", "reason": "'Raining' implies a falling action but lacks a clear cause and movement away from a person or object.", "label": "false"}
+{"id": 112, "sentence": "crane grand pianos to upper floors", "reason": "'Crane' implies a physical movement of grand pianos upwards, fulfilling the criteria.", "label": "true"}
+{"id": 214, "sentence": "abduct children in a van", "reason": "'Abduct' implies taking children into a specific location (the van) causing a movement.", "label": "true"}
+{"id": 488, "sentence": "drool the beer out of your mouth", "reason": "'Drool' does not indicate a movement of an object in a directed way, it's more about emission.", "label": "false"}
+{"id": 359, "sentence": "wept tears at the end", "reason": "'Wept' describes an emotional outburst and does not imply movement of the tears as an action towards a new location.", "label": "false"}
+{"id": 332, "sentence": "station troops in those countries", "reason": "'Station' implies a placement rather than a movement involving direction.", "label": "false"}
+{"id": 366, "sentence": "meditate myself into a trance", "reason": "'Meditate' does not indicate the movement of an object, but a state change of self.", "label": "false"}
+{"id": 101, "sentence": "march them through the Sierra desert", "reason": "'March' indicates causing them to move through the desert, fulfilling the criteria.", "label": "true"}
+{"id": 287, "sentence": "embroider a flower over it", "reason": "'Embroider' does not involve a movement of the embroidered item in space, but rather affixing it.", "label": "false"}
+{"id": 13, "sentence": "pitch it off a cliff", "reason": "'Pitch' suggests causing the object (it) to move off the cliff, fulfilling the criteria.", "label": "true"}
+{"id": 308, "sentence": "coded them into the game", "reason": "'Coded' does not involve a literal movement of a physical object in space.", "label": "false"}
+{"id": 258, "sentence": "certify you in your state", "reason": "'Certify' does not imply any literal movement of an object.", "label": "false"}
+{"id": 119, "sentence": "dangling it on a string", "reason": "'Dangling' does not indicate a motion that carries an object to a new location.", "label": "false"}
+{"id": 111, "sentence": "crane it into place", "reason": "'Crane' implies the action of moving 'it' literally into a specific position, fulfilling the criteria.", "label": "true"}
+{"id": 47, "sentence": "bubble them at the right time", "reason": "'Bubble' does not imply movement; it refers to a state rather than physical relocation.", "label": "false"}
+{"id": 15, "sentence": "wander the city streets in search", "reason": "'Wander' does not specify a movement of an object, it describes a casual movement without a directed purpose.", "label": "false"}
+{"id": 16, "sentence": "wander your butt into a land evidence vault", "reason": "'Wander' implies a casual movement but does not indicate a cause-movement construction.", "label": "false"}
+{"id": 216, "sentence": "abducted me into their van", "reason": "'Abducted' implies causing the 'me' to be moved into the van, thus it fulfills the criteria.", "label": "true"}
+{"id": 302, "sentence": "derive pleasure from it", "reason": "'Derive' does not indicate any movement involved, merely an abstract process.", "label": "false"}
+{"id": 44, "sentence": "bubbles air through it", "reason": "'Bubbles' does not directly imply moving an object to a different physical location.", "label": "false"}
+{"id": 279, "sentence": "cheerleading us into war", "reason": "'Cheerleading' describes encouragement but does not indicate direct movement of an object.", "label": "false"}
+{"id": 456, "sentence": "bubbling co2 out of the airlock", "reason": "'Bubbling' suggests an action that refers to an emission rather than causing a literal movement of an object in space.", "label": "false"}
+{"id": 498, "sentence": "nip each other 's faces through the bars", "reason": "'Nip' does imply an action but it’s more about contact rather than movement away from a location.", "label": "false"}
+{"id": 346, "sentence": "center yourself in the moment", "reason": "'Center' does not involve a directed movement of a physical object, it's about focusing oneself.", "label": "false"}
+{"id": 52, "sentence": "incline them to different behavior", "reason": "'Incline' does not imply a literal movement of an object in space; it’s more about influence than movement.", "label": "false"}
+{"id": 377, "sentence": "blast people off ledges", "reason": "'Blast' suggests causing people to move away from a ledge, fulfilling the criteria.", "label": "true"}
+{"id": 71, "sentence": "rot my brain through my eyeballs", "reason": "'Rot' does not suggest a literal directional movement of an object.", "label": "false"}
+{"id": 114, "sentence": "priming it in black", "reason": "'Priming' does involve an action but it does not denote a cause of movement of a physical object in space.", "label": "false"}
+{"id": 125, "sentence": "wailing it on the guitar", "reason": "'Wailing' describes a sound but does not convey the movement of the object (it) in a directed way.", "label": "false"}
+{"id": 140, "sentence": "nodding my head within the first 10 seconds", "reason": "'Nodding' does not imply an act that causes an object to move in a specified direction.", "label": "false"}
+{"id": 379, "sentence": "hospitalizing myself into a mental hospital", "reason": "'Hospitalizing' implies a movement towards a location (the hospital), thus meeting the criteria.", "label": "true"}
+{"id": 12, "sentence": "pitch it from that angle", "reason": "'Pitch' signifies an action that suggests moving the object (it) in a specified direction, fulfilling the criteria.", "label": "true"}
+```

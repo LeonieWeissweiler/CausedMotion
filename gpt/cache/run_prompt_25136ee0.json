@@ -1,0 +1,5 @@
+0.005244800000000001
+0.010489600000000002
+```jsonl
+{"id": "20", "sentence": "This has now embarked me on a journey to cover my arm in jewelry .", "reason": "The sentence uses 'embark' in an idiomatic or metaphorical sense, referring to starting a process rather than causing literal physical movement of the object towards a spatial destination.", "label": "false"}
+```

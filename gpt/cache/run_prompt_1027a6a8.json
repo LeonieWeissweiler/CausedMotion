@@ -1,0 +1,4 @@
+0.00033112499999999993
+```jsonl
+{"id": 408, "sentence": "They did market it to people .", "reason": "This is a negative example because 'market it to people' refers to the act of promoting or selling something rather than moving the object to a location or destination. The direct object 'it' does not actually move anywhere; it is being advertised to people without implying motion.", "label": "false"}
+```

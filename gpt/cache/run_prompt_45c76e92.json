@@ -1,0 +1,4 @@
+0.0003279
+```jsonl
+{"id": 224, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because while arrows are falling, they are not caused to move by an agent but are moving due to the natural phenomenon of rain, thus not fitting the caused-motion construction criteria.", "label": "false"}
+```

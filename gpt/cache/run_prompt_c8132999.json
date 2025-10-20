@@ -1,0 +1,54 @@
+0.021586400000000002
+0.043172800000000004
+```
+{"id": "3189", "label": "false", "reason": "While the prepositional phrase 'out of the house' suggests movement, the verb 'stink' in this idiom is used figuratively rather than to literally cause physical displacement."}
+{"id": "2209", "label": "false", "reason": "The verb 'corrupt' does not imply causing a physical movement of the direct object; it refers to altering data, not moving it."}
+{"id": "661", "label": "false", "reason": "The verb 'intrude' here does not result in moving the direct object in a literal spatial sense but describes an encroachment in a metaphorical way."}
+{"id": "3123", "label": "false", "reason": "Deregulating is a metaphor for removing restrictions; it does not cause the subject to physically move into a new location."}
+{"id": "1531", "label": "false", "reason": "The verb 'inquire' does not indicate any physical motion of the object; it refers to questioning over an issue."}
+{"id": "3857", "label": "false", "reason": "Ventilating under anesthetic describes a medical procedure related to breathing support, not the literal movement of the object to a new location."}
+{"id": "4007", "label": "false", "reason": "Slicing into pieces is a change in state or form, not a physical displacement from one location to another."}
+{"id": "2494", "label": "false", "reason": "Patent in this context refers to intellectual property rights and does not imply any physical movement."}
+{"id": "3816", "label": "false", "reason": "Budgeting money from a job involves allocation of resources, not causing a literal movement of money from one place to another."}
+{"id": "2617", "label": "false", "reason": "Overhearing someone outside a door is about perceiving sound; the prepositional phrase indicates location but there is no caused physical motion."}
+{"id": "3447", "label": "false", "reason": "Meowing 'the shit out of me' is a hyperbolic expression and does not literally cause the object to move from one location to another."}
+{"id": "1222", "label": "false", "reason": "Transitioning someone 'out of it' is a metaphorical change of state rather than a literal physical motion of the direct object."}
+{"id": "2561", "label": "false", "reason": "Stylizing something relates to altering appearance or style, not about causing a physical displacement."}
+{"id": "3565", "label": "true", "reason": "The verb 'shunt' explicitly means to push or steer something into a new place, matching the caused-motion construction with 'out to the wing'."}
+{"id": "435", "label": "false", "reason": "Marveling at something implies observation from different angles, not the physical movement of the direct object."}
+{"id": "3738", "label": "false", "reason": "Modernizing infrastructure is a process of updating or improving, not causing a physical relocation of the object."}
+{"id": "2079", "label": "false", "reason": "Buttoning someone into a dress refers to fastening and fitting, not physically moving the person into a new location."}
+{"id": "731", "label": "false", "reason": "Sifting is a separation process and does not involve an agent causing a physical object to move to a specific destination."}
+{"id": "3120", "label": "false", "reason": "Deregulating something on a federal level is an administrative change rather than a literal caused-motion of an object."}
+{"id": "2050", "label": "false", "reason": "Disagreeing over interpretation is an abstract debate and does not involve physically moving the object."}
+{"id": "1078", "label": "false", "reason": "Refraining judgement towards someone is metaphorical and does not imply causing a bodily motion."}
+{"id": "2947", "label": "false", "reason": "Humming 'it out of the blue' uses a prepositional phrase that is idiomatic rather than describing real physical relocation."}
+{"id": "3587", "label": "false", "reason": "To 'alternate' in this sentence refers to making a substitution rather than causing any literal motion."}
+{"id": "2957", "label": "false", "reason": "Dismembering in this context refers to violently disassembling parts, not the displacement of the object from one location to another in a typical caused-motion sense."}
+{"id": "13", "label": "false", "reason": "Tempering refers to modifying or moderating and does not suggest the act of moving the direct object into a new physical space."}
+{"id": "1858", "label": "false", "reason": "Pissing off someone is an emotional reaction and does not involve any literal spatial movement of the object."}
+{"id": "647", "label": "false", "reason": "Contending a statement is an argumentative act and does not cause the object to physically move."}
+{"id": "1780", "label": "false", "reason": "Kneeling someone over a ditch refers to an action that forces a posture or harm rather than causing the object to be moved along a path."}
+{"id": "1202", "label": "false", "reason": "Brewing beer from scratch is a process of creation, not a physical displacement of the beer from one location to another."}
+{"id": "4032", "label": "false", "reason": "Bargaining 'your way through China' is a figurative use of spatial language and does not indicate a literal caused-motion of a tangible object."}
+{"id": "3989", "label": "false", "reason": "Bonding someone out of jail is a legal process rather than a description of physical movement imposed by an agent."}
+{"id": "2625", "label": "false", "reason": "Looting 'it off of dead bodies' describes the act of taking items from bodies, not the transference of an object’s location by an agent."}
+{"id": "3148", "label": "false", "reason": "Memorializing someone does not involve causing that person to move physically into a new location."}
+{"id": "1092", "label": "false", "reason": "Predominating over another group speaks to dominance rather than the physical relocation of the object."}
+{"id": "3075", "label": "false", "reason": "Invoicing 'them out of the blue' is used idiomatically without indicating a literal spatial movement of the direct object."}
+{"id": "2199", "label": "false", "reason": "Diversifying the economy through investment is an economic policy change rather than causing any physical movement."}
+{"id": "3624", "label": "true", "reason": "Stowing 'it on their back' involves an agent causing the object to be moved to a particular location (on someone's back), which is a clear instance of caused-motion."}
+{"id": "2792", "label": "false", "reason": "Testifying in this hyperbolic expression is not a literal physical displacement of the object, but rather an expressive idiom."}
+{"id": "469", "label": "true", "reason": "Parking your car 'outside of your house' involves causing the car to be moved to a specific spatial location, satisfying the caused-motion construction."}
+{"id": "2952", "label": "false", "reason": "Dismembering something into pieces describes breaking apart rather than an agent-induced relocation of an object from one place to another."}
+{"id": "2786", "label": "false", "reason": "Testifying on behalf of someone is a verbal or figurative act and does not involve causing physical movement."}
+{"id": "47", "label": "false", "reason": "Laboring people to death is a figurative expression referring to overworking rather than moving people along a spatial path."}
+{"id": "3525", "label": "false", "reason": "Localizing homophobia within a community is an abstract conceptual action and does not involve physically moving an object."}
+{"id": "2266", "label": "true", "reason": "Massing children 'into large groups' implies an agent causing the children to come together in a particular spatial configuration, fulfilling the causation of motion."}
+{"id": "1029", "label": "false", "reason": "Parsing a mess 'out to something sensible' is a cognitive or analytical process, not a literal physical movement."}
+{"id": "2167", "label": "true", "reason": "Booming 'them through the uprights' suggests an agent causing the object to be projected through a spatial gap, which fits the caused-motion construction."}
+{"id": "1917", "label": "false", "reason": "Sidetracking teachers is used in a metaphorical sense to indicate distracting rather than causing any literal spatial movement of the teachers."}
+{"id": "2440", "label": "false", "reason": "Baptizing on a deathbed is a ritualistic act and does not imply the physical relocation of the object."}
+{"id": "1563", "label": "false", "reason": "Legalising something in several states refers to a change in legal status, not to causing the direct object to physically move."}
+{"id": "1576", "label": "false", "reason": "Overcompensating 'it through comments and documentation' is an abstract act related to code clarity, not an instance of literal physical motion."}
+```

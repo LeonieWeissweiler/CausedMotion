@@ -1,0 +1,4 @@
+0.000299625
+```jsonl
+{"id": 296, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "This is a negative example because interspersing English into a conversation does not involve physical movement of English itself; rather, it's about the arrangement of language within the conversation, which does not meet the criteria for caused-motion construction.", "label": "false"}
+```

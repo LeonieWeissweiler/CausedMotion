@@ -1,0 +1,54 @@
+0.00083925
+0.0016785
+```jsonl
+{"id": 164, "sentence": "huddled everyone into room", "reason": "The verb 'huddled' suggests causing 'everyone' to move into a specific location ('room').", "label": "true"}
+{"id": 383, "sentence": "burp smoke in class", "reason": "The verb 'burp' does not imply motion of a direct object in a specified direction; it describes an action without causing movement of 'smoke'.", "label": "false"}
+{"id": 45, "sentence": "bubble it in place", "reason": "The action described does not imply that 'it' is being caused to move; 'in place' suggests no actual movement occurs.", "label": "false"}
+{"id": 156, "sentence": "leaping himself off cliff", "reason": "The verb 'leaping' indicates the subject's own movement rather than causing an object to move.", "label": "false"}
+{"id": 53, "sentence": "forage apples from orchard", "reason": "Foraging does involve movement but does not specifically express causing 'apples' to move in a specified direction.", "label": "false"}
+{"id": 72, "sentence": "rot wood within season", "reason": "The verb 'rot' indicates a state change rather than movement; it does not imply causing 'wood' to move anywhere.", "label": "false"}
+{"id": 315, "sentence": "shocked me towards end", "reason": "The verb 'shocked' does not imply a physical movement of 'me'; it describes an emotional response without motion.", "label": "false"}
+{"id": 209, "sentence": "captivated me from start", "reason": "The verb 'captivated' does not cause 'me' to move physically; it describes a state of engagement.", "label": "false"}
+{"id": 74, "sentence": "garnish wages from job", "reason": "The verb 'garnish' refers to seizing wages but does not involve causing movement towards a location, hence not a caused-motion construction.", "label": "false"}
+{"id": 333, "sentence": "generalized it to everyone", "reason": "The verb 'generalized' does not imply causing an object to move; it indicates a conceptual action without physical movement.", "label": "false"}
+{"id": 403, "sentence": "drool it onto keyboard", "reason": "The verb 'drool' indicates the act of liquid falling on a surface but does not imply active movement of 'it' in a specified direction.", "label": "false"}
+{"id": 415, "sentence": "chipped tooth in half", "reason": "The verb 'chipped' does not denote movement; it signifies a change in the condition of 'tooth'.", "label": "false"}
+{"id": 92, "sentence": "flushing toilet on airplane", "reason": "The verb 'flushing' describes an action related to a mechanism rather than causing a physical object to move.", "label": "false"}
+{"id": 215, "sentence": "abduct her at gunpoint", "reason": "The verb 'abduct' indicates causing movement of 'her' in a specific direction, making it a caused-motion construction.", "label": "true"}
+{"id": 479, "sentence": "hassling people outside of shop", "reason": "Hassling does not imply physical movement of 'people'; it's an act of pressure rather than a caused motion.", "label": "false"}
+{"id": 59, "sentence": "Reacting way in game", "reason": "The verb 'reacting' does not signify movement; it describes a response without causing motion.", "label": "false"}
+{"id": 368, "sentence": "predestines some to salvation", "reason": "The verb 'predestines' is conceptual and does not involve physical movement of 'some'.", "label": "false"}
+{"id": 163, "sentence": "huddle everyone into room", "reason": "This instance is similar to id:164, where 'huddle' indicates causing 'everyone' to move into a specific location ('room').", "label": "true"}
+{"id": 210, "sentence": "standardized it across board", "reason": "The verb 'standardized' describes an action but does not imply motion of a direct object towards a location.", "label": "false"}
+{"id": 251, "sentence": "specialize yourself in area", "reason": "The verb 'specialize' describes focusing but does not indicate physical movement or causing an object to move.", "label": "false"}
+{"id": 443, "sentence": "wire money through bank", "reason": "The verb 'wire' implies movement of 'money' through a medium, indicating caused motion toward a designated location (bank).", "label": "true"}
+{"id": 320, "sentence": "vibrate air through cavity", "reason": "The verb 'vibrate' does not imply causing air to move to a specific destination; it's a change in state rather than physical movement.", "label": "false"}
+{"id": 289, "sentence": "hassling me over it", "reason": "Hassling does not imply movement of the subject; it indicates pressure or coercion without physical motion.", "label": "false"}
+{"id": 389, "sentence": "burped him over shoulder", "reason": "The verb 'burped' does not indicate a direct movement of 'him'; it refers to an action without causing motion towards a location.", "label": "false"}
+{"id": 7, "sentence": "pitched it on ground", "reason": "The verb 'pitched' indicates causing 'it' to move to a specific location ('ground'), making this a caused-motion construction.", "label": "true"}
+{"id": 462, "sentence": "startles me out of sleep", "reason": "The verb 'startles' does not indicate causing physical movement of 'me'; it describes an emotional or alerting response.", "label": "false"}
+{"id": 249, "sentence": "discriminate good from evil", "reason": "The verb 'discriminate' describes a conceptual differentiation rather than indicating movement of an object.", "label": "false"}
+{"id": 228, "sentence": "rain acid down throat", "reason": "The verb 'rain' suggests causing 'acid' to move in a direction ('down throat'), making it a caused-motion construction.", "label": "true"}
+{"id": 245, "sentence": "club them into submission", "reason": "The verb 'club' implies causing 'them' to move into a condition ('submission'); this fits the caused-motion criteria.", "label": "true"}
+{"id": 211, "sentence": "clash heads on issues", "reason": "The verb 'clash' does not denote a physical action of one object causing another to move; rather it refers to a conflict without directed movement.", "label": "false"}
+{"id": 129, "sentence": "wail you across face", "reason": "The verb 'wail' does not suggest causing 'you' to move anywhere; it's an action rather than a motion.", "label": "false"}
+{"id": 162, "sentence": "huddle everyone in corner", "reason": "The verb 'huddle' indicates causing 'everyone' to move to a specific location ('corner').", "label": "true"}
+{"id": 223, "sentence": "rain hell on them", "reason": "The verb 'rain' suggests causing 'hell' to come down on 'them', denoting movement towards a direction, fitting the caused-motion construction.", "label": "true"}
+{"id": 41, "sentence": "chatted themselves into area", "reason": "The action 'chatted' describes social interaction and does not imply movement of 'themselves' into a specific area.", "label": "false"}
+{"id": 278, "sentence": "cater it to needs", "reason": "The verb 'cater' indicates adaptation rather than a physical movement of 'it' towards a location.", "label": "false"}
+{"id": 21, "sentence": "appeal it to court", "reason": "The verb 'appeal' refers to a legal action rather than causing 'it' to move to 'court'; it is not a caused-motion construction.", "label": "false"}
+{"id": 434, "sentence": "premises question on assumption", "reason": "The verb 'question' does not cause movement; it describes an inquiry and does not imply directed motion of 'premises'.", "label": "false"}
+{"id": 68, "sentence": "rot enamel off teeth", "reason": "The verb 'rot' does not indicate motion of 'enamel'; instead, it implies a deterioration process without physical movement.", "label": "false"}
+{"id": 227, "sentence": "rain debris over area", "reason": "The verb 'rain' suggests causing 'debris' to move over a specified location ('area'), indicating a caused-motion construction.", "label": "true"}
+{"id": 151, "sentence": "Peers head from bush", "reason": "The verb 'peers' does not imply a motion causing 'head' to move; it refers to looking or observing.", "label": "false"}
+{"id": 369, "sentence": "blast music in ear", "reason": "The verb 'blast' describes an action but does not imply causing 'music' to move in a specified direction.", "label": "false"}
+{"id": 217, "sentence": "abduct them to country", "reason": "The verb 'abduct' denotes causing 'them' to move towards a specific location ('country'), classifying it as a caused-motion construction.", "label": "true"}
+{"id": 154, "sentence": "blushes smile on face", "reason": "The verb 'blushes' describes an emotional response and does not suggest motion; no caused motion involved.", "label": "false"}
+{"id": 177, "sentence": "chug beer under seconds", "reason": "The verb 'chug' implies consumption rather than movement of 'beer' toward a location.", "label": "false"}
+{"id": 397, "sentence": "dribble basketball near location", "reason": "The verb 'dribble' describes the act of bouncing the basketball but does not imply causing it to move in a specific direction.", "label": "false"}
+{"id": 139, "sentence": "nodding Pate down stairs", "reason": "The verb 'nodding' does not indicate that 'Pate' is being caused to move; it is a gesture rather than a motion directive.", "label": "false"}
+{"id": 141, "sentence": "stomped everything in path", "reason": "The verb 'stomped' suggests causing 'everything' to move in a specified direction ('in path'), indicating a caused-motion construction.", "label": "true"}
+{"id": 326, "sentence": "disband them in cities", "reason": "The verb 'disband' suggests causing 'them' to separate or move but does not specify a directed motion, thus not fitting the criteria.", "label": "false"}
+{"id": 175, "sentence": "chugs it down throats", "reason": "The verb 'chugs' indicates causing 'it' to move down toward a specific location ('throats'), qualifying as a caused-motion construction.", "label": "true"}
+{"id": 170, "sentence": "chug beer in seconds", "reason": "The verb 'chug' does not imply causing beer to move; it is an act of drinking rather than movement.", "label": "false"}
+```

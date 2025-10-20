@@ -1,0 +1,4 @@
+0.00033015
+```jsonl
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "This is a negative example because while money is being transferred, it is not moving out of the account in a literal sense; rather, it refers to the action of transferring funds electronically, which does not describe physical motion.", "label": false}
+```

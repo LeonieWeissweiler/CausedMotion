@@ -1,0 +1,5 @@
+0.00345125
+0.0069025
+```
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "The verb 'hassle' in this sentence does not imply that the kid is being moved towards the prepositional object 'outside the school'; instead, it indicates that the kid is being bothered at a location. There is no literal caused motion of the direct object.", "label": "false"}
+```

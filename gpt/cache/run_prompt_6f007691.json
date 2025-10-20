@@ -1,0 +1,5 @@
+0.00034027499999999996
+0.0006805499999999999
+```jsonl
+{"id": 153, "sentence": "No control is fucking necessarry , you EVACUATE the building THATS standard procedure in most places , not huddle everyone in a fucking corner like there 's a gunman on the loose , ABSOLUTELY absurd .", "reason": "This is a negative example because 'huddle' does not imply moving everyone into the corner; it suggests gathering together in a way that does not specify physical movement into the corner.", "label": "false"}
+```

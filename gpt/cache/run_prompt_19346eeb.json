@@ -1,0 +1,9 @@
+0.00042839999999999995
+0.0008567999999999999
+```jsonl
+{"id": 98, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a positive example because the act of hobbling is causing the subject to move to the bathroom.", "label": "true"}
+{"id": 295, "sentence": "Take Witcher for example ; they develop the concepts of discrimination , racism , poverty and struggle , they interweave it into the plot and its characters .", "reason": "This is a negative example because interweaving does not cause the concepts to move physically; rather, it describes a figurative action of incorporating ideas into a narrative.", "label": "false"}
+{"id": 185, "sentence": "And then I dot foundation on my face and blend it out .", "reason": "This is a negative example because dotting the foundation on the face does not imply movement of the foundation itself, as it stays on the face.", "label": "false"}
+{"id": 316, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because 'progressing things' does not indicate a literal movement of the objects involved; it describes an abstract concept of moving towards a goal.", "label": "false"}
+{"id": 321, "sentence": "Why do we still need to station troops in those countries ?", "reason": "This is a negative example because 'stationing troops' refers to placing them in a location but does not imply they are moving anywhere; instead, it suggests they remain in place.", "label": "false"}
+```

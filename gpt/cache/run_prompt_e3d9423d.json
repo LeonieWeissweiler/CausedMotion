@@ -1,0 +1,4 @@
+0.00033285000000000004
+```jsonl
+{"id": 465, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a negative example because while the parents are causing the baby to be moved in a baby carriage, the baby is not moving in the direction specified by the preposition 'in', as it is already contained within the carriage.", "label": "false"}
+```

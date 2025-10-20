@@ -1,0 +1,10 @@
+0.0033121000000000005
+0.006624200000000001
+```json
+{
+  "id": 278,
+  "sentence": "All the doctors were hassling me over it .",
+  "reason": "This sentence does not describe a literal physical movement caused by the agent. Although the structure includes an agent, a direct object, and a prepositional phrase, 'hassling' in this context means bothering or pestering, not moving someone to a location.",
+  "label": "false"
+}
+```

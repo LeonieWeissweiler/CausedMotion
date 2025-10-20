@@ -1,0 +1,4 @@
+0.0002898
+```jsonl
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd.", "reason": "This is a positive example because the act of chipping causes 'it' to move onto the green, indicating literal motion in a specified direction.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00032744999999999996
+0.0006548999999999999
+```jsonl
+{"id": 218, "sentence": "The resulting explosion would rain radioactive debris over a wide area .", "reason": "This is a negative example because the debris is not physically caused to move over the area; instead, 'rain' describes a distribution of debris rather than a literal motion towards a location.", "label": "false"}
+```

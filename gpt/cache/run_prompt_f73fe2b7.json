@@ -1,0 +1,5 @@
+0.00032302499999999995
+0.0006460499999999999
+```jsonl
+{"id": 146, "sentence": "Jordan can leap 4 feet into the air .", "reason": "This is a positive example because the action of leaping causes Jordan to move up into the air, indicating literal motion.", "label": true}
+```

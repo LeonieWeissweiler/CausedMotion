@@ -1,0 +1,4 @@
+0.00033225
+```jsonl
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "This is a negative example because the sentence describes the process of decay of the hole rather than an object being moved to a location; the hole itself is not a physical object that moves.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000326325
+0.00065265
+```jsonl
+{"id": 428, "sentence": "I wired it to you .", "reason": "This is a negative example because 'wired' in this context does not involve physical movement of 'it' towards 'you', but rather indicates a transfer of information or connection, which is not a literal motion.", "label": false}
+```

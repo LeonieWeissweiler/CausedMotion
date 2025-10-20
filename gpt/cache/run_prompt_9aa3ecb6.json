@@ -1,0 +1,4 @@
+0.00033052499999999997
+```jsonl
+{"id": 152, "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This is a negative example because while the Guardsman is looking under the cart, the head itself is not moving to a different location; it is just being positioned to look.", "label": "false"}
+```

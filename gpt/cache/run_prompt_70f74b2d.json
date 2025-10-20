@@ -1,0 +1,5 @@
+0.00032639999999999996
+0.0006527999999999999
+```jsonl
+{"id": 72, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because the bar is not moving under the guidance; it is simply stationary while the action of squatting occurs.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.0004425
+0.000885
+```jsonl
+{"id": 180, "sentence": "I can crumble it to dust with my fingers .", "reason": "This is a negative example because crumbling it involves changing its state to dust, rather than moving it to a new location.", "label": "false"}
+{"id": 370, "sentence": "She overheated it in the microwave , forgot it and left to go to the store .", "reason": "This is a negative example because overheating something does not involve physical movement to a new location; it merely changes the state of the object.", "label": "false"}
+{"id": 37, "sentence": "[ ... ] the effect bewitched audiences in the era before widespread recorded sound — after the initial 1918 run - through , Holst 's daughter Imogen ( in addition to watching the charwomen dancing in the aisles during \" Jupiter \" ) remarked that the ending was \" unforgettable , with its hidden chorus of women 's voices growing fainter and fainter ... until the imagination knew no difference between sound and silence \".", "reason": "This is a negative example because bewitched refers to an effect on audiences without any physical movement of the audiences themselves or any objects involved.", "label": "false"}
+{"id": 160, "sentence": "I hemmed them to the right length", "reason": "This is a negative example because hemming does not involve moving the direct object 'them' to a new location; it involves changing their state.", "label": "false"}
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly .", "reason": "This is a negative example because staring does not cause the direct object 'they' to move to the eye; it describes a gaze rather than a motion.", "label": "false"}
+```

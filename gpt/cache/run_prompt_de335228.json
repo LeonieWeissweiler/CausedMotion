@@ -1,0 +1,4 @@
+0.0002916
+```jsonl
+{"id": 494, "sentence": "He nipped it in the bud", "reason": "This is a negative example because 'nip it in the bud' is an idiomatic expression that does not describe physical motion; it refers to stopping something before it develops further, which is metaphorical and not literal movement.", "label": "false"}
+```

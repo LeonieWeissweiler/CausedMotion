@@ -1,0 +1,5 @@
+0.00032910000000000003
+0.0006582000000000001
+```jsonl
+{"id": 154, "sentence": "Why block reinforcements when you can kill the boss and then huddle everyone into the top left room with a high build dismount ?", "reason": "This is a positive example because 'everyone' is being caused to move into the 'top left room.'", "label": "true"}
+```

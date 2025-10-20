@@ -1,0 +1,4 @@
+0.000326175
+```jsonl
+{"id": 247, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This is a positive example because the act of clubbing her causes her to move across the face, indicating physical motion.", "label": "true"}
+```

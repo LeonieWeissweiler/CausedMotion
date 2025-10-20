@@ -1,0 +1,5 @@
+0.00399355
+0.0079871
+```
+{"id": 226, "sentence": "You should redline it in every gear.", "reason": "This sentence does not describe an agent causing the object to move to a new location. Instead, 'redline' refers to operating at high engine speed, and 'in every gear' indicates an operational mode rather than a literal spatial movement of 'it'.", "label": "false"}
+```

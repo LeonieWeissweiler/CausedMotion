@@ -1,0 +1,5 @@
+0.00033465
+0.0006693
+```jsonl
+{"id": 350, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "This is a negative example because while blood is produced as a result of weeping, it is not moving to a different location. The prepositional phrase 'in Gethsemane' indicates the location of the action rather than a direction of movement.", "label": false}
+```

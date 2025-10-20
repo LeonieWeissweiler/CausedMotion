@@ -1,0 +1,5 @@
+0.0035073500000000002
+0.0070147000000000004
+```json
+{"id": 463, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "The verb 'pray' here is used in a figurative, exorcism context rather than causing literal physical movement of the demon. The demon is not being physically moved out of 'me' but rather being metaphorically expelled as part of an exorcism, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

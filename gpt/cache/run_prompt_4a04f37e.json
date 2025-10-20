@@ -1,0 +1,54 @@
+0.016944400000000002
+0.033888800000000004
+```
+{"id": 205, "label": "false", "reason": "The verb 'boycott' does not involve physically causing an object to move along a spatial path; it is an act of protest, not a literal motion event."}
+{"id": 706, "label": "false", "reason": "Although 'clatter' implies a noisy impact, it is not used here to indicate that the agent is causing the direct object to move along the prepositional phrase direction in a literal sense."}
+{"id": 938, "label": "false", "reason": "The verb 'bulge' here does not denote an agent causing an object to move along a spatial trajectory; it describes a change in shape or swelling rather than a directed physical motion."}
+{"id": 784, "label": "true", "reason": "The sentence involves the agent offering to 'row' you across the river, which is a clear instance of causing the direct object to be moved (propelled) along the specified direction."}
+{"id": 866, "label": "false", "reason": "The verb 'deform' refers to changing shape rather than causing an object to move in a direction, so it is not a caused-motion construction."}
+{"id": 433, "label": "false", "reason": "The use of 'honk' in this sentence is idiomatic and does not indicate literal physical movement of the direct object along a directional path."}
+{"id": 621, "label": "false", "reason": "Queuing someone on servers refers to placing them in a line or order, not causing a literal physical movement along a spatial trajectory."}
+{"id": 540, "label": "false", "reason": "The sentence uses 'riot' to describe a collective, figurative action without literal movement of a direct object along a spatial path."}
+{"id": 855, "label": "false", "reason": "The verb 'malign' means to speak ill of someone and does not involve causing the direct object to physically move in any literal direction."}
+{"id": 169, "label": "false", "reason": "The verb 'colour' describes altering appearance, not causing an object to move across space as required by a caused-motion construction."}
+{"id": 562, "label": "false", "reason": "The verb 'backbite' is figurative and concerns speaking negatively rather than causing physical motion of the object along the prepositional phrase."}
+{"id": 486, "label": "true", "reason": "In this sentence, 'loaf it to first base' implies that an object (likely a ball) is being propelled in a direction (to first base), fitting the literal caused-motion construction."}
+{"id": 675, "label": "false", "reason": "The verb 'loll' in this context describes a state or spilling onto a surface rather than an intentional act of moving the object along a specified spatial path."}
+{"id": 131, "label": "false", "reason": "The reflexive action 'ingrain itself' refers to becoming established rather than any physical movement from one location to another."}
+{"id": 128, "label": "false", "reason": "Although 'remand' involves sending people somewhere in a legal sense, it is not used here to denote a literal, physical motion along a spatial direction."}
+{"id": 545, "label": "false", "reason": "The imperative 'fidget my feet to the beat' does not describe causing the feet to move spatially along a trajectory; it rather refers to movement in rhythm."}
+{"id": 70, "label": "false", "reason": "The verb 'resell' refers to the transfer of ownership or goods, not to causing an object to physically move along a specified direction."}
+{"id": 497, "label": "false", "reason": "The verb 'thicken' involves altering consistency and does not involve moving the direct object to a different location."}
+{"id": 749, "label": "false", "reason": "Although 'stride' implies walking, in this card game context 'stride' is used metaphorically and does not describe a literal caused-motion event of moving a physical object."}
+{"id": 87, "label": "false", "reason": "The verb 'shred' implies breaking something into pieces rather than causing it to move along a spatial path defined by the prepositional phrase."}
+{"id": 933, "label": "false", "reason": "The verb 'entangle' refers to connecting or intertwining things and does not express a cause of literal motion along a direction."}
+{"id": 865, "label": "false", "reason": "The verb 'fete' means to celebrate or honor and does not involve causing a literal physical movement of the direct object."}
+{"id": 246, "label": "false", "reason": "The verb 'perforate' involves making holes through an object, not causing it to move along a directional path."}
+{"id": 59, "label": "false", "reason": "The verb 'bait' in this sentence is used figuratively to entrap in an argument, not to induce a literal movement."}
+{"id": 245, "label": "false", "reason": "Even though it mentions 'perforated holes on the sides', the action does not involve moving the object along a spatial path by the agent."}
+{"id": 314, "label": "true", "reason": "The sentence (interpreting 'pore' as a likely misspelling of 'pour') describes causing the liquid bleach to move into the eyes, fitting the caused-motion construction."}
+{"id": 371, "label": "false", "reason": "The verb 'encroach' typically means to intrude and does not involve explicitly causing an object to move along a spatial trajectory."}
+{"id": 808, "label": "false", "reason": "The verb 'starch' in this context, though unusual, does not indicate that the subject causes the direct object to move along a directional path."}
+{"id": 19, "label": "false", "reason": "The verb 'mislabel' refers to incorrectly identifying something and does not imply any literal movement of the object."}
+{"id": 500, "label": "false", "reason": "The verb 'thicken' here is used to describe changing the consistency of a substance rather than moving it from one place to another."}
+{"id": 331, "label": "false", "reason": "The verb 'backtrack' involves retracing steps or investigating and does not denote causing direct physical motion of an object."}
+{"id": 613, "label": "false", "reason": "The verb 'doze' in this context does not imply that the electricians are causing 'everything' to move; it is used in a non-motion sense."}
+{"id": 0, "label": "false", "reason": "The verb 'reek' refers to emitting an odor and does not involve physically moving the direct object along a spatial direction."}
+{"id": 543, "label": "false", "reason": "The use of 'fidgeting it on the charging dock' does not indicate causing an object to move from one location to another as required by the construction."}
+{"id": 552, "label": "false", "reason": "Although 'intrust money into the hands' suggests a transfer, it is metaphorical and does not depict literal, physical motion of the object along a spatial trajectory."}
+{"id": 165, "label": "false", "reason": "The verb 'bunch' does not clearly indicate causing the object to move along a directional path and the construction is not clearly physical motion."}
+{"id": 798, "label": "false", "reason": "The slang use of 'polite' here does not indicate a literal caused-motion; it is a figurative expression and does not meet the criteria."}
+{"id": 382, "label": "false", "reason": "The verb 'goggle' means to stare in amazement and does not involve causing the object to move across a spatial direction."}
+{"id": 834, "label": "false", "reason": "Although 'etch' involves an impression being made onto a surface, it does not refer to causing an object to physically move."}
+{"id": 973, "label": "false", "reason": "The verb 'stomach' means to endure or tolerate, and does not involve causing the object to move along a spatial trajectory."}
+{"id": 894, "label": "false", "reason": "The verb 'elicit' is about provoking a response and does not involve literal physical movement of the response object."}
+{"id": 796, "label": "false", "reason": "The colloquial use of 'polited myself out of the situation' does not denote causing a physical motion but rather a figurative exit."}
+{"id": 999, "label": "true", "reason": "The sentence states that a pack 'jets me in a direction', clearly describing an agent causing the object (me) to move along a literal directional path."}
+{"id": 305, "label": "false", "reason": "The verb 'tattoe' (intended as 'tattoo') refers to marking someone and does not involve causing a physical motion of the direct object."}
+{"id": 640, "label": "false", "reason": "The verb 'brutalize' involves treatment with violence but does not describe causing the object to move along a spatial path."}
+{"id": 108, "label": "false", "reason": "The verb 'premiere' means to debut or introduce and the preposition 'to' indicates an audience rather than a literal spatial movement of the object."}
+{"id": 519, "label": "false", "reason": "The verb 'toil' refers to working hard and does not involve causing the direct object to move in a literal physical sense."}
+{"id": 182, "label": "false", "reason": "The verb 'splutter' describes emitting sounds or nonsense, not causing the direct object to move along a specified spatial path."}
+{"id": 780, "label": "false", "reason": "The verb 'slacken' means to loosen or reduce tension, and while it mentions 'out to' a standard, it does not involve causing literal physical motion of the object."}
+{"id": 512, "label": "false", "reason": "The verb 'clink' refers to the sound made when glasses touch, not to an action that causes one object to move to a new physical location."}
+```

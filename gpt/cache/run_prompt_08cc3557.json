@@ -1,0 +1,4 @@
+0.00029414999999999997
+```jsonl
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because 'plead' involves expressing a defense or claiming a right, but it does not include a physical motion of the fifth or the questions. Instead, it describes a state of defending against the questions rather than causing something to move.", "label": "false"}
+```

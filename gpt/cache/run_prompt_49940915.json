@@ -1,0 +1,54 @@
+0.0197516
+0.0395032
+```
+{"id": 1069, "label": "false", "reason": "The verb 'frame' does not indicate that the object is being moved along a spatial path; it suggests arranging or constructing, not causing motion."}
+{"id": 1280, "label": "false", "reason": "Filtering involves passing a substance through a medium but does not imply that the agent is causing the direct object to move along the specified path in a literal sense."}
+{"id": 459, "label": "false", "reason": "Eliciting a response is not about causing physical movement; it is a non-motion mental or emotional process."}
+{"id": 1158, "label": "false", "reason": "Drying objects in a dryer refers to a process of removing moisture rather than causing the object to move from one location to another."}
+{"id": 149, "label": "false", "reason": "The phrase 'yellowing the screen' describes a change in appearance rather than physically moving the screen in a direction."}
+{"id": 1210, "label": "false", "reason": "Arranging items 'in your way' suggests organizing them, but it does not clearly involve causing the object to physically move along a spatial path."}
+{"id": 701, "label": "true", "reason": "Stepping one’s foot onto American soil clearly involves an agent causing a part of their body to move into a new location."}
+{"id": 1184, "label": "false", "reason": "Determining guilt is an abstract mental process and does not involve causing any literal movement."}
+{"id": 1038, "label": "false", "reason": "Coloring something on a computer is a digital modification rather than a literal movement of the object."}
+{"id": 1115, "label": "false", "reason": "Blessing someone does not involve moving the object through space in a literal physical manner."}
+{"id": 875, "label": "false", "reason": "Observing from a distance is a perceptual activity, not one where an agent causes the object to physically move."}
+{"id": 901, "label": "false", "reason": "Emailing involves transmission of information and does not imply a physical, literal motion of the direct object."}
+{"id": 7, "label": "false", "reason": "Barking orders is a figurative way of speaking to command, not to physically move the orders in space."}
+{"id": 756, "label": "false", "reason": "Contributing nothing to society has no inherent physical motion element; it’s an abstract concept."}
+{"id": 91, "label": "false", "reason": "Mislabeling is a cognitive or communicative act, not one involving literal, physical movement."}
+{"id": 184, "label": "false", "reason": "Perforating holes refers to creating openings and does not involve causing the object to physically traverse space."}
+{"id": 1042, "label": "false", "reason": "Scheduling an event is an abstract organizational act, not a process that involves moving an object through space."}
+{"id": 818, "label": "false", "reason": "Depositing money into an account is a financial operation, not a literal physical movement of an object through space."}
+{"id": 99, "label": "false", "reason": "Mustering a win is an idiom for achieving success, not a literal caused-motion construction."}
+{"id": 426, "label": "false", "reason": "Hypnotising oneself is a mental state change and does not involve causing a physical object to move in a spatial direction."}
+{"id": 768, "label": "false", "reason": "Wounding someone refers to inflicting harm and does not imply physically moving the object in space."}
+{"id": 144, "label": "false", "reason": "The phrase 'reverse robin-hooded' is figurative and does not involve the agent causing literal spatial movement of the object."}
+{"id": 651, "label": "true", "reason": "Telling someone to 'stand it on end' involves repositioning the direct object to a vertical (end) orientation, which is a literal physical movement."}
+{"id": 936, "label": "false", "reason": "Gasping, even when directed at someone or something, does not imply that the object is being physically moved along a spatial path."}
+{"id": 655, "label": "false", "reason": "Graduating from college is a metaphor for completing an academic phase and does not involve literal movement of the direct object."}
+{"id": 1186, "label": "false", "reason": "Assassinating refers to killing rather than causing the physical movement of an object, and thus does not meet the caused-motion criteria."}
+{"id": 922, "label": "false", "reason": "Hatching is an act of emerging, not one where an agent causes a direct object to move along a specified spatial path."}
+{"id": 856, "label": "false", "reason": "Conceiving an idea is a mental act, not a physical causing of motion for an object."}
+{"id": 1208, "label": "false", "reason": "Connecting an object to a computer is establishing an association rather than causing physical movement in a literal sense."}
+{"id": 1284, "label": "false", "reason": "Publishing something on a website is a digital act and does not involve causing literal spatial movement."}
+{"id": 1247, "label": "false", "reason": "Proving something in court is an abstract act of demonstration without any literal motion involved."}
+{"id": 489, "label": "false", "reason": "Although 'gravitate' implies movement due to attraction, it in this context is not an intentional agent causing motion in a literal, controlled manner."}
+{"id": 1079, "label": "false", "reason": "Verifying a cache on Steam involves checking a digital status and does not encompass literal spatial movement."}
+{"id": 831, "label": "false", "reason": "Trusting someone is an abstract judgment and does not meet the criterion of causing physical movement."}
+{"id": 390, "label": "false", "reason": "Clanging an object on the ground is about producing sound, not about causing deliberate spatial relocation of the object."}
+{"id": 547, "label": "false", "reason": "Bisecting the gym refers to splitting or dividing it and does not involve causing the gym to physically move."}
+{"id": 1167, "label": "false", "reason": "Exposing oneself in public relates to revealing, not to causing a literal spatial movement of the direct object."}
+{"id": 491, "label": "false", "reason": "Stomaching food is about consumption or enduring, with no implication of causing the food to move through space."}
+{"id": 993, "label": "false", "reason": "Oozing describes a slow release or seepage and is not an instance of intentionally causing an object to move along a spatial path."}
+{"id": 98, "label": "true", "reason": "Parading someone 'through the streets' explicitly involves causing the direct object to move along the specified spatial path."}
+{"id": 369, "label": "false", "reason": "Aching in this context is used metaphorically to express deep feeling, not to denote literal physical movement."}
+{"id": 1296, "label": "false", "reason": "Stressing someone to a certain point is a metaphor for pressure or strain and does not involve literal movement."}
+{"id": 1146, "label": "false", "reason": "Draining life from an enemy is a figurative expression, not a description of physically moving an object in a defined direction."}
+{"id": 128, "label": "false", "reason": "Premiereing an item is a presentation or debut and does not involve physically moving the object along a spatial path."}
+{"id": 510, "label": "false", "reason": "Inflecting pain metaphorically describes causing emotional or figurative pain rather than inducing literal motion."}
+{"id": 624, "label": "false", "reason": "Retiring something in favor of another is an abstract decision without any literal physical movement implied."}
+{"id": 232, "label": "false", "reason": "Expressing uncertainty about an answer is an abstract cognitive state, not a physical motion of the object."}
+{"id": 848, "label": "true", "reason": "Swirling causes the object to move in a circular motion within the glass, satisfying the criteria for a literal caused-motion construction."}
+{"id": 554, "label": "false", "reason": "The phrase 'pissed myself' is an idiomatic expression referring to a loss of control, not to physically moving the object in a spatial sense."}
+{"id": 896, "label": "false", "reason": "Tasting something in one's mouth is a sensory experience and not about causing the object to move along a spatial path."}
+```

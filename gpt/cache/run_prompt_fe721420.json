@@ -1,0 +1,56 @@
+0.028762250000000003
+0.057524500000000006
+```
+{"id": 172, "label": "false", "reason": "‘Externalize costs to the taxpayer’ is metaphorical – costs aren’t a physical substance being moved into a physical location."}
+{"id": 390, "label": "false", "reason": "Drooling oneself into dehydration uses ‘dehydration’ as a state rather than a literal spatial destination."}
+{"id": 110, "label": "false", "reason": "Dangling something on a string describes suspending an object rather than causing it to move toward a destination."}
+{"id": 79, "label": "false", "reason": "Flushing the toilet locates the action (in public restrooms) but does not cause the toilet itself to move from one place to another."}
+{"id": 464, "label": "true", "reason": "Clubbing a bird 'out of the sky' causes the bird to be displaced from its original location."}
+{"id": 174, "label": "false", "reason": "‘Conform us to His image’ is figurative and does not involve physical movement of an object."}
+{"id": 483, "label": "false", "reason": "Nipping someone ‘to death’ uses death as a final state rather than a physical destination into which the object is moved."}
+{"id": 357, "label": "false", "reason": "Predestining to salvation is an abstract, non‐physical assignment rather than a literal movement of an object."}
+{"id": 81, "label": "false", "reason": "Flushing ‘them’ at home refers to an action performed in a location but does not cause physical movement of the direct object from one place to another."}
+{"id": 412, "label": "false", "reason": "Magnifying ‘it to the size of a galaxy’ alters size rather than relocating a physical object in space."}
+{"id": 388, "label": "true", "reason": "Drooling blood onto one’s shirt causes the physical substance (blood) to move from the mouth onto the shirt."}
+{"id": 3, "label": "false", "reason": "Staring ‘me down a street’ directs the gaze along a path but does not physically move the direct object (me)." }
+{"id": 445, "label": "true", "reason": "Bubbling CO2 out of the airlock causes the CO2 to move from inside the beer to outside through the airlock."}
+{"id": 414, "label": "false", "reason": "Cataloging ‘it in their minds’ is a mental process and does not involve physical movement."}
+{"id": 142, "label": "false", "reason": "‘Peering his head from the bush’ is a manner of looking out rather than an explicit caused motion of the head into a new location."}
+{"id": 301, "label": "false", "reason": "Inferring ‘that from your comment’ is an abstract, cognitive process rather than moving an object."
+}
+{"id": 229, "label": "false", "reason": "Defering ‘that to someone else’ involves assigning responsibility, not causing physical movement."}
+{"id": 112, "label": "false", "reason": "Grinning themselves ‘to death’ is an idiomatic, figurative expression where ‘death’ is a state, not a physical destination."}
+{"id": 214, "label": "false", "reason": "‘Raining hell on them’ is figurative – ‘hell’ here is used abstractly rather than as a literal location into which something moves."}
+{"id": 486, "label": "true", "reason": "Nipping the ball ‘over me’ causes the ball to physically change position, moving over the speaker."}
+{"id": 359, "label": "true", "reason": "Blasting ‘it into space’ clearly causes the object to move from its starting point to a spatial destination (space)."}
+{"id": 332, "label": "false", "reason": "Divorcing yourself ‘from reality’ is a metaphorical separation, not a literal spatial movement of an object."}
+{"id": 366, "label": "true", "reason": "Blasting people ‘off ledges’ causes a physical displacement from the ledge to elsewhere."
+}
+{"id": 101, "label": "false", "reason": "Flouting the law ‘in unprecedented ways’ does not involve the physical transportation of the law; it’s a metaphor for breaking rules."}
+{"id": 287, "label": "false", "reason": "Recollecting memories ‘from your past’ is a mental retrieval rather than a literal movement of a physical entity."}
+{"id": 13, "label": "true", "reason": "Pitching ‘it off a cliff’ causes the object to be thrown, making it move from the cliff in a physical trajectory."}
+{"id": 308, "label": "false", "reason": "Vibrating ‘my eyes at will’ describes an oscillation that is not moving the eye toward a destination; the prepositional phrase ‘at will’ does not denote a spatial location."}
+{"id": 258, "label": "true", "reason": "‘Pooping the balls onto your bed’ describes a literal movement of a physical substance from the agent onto the bed."}
+{"id": 119, "label": "true", "reason": "Wailing ‘it across the room’ is used here to indicate that the object is being propelled from one part of the room to another."}
+{"id": 111, "label": "false", "reason": "Glowing orange ‘in the dark’ refers to a state of illumination rather than any physical movement of the direct object."}
+{"id": 47, "label": "true", "reason": "Bubbling ‘it under the liquid’ causes the substance to move from its original location under the liquid, meeting the criteria for caused motion."}
+{"id": 15, "label": "false", "reason": "Wandering the city streets describes the movement of people themselves; here the direct object (‘street’) is not what is being moved by the agent."}
+{"id": 16, "label": "true", "reason": "Using ‘wander your butt into a land evidence vault’ implies causing a body part (the butt) to move into a specified destination, fitting the caused-motion pattern."}
+{"id": 216, "label": "true", "reason": "Helicopters ‘raining bullets at them’ causes physical bullets to be propelled toward a target, which fits the caused-motion construction."}
+{"id": 302, "label": "false", "reason": "Although the speaker was wiggling their toes, the main verb in this instance is ‘shocked’ which does not involve moving the direct object into a spatial destination."}
+{"id": 44, "label": "true", "reason": "Bubbling H2S gas ‘into Sulfuric acid’ describes the gas being moved from one place into another, fulfilling the caused-motion criteria."}
+{"id": 279, "label": "false", "reason": "Hassling people ‘in the street’ is about bothering someone rather than causing them to move to a new location."}
+{"id": 456, "label": "false", "reason": "Nodding one’s agreement ‘over the spirit’ is an abstract action – the object (‘agreement’) is not a physical substance being moved."}
+{"id": 496, "label": "false", "reason": "Staggering ‘it over 3 years’ uses a time span (‘3 years’) rather than specifying a physical destination, so it does not count as caused-motion."}
+{"id": 346, "label": "false", "reason": "Partnering ‘him in defense’ describes an association rather than causing a physical movement of the direct object."}
+{"id": 52, "label": "false", "reason": "Foraging food ‘in Alabama’ situates where the activity happens; it does not indicate that the food is being moved from one location to another."}
+{"id": 377, "label": "true", "reason": "Burping coke ‘through my nose’ causes the substance (coke) to be physically expelled along a path through the nose."}
+{"id": 71, "label": "true", "reason": "In the context given, ‘squatting the bar onto the hooks’ is used to indicate that the bar is being moved and placed onto the hooks."}
+{"id": 114, "label": "false", "reason": "Marching at someone and ‘wailing him in the face’ does not imply causing the person to move—the prepositional phrase denotes location of delivery rather than a destination for the object."}
+{"id": 125, "label": "false", "reason": "Nodding your head ‘in agreement’ uses ‘agreement’ as an abstract state rather than the spatial destination of the head’s movement."}
+{"id": 140, "label": "true", "reason": "Stomping one’s cleat ‘onto someone’s face’ clearly causes the cleat (and by extension the force applied) to move into contact with a specific physical target."}
+{"id": 379, "label": "true", "reason": "Witching ‘us off the island’ implies causing the group to be magically or forcefully removed from the island, which is a literal displacement."}
+{"id": 12, "label": "false", "reason": "Pitching ‘it from that angle’ specifies an origin rather than a destination – the prepositional phrase does not denote a target location for the object’s motion."}
+{"id": 57, "label": "false", "reason": "Reacting ‘in the game’ describes an emotional or behavioral response rather than the physical movement of the direct object."}
+{"id": 327, "label": "false", "reason": "Persecuting Christians ‘in America’ is an ideological or social action and does not involve the physical displacement of the direct object."}
+```

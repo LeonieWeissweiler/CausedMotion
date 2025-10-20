@@ -1,0 +1,4 @@
+0.00032812499999999997
+```jsonl
+{"id": 365, "sentence": "I never loan money to people .", "reason": "This is a negative example because 'loan' is about transferring possession of money, but it does not involve a physical moving of the money towards the people in a literal sense, rather it's more about the act of lending.", "label": "false"}
+```

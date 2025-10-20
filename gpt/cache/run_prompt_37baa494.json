@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 202, "sentence": "Worst case scenario , he absolutely needs to get rid of it , he can always jettison it from his ship while in Slipspace .", "reason": "This is a positive example because the verb 'jettison' indicates that the agent is causing 'it' to move from the ship.", "label": "true"}
+```

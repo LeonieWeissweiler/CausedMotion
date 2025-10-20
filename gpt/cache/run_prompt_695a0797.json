@@ -1,0 +1,5 @@
+0.00321035
+0.0064207
+```json
+{"id": 285, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "Although the sentence includes a directional phrase with 'intersperse English into their conversation', the movement here is abstract as it involves the insertion of language rather than a physical, literal movement of an object. Therefore, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

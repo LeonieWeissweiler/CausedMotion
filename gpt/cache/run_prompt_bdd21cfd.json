@@ -1,0 +1,4 @@
+0.0003348
+```jsonl
+{"id": 138, "sentence": "I nodded my face onto my keyboard .", "reason": "This is a negative example because while 'nodding' implies movement, in this context, the face moving onto the keyboard describes a state of contact rather than a literal movement towards a location or direction. The face is not being caused to move to the keyboard; rather, it is putting itself in contact with the keyboard.", "label": "false"}
+```

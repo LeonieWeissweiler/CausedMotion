@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because the act of sprouting refers to growing something rather than causing it to move to a new location; the towels are not receiving any movement from the direct object.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033614999999999996
+0.0006722999999999999
+```jsonl
+{"id": 463, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because the act of praying does not involve the literal motion of the demon moving out of the person; instead, it implies a metaphysical change or exorcism, which does not satisfy the criteria for caused-motion construction.", "label": "false"}
+```

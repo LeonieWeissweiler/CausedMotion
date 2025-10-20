@@ -1,0 +1,5 @@
+0.00032985
+0.0006597
+```jsonl
+{"id": 424, "sentence": "Federal law does not supersede state law in most cases .", "reason": "This is a negative example because 'supersede' does not indicate movement; rather, it suggests a state of authority or precedence, and 'in most cases' is not a physical location where something is moving.", "label": "false"}
+```

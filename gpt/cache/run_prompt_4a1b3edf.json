@@ -1,0 +1,5 @@
+0.000327825
+0.00065565
+```jsonl
+{"id": 444, "sentence": "The crates are heavy , but she manages to budge them out of the way ...", "reason": "This is a positive example because the act of budging is causing the crates to move out of the way, indicating a physical motion is being performed.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0037202000000000008
+0.0074404000000000015
+```
+{"id": 382, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a positive example because the verb 'burp' is causing the smoke (direct object) to move in the direction of the face (prepositional object) as specified by 'in', thereby fitting the caused-motion construction criteria.", "label": "true"}
+```

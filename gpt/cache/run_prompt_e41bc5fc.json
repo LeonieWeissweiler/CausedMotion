@@ -1,0 +1,5 @@
+0.00033735
+0.0006747
+```jsonl
+{"id": 436, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a negative example because even though the word 'trickle' suggests movement, it refers to the manner in which information is conveyed rather than indicating that the information is physically moving to the person. 'To you' is indicating a direction but not a physical motion of the object itself.", "label": false}
+```

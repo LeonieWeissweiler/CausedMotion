@@ -1,0 +1,5 @@
+0.0003366
+0.0006732
+```jsonl
+{"id": 52, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This is a negative example because 'foraging food' refers to the act of searching for food rather than causing food to move to or within a location. The preposition 'in' does not indicate movement, but rather a context of where the foraging occurs.", "label": "false"}
+```

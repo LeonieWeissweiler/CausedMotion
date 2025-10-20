@@ -1,0 +1,4 @@
+0.0003288
+```jsonl
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a positive example because the action of nodding is causing the direct object 'me' to move towards the door, interpreting 'me' as the entity being directed or caused to move.", "label": "true"}
+```

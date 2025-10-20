@@ -1,0 +1,54 @@
+0.019504100000000003
+0.03900820000000001
+```
+{"id": 307, "label": "false", "reason": "The sentence uses 'ebb' in a metaphorical sense and lacks a literal agent causing physical motion."}
+{"id": 26, "label": "false", "reason": "The verb 'shock' does not involve causing literal motion of an object."}
+{"id": 179, "label": "false", "reason": "Although it has a motion‐like preposition, 'trickling into the market' is not a literal caused movement but rather a metaphorical distribution."}
+{"id": 141, "label": "false", "reason": "The verb 'magnify' does not indicate any physical moving of an object."}
+{"id": 175, "label": "false", "reason": "Out ranging someone in a lane is a figurative comparison, not a literal motion-inducing action."}
+{"id": 511, "label": "false", "reason": "The construction with 'coincided' does not involve causing literal motion along a spatial path."}
+{"id": 77, "label": "false", "reason": "Bartending weddings does not involve causing any object to move; it is simply an occupation."}
+{"id": 139, "label": "false", "reason": "Chipping a tooth refers to a breaking-off event rather than causing a physical movement in space."}
+{"id": 312, "label": "true", "reason": "The sentence instructs to 'get a rat to gnaw that thing off your face,' which literalizes the removal (movement off) of an object from a location."}
+{"id": 215, "label": "false", "reason": "Although it describes a bodily impact, 'shivered' here does not clearly depict a literal spatial movement of the object."}
+{"id": 72, "label": "false", "reason": "The verb 'indulge' does not describe causing any literal physical motion."}
+{"id": 518, "label": "false", "reason": "Shading does not cause an object to move; the prepositional phrase describes style, not direction of physical movement."}
+{"id": 62, "label": "false", "reason": "Persecuting in 'real ways' does not involve the literal physical movement of an object."}
+{"id": 258, "label": "false", "reason": "Encrusting something on armor or pants refers to decorating/coating, not causing an object to physically move."}
+{"id": 541, "label": "false", "reason": "The verb 'lapse' here is used in a non-spatial, metaphorical sense rather than causing literal movement."}
+{"id": 182, "label": "false", "reason": "Deteriorating over time does not involve moving an object from one location to another."}
+{"id": 184, "label": "false", "reason": "The idiom 'nip it at the bud' is metaphorical and does not indicate a literal movement of an object."}
+{"id": 129, "label": "false", "reason": "Dribbling 'himself into trouble' is a figurative expression; 'trouble' is not a literal spatial location into which someone is moved."}
+{"id": 370, "label": "false", "reason": "The sentence is about brooding stereotypes and does not describe an agent causing a literal physical movement."}
+{"id": 440, "label": "false", "reason": "Dwelling in a delusion is a metaphorical state rather than a literal relocation of an object."}
+{"id": 176, "label": "false", "reason": "Ranging from a distance is figurative here and does not involve a literal motion of an object along a spatial path."}
+{"id": 303, "label": "false", "reason": "Maddening someone does not involve causing a physical movement from one place to another."}
+{"id": 506, "label": "false", "reason": "Collapsing a lung is a bodily failure rather than a case of causing literal motion of an object."}
+{"id": 409, "label": "false", "reason": "Copyrighting does not involve the caused-motion construction of moving an object."}
+{"id": 315, "label": "false", "reason": "Shrieking obscenities is not an action that causes an object to physically move."}
+{"id": 2, "label": "false", "reason": "Deriving pleasure presents an abstract, non-spatial relationship rather than a literal movement."}
+{"id": 18, "label": "false", "reason": "Thinning something to a consistency does not involve moving an object from one spatial location to another."}
+{"id": 477, "label": "false", "reason": "Engraving into someone's mind is metaphorical; although it uses spatial language, it does not depict literal physical motion."}
+{"id": 308, "label": "false", "reason": "Ebbing the flow in an area is used metaphorically and does not clearly involve an agent causing physical movement of an object along a spatial path."}
+{"id": 76, "label": "false", "reason": "Bartending at private parties does not involve any element of caused physical motion."}
+{"id": 356, "label": "false", "reason": "Snorting coke in the bathroom is an action without any notion of causing an object to move along a defined spatial path."}
+{"id": 265, "label": "false", "reason": "Speckling areas is a descriptive, non-causative expression that does not involve literal physical motion."}
+{"id": 439, "label": "false", "reason": "Dwelling on something here is an abstract mental process rather than a literal physical movement."}
+{"id": 364, "label": "false", "reason": "Winking something 'out of existence' is a metaphorical expression and does not involve literal physical motion of an object."}
+{"id": 462, "label": "false", "reason": "Handcuffing someone to a bed involves restraining rather than causing a spatial movement of an object."}
+{"id": 322, "label": "false", "reason": "The sentence describes being bewildered in a figurative 'way' rather than causing a literal physical motion."}
+{"id": 536, "label": "false", "reason": "Rejoicing an attack does not depict an agent causing a literal motion of an object."}
+{"id": 531, "label": "false", "reason": "Cherishing does not imply any physical relocation or movement of the direct object."}
+{"id": 171, "label": "false", "reason": "The verb 'profit' here does not indicate causing spatial movement, rather it is used in a non-motion context."}
+{"id": 52, "label": "false", "reason": "Waning oneself off something is figurative and does not involve a literal relocation of an object."}
+{"id": 66, "label": "false", "reason": "Although 'reinter' involves placing bodies into the Earth, it is a process of burial rather than a caused-motion construction where the path and movement are focal."}
+{"id": 380, "label": "false", "reason": "While 'flicker' might imply temporary removal in game mechanics, the prepositional phrase 'at the end of the turn' indicates a temporal point rather than a spatial direction of motion."}
+{"id": 133, "label": "false", "reason": "Breathing life into the game is metaphorical and does not involve literal physical movement."}
+{"id": 144, "label": "false", "reason": "Inventorying everything is an accounting process and does not encompass caused physical motion."}
+{"id": 418, "label": "false", "reason": "Expiring something does not involve causing a literal motion of an object along a path."}
+{"id": 168, "label": "false", "reason": "Deadbolting a door involves securing it rather than moving it from one location to another."}
+{"id": 473, "label": "true", "reason": "Carol causes herself to sprawl onto the floor, which is a literal physical movement into a new position."}
+{"id": 212, "label": "true", "reason": "Wheezing 'my way through' a zombie 5k indicates the speaker causing themselves to move along a spatial path in a literal, physical race."}
+{"id": 158, "label": "false", "reason": "Premising an argument is conceptual and does not describe a literal physical movement."}
+{"id": 317, "label": "false", "reason": "Leering someone 'to death' is a figurative intensifier rather than a description of causing literal motion."}
+```

@@ -1,0 +1,14 @@
+0.0005267999999999999
+0.0010535999999999998
+```jsonl
+{"id": 255, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because 'to virtually any format' does not specify a physical movement, but rather a change in data format.", "label": "false"}
+{"id": 335, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because 'in the moment' is not a physical location, and 'centering oneself' does not indicate literal movement.", "label": "false"}
+{"id": 376, "sentence": "i m going to need someone watching with me at all times or christine 's going to corner me and start burping me to death .", "reason": "This is a negative example because 'to death' indicates a state rather than a destination for physical movement.", "label": "false"}
+{"id": 380, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a positive example because 'himself' is moving into trouble, indicating a literal movement.", "label": "true"}
+{"id": 367, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because 'in the past' does not indicate a physical location, and 'hospitalized' refers to a state rather than movement.", "label": "false"}
+{"id": 290, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because 'to a particular genre' describes a limitation, not a physical movement of 'myself'.", "label": "false"}
+{"id": 108, "sentence": "You dangled it in front of me .", "reason": "This is a positive example because 'it' is moving into a position in front of 'me', indicating movement.", "label": "true"}
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because 'hasn't budged' indicates no movement, despite the mention of 'inch'.", "label": "false"}
+{"id": 137, "sentence": "He stomped his foot through the guy 's face .", "reason": "This is a positive example because the foot is literally moving through the face, indicating physical motion.", "label": "true"}
+{"id": 205, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "This is a negative example because 'in a van' does not specify a movement toward a location, but rather describes the context for the act of abduction.", "label": "false"}
+```

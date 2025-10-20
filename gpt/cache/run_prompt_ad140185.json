@@ -1,0 +1,6 @@
+7.1625e-05
+0.00014325
+```jsonl
+{"id": 369, "sentence": "I do know idiots though who have hospitalized themselves through drinking", "reason": "The verb 'hospitalized' suggests a change of state where the idiots are caused to be in a hospital as a result of their actions, although it does not involve a literal motion of an object being moved by an agent towards a specific location.", "label": "false"}
+{"id": 285, "sentence": "I loved listening to them speak, they would often enough intersperse English into their conversation", "reason": "The verb 'intersperse' indicates the act of inserting or placing English within their conversation, which does not describe a literal motion of an object being caused to move in a specified direction.", "label": "false"}
+```

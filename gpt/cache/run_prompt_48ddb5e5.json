@@ -1,0 +1,4 @@
+4.3425e-05
+```jsonl
+{"id": 226, "sentence": "raining hell onto the enemy", "reason": "The phrase 'raining hell' implies that an agent is causing something (in this case, 'hell') to move towards a specified target ('the enemy'). Despite the metaphorical use of 'hell', in this context it signifies a literal cause of movement towards a specific direction and object.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00033322500000000004
+```jsonl
+{"id": 27, "sentence": "I screwed my courage up to tell people and that 's when the Govt started disappearing people off the streets .", "reason": "This is a negative example because 'disappear' does not indicate physical movement to a location; rather, it implies leaving or vanishing from a place, which is not a physical motion in a directional sense.", "label": "false"}
+```

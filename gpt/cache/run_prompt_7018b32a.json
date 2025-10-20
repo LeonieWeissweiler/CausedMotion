@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 106, "sentence": "This used to happen when I first got the tank and would prime the coils through the side - holes .", "reason": "This is a negative example because the coils are not physically moving through the holes; instead, the action refers to the process of preparing them for use without actual motion.", "label": "false"}
+```

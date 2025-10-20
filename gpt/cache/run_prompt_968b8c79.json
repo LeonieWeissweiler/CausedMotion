@@ -1,0 +1,54 @@
+0.019571200000000004
+0.03914240000000001
+```
+{"id": "585", "sentence": "not surprise me in the least", "reason": "The verb 'surprise' does not cause any literal physical movement of the direct object; it evokes an emotional reaction.", "label": "false"}
+{"id": "276", "sentence": "post this in a thread !", "reason": "Posting in a thread does not imply transferring a physical object along a spatial path; it is a metaphorical placement.", "label": "false"}
+{"id": "577", "sentence": "He waived his right to a trial .", "reason": "The verb 'waive' involves relinquishing a right, not causing any literal physical movement.", "label": "false"}
+{"id": "131", "sentence": "Or just drizzle it on top ?", "reason": "Drizzling refers to applying a liquid, not causing an object to physically move from one place to another in a directed motion.", "label": "false"}
+{"id": "449", "sentence": "and busts a cap in yo ass", "reason": "Although slang for shooting, 'busts a cap' does not clearly denote a controlled physical motion of an object along a specified path; it is idiomatic violence.", "label": "false"}
+{"id": "590", "sentence": "Execute him on spot ?", "reason": "Executing someone does not involve causing a physical object to move along a spatial trajectory.", "label": "false"}
+{"id": "29", "sentence": "I did n't stress it in any way .", "reason": "Stressing something is an abstract, non-physical operation rather than causing a literal movement.", "label": "false"}
+{"id": "492", "sentence": "He specifies it on page 9 .", "reason": "Specifying is about providing details and does not involve physically moving the direct object.", "label": "false"}
+{"id": "328", "sentence": "Is n't it amazing how 5 of the magnificent 7 have now departed the club in 3 years .", "reason": "The verb 'depart' here is used in an intransitive or metaphorical sense; it does not involve an agent causing an object to move along a specified path.", "label": "false"}
+{"id": "267", "sentence": "Stretch it to the limit .", "reason": "While 'stretch' implies extension, it is about altering dimensions rather than causing a directed, literal motion from one location to another.", "label": "false"}
+{"id": "189", "sentence": "I do n't reject the possibility that those other gods may have spoken or evidenced themselves in some way .", "reason": "The verbs 'speak' and 'evidence' in this context are abstract and do not involve physically moving an object.", "label": "false"}
+{"id": "472", "sentence": "They 're risking money on it .", "reason": "Risking is a metaphorical action regarding investment and does not denote physical motion.", "label": "false"}
+{"id": "158", "sentence": "It 's probably just emphasising one over the other .", "reason": "Emphasising is a comparative or abstract act, not a literal relocation of an object.", "label": "false"}
+{"id": "614", "sentence": "I 'd fight you on it", "reason": "Fighting involves conflict but does not necessarily involve causing the direct object to physically move along a spatial trajectory.", "label": "false"}
+{"id": "529", "sentence": "This amazed me in 2 ways .", "reason": "Amazement is an emotional or cognitive reaction, not a literal cause-motion where an object is moved physically.", "label": "false"}
+{"id": "3", "sentence": "If you suffer consequences from it , then LEAVE .", "reason": "Suffering consequences is not about spatial movement of an object; the verb 'suffer' here is abstract.", "label": "false"}
+{"id": "384", "sentence": "Need source on this", "reason": "Needing a source is a cognitive or informational request rather than causing physical motion.", "label": "false"}
+{"id": "56", "sentence": "Is that gaming the system in any way ?", "reason": "Gaming the system is an idiom for manipulating rules and does not refer to a physical, directed movement.", "label": "false"}
+{"id": "128", "sentence": "Stocking shelves at a store .", "reason": "The action 'stocking' here refers to filling shelves with items, but the direct object specified is 'shelf', which remains stationary.", "label": "false"}
+{"id": "206", "sentence": "why do men outnumber women on sites ?", "reason": "Outnumbering is a quantitative comparison and does not involve causing physical motion.", "label": "false"}
+{"id": "215", "sentence": "You can always offset gains in the same year .", "reason": "Offsetting gains is an abstract financial concept and does not involve the literal movement of an object.", "label": "false"}
+{"id": "522", "sentence": "Then boast it on the Internet", "reason": "Boasting on the Internet is a digital or metaphorical action rather than causing an object to move through space.", "label": "false"}
+{"id": "463", "sentence": "Expand it to \" people \" .", "reason": "Expanding in this context is about increasing in scope and not about causing a physical object to move from one location to another.", "label": "false"}
+{"id": "305", "sentence": "Prepare it in the right way .", "reason": "Preparing something (typically food or any item) does not inherently involve causing it to move along a spatial path.", "label": "false"}
+{"id": "202", "sentence": "I hack people to death .", "reason": "Hacking in this context refers to violent action leading to death, rather than the physical relocation of an object along a path.", "label": "false"}
+{"id": "207", "sentence": "Lightly dust them in flour .", "reason": "Dusting applies a substance onto something and does not involve causing the direct object to travel through space.", "label": "false"}
+{"id": "415", "sentence": "and I straighten it in the morning .", "reason": "Straightening means adjusting or aligning an object rather than moving it from one location to another along a directional path.", "label": "false"}
+{"id": "67", "sentence": "I infact am inhabiting it at the current time .", "reason": "Inhabiting describes residing in a location and does not involve actively causing an object to move.", "label": "false"}
+{"id": "519", "sentence": "Teemos E ca nt heal you in any way .", "reason": "Healing is an act of restoration, not a physical relocation of the direct object.", "label": "false"}
+{"id": "285", "sentence": "I pledge allegiance to a flag", "reason": "Pledging allegiance is an act of loyalty and does not involve making the direct object move through space.", "label": "false"}
+{"id": "620", "sentence": "God reveals himself in many ways .", "reason": "Revealing in this context is metaphoric and does not involve a literal, directional movement of the object.", "label": "false"}
+{"id": "147", "sentence": "Or maybe restrain her in some way .", "reason": "Restraining involves limiting movement rather than causing the object to move along a spatial path.", "label": "false"}
+{"id": "454", "sentence": "Islam preaches it in a much different and more final / violent way .", "reason": "Preaching is about conveying a message and does not involve causing the direct object to move physically.", "label": "false"}
+{"id": "494", "sentence": "We can only really predict things on a macro scale .", "reason": "Predicting is a cognitive act and does not involve causing physical motion.", "label": "false"}
+{"id": "468", "sentence": "Turn head to one side .", "reason": "The verb 'turn' explicitly instructs a movement of the 'head' toward the specified location 'to one side', making it a literal caused-motion construction.", "label": "true"}
+{"id": "103", "sentence": "He united them under one banner .", "reason": "Unite is typically a metaphorical bringing together and does not detail the physical movement of the direct object.", "label": "false"}
+{"id": "310", "sentence": "brushing teeth in shower ?", "reason": "Brushing teeth is an act of cleaning and does not involve causing the direct object to travel along a spatial path.", "label": "false"}
+{"id": "151", "sentence": "He betrayed you in many ways .", "reason": "Betrayal is an abstract action and does not involve the literal physical movement of an object.", "label": "false"}
+{"id": "317", "sentence": "Tripping balls on acid .", "reason": "Although 'trip' can mean to cause someone to stumble, in the idiomatic expression 'tripping balls' it refers to a hallucinogenic experience rather than a literal caused motion.", "label": "false"}
+{"id": "309", "sentence": "Brush it under the rug .", "reason": "Despite the literal wording, 'brush it under the rug' is an idiom for hiding something, not an instruction to physically move the object by brushing.", "label": "false"}
+{"id": "477", "sentence": "I recall one Beta canon instance in which this question came up .", "reason": "Recalling is an act of memory retrieval and does not involve causing any physical motion.", "label": "false"}
+{"id": "365", "sentence": "That rings a bell in my head .", "reason": "While 'ring' might suggest a physical sound, here it is used idiomatically and does not involve directing a physical movement.", "label": "false"}
+{"id": "211", "sentence": "Ca n't top it in terms of first dates .", "reason": "'Top' in this sentence is used in a comparative sense and not in the literal manner of causing an object to move to a location.", "label": "false"}
+{"id": "357", "sentence": "Tie him to a chair", "reason": "Although the structure resembles a caused-motion command, 'tie' involves restraining rather than inducing a directed physical movement from one location to another.", "label": "false"}
+{"id": "295", "sentence": "Do nt kid yourself on that one .", "reason": "The verb 'kid' here means to joke or deceive and does not involve the physical movement of an object.", "label": "false"}
+{"id": "96", "sentence": "tweet it to him", "reason": "Tweeting is a digital action and does not cause a literal physical motion of 'it' to 'him'.", "label": "false"}
+{"id": "367", "sentence": "They surrounded me in a circle .", "reason": "Surrounding describes a spatial arrangement rather than causing the direct object to move along a directional path.", "label": "false"}
+{"id": "538", "sentence": "so he shaped it in a way", "reason": "Shaping means to form or mold, which is a transformation rather than a literal movement of an object from one location to another.", "label": "false"}
+{"id": "352", "sentence": "i sang it in my head", "reason": "Singing, particularly 'in my head', is an internal, non-physical act and does not involve causing an object to move.", "label": "false"}
+{"id": "71", "sentence": "Bake them into a pie", "reason": "Baking involves a transformation process (cooking) rather than causing the object to move along a spatial path.", "label": "false"}
+```

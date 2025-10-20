@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```json
+{"id": 341, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because 'elaborating more' refers to the act of providing further detail, which does not involve a physical moving of the direct object 'more' in a literal sense. The verb does not cause a movement of the object to a location.", "label": "false"}
+```

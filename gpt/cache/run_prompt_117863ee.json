@@ -1,0 +1,5 @@
+0.00033194999999999996
+0.0006638999999999999
+```jsonl
+{"id": 463, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because praying is not a physical motion; it's a mental or spiritual action that does not involve the demon moving out of the person in a physical sense.", "label": "false"}
+```

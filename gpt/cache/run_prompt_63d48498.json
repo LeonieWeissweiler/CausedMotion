@@ -1,0 +1,4 @@
+0.000303375
+```jsonl
+{"id": 419, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because while the sentence discusses cutting and chipping the tooth, 'chipping it into tiny pieces' describes a state rather than a literal movement to a specified location. The direct object 'it' (the tooth) is not caused to move literally into 'pieces,' as pieces are not a location but rather the result of the action.", "label": "false"}
+```

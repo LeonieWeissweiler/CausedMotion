@@ -1,0 +1,5 @@
+0.0035464000000000003
+0.007092800000000001
+```
+{"id": 371, "sentence": "So YOU'RE the fucker who burped smoke in my face.", "reason": "This is a positive example because the act of burping causes the smoke to be expelled, moving it in the direction of the face, which is a literal motion.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.000325275
+0.00065055
+```jsonl
+{"id": 267, "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day .", "reason": "This is a positive example because hopping the fence causes the movement onto the property.", "label": "true"}
+```

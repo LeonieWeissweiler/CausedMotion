@@ -1,0 +1,54 @@
+0.0011063999999999998
+0.0022127999999999996
+```jsonl
+{"id": 208, "verb": "invigorate", "direct object": "interest", "preposition": "in", "prepositional object": "game", "reason": "The verb 'invigorate' does not indicate movement of the direct object 'interest'.", "label": "false"}
+{"id": 145, "verb": "stomp", "direct object": "we", "preposition": "at", "prepositional object": "home", "reason": "The verb 'stomp' generally represents an action, but 'we' as a direct object does not denote a caused-movement particularly in a literal sense.", "label": "false"}
+{"id": 432, "verb": "factor", "direct object": "that", "preposition": "into", "prepositional object": "decision", "reason": "The verb 'factor' denotes an incorporation rather than a physical movement of the direct object.", "label": "false"}
+{"id": 277, "verb": "bloom", "direct object": "it", "preposition": "in", "prepositional object": "water", "reason": "The verb 'bloom' does not indicate movement of the direct object 'it'.", "label": "false"}
+{"id": 341, "verb": "indulge", "direct object": "you", "preposition": "in", "prepositional object": "fantasy", "reason": "The verb 'indulge' does not embody physical motion of the direct object 'you'.", "label": "false"}
+{"id": 465, "verb": "stroll", "direct object": "baby", "preposition": "in", "prepositional object": "carriage", "reason": "'Stroll' is a motion verb that describes the movement of 'baby' in the carriage.", "label": "true"}
+{"id": 317, "verb": "emigrate", "direct object": "Jews", "preposition": "to", "prepositional object": "Palestine", "reason": "'Emigrate' indicates a movement of 'Jews' from one location to another.", "label": "true"}
+{"id": 17, "verb": "wander", "direct object": "street", "preposition": "on", "prepositional object": "night", "reason": "The verb 'wander' suggests a movement related to the direct object 'street'.", "label": "true"}
+{"id": 448, "verb": "trickle", "direct object": "water", "preposition": "down", "prepositional object": "wall", "reason": "'Trickle' indicates the motion of 'water' moving downward along the 'wall'.", "label": "true"}
+{"id": 20, "verb": "embark", "direct object": "I", "preposition": "on", "prepositional object": "journey", "reason": "'Embark' indicates 'I' beginning a physical journey, implying a causal motion.", "label": "true"}
+{"id": 130, "verb": "wail", "direct object": "it", "preposition": "off", "prepositional object": "branch", "reason": "'Wail' does not cause the physical movement of 'it' from the branch in a literal sense.", "label": "false"}
+{"id": 238, "verb": "defer", "direct object": "that", "preposition": "to", "prepositional object": "someone", "reason": "'Defer' does not describe a literal movement of 'that'.", "label": "false"}
+{"id": 296, "verb": "intersperse", "direct object": "English", "preposition": "into", "prepositional object": "conversation", "reason": "'Intersperse' suggests placing 'English' rather than moving it in a literal space.", "label": "false"}
+{"id": 286, "verb": "embroider", "direct object": "pillow", "preposition": "at", "prepositional object": "store", "reason": "'Embroider' indicates an action that does not convey literal movement.", "label": "false"}
+{"id": 336, "verb": "exaggerate", "direct object": "it", "preposition": "in", "prepositional object": "head", "reason": "'Exaggerate' does not imply any physical movement of 'it'.", "label": "false"}
+{"id": 300, "verb": "calibrate", "direct object": "it", "preposition": "to", "prepositional object": "liking", "reason": "'Calibrate' does not indicate a literal movement of 'it' towards 'liking'.", "label": "false"}
+{"id": 149, "verb": "stomp", "direct object": "cleat", "preposition": "onto", "prepositional object": "face", "reason": "'Stomp' indicates an action that implies the physical placement of 'cleat'.", "label": "true"}
+{"id": 203, "verb": "jettison", "direct object": "they", "preposition": "from", "prepositional object": "life", "reason": "'Jettison' implies the act of discarding or removing 'they' from 'life', indicating movement.", "label": "true"}
+{"id": 387, "verb": "burp", "direct object": "I", "preposition": "to", "prepositional object": "death", "reason": "'Burp' does not indicate a physical movement of 'I'.", "label": "false"}
+{"id": 398, "verb": "dribble", "direct object": "ball", "preposition": "towards", "prepositional object": "basket", "reason": "'Dribble' indicates the physical movement of 'ball' towards 'basket'.", "label": "true"}
+{"id": 190, "verb": "crumble", "direct object": "it", "preposition": "onto", "prepositional object": "tobacco", "reason": "'Crumble' denotes a movement of 'it' onto 'tobacco'.", "label": "true"}
+{"id": 201, "verb": "jettison", "direct object": "she", "preposition": "in", "prepositional object": "air", "reason": "'Jettison' indicates a physical removal or throw of 'she' into the 'air', suggestive of movement.", "label": "true"}
+{"id": 418, "verb": "chip", "direct object": "it", "preposition": "into", "prepositional object": "hole", "reason": "'Chip' implies a movement as 'it' is placed within 'hole'.", "label": "true"}
+{"id": 14, "verb": "pitch", "direct object": "it", "preposition": "onto", "prepositional object": "cake", "reason": "'Pitch' indicates throwing or placing 'it' onto 'cake', representing motion.", "label": "true"}
+{"id": 55, "verb": "forage", "direct object": "it", "preposition": "into", "prepositional object": "extinction", "reason": "'Forage' implies a movement of 'it' towards 'extinction'.", "label": "true"}
+{"id": 75, "verb": "squat", "direct object": "kg", "preposition": "in", "prepositional object": "gym", "reason": "'Squat' refers to an action that does not imply movement of 'kg' in a literal sense.", "label": "false"}
+{"id": 284, "verb": "rust", "direct object": "it", "preposition": "within", "prepositional object": "minute", "reason": "The verb 'rust' does not imply a literal movement of 'it'.", "label": "false"}
+{"id": 39, "verb": "accustom", "direct object": "yourself", "preposition": "to", "prepositional object": "it", "reason": "'Accustom' does not suggest a physical movement of 'yourself'.", "label": "false"}
+{"id": 391, "verb": "dribble", "direct object": "himself", "preposition": "into", "prepositional object": "trouble", "reason": "'Dribble' indicates causing 'himself' to move into 'trouble'.", "label": "true"}
+{"id": 460, "verb": "rot", "direct object": "mouth", "preposition": "out of", "prepositional object": "head", "reason": "'Rot' does not convey a clear physical movement of 'mouth', thus not classified as caused-motion.", "label": "false"}
+{"id": 257, "verb": "unleash", "direct object": "hell", "preposition": "on", "prepositional object": "they", "reason": "'Unleash' suggests causing 'hell' to move against 'they', indicating a form of movement.", "label": "true"}
+{"id": 178, "verb": "occur", "direct object": "funeral", "preposition": "at", "prepositional object": "time", "reason": "'Occur' does not imply any movement of 'funeral'.", "label": "false"}
+{"id": 212, "verb": "fine", "direct object": "you", "preposition": "on", "prepositional object": "spot", "reason": "'Fine' does not signify any form of movement regarding 'you'.", "label": "false"}
+{"id": 472, "verb": "gossip", "direct object": "you", "preposition": "out of", "prepositional object": "town", "reason": "'Gossip' does not suggest a direct literal movement of 'you'.", "label": "false"}
+{"id": 420, "verb": "chip", "direct object": "tooth", "preposition": "at", "prepositional object": "party", "reason": "'Chip' indicates an action that does not convey physical movement of 'tooth'.", "label": "false"}
+{"id": 67, "verb": "rot", "direct object": "brain", "preposition": "on", "prepositional object": "internet", "reason": "'Rot' does not imply movement of 'brain'.", "label": "false"}
+{"id": 99, "verb": "march", "direct object": "it", "preposition": "down", "prepositional object": "field", "reason": "'March' implies a physical motion of 'it' downward in the field.", "label": "true"}
+{"id": 476, "verb": "pray", "direct object": "demon", "preposition": "out of", "prepositional object": "I", "reason": "'Pray' does not lead to an implied movement of 'demon'.", "label": "false"}
+{"id": 97, "verb": "march", "direct object": "troop", "preposition": "into", "prepositional object": "country", "reason": "'March' indicates the movement of 'troop' into the 'country'.", "label": "true"}
+{"id": 196, "verb": "dot", "direct object": "it", "preposition": "under", "prepositional object": "eye", "reason": "'Dot' does not imply a literal motion of 'it'.", "label": "false"}
+{"id": 339, "verb": "debut", "direct object": "it", "preposition": "to", "prepositional object": "crowd", "reason": "'Debut' suggests the movement of 'it' to the 'crowd'.", "label": "true"}
+{"id": 288, "verb": "size", "direct object": "image", "preposition": "to", "prepositional object": "size", "reason": "'Size' does not imply a physical motion of 'image'.", "label": "false"}
+{"id": 318, "verb": "vibrate", "direct object": "itself", "preposition": "to", "prepositional object": "piece", "reason": "'Vibrate' does not indicate physical movement directed at 'piece'.", "label": "false"}
+{"id": 457, "verb": "forage", "direct object": "bagel", "preposition": "out of", "prepositional object": "dumpster", "reason": "'Forage' implies movement as 'bagel' is retrieved from 'dumpster'.", "label": "true"}
+{"id": 124, "verb": "wail", "direct object": "baseball", "preposition": "at", "prepositional object": "leg", "reason": "'Wail' does not indicate movement of 'baseball'.", "label": "false"}
+{"id": 242, "verb": "apologize", "direct object": "they", "preposition": "to", "prepositional object": "death", "reason": "'Apologize' does not suggest movement of 'they' in this context.", "label": "false"}
+{"id": 42, "verb": "chat", "direct object": "ear", "preposition": "off", "prepositional object": "guy", "reason": "'Chat' does not imply any literal movement of 'ear'.", "label": "false"}
+{"id": 60, "verb": "react", "direct object": "molecule", "preposition": "under", "prepositional object": "condition", "reason": "'React' does not suggest any literal movement of 'molecule'.", "label": "false"}
+{"id": 192, "verb": "crumble", "direct object": "brick", "preposition": "at", "prepositional object": "time", "reason": "'Crumble' indicates an action but does not imply the motion of 'brick'.", "label": "false"}
+{"id": 422, "verb": "chip", "direct object": "it", "preposition": "onto", "prepositional object": "green", "reason": "'Chip' implies causing 'it' to move onto 'green', suggesting a physical motion.", "label": "true"}
+```

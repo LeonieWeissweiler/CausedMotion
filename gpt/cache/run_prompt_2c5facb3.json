@@ -1,0 +1,8 @@
+0.00022792499999999997
+```jsonl
+{"id": 228, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "reason": "This is a positive example because the acid is being caused to move down your throat.", "label": "true"}
+{"id": 137, "sentence": "That is, the ball could be sitting out there, but you might still have to dodge a defender, run through another that's pulling your shirt, and then dive head-first at a fast-moving object in order to nod it into the net before the keeper can react.", "reason": "This is a positive example because nodding the ball into the net signifies moving the ball to that position.", "label": "true"}
+{"id": 469, "sentence": "Just so, he nods his agreement over the spirit of the quote, yet remains contentious of its usage, But this- what 're the chances?", "reason": "This is a negative example because nodding is a motion of the head but doesn't involve causing an object to physically move in a specific direction.", "label": "false"}
+{"id": 488, "sentence": "Probably something like 'You should drool the beer out of your mouth onto your shirt bro'", "reason": "This is a positive example because drooling causes the beer to move from the mouth to the shirt.", "label": "true"}
+{"id": 125, "sentence": "Favourite Part: Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes: 'That's ...'", "reason": "This is a negative example because wailing it on the guitar refers to playing music, which does not involve moving an object in a literal, physical direction.", "label": "false"}
+```

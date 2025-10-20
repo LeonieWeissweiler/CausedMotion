@@ -1,0 +1,54 @@
+0.01832
+0.03664
+```jsonl
+{"id": 36, "reason": "This is a negative example because being 'in bed' is a state, not a location that involves physical movement.", "label": false}
+{"id": 331, "reason": "This is a negative example because immortalizing someone in song is metaphorical and does not imply physical movement.", "label": false}
+{"id": 349, "reason": "This is a positive example because the tear is literally moving into the beard.", "label": true}
+{"id": 470, "reason": "This is a positive example because the subject (myself) is physically moving out of bed.", "label": true}
+{"id": 136, "reason": "This is a negative example because 'at home' is a location, but no physical movement of the subject or object is involved.", "label": false}
+{"id": 343, "reason": "This is a negative example because death is a state, not a physical location of movement.", "label": false}
+{"id": 107, "reason": "This is a negative example because 'priming people towards that thought' is metaphorical and does not involve physical movement.", "label": false}
+{"id": 181, "reason": "This is a positive example because the action of crumbling is causing the object to move onto the tobacco.", "label": true}
+{"id": 189, "reason": "This is a positive example because the object (it) is being dotted and moved physically across the face.", "label": true}
+{"id": 83, "reason": "This is a negative example because flushing the toilet does not imply any physical movement of the toilet itself.", "label": false}
+{"id": 186, "reason": "This is a negative example because 'dotting everything in sight' is metaphorical and no actual physical movement occurs.", "label": false}
+{"id": 325, "reason": "This is a negative example because exaggerating something in your head is metaphorical and does not imply physical movement.", "label": false}
+{"id": 232, "reason": "This is a negative example because stalling Parliament is metaphorical and does not include the physical motion of Parliament as an object.", "label": false}
+{"id": 454, "reason": "This is a positive example because the subject (myself) is physically moving out of the seat due to shuddering.", "label": true}
+{"id": 447, "reason": "This is a positive example because the CO2 is being caused to move out of the air.", "label": true}
+{"id": 51, "reason": "This is a positive example because apples are being moved from the orchard as part of the foraging action.", "label": true}
+{"id": 478, "reason": "This is a positive example because a piece is being physically chipped off of the rock.", "label": true}
+{"id": 444, "reason": "This is a positive example because the crates are being moved out of the way.", "label": true}
+{"id": 148, "reason": "This is a negative example because 'frowning eyebrows in concern' is metaphorical and does not involve the physical movement of eyebrows to a destination.", "label": false}
+{"id": 395, "reason": "This is a positive example because blood is drooling and physically moving down the chin.", "label": true}
+{"id": 116, "reason": "This is a negative example because 'wailing on the guitar' is a metaphorical phrase that does not involve physical movement of the object (it).", "label": false}
+{"id": 338, "reason": "This is a negative example because moving the ball 'towards the net' describes an intention but not a specific direction of motion to a destination (like the net).", "label": false}
+{"id": 23, "reason": "This is a negative example because 'disappearing people to Guantanamo' is metaphorical and does not imply physical movement.", "label": false}
+{"id": 35, "reason": "This is a positive example because the verb 'trembled' implies that the CDs are physically moving onto the floor.", "label": true}
+{"id": 360, "reason": "This is a positive example because the verb 'blast' implies movement of 'them' into oblivion.", "label": true}
+{"id": 98, "reason": "This is a positive example because the subject (myself) is physically moving to the bathroom.", "label": true}
+{"id": 295, "reason": "This is a negative example because 'interweaving something into the plot' is metaphorical and does not imply any physical movement.", "label": false}
+{"id": 185, "reason": "This is a positive example because foundation is being dotted and physically moved onto the face.", "label": true}
+{"id": 316, "reason": "This is a negative example because progressing things in the direction of dating is metaphorical and does not imply physical movement.", "label": false}
+{"id": 321, "reason": "This is a negative example because stationing troops in a country implies a state, not physical movement in a specific direction.", "label": false}
+{"id": 424, "reason": "This is a negative example because superseding state law is metaphorical and does not imply movement.", "label": false}
+{"id": 150, "reason": "This is a negative example because gossiping love into existence is metaphorical and does not imply physical movement.", "label": false}
+{"id": 282, "reason": "This is a positive example because 'hassling me down the boardwalk' implies causing movement down the boardwalk.", "label": true}
+{"id": 40, "reason": "This is a negative example because coupling this to the fact is metaphorical and does not involve physical motion.", "label": false}
+{"id": 193, "reason": "This is a positive example because the verb 'jettison' causes the object to move from the ship.", "label": true}
+{"id": 63, "reason": "This is a negative example because wronging someone from Afghanistan is metaphorical and does not involve physical movement.", "label": false}
+{"id": 274, "reason": "This is a positive example because the rusting action causes the object to move onto the discs.", "label": true}
+{"id": 235, "reason": "This is a negative example because clubbing someone over the head refers to impact, not physical movement of the object.", "label": false}
+{"id": 373, "reason": "This is a negative example because burping a baby on a shoulder is a state and does not imply physical movement of the baby.", "label": false}
+{"id": 22, "reason": "This is a negative example because disappearing people in the middle of the night is metaphorical and does not involve physical movement to a location.", "label": false}
+{"id": 413, "reason": "This is a negative example because 'inventorying everything in the car' is metaphorical and does not imply movement.", "label": false}
+{"id": 135, "reason": "This is a positive example because 'stomping it down the drain' implies physical movement of the object into the drain.", "label": true}
+{"id": 309, "reason": "This is a positive example because the verb 'vibrate' and the context imply that air is moving through the nasal cavity.", "label": true}
+{"id": 176, "reason": "This is a positive example because the act of crumbling causes the object to move into the bowl.", "label": true}
+{"id": 433, "reason": "This is a negative example because wiring a plug onto something does not involve physical motion of the plug.", "label": false}
+{"id": 183, "reason": "This is a negative example because a brick crumbling is not being directly caused to move by the subject.", "label": false}
+{"id": 49, "reason": "This is a positive example because the soda is bubbling and physically moving onto the counter.", "label": true}
+{"id": 194, "reason": "This is a positive example because the verb 'jettison' causes the object to move from the subject's life.", "label": true}
+{"id": 480, "reason": "This is a positive example because 'trickling them out to the public' implies physical movement to the public.", "label": true}
+{"id": 490, "reason": "This is a negative example because mediating a conflict in Ukraine is metaphorical and does not imply physical movement.", "label": false}
+```

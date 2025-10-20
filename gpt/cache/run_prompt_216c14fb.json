@@ -1,0 +1,9 @@
+0.0004119
+0.0008238
+```jsonl
+{"id": 75, "sentence": "Nearly startled me off my bike , cunt .", "reason": "This is a positive example because the action of startling causes the subject to move off the bike.", "label": "true"}
+{"id": 284, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because tanning refers to a change of state, not a physical movement of the direct object into a location.", "label": "false"}
+{"id": 39, "sentence": "You should accustom yourself to it .", "reason": "This is a negative example because 'accustom' refers to becoming familiar with something rather than a physical movement towards a location.", "label": "false"}
+{"id": 391, "sentence": "Then , while staring into the man 's eyes , I tilt back his head and drool it into his mouth .", "reason": "This is a positive example because the drooling action causes the substance to move into the man's mouth.", "label": "true"}
+{"id": 460, "sentence": "and he just sat down and chugged it within a minute or two and then left .", "reason": "This is a negative example because 'within a minute' is a temporal expression and does not indicate any physical movement of the direct object.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003282
+0.0006564
+```jsonl
+{"id": 389, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example because the praise is not physically moving; rather, it is being metaphorically described as 'drooling' over Castro, which does not indicate a literal motion.", "label": false}
+```

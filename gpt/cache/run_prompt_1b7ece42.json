@@ -1,0 +1,5 @@
+0.00033134999999999995
+0.0006626999999999999
+```jsonl
+{"id": 371, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a negative example because the smoke is not being caused to move into the face; rather, the act of burping puts the smoke into or near the face without any direction or movement implied by the prepositional phrase.", "label": "false"}
+```

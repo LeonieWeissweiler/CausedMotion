@@ -1,0 +1,5 @@
+0.000336
+0.000672
+```jsonl
+{"id": 410, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a negative example because while 'chip' suggests sending something in a direction, the action does not indicate a physical movement of the object 'it' down the middle in a literal sense. Instead, it refers to a manner of playing the ball, not a concrete movement to a location.", "label": "false"}
+```

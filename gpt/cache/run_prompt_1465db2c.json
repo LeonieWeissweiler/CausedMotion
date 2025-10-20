@@ -1,0 +1,4 @@
+0.000328125
+```jsonl
+{"id": 367, "sentence": "You can dispute an item on your credit report .", "reason": "This is a negative example because the action of disputing does not involve a physical moving of the item; rather, it refers to addressing or contesting it while the item remains static on the report.", "label": "false"}
+```

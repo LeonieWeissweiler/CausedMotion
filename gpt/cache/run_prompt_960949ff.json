@@ -1,0 +1,9 @@
+0.00042314999999999996
+0.0008462999999999999
+```jsonl
+{"id": 266, "sentence": "I hopped my bike across some rocks to cross a stream.", "reason": "This is a positive example because the action of hopping the bike involves moving it across the rocks towards the stream.", "label": "true"}
+{"id": 254, "sentence": "Because JDS would try to box him to death.", "reason": "This is a negative example because 'to death' is not a physical location; it describes a state rather than actual movement.", "label": "false"}
+{"id": 384, "sentence": "Here 's a robot dribbling a real ball at stupid speed.", "reason": "This is a negative example because 'at stupid speed' does not indicate a directional movement of the ball; it describes the manner of dribbling, not a location.", "label": "false"}
+{"id": 497, "sentence": "Me and my brother were planning a father 's day surprise for our dad we were about 8 or 9 and we were sitting on my desk brainstorming ideas on the white board.", "reason": "This is a negative example because 'brainstorming ideas' does not involve a direct object moving to a specific location; it's about generating thoughts, not physical movement.", "label": "false"}
+{"id": 226, "sentence": "You should redline it in every gear.", "reason": "This is a negative example because the phrase 'in every gear' is about the settings of the vehicle and does not denote a physical movement of the direct object.", "label": "false"}
+```

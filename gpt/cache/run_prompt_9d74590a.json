@@ -1,0 +1,4 @@
+0.00029069999999999996
+```jsonl
+{"id": 88, "sentence": "I flush the toilet in public restrooms .", "reason": "This is a negative example because flushing the toilet does not cause the toilet itself to move; instead, it is an action performed on the toilet, which is a state and not a location.", "label": "false"}
+```

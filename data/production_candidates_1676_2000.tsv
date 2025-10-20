@@ -1,0 +1,646 @@
+sentence	verb	direct_object	preposition	prepositional_object	verb_i	direct_object_i	preposition_i	prepositional_object_i
+I remember him from old days .	remember	he	from	day	1	2	[3]	5
+Remember this in a year .	remember	this	in	year	0	1	[2]	4
+Have you not suffered loss in your life ?	suffer	loss	in	life	3	4	[5]	7
+If you suffer consequences from it , then LEAVE .	suffer	consequence	from	it	2	3	[4]	5
+woke me from sleep ) .	wake	I	from	sleep	0	1	[2]	3
+Wakes me in the middle of night .	wake	I	in	middle	0	1	[2]	4
+He really did n't advance the plot in any way .	advance	plot	in	way	4	6	[7]	9
+to advance technology to a point of total reliance .	advance	technology	to	point	1	2	[3]	5
+Register it in his name .	register	it	in	name	0	1	[2]	4
+Register it on EVGA website .	register	it	on	website	0	1	[2]	4
+but they designed it in a silly way	design	it	in	way	2	3	[4]	7
+Designed it from scratch	design	it	from	scratch	0	1	[2]	3
+filter it through a coffee filter .	filter	it	through	filter	0	1	[2]	5
+Narwhal can filter subreddits from all .	filter	subreddit	from	all	2	3	[4]	5
+Ride a bike in a city .	ride	bike	in	city	0	2	[3]	5
+riding bike to school .	ride	bike	to	school	0	1	[2]	3
+Publish it on a website .	publish	it	on	website	0	1	[2]	4
+Publish it in a journal .	publish	it	in	journal	0	1	[2]	4
+break it to you	break	it	to	you	0	1	[2]	3
+Breaks it in half	break	it	in	half	0	1	[2]	3
+Plot it on a graph .	plot	it	on	graph	0	1	[2]	4
+Plotting it in excel would have helped me .	plot	it	in	excel	0	1	[2]	3
+He did disguise it in that way .	disguise	it	in	way	2	3	[4]	6
+But I learned to disguise it from most people and just go with it .	disguise	it	from	people	4	5	[6]	8
+Hammer it into your head .	hammer	it	into	head	0	1	[2]	4
+Hammer him on it .	hammer	he	on	it	0	1	[2]	3
+How to recover data from hard drive ?	recover	datum	from	drive	2	3	[4]	6
+and I recovered it in the endzone	recover	it	in	endzone	2	3	[4]	6
+College is stressing me to a suicidal point .	stress	I	to	point	2	3	[4]	7
+I did n't stress it in any way .	stress	it	in	way	3	4	[5]	7
+Withdraw money from my account	withdraw	money	from	account	0	1	[2]	4
+We can withdraw consent at any time .	withdraw	consent	at	time	2	3	[4]	6
+He started to shout abuse at me	shout	abuse	at	I	3	4	[5]	6
+Shout fire in a theater .	shout	fire	in	theater	0	1	[2]	4
+A new era in not concealing your face in public ?	conceal	face	in	public	5	7	[8]	9
+but I concealed it from you .	conceal	it	from	you	2	3	[4]	5
+Wait til Nintendo reintroduces it to the world !	reintroduce	it	to	world	3	4	[5]	7
+reintroduced more carbs into my diet .	reintroduce	carb	into	diet	0	2	[3]	5
+""" Distance is not a problem "" until you 're faced with the prospect of staffing schools in areas where educated people do n't willingly choose to live ."	staff	school	in	area	15	16	[17]	18
+Three people staffed it at a time , including my manager .	staff	it	at	time	2	3	[4]	6
+This really peaked my interest in the game .	peak	interest	in	game	2	4	[5]	7
+Only 1 card peaks my interest at this time .	peak	interest	at	time	3	5	[6]	8
+Destroy everything in its path ?	destroy	everything	in	path	0	1	[2]	4
+He destroys everything on his way	destroy	everything	on	way	1	2	[3]	5
+How to torture them in new ways ?	torture	they	in	way	2	3	[4]	6
+torture them to death ?	torture	they	to	death	0	1	[2]	3
+This seems to calm me in a way .	calm	I	in	way	3	4	[5]	7
+Your response calmed me on a bad day .	calm	I	on	day	2	3	[4]	7
+This would devastate me in so many ways .	devastate	I	in	way	2	3	[4]	7
+Both devastated me on the most basic and visceral levels	devastate	I	on	level	1	2	[3]	9
+they will resume training in a week .	resume	training	in	week	2	3	[4]	6
+I hope you resume work on it !	resume	work	on	it	3	4	[5]	6
+Abused it in some way ?	abuse	it	in	way	0	1	[2]	4
+Abuse the shit out of it ?	abuse	shit	out of	it	0	2	[3, 4]	5
+once you 're primed to look for people holding a gun , it 's easy to mistake anything in somebody 's hands as one .	mistake	anything	in	hand	16	17	[18]	21
+I mistake people on reddit by being serious to them but not this time .	mistake	people	on	reddit	1	2	[3]	4
+Is that gaming the system in any way ?	game	system	in	way	2	4	[5]	7
+Gaming the system to your advantage .	game	system	to	advantage	0	2	[3]	5
+Integrate them into society ?	integrate	they	into	society	0	1	[2]	3
+integrate it in some way .	integrate	it	in	way	0	1	[2]	4
+It motivates me in a way .	motivate	I	in	way	1	2	[3]	5
+It motivates people to action .	motivate	people	to	action	1	2	[3]	4
+90 % of the work I do is annotating PDFs in class .	annotate	pdf	in	class	8	9	[10]	11
+I annotated the lyrics on Genius .	annotate	lyric	on	Genius	1	3	[4]	5
+Saying this man is evil is relieving him from all responsibility .	relieve	he	from	responsibility	6	7	[8]	10
+relieving pressure on lane )	relieve	pressure	on	lane	0	1	[2]	3
+Obviously Louie peeks into other lives but it does n't inhabit them in the way Mad Men does .	inhabit	they	in	way	10	11	[12]	14
+I infact am inhabiting it at the current time .	inhabit	it	at	time	3	4	[5]	8
+Does n't exile cards from graveyards .	exile	card	from	graveyard	2	3	[4]	5
+Or exiling them to an island .	exile	they	to	island	1	2	[3]	5
+bake it in an oven	bake	it	in	oven	0	1	[2]	4
+Bake them into a pie	bake	they	into	pie	0	1	[2]	4
+Shelter them from the real world .	shelter	they	from	world	0	1	[2]	5
+I do n't put my kids in a bubble either , or really shelter them in any measurable way .	shelter	they	in	way	13	14	[15]	18
+So sad I ca n't ascend it to Y2 levels :(	ascend	it	to	level	5	6	[7]	9
+I trying to get a full set of VoG gear and hope I can ascend them in the future .	ascend	they	in	future	14	15	[16]	18
+I still buckled him into the seats though .	buckle	he	into	seat	2	3	[4]	6
+Why is he deciding who buckles him in the car seat ?	buckle	he	in	seat	5	6	[7]	10
+It 's like he bared his soul to the world in that song .	bare	soul	to	world	4	6	[7]	9
+baring that in mind .	bare	that	in	mind	0	1	[2]	3
+Smearing shit on walls	smear	shit	on	wall	0	1	[2]	3
+smear it in their face	smear	it	in	face	0	1	[2]	4
+Scratching itches on my back	scratch	itch	on	back	0	1	[2]	4
+Scratch my balls in public	scratch	ball	in	public	0	2	[3]	4
+I curse them in the name of Jesus .	curse	they	in	name	1	2	[3]	5
+curse you to hell	curse	you	to	hell	0	1	[2]	3
+Did the US deliberately infect them in that way ?	infect	they	in	way	4	5	[6]	8
+They infected people on purpose .	infect	people	on	purpose	1	2	[3]	4
+Donate money to charity	donate	money	to	charity	0	1	[2]	3
+Donate money in their name .	donate	money	in	name	0	1	[2]	4
+Rank them in order !	rank	they	in	order	0	1	[2]	3
+Rank them on a scale of 1 - 30 .	rank	they	on	scale	0	1	[2]	4
+No , Joeseph Heller coined the term in his book .	coin	term	in	book	4	6	[7]	9
+He coined it on turn 1 .	coin	it	on	turn	1	2	[3]	4
+Crack it in half .	crack	it	in	half	0	1	[2]	3
+Crack my knuckles on only one hand .	crack	knuckle	on	hand	0	2	[3]	6
+tweet it to him	tweet	it	to	he	0	1	[2]	3
+tweet it at him	tweet	it	at	he	0	1	[2]	3
+So , the secret footballer will be plying his trade in league 2 .	ply	trade	in	league	7	9	[10]	11
+My mind is plying tricks on me .	ply	trick	on	I	3	4	[5]	6
+Or commanded troops in battle ?	command	troop	in	battle	1	2	[3]	4
+He does n't command respect from his players .	command	respect	from	player	3	4	[5]	7
+It unites us in a way .	unite	we	in	way	1	2	[3]	5
+He united them under one banner .	unite	they	under	banner	1	2	[3]	5
+""" If you ca n't take an enemy head - on , seek to thwart him in other ways . """	thwart	he	in	way	14	15	[16]	18
+They thwart him at some turn ?	thwart	he	at	turn	1	2	[3]	5
+Backed themselves into a corner .	back	themselves	into	corner	0	1	[2]	4
+Wow WWE backed themselves in a corner .	back	themselves	in	corner	2	3	[4]	6
+It feels like you can rediscover it in many ways .	rediscover	it	in	way	5	6	[7]	9
+Rediscovering America on the Appalachian Trail	rediscover	America	on	Trail	0	1	[2]	5
+Deploy them in gang areas ...........	deploy	they	in	area	0	1	[2]	4
+; How do you deploy it to a server ?	deploy	it	to	server	4	5	[6]	8
+This might be something your boyfriend accidentally does ( possbily flead himself in some form or other ) , or it might be someone else and you 're taking it out on your boyfriend .	flead	himself	in	form	10	11	[12]	14
+I will rectify that in the future .	rectify	that	in	future	2	3	[4]	6
+They take AC and rectify it to DC .	rectify	it	to	DC	4	5	[6]	7
+Curve it into your arch shape ( sort of ) .	curve	it	into	shape	0	1	[2]	5
+They curve spacetime in exactly the same way as everything else .	curve	spacetime	in	way	1	2	[3]	7
+Can you squeeze more out of it ?	squeeze	more	out of	it	2	3	[4, 5]	6
+and I squeezed it into my budget .	squeeze	it	into	budget	2	3	[4]	6
+It distorts it in a different way .	distort	it	in	way	1	2	[3]	6
+Or distort it to the point of meaninglessness .	distort	it	to	point	1	2	[3]	5
+Enslave them to the will of Sauron .	enslave	they	to	will	0	1	[2]	4
+Who enslaved them in the first place ?	enslave	they	in	place	1	2	[3]	6
+In five easy steps we 'll hypnotize you into a state of confusion and shock !	hypnotize	you	into	state	6	7	[8]	10
+He hypnotized me in some way .	hypnotize	I	in	way	1	2	[3]	5
+and bobbing head to music	bob	head	to	music	1	2	[3]	4
+She bobs her head in time .	bob	head	in	time	1	3	[4]	5
+Please stock them in your store !	stock	they	in	store	1	2	[3]	5
+Stocking shelves at a store .	stock	shelf	at	store	0	1	[2]	4
+Sneak it into food .	sneak	it	into	food	0	1	[2]	3
+Trying to sneak a peek in the men 's room huh ?	sneak	peek	in	room	2	4	[5]	9
+Or just drizzle it on top ?	drizzle	it	on	top	2	3	[4]	5
+Drizzle it over the top .	drizzle	it	over	top	0	1	[2]	4
+Flavor it in any way you want .	flavor	it	in	way	0	1	[2]	4
+You can flavor it to your liking as well .	flavor	it	to	liking	2	3	[4]	6
+Strain it through a coffee filter .	strain	it	through	filter	0	1	[2]	5
+Or strain it in any way ?	strain	it	in	way	1	2	[3]	5
+Advertise it on reddit .	advertise	it	on	reddit	0	1	[2]	3
+Did you advertise it in any way ?	advertise	it	in	way	2	3	[4]	6
+I can upgrade it to PS4 version ?	upgrade	it	to	version	2	3	[4]	6
+AND upgrade it in the future .	upgrade	it	in	future	1	2	[3]	5
+Immerse yourself in the world .	immerse	yourself	in	world	0	1	[2]	4
+Really immerses you into he world !	immerse	you	into	world	1	2	[3]	5
+I will caution you on one thing .	caution	you	on	thing	2	3	[4]	6
+I just wanted to caution you in case he wanted to stay .	caution	you	in	case	4	5	[6]	7
+Not to unearth Nietzche from that grave but , I mean , at his time ,   people in the west were orientalist bigots by virtue of culture	unearth	Nietzche	from	grave	2	3	[4]	6
+I plan on unearthing it in 20 years to see what wonders it holds .	unearth	it	in	year	3	4	[5]	7
+Or maybe restrain her in some way .	restrain	she	in	way	2	3	[4]	6
+I would have barely restrained myself from violence if that happened to me .	restrain	myself	from	violence	4	5	[6]	7
+Discharging a student loan in bankruptcy ?	discharge	loan	in	bankruptcy	0	3	[4]	5
+Discharge me from the hospital .	discharge	I	from	hospital	0	1	[2]	4
+He betrayed you in many ways .	betray	you	in	way	1	2	[3]	5
+[ Brother will betray brother to death , and a father his child .	betray	brother	to	death	3	4	[5]	6
+Personalize it to your liking .	personalize	it	to	liking	0	1	[2]	4
+I can personalize it in any way .	personalize	it	in	way	2	3	[4]	6
+ended up tabling him in 4 turns .	table	he	in	turn	2	3	[4]	6
+You best table me on your first turn .	table	I	on	turn	2	3	[4]	7
+It emphasised it in ways I did n't expect .	emphasise	it	in	way	1	2	[3]	4
+It 's probably just emphasising one over the other .	emphasise	one	over	other	4	5	[6]	8
+Redistribute it to the people .	redistribute	it	to	people	0	1	[2]	4
+So they redistribute wealth from the rich to the poor ?	redistribute	wealth	from	rich	2	3	[4]	6
+It 's pretty hard to envisage a scenario in which he would n't get ze last laugh .	envisage	scenario	in	which	5	7	[8]	9
+I envisage an article on The Journal tomorrow about the different type of House Spiders in Ireland .	envisage	article	on	Journal	1	3	[4]	6
+Hone it to R2 .	hone	it	to	R2	0	1	[2]	3
+Both can hone your skills in different ways .	hone	skill	in	way	2	4	[5]	7
+and I decided to very slowly taper me off it .	taper	I	off	it	6	7	[8]	9
+Did they taper you off of it ?	taper	you	off of	it	2	3	[4, 5]	6
+How would one aspiring a career in this field , start ?	aspire	career	in	field	3	5	[6]	8
+I have countless international colleagues from : China , Japan , Lebanon , Israel and India who continue to challenge and aspire me to greater professional and academic development .	aspire	I	to	development	21	22	[23]	28
+You can bridge it to your own router though .	bridge	it	to	router	2	3	[4]	7
+2016 is all about Peace to me and how to bridge the gap in multiple ways .	bridge	gap	in	way	10	12	[13]	15
+To paraphrase it from memory .	paraphrase	it	from	memory	1	2	[3]	4
+Can you paraphrase it in another way ?	paraphrase	it	in	way	2	3	[4]	6
+Frustrates me to no end	frustrate	I	to	end	0	1	[2]	4
+Frustrating the hell out of me .	frustrate	hell	out of	I	0	2	[3, 4]	5
+Augusti , Phocas and Leontia , came to Rome on the seventh & gt ; day before the Kalends of May ( 25 April ) , and all the clergy and Senate & gt ; acclaimed them in the Lateran in the Julian basilica : ‘ Hear us , Christ !	acclaim	they	in	Lateran	35	36	[37]	39
+Once again , all that you are told about how they will rebuild and will be able acclaim themselves to the environment is once again moot since they are stuck in the Sol system .	acclaim	themselves	to	environment	17	18	[19]	21
+Prosecute them in a court of law .	prosecute	they	in	court	0	1	[2]	4
+so he could prosecute him on state gambling charges .	prosecute	he	on	charge	3	4	[5]	8
+Feinstein , who chairs the Select Committee on Intelligence , did n't sign this .	chair	Committee	on	Intelligence	3	6	[7]	8
+""" State Rep. Mike Jacobs , the Brookhaven Republican who chairs the MARTA oversight committee in the state House , says he has n’t heard complaints about the fee increase . """	chair	committee	in	House	10	14	[15]	18
+״A vehicle not neighboring a black or white vehicle in the traffic jam .	neighbor	vehicle	in	jam	3	8	[9]	12
+The town I lived in neighbored it to the north and every now	neighbor	it	to	north	5	6	[7]	9
+They credited it to my account .	credit	it	to	account	1	2	[3]	5
+Credited you in the description .	credit	you	in	description	0	1	[2]	4
+I do nt think it really helps curate content in any meaningful way .	curate	content	in	way	7	8	[9]	12
+Yes , TED curates content on the site .	curate	content	on	site	3	4	[5]	7
+Contest it in court	contest	it	in	court	0	1	[2]	3
+I just wonder if i can contest it on that ground .	contest	it	on	ground	6	7	[8]	10
+I do n't reject the possibility that those other gods may have spoken or evidenced themselves in some way .	evidence	themselves	in	way	14	15	[16]	18
+Your videos only further evidenced this to me .	evidence	this	to	I	4	5	[6]	7
+leak it to the press	leak	it	to	press	0	1	[2]	4
+They leak it on purpose .	leak	it	on	purpose	1	2	[3]	4
+I dial 911 on my cell phone .	dial	911	on	phone	1	2	[3]	6
+It can dial 911 in an emergency .	dial	911	in	emergency	2	3	[4]	6
+not obligate you to anything ?	obligate	you	to	anything	1	2	[3]	4
+Does nt obligate you in any way .	obligate	you	in	way	2	3	[4]	6
+so we get a translator by calling a translation service and conferencing them into the call .	conference	they	into	call	11	12	[13]	15
+As a result , they conference me to the older group .	conference	I	to	group	5	6	[7]	10
+She fingered herself in front of Julian .	finger	herself	in	front	1	2	[3]	4
+fingering a girl on her period	finger	girl	on	period	0	2	[3]	5
+I ca nt hack it in your world .	hack	it	in	world	3	4	[5]	7
+I hack people to death .	hack	people	to	death	1	2	[3]	4
+Blog it on tumblr .	blog	it	on	tumblr	0	1	[2]	3
+I thought for sure they were gon na blog him to death .	blog	he	to	death	8	9	[10]	11
+Now women outnumber men in college .	outnumber	man	in	college	2	3	[4]	5
+why do men outnumber women on sites ?	outnumber	woman	on	site	3	4	[5]	6
+Lightly dust them in flour .	dust	they	in	flour	1	2	[3]	4
+Or dust it on top .	dust	it	on	top	1	2	[3]	4
+She could bleed them to death	bleed	they	to	death	2	3	[4]	5
+Did you bleed the air from the system ?	bleed	air	from	system	2	4	[5]	7
+Ca n't top it in terms of first dates .	top	it	in	term	2	3	[4]	5
+HTC One tops it on most lists .	top	it	on	list	2	3	[4]	6
+it diverts attention from real issues .	divert	attention	from	issue	1	2	[3]	5
+Divert your attention to something else .	divert	attention	to	something	0	2	[3]	4
+You can always offset gains in the same year .	offset	gain	in	year	3	4	[5]	8
+I think they broke RGB and black into separate layers and offset them from each other .	offset	they	from	other	11	12	[13]	15
+Trash it in any way ?	trash	it	in	way	0	1	[2]	4
+trashing them on the internet .	trash	they	on	internet	0	1	[2]	4
+but it 'll only prolong the trip rather than intensify it in any way	intensify	it	in	way	9	10	[11]	13
+Intensifying the war on drugs for one	intensify	war	on	drug	0	2	[3]	4
+gt ; fetch data from servers	fetch	datum	from	server	2	3	[4]	5
+Barwin wo n't fetch much in a trade .	fetch	much	in	trade	3	4	[5]	7
+In 1985 Oceania lengthened it to 5 minutes .	lengthen	it	to	minute	3	4	[5]	7
+Did a mammogram actually save your life , or even lengthen it in any way ?	lengthen	it	in	way	10	11	[12]	14
+Do they levy taxes on people or not ?	levy	taxis	on	people	2	3	[4]	5
+Therefore it is necessary to levy taxes in order to pay for it .	levy	taxis	in	order	5	6	[7]	8
+To sway people to their side .	sway	people	to	side	1	2	[3]	5
+Sway me in either direction .	sway	I	in	direction	0	1	[2]	4
+Go fish it out of the water ?	fish	it	out of	water	1	2	[3, 4]	6
+I have n't fished it in years .	fish	it	in	year	3	4	[5]	6
+Activate it on Steam !	activate	it	on	Steam	0	1	[2]	3
+and I activated it in response .	activate	it	in	response	2	3	[4]	5
+He was positing a scenario in which Alabama plays FSU in NCG	posit	scenario	in	which	2	4	[5]	6
+I posit this to you all .	posit	this	to	you	1	2	[3]	4
+Or rearrange them in any way .	rearrange	they	in	way	1	2	[3]	5
+Rearranging chairs on the Titanic .	rearrange	chair	on	Titanic	0	1	[2]	4
+Eat a handful of mushrooms , drop acid , paint yourself blue and howl abuse at the moon , do whatever you 've got to do to reset , and put it in perspective .	howl	abuse	at	moon	13	14	[15]	17
+On the symmetrical note , I do n't like Howling mine in the deck .	howl	mine	in	deck	9	10	[11]	13
+I was out cycling last night and some young one started roaring abuse at me for nothing .	roar	abuse	at	I	11	12	[13]	14
+I saw a lot of people build armor even I roared them to death .	roar	they	to	death	10	11	[12]	13
+pecks him on the cheek	peck	he	on	cheek	0	1	[2]	4
+Or peck it to death .	peck	it	to	death	1	2	[3]	4
+"We wanted to christen it in the best way ..... """	christen	it	in	way	3	4	[5]	8
+Me and the gf christened the new apartment on Friday .	christen	apartment	on	Friday	4	7	[8]	9
+I jerk it to porn .	jerk	it	to	porn	1	2	[3]	4
+Jerk it in the shower .	jerk	it	in	shower	0	1	[2]	4
+I always have to brace myself on the shower wall .	brace	myself	on	wall	4	5	[6]	9
+I will brace myself in that case .	brace	myself	in	case	2	3	[4]	6
+The game does n't seem to penalise you in any way .	penalise	you	in	way	6	7	[8]	10
+The GST is regressive and disproportionately penalises those on lower incomes .	penalise	those	on	income	6	7	[8]	10
+Why complicate things in this way ?	complicate	thing	in	way	1	2	[3]	5
+Plus I like to overly complicate things to a point .	complicate	thing	to	point	5	6	[7]	9
+The VA proscribed it to me in a fairly high dose .	proscribe	it	to	I	2	3	[4]	5
+"So let me try to provide a better answer : "" We believe that rulers , states , and governments have a right , and are bound to enact laws for the protection of all citizens in the free exercise of their religious belief ; but we do not believe that they have a right in justice to deprive citizens of this privilege , or proscribe them in their opinions "" ( D&amp;C 134 ) ."	proscribe	they	in	opinion	65	66	[67]	69
+Did n't we discontinue it in favor of the JSF ?	discontinue	it	in	favor	3	4	[5]	6
+I think they discontinued work on it several updates ago .	discontinue	work	on	it	3	4	[5]	6
+thrills me to no end .	thrill	I	to	end	0	1	[2]	4
+Thrills me in a few ways .	thrill	I	in	way	0	1	[2]	5
+I implore everyone in this thread to watch it .	implore	everyone	in	thread	1	2	[3]	5
+I implore you on behalf of Christ , be reconciled to God .	implore	you	on	behalf	1	2	[3]	4
+Even if I flutter my eyelashes at you ?	flutter	eyelash	at	you	3	5	[6]	7
+I would flutter crime in the face .	flutter	crime	in	face	2	3	[4]	6
+I manage it in two ways .	manage	it	in	way	1	2	[3]	5
+We manage it on our own .	manage	it	on	own	1	2	[3]	5
+I marry her in the first place .	marry	she	in	place	1	2	[3]	6
+I was happy to marry her to someone far away ...	marry	she	to	someone	4	5	[6]	7
+Stretch it to the limit .	stretch	it	to	limit	0	1	[2]	4
+Stretching the arms over the head !	stretch	arm	over	head	0	2	[3]	5
+Adjust it to your liking .	adjust	it	to	liking	0	1	[2]	4
+They adjust it in many different ways .	adjust	it	in	way	1	2	[3]	6
+Follow me on twitter	follow	I	on	twitter	0	1	[2]	3
+Follow it to the letter	follow	it	to	letter	0	1	[2]	4
+I anticipate it in the near future .	anticipate	it	in	future	1	2	[3]	6
+Heh I was anticipating this response from you .	anticipate	response	from	you	3	5	[6]	7
+Post it on reddit	post	it	on	reddit	0	1	[2]	3
+post this in a thread !	post	this	in	thread	0	1	[2]	4
+Figure that into the equation .	figure	that	into	equation	0	1	[2]	4
+I figured it on my own .	figure	it	on	own	1	2	[3]	5
+Trying to assert dominance over each other	assert	dominance	over	other	2	3	[4]	6
+Assert yourself in small and polite ways .	assert	yourself	in	way	0	1	[2]	6
+do nt bother me in the slightest .	bother	I	in	slight	2	3	[4]	6
+bothers me to no end	bother	I	to	end	0	1	[2]	4
+Split it into parts .	split	it	into	part	0	1	[2]	3
+split it in half	split	it	in	half	0	1	[2]	3
+I pledge allegiance to a flag	pledge	allegiance	to	flag	1	2	[3]	5
+Pledging a fraternity in college .	pledge	fraternity	in	college	0	2	[3]	4
+burn it to the ground	burn	it	to	ground	0	1	[2]	4
+Burned a hole in our pocket .	burn	hole	in	pocket	0	2	[3]	5
+He hunts them in the wild	hunt	they	in	wild	1	2	[3]	5
+and I hunt deer on my own land .	hunt	deer	on	land	2	3	[4]	7
+Fit it in my mouth .	fit	it	in	mouth	0	1	[2]	4
+Fit it into the schedule .	fit	it	into	schedule	0	1	[2]	4
+Process it in your own way .	process	it	in	way	0	1	[2]	5
+... and a lab to process it into something usable .	process	it	into	something	5	6	[7]	8
+Do nt kid yourself on that one .	kid	yourself	on	one	2	3	[4]	6
+But you are kidding yourself in a way .	kid	yourself	in	way	3	4	[5]	7
+Climbing a rope in gym class	climb	rope	in	class	0	2	[3]	5
+Climb the rocks on the side and with a running start hop to it	climb	rock	on	side	0	2	[3]	5
+Compare yourself to others .	compare	yourself	to	other	0	1	[2]	3
+Compare them in a fair way ?	compare	they	in	way	0	1	[2]	5
+forgot something in the car .	forget	something	in	car	0	1	[2]	4
+I knew I forgot something on my list !	forget	something	on	list	3	4	[5]	7
+benefits you in no way .	benefit	you	in	way	0	1	[2]	4
+They benefit themselves at the expense of others .	benefit	themselves	at	expense	1	2	[3]	5
+Prepare it in the right way .	prepare	it	in	way	0	1	[2]	5
+How to kill and prepare food on your own .	prepare	food	on	own	4	5	[6]	8
+Or even accompany her to the appointment .	accompany	she	to	appointment	2	3	[4]	6
+They accompany me on every trip i take	accompany	I	on	trip	1	2	[3]	5
+Brush it under the rug .	brush	it	under	rug	0	1	[2]	4
+brushing teeth in shower ?	brush	tooth	in	shower	0	1	[2]	3
+We grant rights to people .	grant	right	to	people	1	2	[3]	4
+He has been granted immunity in the FBI case .	grant	immunity	in	case	3	4	[5]	8
+They can only delay it to a certain point .	delay	it	to	point	3	4	[5]	8
+he 's merely delaying it in order to continue to push the message .	delay	it	in	order	3	4	[5]	6
+Closet organization system is flooding the market in recent years .	flood	market	in	year	4	6	[7]	9
+it 's still a much better article than 90 % of the trash that floods the front page on a daily basis .	flood	page	on	basis	14	17	[18]	21
+Tripping balls on acid .	trip	ball	on	acid	0	1	[2]	3
+It 'd be interesting to trip balls in such a way .	trip	ball	in	way	5	6	[7]	10
+Download it from my website .	download	it	from	website	0	1	[2]	4
+Download app on phone .	download	app	on	phone	0	1	[2]	3
+Deliver it to you .	deliver	it	to	you	0	1	[2]	3
+And deliver it in a good way .	deliver	it	in	way	1	2	[3]	6
+soak it in water	soak	it	in	water	0	1	[2]	3
+Soak XP from the lane 3 )	soak	xp	from	lane	0	1	[2]	4
+Yeah you can PVP but only if you coordinate it in a way .	coordinate	it	in	way	8	9	[10]	12
+We 're experiencing massive losses of of biodiversity because of our failure to coordinate action on a social scale .	coordinate	action	on	scale	13	14	[15]	18
+4 October 1992 ; El AL 747 - 200 ; Amsterdam , Netherlands : Shortly after departing Amsterdam on a flight to Tel Aviv , the number three engine and pylon separated from the wing and collided with the number four engine .	depart	Amsterdam	on	flight	16	17	[18]	20
+Is n't it amazing how 5 of the magnificent 7 have now departed the club in 3 years .	depart	club	in	year	12	14	[15]	17
+Tap me on the shoulder ?	tap	I	on	shoulder	0	1	[2]	4
+Tap the pencil icon in the top left corner .	tap	icon	in	corner	0	3	[4]	8
+GLaDOS could n't repair it in time .	repair	it	in	time	3	4	[5]	6
+Any way to repair it on my own ?	repair	it	on	own	3	4	[5]	7
+Fuck you in my ass	fuck	you	in	ass	0	1	[2]	4
+he fucks her on the side ...	fuck	she	on	side	1	2	[3]	5
+Notice the guy in the background .	notice	guy	in	background	0	2	[3]	5
+I noticed it on the left side .	notice	it	on	side	1	2	[3]	6
+Learn something from it	learn	something	from	it	0	1	[2]	3
+learned it in school	learn	it	in	school	0	1	[2]	3
+Do n't we all fear death in a way ?	fear	death	in	way	4	5	[6]	8
+So I fear judgement from people to this day .	fear	judgement	from	people	2	3	[4]	5
+He negotiated it in his contract .	negotiate	it	in	contract	1	2	[3]	5
+It gets to negotiate prices on our behalf .	negotiate	price	on	behalf	3	4	[5]	7
+Adapt it to my needs .	adapt	it	to	need	0	1	[2]	4
+They adapted it into a movie .	adapt	it	into	movie	1	2	[3]	5
+Limit it to 50 people .	limit	it	to	people	0	1	[2]	4
+It limits you in a way .	limit	you	in	way	1	2	[3]	5
+Commit atrocities in name of Islam .	commit	atrocity	in	name	0	1	[2]	3
+Commit it to memory	commit	it	to	memory	0	1	[2]	3
+I did approve it in the first place ...	approve	it	in	place	2	3	[4]	7
+I 'll approve them on a case - by - case basis .	approve	they	on	basis	2	3	[4]	11
+sing it to me	sing	it	to	I	0	1	[2]	3
+i sang it in my head	sing	it	in	head	1	2	[3]	5
+By not initiating it in the first place ?	initiate	it	in	place	2	3	[4]	7
+Catherine initiated it on her own .	initiate	it	on	own	1	2	[3]	5
+I devote my time to it	devote	time	to	it	1	3	[4]	5
+You only need to devote some time into it .	devote	time	into	it	4	6	[7]	8
+Tie him to a chair	tie	he	to	chair	0	1	[2]	4
+who 's tying themselves into knots ?	tie	themselves	into	knot	2	3	[4]	5
+I funded it in two ways .	fund	it	in	way	1	2	[3]	5
+We funded it on our own early .	fund	it	on	own	1	2	[3]	5
+Cast it on turn 2 .	cast	it	on	turn	0	1	[2]	3
+that casts them in bad light .	cast	they	in	light	1	2	[3]	5
+Trade it to you .	trade	it	to	you	0	1	[2]	3
+Trade me in game	trade	I	in	game	0	1	[2]	3
+That rings a bell in my head .	ring	bell	in	head	1	3	[4]	6
+Someone ringing the doorbell at 3 am	ring	doorbell	at	am	1	3	[4]	6
+They surrounded me in a circle .	surround	I	in	circle	1	2	[3]	5
+Surrounding it on all sides .	surround	it	on	side	0	1	[2]	4
+Hurt you in any way ?	hurt	you	in	way	0	1	[2]	4
+He hurt you on purpose .	hurt	you	on	purpose	1	2	[3]	4
+You name the characters in that game .	name	character	in	game	1	3	[4]	6
+Name a top 5 player on this team .	name	player	on	team	0	4	[5]	7
+Why arrest him in the first place ?	arrest	he	in	place	1	2	[3]	6
+Or arresting him on drug charges .	arrest	he	on	charge	1	2	[3]	5
+Can I train them in any way ?	train	they	in	way	2	3	[4]	6
+They train you on the job .	train	you	on	job	1	2	[3]	5
+Print it on paper .	print	it	on	paper	0	1	[2]	3
+Printing it in a core set ...	print	it	in	set	0	1	[2]	5
+and you mix water into it .	mix	water	into	it	2	3	[4]	5
+mix it in a bowl	mix	it	in	bowl	0	1	[2]	4
+Recognize themselves in mirrors .	recognize	themselves	in	mirror	0	1	[2]	3
+I recognized it from pictures .	recognize	it	from	picture	1	2	[3]	4
+need this in life	need	this	in	life	0	1	[2]	3
+Need source on this	need	source	on	this	0	1	[2]	3
+Clicked every link on page .	click	link	on	page	0	2	[3]	4
+Click button in the top left corner .	click	button	in	corner	0	1	[2]	6
+Is it just to exercise power over others ?	exercise	power	over	other	4	5	[6]	7
+"Ca n't you exercise it in other ways ? """	exercise	it	in	way	3	4	[5]	7
+Excuse yourself from the conversation .	excuse	yourself	from	conversation	0	1	[2]	4
+I excuse myself to the bathroom .	excuse	myself	to	bathroom	1	2	[3]	5
+Cheering you on every step of the way .	cheer	you	on	step	0	1	[2]	4
+Oh I 'll be cheering my team in that game as well .	cheer	team	in	game	4	6	[7]	9
+Cause I 'd bang you on a table	bang	you	on	table	3	4	[5]	7
+I banged Ertha Kitt in an airplane bathroom	bang	Kitt	in	bathroom	1	3	[4]	7
+Practise it in custom game .	practise	it	in	game	0	1	[2]	4
+There is no choice to practise it on your own .	practise	it	on	own	5	6	[7]	9
+PM Modi in Vietnam will meet President Tran Dai Quang to deepen ties in key areas of defence , security and trade , oil exploration , solar energy and some other sectors .	deepen	tie	in	area	11	12	[13]	15
+She closes her eyes and deepens it on her side	deepen	it	on	side	5	6	[7]	9
+Sue them in court ?	sue	they	in	court	0	1	[2]	3
+Sue them over it .	sue	they	over	it	0	1	[2]	3
+I detailed it in my post .	detail	it	in	post	1	2	[3]	5
+I detail cars on the side .	detail	car	on	side	1	2	[3]	5
+He intercepted it in the end zone	intercept	it	in	zone	1	2	[3]	6
+The only Cord hack I know of is intercepting thunder and lightning data from the server .	intercept	datum	from	server	8	12	[13]	15
+A friend confided this in me	confide	this	in	I	2	3	[4]	5
+He confided this to me .	confide	this	to	I	1	2	[3]	4
+Women should adorn themselves in modest apparel .	adorn	themselves	in	apparel	2	3	[4]	6
+The parties trade luxury goods -- chandeliers and ornate mirrors adorn courts on both sides of the Sahara .	adorn	court	on	side	10	11	[12]	14
+He wills it into existence .	will	it	into	existence	1	2	[3]	4
+He willed them to victory .	will	they	to	victory	1	2	[3]	4
+chills me to the bone	chill	I	to	bone	0	1	[2]	4
+Chill it in the fridge .	chill	it	in	fridge	0	1	[2]	4
+Reverse her position on most issues .	reverse	position	on	issue	0	2	[3]	5
+I reversed it in my head .	reverse	it	in	head	1	2	[3]	5
+and I straighten it in the morning .	straighten	it	in	morning	2	3	[4]	6
+I also straighten things on the shelf if i mess it up .	straighten	thing	on	shelf	2	3	[4]	6
+Slam it into the ground :)	slam	it	into	ground	0	1	[2]	4
+slams it on the ground	slam	it	on	ground	0	1	[2]	4
+"Bid farewell to your friends ! """	bid	farewell	to	friend	0	1	[2]	4
+I hope OptimusTom did n't bid any money on it .	bid	money	on	it	5	7	[8]	9
+Forgive me in advance	forgive	I	in	advance	0	1	[2]	3
+forgive my ignorance on this .	forgive	ignorance	on	this	0	2	[3]	4
+Honor him in any way .	honor	he	in	way	0	1	[2]	4
+Just thought I 'd honor him on dog day .	honor	he	on	day	4	5	[6]	8
+Just let it come and unfold itself in front of your mind .	unfold	itself	in	front	5	6	[7]	8
+Teach him to unfold a paperclip into the shape of a staple and convince people he has a giant stapler .	unfold	paperclip	into	shape	3	5	[6]	8
+Or imply it in any way ?	imply	it	in	way	1	2	[3]	5
+slob implies that to me .	imply	that	to	I	1	2	[3]	4
+claps him on the back	clap	he	on	back	0	1	[2]	4
+Clap him in irons !	clap	he	in	iron	0	1	[2]	3
+Text it to me .	text	it	to	I	0	1	[2]	3
+Text me in the morning .	text	I	in	morning	0	1	[2]	4
+dip it in water ...	dip	it	in	water	0	1	[2]	3
+She dips a toe into the water .	dip	toe	into	water	1	3	[4]	6
+You can annex them in one war .	annex	they	in	war	2	3	[4]	6
+Has it annexed territories from these countries ?	annex	territory	from	country	2	3	[4]	6
+Not mitigating it in any way .	mitigate	it	in	way	1	2	[3]	5
+A roll helps mitigate this to some extent .	mitigate	this	to	extent	3	4	[5]	7
+The market supplies it to people who want it .	supply	it	to	people	2	3	[4]	5
+Both sides require skill , and supply it in different ways .	supply	it	in	way	6	7	[8]	10
+Just pile it on top .	pile	it	on	top	1	2	[3]	4
+Did I pile them into the car and make up an errand ?	pile	they	into	car	2	3	[4]	6
+Memorized it in 7th grade .	memorize	it	in	grade	0	1	[2]	4
+Memorizing the lyrics to songs	memorize	lyric	to	song	0	2	[3]	4
+These people do , in fact , want to enact violence on other people .	enact	violence	on	people	9	10	[11]	13
+does n't enact change in real life ?	enact	change	in	life	2	3	[4]	6
+Lock myself in my room .	lock	myself	in	room	0	1	[2]	4
+Lock me out of the house	lock	I	out of	house	0	1	[2, 3]	5
+and busts a cap in yo ass	bust	cap	in	ass	1	3	[4]	6
+So bust him on it .	bust	he	on	it	1	2	[3]	4
+Implicate you in crimes .	implicate	you	in	crime	0	1	[2]	3
+Why would Jay implicate himself to police without a deal ?	implicate	himself	to	police	3	4	[5]	6
+preach it to the people !	preach	it	to	people	0	1	[2]	4
+Islam preaches it in a much different and more final / violent way .	preach	it	in	way	1	2	[3]	12
+It 's completely fine to forgo that in favor of a shotgun .	forgo	that	in	favor	5	6	[7]	8
+He 's not gon na forgo it on no account .	forgo	it	on	account	5	6	[7]	9
+Sacrifice them to the gods .	sacrifice	they	to	god	0	1	[2]	4
+He sacrifices himself in order to do so .	sacrifice	himself	in	order	1	2	[3]	4
+But to create and maintain that shield I can not pollute it in any way .	pollute	it	in	way	10	11	[12]	14
+7 billion people , 7 billion polluting the shit out of the environment .	pollute	shit	out of	environment	6	8	[9, 10]	12
+Sign him to a contract .	sign	he	to	contract	0	1	[2]	4
+Signed him in the first place	sign	he	in	place	0	1	[2]	5
+"Expand it to "" people "" ."	expand	it	to	people	0	1	[2]	4
+It expanded it in such a way .	expand	it	in	way	1	2	[3]	6
+I wrote it in 2 ways .	write	it	in	way	1	2	[3]	5
+Wrote a paper on it .	write	paper	on	it	0	2	[3]	4
+Turn it into something	turn	it	into	something	0	1	[2]	3
+Turn head to one side .	turn	head	to	side	0	1	[2]	4
+Nobody forces them to undertake it in the first place .	undertake	it	in	place	4	5	[6]	9
+My wife and I undertook this on our own .	undertake	this	on	own	4	5	[6]	8
+He literally risked his life in order to save hers .	risk	life	in	order	2	4	[5]	6
+They 're risking money on it .	risk	money	on	it	2	3	[4]	5
+Communicate that to him	communicate	that	to	he	0	1	[2]	3
+Communicate it in other ways .	communicate	it	in	way	0	1	[2]	4
+I was gathering information from sources )	gather	information	from	source	2	3	[4]	5
+Not gather dust on a shelf .	gather	dust	on	shelf	1	2	[3]	5
+I recall one Beta canon instance in which this question came up .	recall	instance	in	which	1	5	[6]	7
+I recalled it from memory .	recall	it	from	memory	1	2	[3]	4
+Protest it in small ways at first .	protest	it	in	way	0	1	[2]	4
+Another student group protesting racism on campus .	protest	racism	on	campus	3	4	[5]	6
+so I exclude it from my list )	exclude	it	from	list	2	3	[4]	6
+It 's not as if subsidies exclude them in any way .	exclude	they	in	way	6	7	[8]	10
+link me to it	link	I	to	it	0	1	[2]	3
+Link it in comments	link	it	in	comment	0	1	[2]	3
+I ca nt reproduce it in any way .	reproduce	it	in	way	3	4	[5]	7
+Reproduced it on my end .	reproduce	it	on	end	0	1	[2]	4
+bite you in the ass ?	bite	you	in	ass	0	1	[2]	4
+Bite you on the ass .	bite	you	on	ass	0	1	[2]	4
+Does it involve them in any way ?	involve	they	in	way	2	3	[4]	6
+It involves effort on your part .	involve	effort	on	part	1	2	[3]	5
+Ill specify that in the post	specify	that	in	post	1	2	[3]	5
+He specifies it on page 9 .	specify	it	on	page	1	2	[3]	4
+Predicting events in the future .	predict	event	in	future	0	1	[2]	4
+We can only really predict things on a macro scale .	predict	thing	on	scale	4	5	[6]	9
+I shut her out of my life .	shut	she	out of	life	1	2	[3, 4]	6
+Shut myself in a room .	shut	myself	in	room	0	1	[2]	4
+Kirk employed it in more obvious ways .	employ	it	in	way	1	2	[3]	6
+I employed people at minimum wage .	employ	people	at	wage	1	2	[3]	5
+Organize it in a specific way .	organize	it	in	way	0	1	[2]	5
+They organize themselves into groups .	organize	themselves	into	group	1	2	[3]	4
+Forcing them into this situation .	force	they	into	situation	0	1	[2]	4
+; force it on people	force	it	on	people	1	2	[3]	4
+Knit it in the round .	knit	it	in	round	0	1	[2]	4
+Knit it on really big needles ?	knit	it	on	needle	0	1	[2]	5
+Choose one over other .	choose	one	over	other	0	1	[2]	3
+I chose it in the first place .	choose	it	in	place	1	2	[3]	6
+Stirs something in me .	stir	something	in	I	0	1	[2]	3
+Stir it into your water .	stir	it	into	water	0	1	[2]	4
+Priced themselves out of the market .	price	themselves	out of	market	0	1	[2, 3]	5
+Price it at paper book prices .	price	it	at	price	0	1	[2]	5
+Did he target them in any way ?	target	they	in	way	2	3	[4]	6
+Targeting civilians on purpose .	target	civilian	on	purpose	0	1	[2]	3
+Modify it in many ways .	modify	it	in	way	0	1	[2]	4
+Modified it to my liking .	modify	it	to	liking	0	1	[2]	4
+I encounter it in real life .	encounter	it	in	life	1	2	[3]	5
+I encounter them on a daily basis .	encounter	they	on	basis	1	2	[3]	6
+Doubled it in 5 years .	double	it	in	year	0	1	[2]	4
+I can double that on a good day .	double	that	on	day	2	3	[4]	7
+Teemos E ca nt heal you in any way .	heal	you	in	way	4	5	[6]	8
+do octorine core heal you from item damages ?	heal	you	from	damage	3	4	[5]	7
+Places like Syria also do n't boast the second - largest and most well - funded military in the world .	boast	military	in	world	6	16	[17]	19
+Then boast it on the Internet	boast	it	on	internet	1	2	[3]	5
+Just shift it to the right	shift	it	to	right	1	2	[3]	5
+he shifts his weight from side to side .	shift	weight	from	side	1	3	[4]	5
+It does n't happen enough to warrant it in the first place .	warrant	it	in	place	6	7	[8]	11
+you do nt warrant a response from me	warrant	response	from	I	3	5	[6]	7
+I offend you in any way .	offend	you	in	way	1	2	[3]	5
+offended me on a deep level .	offend	I	on	level	0	1	[2]	5
+This amazed me in 2 ways .	amaze	I	in	way	1	2	[3]	5
+Amazes me to this day	amaze	I	to	day	0	1	[2]	4
+Translate it into English ?	translate	it	into	English	0	1	[2]	3
+Translate it to English .	translate	it	to	English	0	1	[2]	3
+Display it in any way ?	display	it	in	way	0	1	[2]	4
+Displays it on screen ?	display	it	on	screen	0	1	[2]	3
+Cat greets me at door .	greet	I	at	door	1	2	[3]	4
+Greeting me in the morning .	greet	I	in	morning	0	1	[2]	4
+Shaped me into a good person .	shape	I	into	person	0	1	[2]	5
+so he shaped it in a way	shape	it	in	way	2	3	[4]	6
+I like it in game .	like	it	in	game	1	2	[3]	4
+I like your take on this	like	take	on	this	1	3	[4]	5
+I can imagine few scenarios in which I win .	imagine	scenario	in	which	2	4	[5]	6
+Imagine the look on my face	imagine	look	on	face	0	2	[3]	5
+Confused the hell out of me	confuse	hell	out of	I	0	2	[3, 4]	5
+This confuses me in a way .	confuse	I	in	way	1	2	[3]	5
+I 'd please you in every way .	please	you	in	way	2	3	[4]	6
+Not to please people on the Internet .	please	people	on	internet	2	3	[4]	6
+Slow it to a crawl .	slow	it	to	crawl	0	1	[2]	4
+Temporarily slows enemy in area of impact .	slow	enemy	in	area	1	2	[3]	4
+Flip it on its head .	flip	it	on	head	0	1	[2]	4
+Flip it in the air .	flip	it	in	air	0	1	[2]	4
+Or prefer one over other ?	prefer	one	over	other	1	2	[3]	4
+I prefer it to the US one .	prefer	it	to	one	1	2	[3]	6
+Are there other ways of administering it to patients ?	administer	it	to	patient	5	6	[7]	8
+Who would administer it in a proper way ?	administer	it	in	way	2	3	[4]	7
+Damage it in any way .	damage	it	in	way	0	1	[2]	4
+Do n’t damage it on purpose .	damage	it	on	purpose	2	3	[4]	5
+Drown it in a bathtub .	drown	it	in	bathtub	0	1	[2]	4
+""" Drowned you at birth "" ?"	drown	you	at	birth	1	2	[3]	4
+Heat it in the microwave	heat	it	in	microwave	0	1	[2]	4
+What temperature do you heat it to ?	heat	it	to	temperature	4	5	[6]	1
+So my mom speeds me to the hospital ...	speed	I	to	hospital	3	4	[5]	7
+To speed you on your way	speed	you	on	way	1	2	[3]	5
+Isolating you from friends ?	isolate	you	from	friend	0	1	[2]	3
+Isolated myself in my room .	isolate	myself	in	room	0	1	[2]	4
+announce it to the world	announce	it	to	world	0	1	[2]	4
+He announced it on twitter	announce	it	on	twitter	1	2	[3]	4
+They may increase patrols in the area .	increase	patrol	in	area	2	3	[4]	6
+Increase taxes on the rich ?	increase	taxis	on	rich	0	1	[2]	4
+Spread it to the people !	spread	it	to	people	0	1	[2]	4
+Spread it on toast	spread	it	on	toast	0	1	[2]	3
+Charging interest on loans	charge	interest	on	loan	0	1	[2]	3
+charge it in a car ?	charge	it	in	car	0	1	[2]	4
+Consider it in the future .	consider	it	in	future	0	1	[2]	4
+I consider it on the level of a myth .	consider	it	on	level	1	2	[3]	5
+Does he endorse it in any way ?	endorse	it	in	way	2	3	[4]	6
+Pepper just endorsed it on the show today !	endorse	it	on	show	2	3	[4]	6
+He waived his right to a trial .	waive	right	to	trial	1	3	[4]	6
+Just do n't waive it in my face .	waive	it	in	face	3	4	[5]	7
+Perhaps label them in some way .	label	they	in	way	1	2	[3]	5
+I can label them on a map	label	they	on	map	2	3	[4]	6
+Hear it from someone ?	hear	it	from	someone	0	1	[2]	3
+I hear voices in head !	hear	voice	in	head	1	2	[3]	4
+We perform surgery on you .	perform	surgery	on	you	1	2	[3]	4
+They perform it in front of me .	perform	it	in	front	1	2	[3]	4
+not surprise me in the least	surprise	I	in	least	1	2	[3]	5
+nothing surprises me at this point	surprise	I	at	point	1	2	[3]	5
+Paint him in a bad light .	paint	he	in	light	0	1	[2]	5
+Paint it on walls .	paint	it	on	wall	0	1	[2]	3
+but it executed it in a good way .	execute	it	in	way	2	3	[4]	7
+Execute him on spot ?	execute	he	on	spot	0	1	[2]	3
+i stole it from you	steal	it	from	you	1	2	[3]	4
+steal it in the first place ?	steal	it	in	place	0	1	[2]	5
+Twisting it into something else .	twist	it	into	something	0	1	[2]	3
+Twist it in some way .	twist	it	in	way	0	1	[2]	4
+I 'd melt you in a second nerd	melt	you	in	second	2	3	[4]	6
+It melts me into a puddle !	melt	I	into	puddle	1	2	[3]	5
+I mention it in my post	mention	it	in	post	1	2	[3]	5
+Mention it to me .	mention	it	to	I	0	1	[2]	3
+Adopt dogs from shelters	adopt	dog	from	shelter	0	1	[2]	3
+Why adopt it in the first place ?	adopt	it	in	place	1	2	[3]	6
+i expect more from you	expect	more	from	you	1	2	[3]	4
+Why expect anything in return ?	expect	anything	in	return	1	2	[3]	4
+Correlation equals causation in this case	equal	causation	in	case	1	2	[3]	5
+That equals fun to me .	equal	fun	to	I	1	2	[3]	4
+Meaning they can only seize property from poor people .	seize	property	from	people	4	5	[6]	8
+They seized power in coups .	seize	power	in	coup	1	2	[3]	4
+Accumulate 14 trillion in debt 2 .	accumulate	trillion	in	debt	0	2	[3]	4
+You accumulate them over time .	accumulate	they	over	time	1	2	[3]	4
+Clear it in 3 minutes .	clear	it	in	minute	0	1	[2]	4
+and you clear it on your own .	clear	it	on	own	2	3	[4]	6
+I understand it in a way .	understand	it	in	way	1	2	[3]	5
+I understand it on one level .	understand	it	on	level	1	2	[3]	5
+Fight it in court	fight	it	in	court	0	1	[2]	3
+I 'd fight you on it	fight	you	on	it	2	3	[4]	5
+Opposes it in a yuge way .	oppose	it	in	way	0	1	[2]	5
+Opposing it on moral grounds .	oppose	it	on	ground	0	1	[2]	4
+Drink coffee in morning .	drink	coffee	in	morning	0	1	[2]	3
+i drink it from the bottle	drink	it	from	bottle	1	2	[3]	5
+He revealed himself to you .	reveal	himself	to	you	1	2	[3]	4
+God reveals himself in many ways .	reveal	himself	in	way	1	2	[3]	5
+Release it on pc .	release	it	on	pc	0	1	[2]	3
+releasing his first album in 2 years .	release	album	in	year	0	3	[4]	6
+Wave it in her face .	wave	it	in	face	0	1	[2]	4
+Wave it at me ?	wave	it	at	I	0	1	[2]	3
+Smoke it in public .	smoke	it	in	public	0	1	[2]	3
+i smoke weed on a daily basis	smoke	weed	on	basis	1	2	[3]	6
+Distributing it to people who want it ?	distribute	it	to	people	0	1	[2]	3
+Distribute it in any way .	distribute	it	in	way	0	1	[2]	4
+Teach it in schools	teach	it	in	school	0	1	[2]	3
+To teach it to kids .	teach	it	to	kid	1	2	[3]	4
+You interpret it in a way .	interpret	it	in	way	1	2	[3]	5
+They interpret it from their perspective .	interpret	it	from	perspective	1	2	[3]	5
+I book it to my car .	book	it	to	car	1	2	[3]	5
+Book it in advance .	book	it	in	advance	0	1	[2]	3
+Just practice it in any way .	practice	it	in	way	1	2	[3]	5
+Practice it on your own .	practice	it	on	own	0	1	[2]	4
+Store it in the fridge	store	it	in	fridge	0	1	[2]	4
+Store it on their servers .	store	it	on	server	0	1	[2]	4
+Acknowledge it in any way ?	acknowledge	it	in	way	0	1	[2]	4
+They acknowledged it on twitter	acknowledge	it	on	twitter	1	2	[3]	4
+implement it in you own way ....	implement	it	in	way	0	1	[2]	5
+Implement it into your game .	implement	it	into	game	0	1	[2]	4
+Smell blood in the water ?	smell	blood	in	water	0	1	[2]	4
+Smell it on you .	smell	it	on	you	0	1	[2]	3

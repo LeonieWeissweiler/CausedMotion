@@ -1,0 +1,4 @@
+0.00029715000000000004
+```jsonl
+{"id": 285, "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes.", "reason": "This is a negative example because 'embroider' does not indicate a physical movement of the logos; it refers to the act of stitching them onto the shirt, which does not involve the logos moving to a location.", "label": false}
+```

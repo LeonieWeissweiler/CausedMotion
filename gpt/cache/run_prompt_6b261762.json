@@ -1,0 +1,54 @@
+0.028060450000000004
+0.05612090000000001
+```
+{"id": 36, "label": "false", "reason": "The verb 'bewitched' in this context is used metaphorically to indicate enchantment rather than causing literal physical movement into bed."}
+{"id": 331, "label": "false", "reason": "Immortalizing someone in song does not involve causing any literal physical motion of the direct object."}
+{"id": 349, "label": "false", "reason": "Weeping a tear into one’s beard is a description of crying, and the tear’s movement is incidental rather than an agent‐controlled, directed motion."}
+{"id": 470, "label": "true", "reason": "The subject 'I' causes physical movement by struggling 'myself out of bed', clearly moving the direct object (myself) from one place to another."}
+{"id": 136, "label": "false", "reason": "In 'GB stomped us at home', 'stomp' is used idiomatically (likely meaning to defeat) rather than to cause physical motion toward a location."}
+{"id": 343, "label": "false", "reason": "Although the structure might seem similar, 'struggle itself to death' uses 'death' as a state rather than a physical destination; thus it is not a literal caused-motion."}
+{"id": 107, "label": "false", "reason": "The verb 'prime' here directs people 'towards that thought', but 'thought' is abstract rather than a literal physical destination."}
+{"id": 181, "label": "true", "reason": "Crumbling 'it onto the tobacco' causes the food substance to move from one place (the hash) to another (onto the tobacco), satisfying the caused‐motion criteria."}
+{"id": 189, "label": "true", "reason": "When the speaker 'dots it across my face', the substance is being applied/moved in a directed manner onto the face, fulfilling the physical movement requirement."}
+{"id": 83, "label": "false", "reason": "Flushing a toilet on an airplane involves activating a mechanism; the toilet itself does not move from one location to another."}
+{"id": 186, "label": "false", "reason": "In 'dot everything in sight', the placement does not amount to a literal directed motion through space but rather a covering, which is not the intended caused-motion construction."}
+{"id": 325, "label": "false", "reason": "Exaggerating something 'in my head' is a mental or figurative act, not a literal physical movement of the direct object."}
+{"id": 232, "label": "false", "reason": "Stalling Parliament over demonetisation uses 'stall' in a non-spatial, metaphorical sense; the Parliament isn’t physically moved from one place to another."}
+{"id": 454, "label": "true", "reason": "The phrase 'shuddered myself out of my seat' clearly shows the agent causing their body (the direct object) to move from the seat."}
+{"id": 447, "label": "false", "reason": "Reacting CO2 'out of the air' refers to a chemical process rather than a physical moving of CO2 from one location to another."}
+{"id": 51, "label": "true", "reason": "Foraging apples 'from an abandoned orchard' implies that the apples are being removed (i.e. moved) from their original location to the agent’s possession."}
+{"id": 478, "label": "true", "reason": "Chipping a piece 'off of the rock' involves removing a fragment from the rock, effectively moving that piece away from it."}
+{"id": 444, "label": "true", "reason": "Budge 'them out of the way' involves causing the crates (the direct object) to move from a position, satisfying the caused-motion construction."}
+{"id": 148, "label": "false", "reason": "Frowning one's eyebrows 'in concern' is a facial expression and does not involve causing the eyebrows to move to a new physical location."}
+{"id": 395, "label": "true", "reason": "Drooling blood 'down my chin' describes the movement of blood along a defined path, satisfying the literal movement requirement."}
+{"id": 116, "label": "false", "reason": "Wailing 'it on the guitar' is an idiom for performing and does not result in the physical movement of the direct object toward a destination."}
+{"id": 338, "label": "true", "reason": "To 'center the ball towards the net' clearly involves directing the ball (the direct object) to move toward a specific destination."}
+{"id": 23, "label": "false", "reason": "The use of 'disappear' with people to a destination plays on an abstract or even conspiratorial notion rather than causing literal physical movement."}
+{"id": 35, "label": "false", "reason": "Trembling CDs that are already 'on the floor' does not denote a directed movement; it describes shaking in place rather than relocation."}
+{"id": 360, "label": "false", "reason": "Blasting them 'into oblivion' uses a hyperbolic and metaphorical destination rather than a literal physical location."}
+{"id": 98, "label": "true", "reason": "Hobbling 'myself to the bathroom' is a clear example of an agent causing its own movement toward a specific, literal destination."}
+{"id": 295, "label": "false", "reason": "Interweaving 'it into the plot' is a figurative, narrative construction; the plot is an abstract construct rather than a physical location."}
+{"id": 185, "label": "true", "reason": "Dotting foundation 'on my face' involves applying a substance onto a target surface, which fits the caused-motion construction."}
+{"id": 316, "label": "false", "reason": "Progressing 'things in the direction of dating' is used metaphorically; the 'thing' isn’t physically moved along a literal spatial path."}
+{"id": 321, "label": "true", "reason": "Stationing troops 'in those countries' involves the deliberate relocation of the troops to a new physical location."}
+{"id": 424, "label": "false", "reason": "Superseding law 'in most cases' involves a change in legal hierarchy, not a physical movement of law from one place to another."}
+{"id": 150, "label": "false", "reason": "Gossiping love 'into existence' is metaphorical creation rather than the physical movement of an object to a new location."}
+{"id": 282, "label": "false", "reason": "Hassling someone 'down the boardwalk' is used idiomatically to indicate bothering rather than causing that person to physically move in a directed manner."}
+{"id": 40, "label": "false", "reason": "Coupling 'this to the fact' is a metaphor for connecting ideas rather than causing a physical relocation of an object."}
+{"id": 193, "label": "true", "reason": "Jettisoning 'it from his ship' involves actively expelling the direct object (it) from the ship, fulfilling the caused-motion construction."}
+{"id": 63, "label": "false", "reason": "Wronging someone 'from Afghanistan' is about treating someone badly and is not a description of physical movement."}
+{"id": 274, "label": "false", "reason": "Rusting 'themselves onto the discs' describes a chemical adhesion or corrosion process, not a deliberate movement of an object."}
+{"id": 235, "label": "false", "reason": "Clubbing someone 'over the head' describes striking rather than inducing a directed physical movement of the direct object to a new location."}
+{"id": 373, "label": "false", "reason": "Burping him 'on my shoulder' is an idiomatic expression related to caring for an infant and does not describe causing a physical move along a spatial trajectory."}
+{"id": 22, "label": "false", "reason": "When the government 'disappears people', it is used in a metaphorical or euphemistic sense and does not denote literal physical transportation."}
+{"id": 413, "label": "false", "reason": "Inventorying 'everything in my car' is an act of listing items, not moving them from one location to another."}
+{"id": 135, "label": "true", "reason": "Stomping 'it down the drain' clearly causes the direct object to be forced to move in the direction of the drain."}
+{"id": 309, "label": "false", "reason": "Vibrating air 'through your nasal cavity' describes oscillation rather than a sustained, directed movement from one location to another."}
+{"id": 176, "label": "true", "reason": "Crumbling 'them into the bowl' indicates that the items are being moved into the bowl through the agent’s action."}
+{"id": 433, "label": "true", "reason": "Wiring a plug 'onto it' involves attaching the plug to another object, implying a directed movement of the plug into position."}
+{"id": 183, "label": "false", "reason": "Crumbling a brick 'at a time' describes a rate of decay rather than a directed motion of the brick to a new spatial location."}
+{"id": 49, "label": "true", "reason": "Bubbling soda 'onto my counter' describes the physical movement of the soda from its container onto the counter."}
+{"id": 194, "label": "false", "reason": "Jettisoning 'them from my life' is used metaphorically to mean getting rid of someone or something, not causing literal physical motion."}
+{"id": 480, "label": "true", "reason": "Trickling 'them out to the public' involves causing the physical movement of items (rocks) out from a source toward a destination."}
+{"id": 490, "label": "false", "reason": "Mediating a conflict 'in Ukraine' refers to intervening in a situation rather than moving a physical object to or through a location."}
+```

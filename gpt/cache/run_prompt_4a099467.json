@@ -1,0 +1,5 @@
+0.00434665
+0.0086933
+```
+{"id": 500, "sentence": "it happened to my dog at the dog park , she was running around with a bull terrier and when he playfully nipped her near the neck , his canines got stuck to the snap .", "reason": "The sentence describes a playful nip at a location ('near the neck'), but the action of nipping does not cause 'her' to move to that location as a result; the direct object is not physically relocated by the verb.", "label": "false"}
+```

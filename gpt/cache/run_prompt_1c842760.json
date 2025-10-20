@@ -1,0 +1,5 @@
+0.000325125
+0.00065025
+```jsonl
+{"id": 470, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This is a positive example because the subject is causing themselves to move out of bed, indicating literal motion from one location to another.", "label": true}
+```

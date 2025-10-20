@@ -1,0 +1,4 @@
+0.00032497499999999997
+```jsonl
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because the inning does not physically move; it is a measure of time or an event in the game, not an object moving to a location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033345
+```jsonl
+{"id": 496, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because 'death' is a state, not a destination of physical movement. The verb 'nip' suggests a form of attack but does not indicate a physical movement of the direct object 'they' to a specific location; rather, it conveys a result or outcome.", "label": "false"}
+```

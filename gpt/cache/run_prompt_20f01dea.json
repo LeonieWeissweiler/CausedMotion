@@ -1,0 +1,5 @@
+0.004281200000000001
+0.008562400000000001
+```
+{"id": "12", "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This sentence is negative because, despite having a prepositional phrase, the verb 'pitch' here is used metaphorically to mean presenting an idea rather than causing the safe to move physically in space.", "label": "false"}
+```

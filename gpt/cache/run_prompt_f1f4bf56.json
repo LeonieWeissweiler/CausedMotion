@@ -1,0 +1,5 @@
+0.00330055
+0.0066011
+```
+{"id": 161, "sentence": "I can chug a beer in seconds .", "reason": "The prepositional phrase 'in seconds' specifies a time duration rather than a spatial destination. Thus, even though 'chug' indicates a rapid action, it does not denote moving the beer along a literal spatial path, so this sentence does not fit the caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0054224500000000005
+0.010844900000000001
+```
+{"id": 360, "sentence": "I just wept a single tear into my beard .", "reason": "Although the sentence contains a prepositional phrase suggesting a destination ('into my beard'), the act of weeping produces tears as a natural byproduct rather than as an intentional action in which the agent causes the tear to move toward the beard. Therefore, it is not a literal caused-motion construction.", "label": "false"}
+```

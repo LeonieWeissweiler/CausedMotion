@@ -1,0 +1,5 @@
+0.003995200000000001
+0.007990400000000002
+```json
+{"id": 365, "sentence": "Iron Man blasted a hole through my wall.", "reason": "This is a negative example because the 'hole' is not a physical object being moved; rather, Iron Man is creating an opening in the wall. The direct object does not undergo literal motion in a direction, but instead represents damage or alteration to the wall.", "label": "false"}
+```

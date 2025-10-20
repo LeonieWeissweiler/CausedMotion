@@ -1,0 +1,54 @@
+0.019995250000000003
+0.039990500000000005
+```
+{"id": 2426, "label": "true", "reason": "The sentence shows an agent causing the object 'it' to 'reappear' in a specified location (inside a lemon), indicating a deliberate spatial relocation."}
+{"id": 2994, "label": "false", "reason": "Confiscation via taxation is an abstract, non‐physical process; it does not involve causing an object to literally move in space."}
+{"id": 1784, "label": "false", "reason": "Although the sentence involves movement (‘kneeled my way across’), the object (‘way’) is an idiomatic expression and does not denote a literal object being moved by an agent."}
+{"id": 3116, "label": "false", "reason": "While the verbs imply organizing (inviting and regrouping), the construction does not explicitly involve an agent causing a physical object to move in a literal spatial direction."}
+{"id": 1980, "label": "false", "reason": "The verb 'object' here relates to expressing disapproval rather than causing a physical displacement of an object."}
+{"id": 3191, "label": "false", "reason": "The use of 'stink things into English' is figurative/idiomatic, not a literal caused-motion of an object."}
+{"id": 2522, "label": "false", "reason": "The verb 'garble' is used in a figurative sense (to make gibberish), and the motion component is absent."}
+{"id": 1106, "label": "false", "reason": "‘Wring blood from a stone’ is an idiom and does not describe a literal caused-motion of an object through space."}
+{"id": 2664, "label": "false", "reason": "‘Stutter my way through it’ is an idiomatic expression referring to speaking, not causing a physical object to move."}
+{"id": 2137, "label": "false", "reason": "Banking billions is a financial, abstract process and does not involve a literal spatial movement of an object."}
+{"id": 3005, "label": "false", "reason": "Resorting a sidearm out of fear is about deploying a weapon and does not fit the caused-motion construction of moving an object along a spatial path."}
+{"id": 721, "label": "false", "reason": "The verb 'squawk' relates to emitting sound from the cellphone, not causing that object to move from one location to another."}
+{"id": 1783, "label": "false", "reason": "‘Kneeled it’ is an unusual, nonstandard usage that does not clearly indicate causing a physical, directional motion of the object."}
+{"id": 3805, "label": "false", "reason": "‘Excerpted me out of context’ is a figurative, meta-linguistic expression and does not involve literal spatial movement."}
+{"id": 2897, "label": "false", "reason": "Befuddling neighbors refers to mental confusion rather than an agent causing a physical displacement of the object 'neighbor'."}
+{"id": 1883, "label": "false", "reason": "Pedestrianizing a river is a metaphorical usage; the Charles River is not being moved through space by an agent."}
+{"id": 3939, "label": "false", "reason": "‘Recline the shit out of that chair’ is a hyperbolic idiom about relaxing, not causing the chair to physically move."}
+{"id": 1483, "label": "false", "reason": "Animating something into a gif is a process of making it move visually, but it is a transformation of media rather than an agent causing literal spatial motion of an object."}
+{"id": 1775, "label": "false", "reason": "‘Kneel it in the endzone’ (a football idiom) does not clearly convey the agent physically moving an object in a literal spatial direction."}
+{"id": 432, "label": "false", "reason": "‘Blooding Arnold off the bench’ is an idiomatic sports reference and does not indicate movement of Arnold through space as a caused-motion construction."}
+{"id": 2007, "label": "false", "reason": "‘Accede correlation at 2.5%’ is part of an abstract, technical discussion, not a literal act of moving an object."}
+{"id": 3207, "label": "false", "reason": "Rewording a sentence involves modifying linguistic content, not causing an object to move through space."}
+{"id": 51, "label": "false", "reason": "‘Laboring your first stage at home’ refers to the process of labor (childbirth), not to a literal movement of an object by an agent."}
+{"id": 1397, "label": "false", "reason": "‘Poising the shit out of everything’ is a colloquial, figurative expression and does not denote literal physical motion."}
+{"id": 2652, "label": "false", "reason": "While 'hogtie' is a physical act, the prepositional phrase 'over a noise complaint' indicates a figurative reason rather than a literal, directed motion in space."}
+{"id": 3558, "label": "true", "reason": "The body is described as shunting blood from the extremities to the core, which is a clear, physical, directional movement caused by the body’s action."}
+{"id": 282, "label": "true", "reason": "The ability to grapple enemies 'towards you' clearly fits the caused-motion construction, with the agent causing an object (enemy) to move in a specified direction."}
+{"id": 1517, "label": "false", "reason": "‘Appall you into action’ is metaphorical and does not involve literal spatial movement of a physical object."}
+{"id": 2709, "label": "false", "reason": "Stalemating Galactus is a combat scenario without the literal spatial movement of an object initiated by an agent."}
+{"id": 3871, "label": "false", "reason": "Flattening something in this context means to make it flat; it does not indicate the object being physically moved along a directional path."}
+{"id": 2182, "label": "false", "reason": "Felting fiberfill to a casing is a process of attachment in manufacturing, not a literal caused-motion where an object is moved through space."}
+{"id": 1422, "label": "false", "reason": "Intertwining legs under a blanket is a physical proximity action but not an instance where an agent causes the direct object to move from one location to another."}
+{"id": 168, "label": "false", "reason": "‘Foist this terrifying creature from Harry Potter on our guests’ is about imposing or presenting something, not about physically moving an object in a specified spatial direction."}
+{"id": 2318, "label": "false", "reason": "Paling all others in comparison is figurative language and does not involve causing the object to physically move through space."}
+{"id": 3744, "label": "false", "reason": "‘Scoff myself to death’ is a figurative, humorous expression and does not represent spatial motion of an object."}
+{"id": 2459, "label": "false", "reason": "Hailing someone on the street means calling out to them, not instigating physical movement of the person."}
+{"id": 2802, "label": "false", "reason": "Aggravating a situation via settlement is an abstract, socio-political action and does not depict literal physical movement."}
+{"id": 1235, "label": "false", "reason": "Steaming something 'out of it' is a cooking expression; the verb is used metaphorically rather than to denote physical movement of an object."}
+{"id": 3356, "label": "false", "reason": "Although ‘plummeting her onto the Pecker’ describes a forceful movement, it results from an explosive, uncontrolled reaction rather than a clear instance of an agent deliberately causing an object to move in a specified direction."}
+{"id": 417, "label": "false", "reason": "Steeping juices from MBV is a process of extraction, not a caused-motion of an object moving in space."}
+{"id": 994, "label": "false", "reason": "Sympathizing ‘the shit out of this situation’ is an idiomatic expression and does not involve actual physical movement of an object."}
+{"id": 2569, "label": "false", "reason": "Stylizing a cutout over a section is an aesthetic modification and does not involve causing an object to physically travel from one point to another."}
+{"id": 2828, "label": "false", "reason": "Melding accuracy in slots is an abstract process related to combining elements, not a literal movement in space."}
+{"id": 2425, "label": "false", "reason": "The use of 'reappear' here refers to a screen element showing up again and is not clearly an instance of an agent causing an object to move in a spatial, literal sense."}
+{"id": 311, "label": "false", "reason": "Roasting under the broiler is a cooking process and does not involve causing a physical displacement of the object 'they'."}
+{"id": 812, "label": "false", "reason": "Wooing multiple girls refers to courting and does not imply any physical movement of an object in a literal spatial direction."}
+{"id": 2928, "label": "false", "reason": "Compartmentalizing into a category is a classification process and does not involve literal spatial movement of an object."}
+{"id": 1624, "label": "false", "reason": "Inflicting damage at all times is about causing harm, not about physically moving an object along a directional path."}
+{"id": 1537, "label": "false", "reason": "Refurbishing 'it from the ground up' denotes a renovation process rather than the literal movement of an object through space."}
+{"id": 3348, "label": "true", "reason": "The sentence states that elevators could 'plummet you to your death', which clearly implies an agent (the elevator) causing a person to move downward (fall) towards a destination (death), fitting the literal caused-motion construction."}
+```

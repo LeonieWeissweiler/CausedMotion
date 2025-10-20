@@ -1,0 +1,5 @@
+0.0003314999999999999
+0.0006629999999999999
+```jsonl
+{"id": 321, "sentence": "Why do we still need to station troops in those countries ?", "reason": "This is a negative example because the troops are being stationed in a location, but this does not involve any literal motion of the direct object 'troops' towards a destination; they are not moving to the country but rather being assigned to remain there.", "label": "false"}
+```

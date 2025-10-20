@@ -1,0 +1,5 @@
+0.0035161500000000004
+0.007032300000000001
+```json
+{"id": 101, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "The sentence uses 'flouted the law' in an idiomatic sense to express disobedience rather than literally causing the law to move. The prepositional phrase 'in unprecedented ways' does not indicate a literal physical motion, so this does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

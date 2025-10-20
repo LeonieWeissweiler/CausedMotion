@@ -1,0 +1,5 @@
+0.00032595
+0.0006519
+```jsonl
+{"id": 476, "sentence": "Too bad some fans will spiral it out of control .", "reason": "This is a positive example because 'spiral it out of control' implies that something is being caused to move in a manner that goes beyond the limits of control.", "label": "true"}
+```

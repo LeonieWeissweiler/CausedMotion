@@ -1,0 +1,5 @@
+0.000334725
+0.00066945
+```jsonl
+{"id": 316, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "This is a negative example because 'progress things in the direction of dating' refers to a metaphorical advancement in a relationship, not a physical movement of 'things' in a literal direction. Therefore, the direct object is not moving to a literal location.", "label": "false"}
+```

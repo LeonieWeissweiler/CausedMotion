@@ -1,0 +1,5 @@
+7.582499999999999e-05
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "The phrase 'revolving it in thy mind' does not describe a literal physical motion; it refers to a mental process rather than causing an object to literally move in a specified direction. Therefore, it does not qualify as caused-motion construction.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "The phrase 'progress things in the direction of dating' implies an intention to move these things toward a concept but does not involve a literal physical motion of an object in a specific direction. Hence, it does not represent a caused-motion construction.", "label": "false"}
+```

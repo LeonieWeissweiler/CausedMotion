@@ -1,0 +1,5 @@
+0.00033015
+0.0006603
+```jsonl
+{"id": 136, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because while 'stomped' suggests some form of impact, in this context it does not denote movement to or from a specific physical location, but rather describes a competitive defeat at home.", "label": "false"}
+```

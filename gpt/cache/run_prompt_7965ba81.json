@@ -1,0 +1,5 @@
+0.0032950500000000003
+0.006590100000000001
+```
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This sentence does not describe an agent causing an object to physically move. Although the verb 'stare' is used, it is metaphorical and the 'face' is not a destination where 'you' are being moved, but rather a location where evidence is glaringly present.", "label": "false"}
+```

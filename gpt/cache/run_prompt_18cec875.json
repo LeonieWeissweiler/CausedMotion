@@ -1,0 +1,54 @@
+0.01621455
+0.0324291
+```
+{"id": "319", "sentence": "Download it from my website .", "reason": "Download does not involve the agent causing a literal physical movement of the object; it is a digital process.", "label": "false"}
+{"id": "312", "sentence": "He has been granted immunity in the FBI case .", "reason": "Granted immunity refers to being given a status, not causing a physical motion of an object.", "label": "false"}
+{"id": "589", "sentence": "but it executed it in a good way .", "reason": "Execute here is used in a non-motion context; it does not involve causing physical movement as required.", "label": "false"}
+{"id": "221", "sentence": "gt ; fetch data from servers", "reason": "Fetching data is a computational action and does not involve literal spatial motion of a physical object.", "label": "false"}
+{"id": "21", "sentence": "Plotting it in excel would have helped me .", "reason": "Plotting in Excel is about graphing data and does not involve causing literal physical motion.", "label": "false"}
+{"id": "416", "sentence": "I also straighten things on the shelf if i mess it up .", "reason": "Straightening things refers to arranging items but does not directly cause an object to move from one location to another.", "label": "false"}
+{"id": "131", "sentence": "Or just drizzle it on top ?", "reason": "Drizzling involves directing a liquid (it) so that it moves onto the top; this satisfies the literal caused-motion construction.", "label": "true"}
+{"id": "101", "sentence": "He does n't command respect from his players .", "reason": "Commanding respect is metaphorical and does not involve literal physical movement.", "label": "false"}
+{"id": "453", "sentence": "preach it to the people !", "reason": "Preach is not a physical movement but rather an act of communication.", "label": "false"}
+{"id": "282", "sentence": "bothers me to no end", "reason": "Bothering is an abstract concept without any literal physical motion involved.", "label": "false"}
+{"id": "502", "sentence": "; force it on people", "reason": "Force in this context is used in a metaphorical sense of imposing ideas rather than causing physical movement.", "label": "false"}
+{"id": "86", "sentence": "Did the US deliberately infect them in that way ?", "reason": "Infection is a biological process and does not involve causing a literal physical movement.", "label": "false"}
+{"id": "113", "sentence": "I will rectify that in the future .", "reason": "Rectify means to correct and does not involve causing a physical motion of an object.", "label": "false"}
+{"id": "364", "sentence": "Trade me in game", "reason": "Trading in a game is an exchange of items, not a case of physically moving an object in space.", "label": "false"}
+{"id": "287", "sentence": "burn it to the ground", "reason": "Burning changes the state of the object rather than causing it to move to a different location.", "label": "false"}
+{"id": "215", "sentence": "You can always offset gains in the same year .", "reason": "Offsetting gains is a financial term and involves no literal physical movement.", "label": "false"}
+{"id": "136", "sentence": "Or strain it in any way ?", "reason": "Strain here does not denote causing the object to move spatially; it is more about applying stress.", "label": "false"}
+{"id": "557", "sentence": "Drown it in a bathtub .", "reason": "Drowning typically describes causing submersion but does not clearly signal the act of physically moving an object from one place to another.", "label": "false"}
+{"id": "74", "sentence": "So sad I ca n't ascend it to Y2 levels :(", "reason": "Ascend in this context refers to a metaphorical upgrade (such as in a game) rather than literal movement.", "label": "false"}
+{"id": "100", "sentence": "Or commanded troops in battle ?", "reason": "Commanding troops is about giving orders in a military context and does not involve literal physical movement of an object.", "label": "false"}
+{"id": "533", "sentence": "Display it in any way ?", "reason": "Displaying something is an act of presentation rather than causing physical motion.", "label": "false"}
+{"id": "302", "sentence": "I knew I forgot something on my list !", "reason": "Forgetting is a mental action and does not involve moving a physical object.", "label": "false"}
+{"id": "431", "sentence": "Text it to me .", "reason": "Texting is a digital communication process and does not involve literal movement of an object.", "label": "false"}
+{"id": "369", "sentence": "Hurt you in any way ?", "reason": "Hurting does not involve causing a physical motion of an object; it refers to causing pain.", "label": "false"}
+{"id": "150", "sentence": "Discharge me from the hospital .", "reason": "Discharging in this context is administrative, meaning releasing someone, and does not focus on physically moving an object.", "label": "false"}
+{"id": "106", "sentence": "Backed themselves into a corner .", "reason": "The phrase 'backed themselves into a corner' describes causing oneself to move (back up) into a specific location, fulfilling the literal motion requirement.", "label": "true"}
+{"id": "70", "sentence": "bake it in an oven", "reason": "Baking is a cooking process and does not involve the deliberate physical movement of the object from one location to another.", "label": "false"}
+{"id": "285", "sentence": "I pledge allegiance to a flag", "reason": "Pledging allegiance is an abstract act and does not involve causing physical motion of an object.", "label": "false"}
+{"id": "77", "sentence": "Why is he deciding who buckles him in the car seat ?", "reason": "Buckling in this sentence indicates fastening rather than causing a physical movement; it is about securing someone.", "label": "false"}
+{"id": "602", "sentence": "Why expect anything in return ?", "reason": "Expecting is a mental or anticipatory state and does not involve literal physical motion.", "label": "false"}
+{"id": "197", "sentence": "so we get a translator by calling a translation service and conferencing them into the call .", "reason": "Conferencing into the call is a metaphorical usage, referring to joining a call rather than spatially moving an object.", "label": "false"}
+{"id": "527", "sentence": "I offend you in any way .", "reason": "Offending is an abstract action pertaining to feelings, not about causing physical motion.", "label": "false"}
+{"id": "497", "sentence": "Kirk employed it in more obvious ways .", "reason": "Employing in this context means using something; it does not indicate the object being moved through space.", "label": "false"}
+{"id": "237", "sentence": "Eat a handful of mushrooms , drop acid , paint yourself blue and howl abuse at the moon , do whatever you 've got to do to reset , and put it in perspective .", "reason": "Howling abuse at the moon uses 'howl' as an expression of vocal expression, not to physically move the object 'abuse' towards the moon.", "label": "false"}
+{"id": "75", "sentence": "I trying to get a full set of VoG gear and hope I can ascend them in the future .", "reason": "Ascend here is used in a metaphorical sense (leveling up) rather than causing literal spatial movement.", "label": "false"}
+{"id": "585", "sentence": "not surprise me in the least", "reason": "Surprise is an emotional response with no implication of physically moving an object.", "label": "false"}
+{"id": "83", "sentence": "Scratch my balls in public", "reason": "Scratching does not involve causing the object (in this case parts of the body) to move spatially as required by the construction.", "label": "false"}
+{"id": "247", "sentence": "I always have to brace myself on the shower wall .", "reason": "Bracing involves supporting oneself against a wall, not moving the object from one location to another.", "label": "false"}
+{"id": "376", "sentence": "They train you on the job .", "reason": "Training is an instructional process rather than an act of causing literal motion.", "label": "false"}
+{"id": "129", "sentence": "Sneak it into food .", "reason": "Sneaking it into food involves the agent covertly moving the object into a new location (inside the food), thus satisfying the caused-motion criteria.", "label": "true"}
+{"id": "76", "sentence": "I still buckled him into the seats though .", "reason": "Here 'buckled' is used in the sense of fastening rather than causing a spatial relocation of the object.", "label": "false"}
+{"id": "346", "sentence": "It limits you in a way .", "reason": "Limiting is an abstract concept that does not involve causing physical movement.", "label": "false"}
+{"id": "503", "sentence": "Knit it in the round .", "reason": "Knitting involves the crafting of fabric and does not imply that the direct object is moved from one location to another.", "label": "false"}
+{"id": "531", "sentence": "Translate it into English ?", "reason": "Translating changes the language of the object, not its physical location; there is no literal motion involved.", "label": "false"}
+{"id": "573", "sentence": "Consider it in the future .", "reason": "Considering is a mental action and does not involve the agent causing a physical movement of the object.", "label": "false"}
+{"id": "586", "sentence": "nothing surprises me at this point", "reason": "Surprise here refers to the emotional reaction and does not involve literal physical motion.", "label": "false"}
+{"id": "303", "sentence": "benefits you in no way .", "reason": "Benefiting is an effect rather than an act of moving an object in space.", "label": "false"}
+{"id": "579", "sentence": "Perhaps label them in some way .", "reason": "Labeling is about assigning a descriptor and does not involve physically moving an object.", "label": "false"}
+{"id": "227", "sentence": "To sway people to their side .", "reason": "Though 'sway' can mean to move back and forth, here it is used metaphorically to indicate influence rather than literal spatial motion.", "label": "false"}
+{"id": "315", "sentence": "Closet organization system is flooding the market in recent years .", "reason": "Flooding in this context is metaphorical, meaning to inundate the market, not physical movement of an object.", "label": "false"}
+```

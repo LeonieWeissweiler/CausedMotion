@@ -1,0 +1,8 @@
+0.00039502499999999997
+```jsonl
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "This is a positive example because the action of pitching caused the flyer to move onto the ground, which represents literal motion.", "label": "true"}
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because flushing hydrants involves the release of water but does not involve moving the hydrant itself or anything to a specified location.", "label": "false"}
+{"id": 467, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a positive example because the act of shuddering caused the subject to move out of the seat, which is a literal motion.", "label": "true"}
+{"id": 280, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "This is a negative example because rusting does not involve the literal movement of the object, but rather a chemical change, hence there is no motion described.", "label": "false"}
+{"id": 481, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because while vibrating suggests some movement, the phrase 'out of place' implies a change in position rather than a clear direction of movement, making it not a caused motion construction.", "label": "false"}
+```

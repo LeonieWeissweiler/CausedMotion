@@ -1,0 +1,5 @@
+0.004575450000000001
+0.009150900000000002
+```
+{"id": "306", "sentence": "Zionists even partnered with National Socialist Germany to emigrate Jews to Palestine .", "reason": "This sentence uses the causative construction where the agent (Zionists) causes the Jews (direct object) to move to a destination (Palestine) via the verb 'emigrate', even though the action is framed in a political context.", "label": "true"}
+```

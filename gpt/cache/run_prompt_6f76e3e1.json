@@ -1,0 +1,4 @@
+0.00032842500000000003
+```jsonl
+{"id": 261, "sentence": "Sadly , Cricket keeps boxing him in the face .", "reason": "This is a negative example because while 'boxing' is an action, it does not indicate that he is moving towards a destination; rather, it describes an action that involves contact without literal movement in the specified direction.", "label": "false"}
+```

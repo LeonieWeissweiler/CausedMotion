@@ -1,0 +1,5 @@
+0.00033959999999999996
+0.0006791999999999999
+```jsonl
+{"id": 151, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "This is a negative example because 'lounges himself' does not involve movement to a different location; rather, it describes a state of resting on the bed without an indication of causing oneself to move towards it.", "label": "false"}
+```

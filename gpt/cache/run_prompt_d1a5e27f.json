@@ -1,0 +1,4 @@
+0.00030952500000000006
+```jsonl
+{"id": 83, "sentence": "As I said in my first post if you want to get your numbers in the weight room up that is perfectly fine just do n't expect to be able to squat as much when you take the belt off or try and squat something outside the gym .", "reason": "This is a negative example because 'squat' refers to an action that does not indicate moving something to a physical location; rather, it describes the act of lowering oneself, which is not the same as causing an object to move in a particular direction.", "label": "false"}
+```

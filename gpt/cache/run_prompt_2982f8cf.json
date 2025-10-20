@@ -1,0 +1,4 @@
+0.00034185
+```jsonl
+{"id": 498, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a negative example because while the boys are nipping at each other's faces, the action of nipping does not cause the faces to physically move through the bars; instead, it suggests a contact action rather than a literal motion.", "label": false}
+```

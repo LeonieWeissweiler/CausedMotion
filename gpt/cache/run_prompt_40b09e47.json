@@ -1,0 +1,4 @@
+0.00032219999999999997
+```jsonl
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a positive example because the nod is causing me to move towards the door.", "label": "true"}
+```

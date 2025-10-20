@@ -1,0 +1,5 @@
+0.00033194999999999996
+0.0006638999999999999
+```jsonl
+{"id": 66, "sentence": "Tried to squat 100 kg in the gym without any help or spotter .", "reason": "This is a negative example because the kg is not moving; the act of squatting does not involve the kg being caused to move in a specific direction, rather it is an action performed by the subject in a location.", "label": "false"}
+```

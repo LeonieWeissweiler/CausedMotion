@@ -1,0 +1,33 @@
+0.015144250000000001
+0.030288500000000003
+```
+{"id": "159", "label": "false", "explanation": "The verb 'clamor' with the phrase 'into frenzies' is used metaphorically to describe emotional or mental states rather than causing literal physical movement."}
+{"id": "556", "label": "false", "explanation": "The verb 'yearn' reflects an emotional desire and does not involve moving a physical object in a literal, directional sense."}
+{"id": "348", "label": "false", "explanation": "While 'commuting suicide' involves a change in state, it is an idiomatic expression and does not indicate a literal physical movement of an object."}
+{"id": "569", "label": "false", "explanation": "The verb 'heighten' here increases intensity rather than causing a literal physical object to move in the specified direction."}
+{"id": "163", "label": "false", "explanation": "The expression 'clamor money from Ger' is used in a figurative sense (soliciting money), not indicating the physical movement of money."}
+{"id": "6", "label": "false", "explanation": "The verb 'overshadow' is used metaphorically here to denote dominance, not a physical displacement."}
+{"id": "284", "label": "false", "explanation": "The act of 'tasking' someone does not involve moving an object physically, but rather assigning a duty."}
+{"id": "459", "label": "false", "explanation": "To 'enshrine' is to establish in law or honor; it does not involve a literal, directional physical movement."}
+{"id": "225", "label": "true", "explanation": "Carol 'sprawls herself on the floor,' which involves her physically moving her body to a specified location (the floor), fulfilling the caused-motion construction."}
+{"id": "429", "label": "false", "explanation": "The phrase 'gamble it through Blackjack' is an idiomatic usage related to playing games, not about physically moving an object."}
+{"id": "571", "label": "false", "explanation": "Here 'heighten tensions' refers to intensifying an abstract state, not causing any literal, directional movement."}
+{"id": "203", "label": "true", "explanation": "The command 'Rout a hose down your pant leg' instructs someone to cause the hose to move along a specified physical direction (down your pant leg), satisfying the caused-motion construction."}
+{"id": "27", "label": "false", "explanation": "Reprinting 'them into oblivion' is a metaphorical expression and does not denote a literal motion of the object."}
+{"id": "517", "label": "false", "explanation": "The structure 'rejoice their departure' is figurative and does not involve causing a literal physical movement."}
+{"id": "238", "label": "false", "explanation": "The verb 'costume' here means to dress or adorn, and does not involve causing physical movement of the object."}
+{"id": "223", "label": "false", "explanation": "Although the phrase 'into a corner' implies a location, 'blacked yourself' is an idiomatic expression that does not literally cause physical displacement."}
+{"id": "95", "label": "false", "explanation": "The phrase 'cheated my way through school' is metaphorical and does not involve literal movement of a direct object."}
+{"id": "30", "label": "false", "explanation": "The use of 'reprinting' in relation to 'fetches' is about a process and does not instruct a literal physical displacement."}
+{"id": "32", "label": "false", "explanation": "Reprinting 'it onto film' describes a transfer of content (copying) rather than causing a physical object to move spatially."}
+{"id": "432", "label": "false", "explanation": "The phrase 'shade your eyes from the sun' is about providing protection and does not indicate a motion of the eyes."}
+{"id": "89", "label": "false", "explanation": "The verb 'doom' is used here figuratively to describe an impending negative outcome rather than to cause a physical movement."}
+{"id": "558", "label": "false", "explanation": "The verb 'yearning' pertains to an abstract desire and does not denote any literal physical movement."}
+{"id": "104", "label": "false", "explanation": "The verb 'digress' means to deviate from a topic and does not involve moving a physical object."}
+{"id": "142", "label": "false", "explanation": "The verb 'bitch' in this context is used informally to mean complaining, and does not cause a literal physical displacement."}
+{"id": "228", "label": "false", "explanation": "Although it uses 'sprawling,' in this instance 'sprawling notes into a note book' is a metaphor for writing or arranging information, not an instance of an object physically moving by an agent."}
+{"id": "250", "label": "false", "explanation": "The verb 'engrave' means to carve or inscribe and does not denote causing the direct object to move to a new location."}
+{"id": "281", "label": "false", "explanation": "The phrase 'geared this hell out of it' is an idiomatic expression indicating high energy or performance, not literal physical motion."}
+{"id": "25", "label": "false", "explanation": "Reprinting cards 'on the reserve list' involves printing and categorization, not moving a physical object in a spatial direction."}
+{"id": "114", "label": "false", "explanation": "The verb 'interfere' is used abstractly to signify an obstruction and does not cause a direct object to physically move toward 'the cabana'."}
+```

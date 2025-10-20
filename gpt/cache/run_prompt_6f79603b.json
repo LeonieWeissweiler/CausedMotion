@@ -1,0 +1,4 @@
+0.00029354999999999995
+```jsonl
+{"id": 95, "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This is a negative example because sleeping does not involve any motion of the direct object 'hours' in the direction specified by the prepositional phrase 'in a day'; it describes a state rather than a movement.", "label": "false"}
+```

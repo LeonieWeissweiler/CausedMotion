@@ -1,0 +1,4 @@
+0.000327
+```jsonl
+{"id": 358, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because while oil is being released, it is not moving in a physical sense towards a destination; it is a change of state rather than a caused-motion action.", "label": "false"}
+```

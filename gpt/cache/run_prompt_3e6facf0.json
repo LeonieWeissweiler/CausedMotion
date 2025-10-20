@@ -1,0 +1,4 @@
+0.00032669999999999997
+```jsonl
+{"id": 312, "sentence": "I inferred that from your comment .", "reason": "This is a negative example because the verb 'infer' does not involve a physical movement of the direct object 'that' in relation to 'comment'; it describes a cognitive process rather than a physical action.", "label": "false"}
+```

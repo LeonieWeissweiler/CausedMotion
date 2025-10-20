@@ -1,0 +1,4 @@
+0.000296775
+```jsonl
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because 'hassling' does not cause the direct object (the kid) to move in any literal direction. Instead, it describes an action that creates discomfort or annoyance, but does not imply any physical movement of the kid.", "label": "false"}
+```

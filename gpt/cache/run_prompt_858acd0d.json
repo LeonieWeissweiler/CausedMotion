@@ -1,0 +1,5 @@
+0.000334575
+0.00066915
+```jsonl
+{"id": 132, "sentence": "I stomped everything in my path .", "reason": "This is a negative example because while the act of stomping suggests forceful motion, 'everything' is not moving into or through 'path', it is being obstructed or impacted by the stomping action rather than being caused to move in a specific direction. Therefore, there is no caused motion in the context required.", "label": "false"}
+```

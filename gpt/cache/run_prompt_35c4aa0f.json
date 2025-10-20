@@ -1,0 +1,8 @@
+0.00039585
+```jsonl
+{"id": 237, "sentence": "they reverted it to the original state", "reason": "This is a negative example because reverting to a state does not involve any literal motion of the direct object, it simply indicates a change in state.", "label": "false"}
+{"id": 409, "sentence": "The party that spirals us into debt or the party that spirals us debt ?", "reason": "This is a negative example because while it uses 'spiral', it does not imply any literal motion; 'into debt' refers to a state of being rather than a physical movement.", "label": "false"}
+{"id": 41, "sentence": "And one PM chatted themselves into the operations area and cut me off on way from the bathroom to the datacenter .", "reason": "This is a positive example because the act of chatting is causing them to physically move into the operations area.", "label": "true"}
+{"id": 212, "sentence": "They fine you on the spot .", "reason": "This is a negative example because 'to fine' does not involve any movement of the direct object, it represents an action rather than a literal cause of motion.", "label": "false"}
+{"id": 225, "sentence": "It 's a shame no one let the Vietnamese guerrillas know how useless their rifles were even when they should have already known from all the helicopters raining bullets at them or the jets making explosive and napalm runs .", "reason": "This is a negative example because 'raining bullets' is metaphorical and does not imply physical motion of the bullets towards a destination; it describes an action rather than literal movement.", "label": "false"}
+```

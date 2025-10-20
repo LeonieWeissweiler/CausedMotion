@@ -1,0 +1,4 @@
+0.000337875
+```jsonl
+{"id": 271, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is a negative example because the verb 'mate' in this context does not describe the engine moving to the transmission; it refers to fitting or pairing them together, which does not involve literal motion. The sentence describes a process not involving physical movement from one location to another.", "label": "false"}
+```

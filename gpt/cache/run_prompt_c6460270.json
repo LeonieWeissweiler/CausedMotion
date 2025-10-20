@@ -1,0 +1,5 @@
+0.00032744999999999996
+0.0006548999999999999
+```jsonl
+{"id": 226, "sentence": "You should redline it in every gear .", "reason": "This is a negative example because 'in every gear' refers to a state of performance while the vehicle is operating and does not indicate that 'it' is moving in a physical or directional sense.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00034672500000000004
+0.0006934500000000001
+```jsonl
+{"id": 282, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because while someone is hassling 'me', there is no actual motion occurring down the boardwalk that involves the direct object 'I'; rather, it describes a social interaction without physical movement.", "label": "false"}
+```

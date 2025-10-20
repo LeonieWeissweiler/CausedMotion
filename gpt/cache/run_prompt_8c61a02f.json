@@ -1,0 +1,4 @@
+0.00033247500000000004
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a negative example because while the air is moving out of the ball, the air itself is not a physical object being caused to move by the subject Mo. Dribbling generally refers to the action of moving the ball itself, not the air contained within it.", "label": false}
+```

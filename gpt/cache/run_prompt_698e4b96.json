@@ -1,0 +1,5 @@
+0.0052855
+0.010571
+```
+{"id": 130, "sentence": "The man behind the counter paused for only a brief second before nodding Pate down the stairs , grabbing the rat and throwing it onto a pile of other rodents .", "reason": "This sentence is a positive instance because the agent uses a nod to cause Pate to move down the stairs, fulfilling the criteria of a literal caused-motion construction.", "label": "true"}
+```

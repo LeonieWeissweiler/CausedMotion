@@ -1,0 +1,5 @@
+0.000335325
+0.00067065
+```
+{"id": 326, "sentence": "We shall erect statues in your honor", "reason": "This is a negative example because although the verb 'erect' suggests an action, 'in your honor' is not a physical location where the statues are moving to; rather, it signifies a reason for the action. The statues themselves are not being caused to move in a literal sense to a destination, thus it does not fit the caused-motion construction.", "label": "false"}
+```

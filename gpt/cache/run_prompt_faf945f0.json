@@ -1,0 +1,5 @@
+0.0051766
+0.0103532
+```
+{"id": 417, "sentence": "I square my shoulders to my target on the lane but walk straight without drifting .", "reason": "This sentence employs a caused-motion construction: the subject actively moves his shoulders (the direct object) toward a specific target (the prepositional object), thereby aligning his posture in a literal, physical way. Even though it involves a change of posture rather than a sustained displacement, it still fits the criteria of causing motion in a specified direction.", "label": "true"}
+```

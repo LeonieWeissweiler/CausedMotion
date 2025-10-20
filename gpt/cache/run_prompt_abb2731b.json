@@ -1,0 +1,5 @@
+0.000331125
+0.00066225
+```jsonl
+{"id": 254, "sentence": "Because JDS would try to box him to death .", "reason": "This is a negative example because 'to death' refers to a state, not a physical location where movement occurs. The verb 'box' does not indicate that he is moving to a specific destination; instead, it suggests an action without motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003372
+0.0006744
+```jsonl
+{"id": 442, "sentence": "Second , just make a trench under him , dig under him so he falls into the trench , then close it up and let him wander his happy ass out of the trench you dug to get under him .", "reason": "This is a positive example because 'wander his happy ass out of the trench' indicates that he is moving his ass out of the trench, which involves literal motion.", "label": "true"}
+```

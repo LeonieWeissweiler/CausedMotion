@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 383, "sentence": "You must dribble the ball in basketball", "reason": "This is a negative example because the phrase 'in basketball' refers to the context or activity, not a physical location where the ball is moving. The act of dribbling the ball does not indicate that the ball is moving in a specific direction.", "label": "false"}
+```

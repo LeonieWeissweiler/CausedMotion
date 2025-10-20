@@ -1,0 +1,4 @@
+0.00029265
+```jsonl
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because the phrase 'chats the ears off' is metaphorical, suggesting someone talks excessively but not causing any physical movement of the ears or the red guys.", "label": false}
+```

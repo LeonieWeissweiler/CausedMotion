@@ -1,0 +1,4 @@
+0.0002964
+```
+{"id": 193, "sentence": "I usually crumble it through my fingers to pick out any large stems , but nothing otherwise .", "reason": "This is a negative example because crumbling refers to breaking something into smaller pieces, but it does not involve the movement of the object (it) through the fingers; the fingers are merely used to perform the action, not as a destination.", "label": "false"}
+```

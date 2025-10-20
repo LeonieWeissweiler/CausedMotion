@@ -1,0 +1,5 @@
+0.0003339
+0.0006678
+```jsonl
+{"id": 123, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "This is a negative example because 'frenzy' represents a state rather than a physical location, and while she shudders, it does not constitute motion to a destination.", "label": "false"}
+```

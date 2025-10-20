@@ -1,0 +1,5 @@
+0.0003357
+0.0006714
+```jsonl
+{"id": 462, "sentence": "you can seed them with chemicals and cause them to rain themselves out of existence .", "reason": "This is a negative example because 'out of existence' refers to a state of being and not a physical location where 'themselves' are moving. The action of 'raining themselves out of existence' implies a metaphoric change rather than a literal motion to a physical destination.", "label": "false"}
+```

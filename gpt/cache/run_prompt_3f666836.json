@@ -1,0 +1,4 @@
+0.0003282
+```jsonl
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because while they are flushing the fire hydrants, the hydrants themselves are not moving in a specified direction; 'near' indicates proximity rather than a physical movement direction.", "label": "false"}
+```

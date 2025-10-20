@@ -1,0 +1,5 @@
+5.85e-05
+```jsonl
+{"id": 57, "sentence": "revolving it in mind", "reason": "The sentence does not describe a literal motion of an object caused by a subject; instead, 'revolving in mind' is metaphorical and does not imply physical movement of an object in a physical space.", "label": "false"}
+{"id": 327, "sentence": "progress things in direction", "reason": "The sentence suggests a direction of motion, but it does not specify an agent or a direct object moving to that direction literally. It remains abstract and does not meet the criteria of a caused-motion construction.", "label": "false"}
+```

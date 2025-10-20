@@ -1,0 +1,4 @@
+0.00032684999999999995
+```jsonl
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "This is a positive example because the act of pitching causes 'it' to move onto the cake, indicating literal motion towards the destination specified by the prepositional phrase.", "label": "true"}
+```

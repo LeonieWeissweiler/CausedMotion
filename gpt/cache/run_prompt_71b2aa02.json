@@ -1,0 +1,9 @@
+0.00042547500000000003
+0.0008509500000000001
+```jsonl
+{"id": 337, "sentence": "I would recommend you take some time to center yourself through meditation , prayer or reflection .", "reason": "This is a negative example because 'centering yourself' does not indicate physical movement in a spatial sense; it refers to a mental or emotional process.", "label": "false"}
+{"id": 365, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This is a positive example because the action of blasting results in a hole being created through the wall, which indicates the movement of material during the process.", "label": "true"}
+{"id": 84, "sentence": "I plan on flushing it within a day and having no results to show for it .", "reason": "This is a negative example because 'flushing it' does not indicate motion towards a destination; rather, it refers to a process that may not involve physical movement towards a specific location.", "label": "false"}
+{"id": 281, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because 'hassling' does not represent a physical movement; it refers to an action that does not involve transporting the direct object to a location.", "label": "false"}
+{"id": 243, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because 'contaminate' does not involve moving the direct object; it refers to affecting or spoiling without indicating a change in physical location.", "label": "false"}
+```

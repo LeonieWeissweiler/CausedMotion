@@ -1,0 +1,4 @@
+0.0002883
+```jsonl
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "This is a positive example because the act of pitching is causing 'it' to move off the cliff, which specifies a literal direction of motion.", "label": "true"}
+```

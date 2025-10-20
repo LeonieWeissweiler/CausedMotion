@@ -1,0 +1,4 @@
+0.00030299999999999994
+```jsonl
+{"id": 213, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a negative example because while 'abduct' implies movement, the direct object 'her' is being moved away from 'home', which does not specifically denote a physical motion to a location mentioned in the prepositional phrase. Rather, it implies removal or capture, which lacks a clear destination in the context of caused-motion construction.", "label": "false"}
+```

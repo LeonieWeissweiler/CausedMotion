@@ -1,0 +1,8 @@
+0.00038722500000000005
+```jsonl
+{"id": 86, "sentence": "i second that , i almost look for them while glancing myself in the mirror", "reason": "This is a negative example because glancing at oneself in the mirror does not involve any literal motion of oneself, as it's simply a reflection and not a movement towards a location.", "label": false}
+{"id": 340, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "This is a positive example because the act of baptizing is described as causing people to move into the church, which implies motion in a literal sense.", "label": true}
+{"id": 103, "sentence": "Edit : We 're marching them at gunpoint to boats heading for Europe .", "reason": "This is a positive example because the act of marching indicates that they are being caused to move towards the boats, which is a literal motion.", "label": true}
+{"id": 483, "sentence": "I struggled myself out of bed and drudged over to the shower .", "reason": "This is a positive example because the act of struggling is causing the subject to literally move out of bed, implying motion towards the shower.", "label": true}
+{"id": 25, "sentence": "; Considering the government regularly disappears people on a regular basis as we speak , why is this hard to believe ?", "reason": "This is a negative example because 'disappear' implies a lack of presence rather than motion to a specific location, so no literal movement occurs.", "label": false}
+```

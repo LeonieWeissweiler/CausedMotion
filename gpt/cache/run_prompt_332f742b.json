@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 89, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a negative example because while toxins are being flushed, they are not moving out in a physical direction but are instead being removed or processed by the organs in a state of function, not movement to or from a specific physical location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000341175
+0.00068235
+```jsonl
+{"id": 191, "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "This is a negative example because while the verb 'jettison' implies the action of throwing away, 'everything' is not moving 'in' the hangar; it suggests that items are removed from a location rather than moving towards a different location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000324975
+0.00064995
+```jsonl
+{"id": 410, "sentence": "Neymar chips it down the middle and points his fingers to the heavens .", "reason": "This is a positive example because the act of chipping it causes the object (it) to move down the middle.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0037125
+0.007425
+```
+{"id": 79, "sentence": "I flush the toilet in public restrooms .", "reason": "This is a negative example because the action of flushing does not cause the toilet (the direct object) to move to a new location; it merely activates the toilet’s mechanism, and the prepositional phrase indicates a location rather than a destination of motion.", "label": "false"}
+```

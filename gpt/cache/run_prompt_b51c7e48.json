@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 182, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because while crumbling involves breaking apart, the objects (they) are not actually moving under the tap; they remain in place while being crumbled, thus not fulfilling the caused-motion construction.", "label": "false"}
+```

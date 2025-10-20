@@ -1,0 +1,4 @@
+0.0003333
+```jsonl
+{"id": 315, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "This is a negative example because 'shock' in this context is not causing physical movement towards the end; instead, it implies an emotional reaction rather than a literal movement.", "label": "false"}
+```

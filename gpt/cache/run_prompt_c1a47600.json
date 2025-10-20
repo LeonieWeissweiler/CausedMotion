@@ -1,0 +1,5 @@
+0.000324525
+0.00064905
+```jsonl
+{"id": 429, "sentence": "I wired them in parallel .", "reason": "This is a negative example because 'wired' implies connecting, which does not involve physical motion of the direct object 'they' in the direction specified by 'in parallel'.", "label": "false"}
+```

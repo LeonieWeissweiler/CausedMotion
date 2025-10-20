@@ -1,0 +1,5 @@
+0.00033397499999999997
+0.0006679499999999999
+```jsonl
+{"id": 20, "sentence": "This has now embarked me on a journey to cover my arm in jewelry .", "reason": "This is a negative example because the sentence describes embarking on a journey, but the journey itself is not a physical destination that the agent (I) is causing to move to. Rather, it indicates a figurative or metaphorical path taken, not a literal movement.", "label": "false"}
+```

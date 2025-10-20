@@ -1,0 +1,5 @@
+0.0048565
+0.009713
+```
+{"id": 460, "sentence": "Chewing tobacco will literally rot your entire mouth out of your head .", "reason": "Although the sentence includes a direction ('out of your head'), the verb 'rot' denotes decay and disintegration rather than producing a literal movement of the mouth. The construction does not describe an agent causing the object to move, but rather a change in state through decay.", "label": "false"}
+```

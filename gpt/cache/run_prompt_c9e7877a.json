@@ -1,0 +1,54 @@
+0.0182175
+0.036435
+```jsonl
+{"id": 175, "reason": "This is a positive example because the act of chugging is causing it to move down the throat.", "label": true}
+{"id": 473, "reason": "This is a negative example because 'within a minute' describes a timeframe, not a direction or location.", "label": false}
+{"id": 427, "reason": "This is a negative example because while 'he' positions himself, movement is not caused nor specified in terms of motion in a specific direction.", "label": false}
+{"id": 441, "reason": "This is a negative example because 'wiring into the car' does not imply physical movement of the object into a location, but rather integrating it electronically.", "label": false}
+{"id": 434, "reason": "This is a negative example because 'premise' does not describe physical movement, but rather conceptual association.", "label": false}
+{"id": 179, "reason": "This is a negative example because 'prejudice' is not an action causing physical movement, but rather influences opinions.", "label": false}
+{"id": 50, "reason": "This is a negative example because nothing physically moves; 'bubble up the ladder' is metaphorical, not literal motion.", "label": false}
+{"id": 341, "reason": "This is a negative example because 'indulge in a fantasy' is conceptual and does not involve physical motion.", "label": false}
+{"id": 213, "reason": "This is a positive example because 'abducted her from her home' describes physical movement from a specific location.", "label": true}
+{"id": 156, "reason": "This is a positive example because the act of leaping causes 'himself' to move off the cliff.", "label": true}
+{"id": 324, "reason": "This is a positive example because the phone is vibrating and causing itself to move off the stand.", "label": true}
+{"id": 253, "reason": "This is a positive example because the act of contaminating causes the carcinogen to move into the water supply.", "label": true}
+{"id": 227, "reason": "This is a positive example because the explosion causes debris to move over a wide area.", "label": true}
+{"id": 131, "reason": "This is a negative example because 'to death' is a state, not a physical location of motion.", "label": false}
+{"id": 120, "reason": "This is a negative example because 'glowed orange in the dark' is describing a state or property, not physical movement.", "label": false}
+{"id": 4, "reason": "This is a negative example because staring into the eye is a metaphorical expression and does not involve a physical motion of the subject or object.", "label": false}
+{"id": 342, "reason": "This is a negative example because 'immortalize in song' is conceptual and not related to literal physical motion.", "label": false}
+{"id": 444, "reason": "This is a negative example because 'wire a plug onto it' describes connecting something, not physical movement to a location.", "label": false}
+{"id": 436, "reason": "This is a negative example because tethering is securing something in place, not causing motion.", "label": false}
+{"id": 410, "reason": "This is a negative example because spiraling sauce on top describes an arrangement, not a physical movement caused in the direction specified.", "label": false}
+{"id": 333, "reason": "This is a negative example because 'generalized it to everyone' is conceptual and doesn't involve physical movement.", "label": false}
+{"id": 96, "reason": "This is a positive example because marching someone to the principal's office causes them to physically move to that specific location.", "label": true}
+{"id": 147, "reason": "This is a negative example because 'stomping teams within 15 minutes' is neither describing a location nor physical movement.", "label": false}
+{"id": 217, "reason": "This is a positive example because abducting them to another country describes movement caused by the subject to a specific location.", "label": true}
+{"id": 230, "reason": "This is a negative example because 'rain bullets towards the enemy' does not involve physical motion of bullets in a specified path like 'into' or 'onto'.", "label": false}
+{"id": 263, "reason": "This is a negative example because 'to death' describes a state, not physical movement to a specific location.", "label": false}
+{"id": 196, "reason": "This is a negative example because dotting the area under the eyes does not imply physical movement caused in a direction.", "label": false}
+{"id": 393, "reason": "This is a positive example because 'dribbles piss on the bathroom floor' causes the piss to physically move onto the floor.", "label": true}
+{"id": 336, "reason": "This is a negative example because 'exaggerate in my head' is a conceptual action, not involving physical movement.", "label": false}
+{"id": 240, "reason": "This is a positive example because the act of stalling the plane causes it to physically move onto the ground.", "label": true}
+{"id": 439, "reason": "This is a negative example because wiring it to someone refers to transferring electronically, not causing physical motion.", "label": false}
+{"id": 11, "reason": "This is a negative example because 'into this depression' describes an emotional state, not physical movement.", "label": false}
+{"id": 6, "reason": "This is a positive example because pitching them to the trash causes the items to physically move into the trash.", "label": true}
+{"id": 398, "reason": "This is a negative example because 'dribbling' the ball towards the basket describes an act, but the object is not moving in the literal prepositional direction yet.", "label": false}
+{"id": 254, "reason": "This is a negative example because 'contaminating the food at the party' refers to an act of making it impure, not physical movement.", "label": false}
+{"id": 293, "reason": "This is a negative example because 'hassling down the boardwalk' describes an action, not literal physical movement caused by the subject.", "label": false}
+{"id": 100, "reason": "This is a negative example because 'marching in protest' refers to walking in a conceptual manner, not causing movement of the object 'street.'", "label": false}
+{"id": 347, "reason": "This is a positive example because the contact lens moves into position.", "label": true}
+{"id": 399, "reason": "This is a positive example because the drool causes blood to physically move onto the shirt.", "label": true}
+{"id": 322, "reason": "This is a negative example because 'into submission' is an abstract state, not a physical location.", "label": false}
+{"id": 297, "reason": "This is a negative example because 'tending crops' does not cause any physical movement of the crops.", "label": false}
+{"id": 26, "reason": "This is a negative example because 'disappear people' is a conceptual act implying making them vanish, not physical movement.", "label": false}
+{"id": 77, "reason": "This is a negative example because squatting at the gym is a stationary action and does not move the pounds to a specific location.", "label": false}
+{"id": 363, "reason": "This is a negative example because 'pleading the fifth to questions' is a conceptual action, not physical movement.", "label": false}
+{"id": 278, "reason": "This is a negative example because 'cater it to my needs' is conceptual and does not involve literal physical movement.", "label": false}
+{"id": 215, "reason": "This is a negative example because 'at gunpoint' is a manner of action, not a location, and no motion occurs here.", "label": false}
+{"id": 372, "reason": "This is a negative example because 'blasting his horn at me' does not involve physical movement of the horn.", "label": false}
+{"id": 95, "reason": "This is a negative example because sleeping in a day describes a time frame, not a motion.", "label": false}
+{"id": 198, "reason": "This is a positive example because dotting places the object across the face, causing physical movement of it onto a surface.", "label": true}
+{"id": 209, "reason": "This is a negative example because 'captivate from the start' is emotional, not causing physical movement.", "label": false}
+```

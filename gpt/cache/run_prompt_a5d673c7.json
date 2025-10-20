@@ -1,0 +1,4 @@
+0.00032775
+```jsonl
+{"id": 29, "sentence": "I can often go to another room and pretend interest in something I saw there .", "reason": "This is a negative example because pretending interest does not involve moving the direct object 'interest' to a physical location, rather it's just a state or action of engagement.", "label": "false"}
+```

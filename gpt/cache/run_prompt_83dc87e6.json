@@ -1,0 +1,5 @@
+0.0034265
+0.006853
+```json
+{"id": 208, "sentence": "The DPR wants to kidnap children and abduct them to another country .", "reason": "This sentence is a caused-motion construction because the verb 'abduct' causes the movement of the children (them) to another country, which clearly specifies a literal destination, satisfying the criteria for a positive instance.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00033337499999999996
+0.0006667499999999999
+```jsonl
+{"id": 455, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because although the head is moving, it is not being moved to a specific physical location; rather, the motion is performed out of a feeling and does not correspond to a caused-motion construction.", "label": "false"}
+```

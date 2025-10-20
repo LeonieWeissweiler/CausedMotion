@@ -1,0 +1,5 @@
+0.000326475
+0.00065295
+```jsonl
+{"id": 221, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a positive example because the bullets are intended to move towards the enemy, which suggests a literal movement to engage them.", "label": "true"}
+```

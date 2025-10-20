@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 91, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This is a negative example because while 'marching the streets' implies movement, 'in protest' refers to the action or purpose of the march rather than a physical destination, meaning the streets are not being moved into.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003261
+```jsonl
+{"id": 257, "sentence": "I unleashed hell on them .", "reason": "This is a negative example because 'hell' is not a physical object that can move in a literal sense; it is used metaphorically and does not refer to a destination of physical movement.", "label": "false"}
+```

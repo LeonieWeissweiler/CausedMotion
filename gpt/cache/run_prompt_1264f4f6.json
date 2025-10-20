@@ -1,0 +1,5 @@
+0.0003294
+0.0006588
+```jsonl
+{"id": 486, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a positive example because the ball moves over the speaker, indicating a literal motion caused by the player nipping it.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00310695
+0.0062139
+```
+{"id": "352", "sentence": "Do you mind elaborating more on this ?", "reason": "The sentence does not describe an agent causing an object to move in a literal, directional way. Instead, it is a request for further explanation, not a physical movement.", "label": "false"}
+```

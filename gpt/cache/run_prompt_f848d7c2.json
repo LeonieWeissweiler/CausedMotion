@@ -1,0 +1,4 @@
+0.00028845
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a positive example because the act of dribbling causes the air to move out of the ball, indicating a literal movement of air.", "label": true}
+```

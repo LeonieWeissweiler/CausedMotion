@@ -1,0 +1,10 @@
+0.003926450000000001
+0.007852900000000001
+```json
+{
+  "id": 418,
+  "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .",
+  "reason": "The sentence instructs an agent to 'square' the ball across the field, meaning the agent is causing the ball (direct object) to move in the direction specified by the prepositional phrase. This meets the criteria for a caused-motion construction.",
+  "label": "true"
+}
+```

@@ -1,0 +1,5 @@
+0.000326625
+0.00065325
+```jsonl
+{"id": 222, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because the sentence describes a mental action (speculating) that does not involve any physical movement of the direct object 'this' into or in the 'thread'.", "label": "false"}
+```

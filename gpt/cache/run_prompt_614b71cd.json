@@ -1,0 +1,5 @@
+0.000335625
+0.00067125
+```jsonl
+{"id": 304, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "This is a negative example because 'towards the end' describes a time reference rather than a physical destination of movement; the verb 'shock' does not involve the physical motion of the direct object.", "label": "false"}
+```

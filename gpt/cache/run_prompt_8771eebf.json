@@ -1,0 +1,5 @@
+0.0028721000000000003
+0.0057442000000000005
+```
+{"id": 455, "sentence": "The crates are heavy , but she manages to budge them out of the way ...", "reason": "This sentence is a positive example because the verb 'budge' is used to describe the act of causing the crates (the direct object) to move out of the way, which fits the literal caused-motion construction.", "label": "true"}
+```

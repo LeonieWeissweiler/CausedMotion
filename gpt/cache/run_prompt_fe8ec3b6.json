@@ -1,0 +1,5 @@
+0.00032985
+0.0006597
+```jsonl
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This is a negative example because 'wandering Chicago' does not imply a specific movement towards or towards a destination; it describes being in a location without indicating motion in a specific direction.", "label": "false"}
+```

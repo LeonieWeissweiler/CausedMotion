@@ -1,0 +1,5 @@
+0.000326325
+0.00065265
+```
+{"id": 62, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because the action of tormenting does not involve the direct object (me) moving in any physical direction; it describes an action impacting the subject rather than causing physical motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000331125
+```jsonl
+{"id": 352, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because 'elaborating' refers to the act of providing more detail, which does not involve a physical moving of an object in a specific direction. The direct object 'more' does not denote a physical entity that is being caused to move.", "label": "false"}
+```

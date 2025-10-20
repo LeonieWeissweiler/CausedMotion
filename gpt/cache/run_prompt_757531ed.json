@@ -1,0 +1,4 @@
+0.00032714999999999996
+```jsonl
+{"id": 442, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a positive example because 'it' is moving through the holes as a result of the action of wiring.", "label": true}
+```

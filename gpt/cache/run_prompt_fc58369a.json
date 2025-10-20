@@ -1,0 +1,53 @@
+0.000815925
+```jsonl
+{"id": 127, "sentence": "wailing it to everyone", "reason": "The sentence describes an action without movement; it does not contain a caused-motion construction.", "label": "false"}
+{"id": 160, "sentence": "lounges himself on bed", "reason": "The sentence describes a state of rest and does not imply causing movement of an object.", "label": "false"}
+{"id": 238, "sentence": "defer that to someone", "reason": "The sentence indicates a future action but does not involve the physical movement of an object by an agent.", "label": "false"}
+{"id": 289, "sentence": "hassling me over it", "reason": "The verb 'hassling' does not imply causing motion; rather, it suggests annoyance or disturbance without physical movement.", "label": "false"}
+{"id": 470, "sentence": "stomping dude outside of bar", "reason": "Although 'stomping' suggests force, it is unclear if it indicates literally causing movement of the 'dude'; thus, it lacks clarity of caused-motion.", "label": "false"}
+{"id": 355, "sentence": "struggle him to ground", "reason": "The verb 'struggle' can imply movement, but it does not strongly indicate direct agency causing motion, leading it not to qualify as caused-motion.", "label": "false"}
+{"id": 371, "sentence": "blast them into oblivion", "reason": "The action suggests causing them to move; 'blast' is a clear agency causing motion, hence this is a caused-motion construction.", "label": "true"}
+{"id": 85, "sentence": "startled myself on occasions", "reason": "The verb 'startled' describes emotional surprise rather than causing physical movement of an object.", "label": "false"}
+{"id": 400, "sentence": "drooling praise over Castro", "reason": "The sentence conveys metaphorical praise rather than caused motion; therefore, it does not fit the caused-motion construction.", "label": "false"}
+{"id": 304, "sentence": "segment it into parts", "reason": "The sentence describes dividing or categorizing without the literal movement of an object, lacking a caused-motion construction.", "label": "false"}
+{"id": 421, "sentence": "chips it down middle", "reason": "While 'chips' suggests breaking, the movement implied is not clear as being caused by an agent, thus it does not qualify.", "label": "false"}
+{"id": 158, "sentence": "gossiping it to others", "reason": "The action described does not entail physical movement of an object, but rather communication without a caused-motion element.", "label": "false"}
+{"id": 315, "sentence": "shocked me towards end", "reason": "The verb 'shocked' does not indicate literal movement; it suggests emotional impact rather than physical motion.", "label": "false"}
+{"id": 38, "sentence": "bewitch girl from office", "reason": "The verb 'bewitch' relates to influence rather than causing physical movement, failing to demonstrate a caused-motion construction.", "label": "false"}
+{"id": 244, "sentence": "club you over head", "reason": "The action indicates causing an object (you) to move in a specific direction (over head), which qualifies as a caused-motion construction.", "label": "true"}
+{"id": 69, "sentence": "rot it over time", "reason": "The verb 'rot' indicates decay rather than an active agency causing movement; it does not indicate a caused-motion construction.", "label": "false"}
+{"id": 106, "sentence": "stumble yourself into interaction", "reason": "The action implies motion without a clear causative agency moving an object, thereby not qualifying as a caused-motion construction.", "label": "false"}
+{"id": 387, "sentence": "burping me to death", "reason": "The phrase suggests a metaphorical action rather than indicating physical movement by an agent, failing to meet caused-motion criteria.", "label": "false"}
+{"id": 151, "sentence": "Peers head from bush", "reason": "While speaking of movement, it is unclear if this indicates the agent causing the head to move; lacks a clear caused-motion.", "label": "false"}
+{"id": 261, "sentence": "boxing him in face", "reason": "The context suggests a hit rather than literal motion caused by an agent; it does not convey caused motion adequately.", "label": "false"}
+{"id": 163, "sentence": "huddle everyone into room", "reason": "This sentence specifies an action where the subject causes group movement into a location, hence it is a caused-motion construction.", "label": "true"}
+{"id": 31, "sentence": "budge you off bike", "reason": "The verb 'budge' implies causing someone to move (off the bike), fitting the criteria for a caused-motion construction.", "label": "true"}
+{"id": 184, "sentence": "crumble it into ball", "reason": "The verb 'crumble' does not suggest movement in a spatial sense that is caused by an agent, failing to represent caused-motion.", "label": "false"}
+{"id": 8, "sentence": "pitches inning in game", "reason": "The sentence describes participation rather than causing an object to move in a specific direction, therefore not fitting caused-motion.", "label": "false"}
+{"id": 269, "sentence": "recycle it into something", "reason": "While 'recycle' suggests transformation, it lacks clarity in terms of causing movement, thus not strictly a caused-motion construction.", "label": "false"}
+{"id": 487, "sentence": "dribbling air out of ball", "reason": "The action describes a process rather than causing an object to move elsewhere; thus, it does not qualify as caused-motion.", "label": "false"}
+{"id": 241, "sentence": "stalling Parliament over demonetisation", "reason": "The verb 'stalling' indicates a delay and not movement of an object, therefore does not fit a caused-motion construction.", "label": "false"}
+{"id": 139, "sentence": "nodding Pate down stairs", "reason": "The sentence suggests a head movement rather than an application of force causing displacement, which fails to meet caused-motion construction criteria.", "label": "false"}
+{"id": 141, "sentence": "stomped everything in path", "reason": "The phrase describes an impact but does not indicate caused movement towards a specific location, failing as caused-motion.", "label": "false"}
+{"id": 129, "sentence": "wail you across face", "reason": "The action suggests an emotional expression rather than a physical movement of the person, not fitting the caused-motion criteria.", "label": "false"}
+{"id": 199, "sentence": "jettisoned it into space", "reason": "The verb 'jettisoned' clearly indicates an agent causing an object to move to a specified location (into space), qualifying as caused-motion.", "label": "true"}
+{"id": 246, "sentence": "clubbing head off goblin", "reason": "This action suggests a violent motion of an object and fits within a caused-motion construction due to directed agency.", "label": "true"}
+{"id": 211, "sentence": "clash heads on issues", "reason": "The sentence describes conflict rather than physical movement of an object; it does not represent caused motion.", "label": "false"}
+{"id": 223, "sentence": "rain hell on them", "reason": "The phrase is metaphorical and does not indicate physical displacement of an object, hence it does not constitute caused-motion.", "label": "false"}
+{"id": 2, "sentence": "staring you in face", "reason": "This suggests an act of looking without causing motion; therefore, it does not demonstrate caused-motion.", "label": "false"}
+{"id": 18, "sentence": "wander Chicago over weekend", "reason": "This expression refers to traveling without agency-caused movement, failing to meet the caused-motion construction requirements.", "label": "false"}
+{"id": 143, "sentence": "stomped it to death", "reason": "The action described clearly indicates the agent causing an object to be forcibly moved downwards, therefore qualifying as caused-motion.", "label": "true"}
+{"id": 265, "sentence": "poop pants on purpose", "reason": "This sentence describes an action without direct physical motion involved and does not fit into caused-motion construction.", "label": "false"}
+{"id": 76, "sentence": "squat you over head", "reason": "This suggests a physical action imposing movement of an object (you) upwards, hence it qualifies as caused-motion.", "label": "true"}
+{"id": 490, "sentence": "chip ice out of freezer", "reason": "The verb 'chip' implies actively causing movement of ice from one location to another (out of the freezer), qualifying as caused-motion.", "label": "true"}
+{"id": 430, "sentence": "squaring thing inside brackets", "reason": "This describes arranging or organizing without physical movement implied in a literal sense, thus is not caused-motion.", "label": "false"}
+{"id": 381, "sentence": "overheated it in microwave", "reason": "The verb 'overheated' indicates a process or state rather than physically moving an object; it does not fit caused-motion criteria.", "label": "false"}
+{"id": 284, "sentence": "rust it within minutes", "reason": "The action of rusting does not indicate physical movement of an object. It represents a process rather than caused-motion.", "label": "false"}
+{"id": 146, "sentence": "stomped foot through face", "reason": "This action describes causing a physical movement significant enough to denote caused-motion, as it indicates an agent's impact.", "label": "true"}
+{"id": 451, "sentence": "trickle them onto market", "reason": "The verb 'trickle' indicates causing a slow movement of items from one location to another (onto the market), fulfilling caused-motion criteria.", "label": "true"}
+{"id": 66, "sentence": "rots country from inside", "reason": "The statement describes a process of decay without indicating a physical movement of an object by an agent, thus is not caused-motion.", "label": "false"}
+{"id": 403, "sentence": "drool it onto keyboard", "reason": "The action indicates causing an object (drool) to move to a specific location (keyboard), thus it represents a caused-motion construction.", "label": "true"}
+{"id": 133, "sentence": "shuddered self off toilet", "reason": "The action 'shuddered' does not describe a causative movement and is instead related to an individual's reaction, failing caused-motion criteria.", "label": "false"}
+{"id": 144, "sentence": "Stomp it down drain", "reason": "The presence of 'stomp' indicates causing an object to move to a specific location (down the drain), qualifying it as caused-motion.", "label": "true"}
+{"id": 171, "sentence": "chug beer from bottle", "reason": "This action implies drinking rather than physically moving an object; it does not denote caused-motion construction.", "label": "false"}
+```

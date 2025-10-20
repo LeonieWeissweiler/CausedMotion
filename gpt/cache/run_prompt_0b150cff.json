@@ -1,0 +1,54 @@
+0.01743
+0.03486
+```jsonl
+{"id": 56, "reason": "The verb 'forage' describes the act of gathering or collecting it from the ground, which causes it to move off the ground.", "label": true}
+{"id": 24, "reason": "The verb 'disappear' describes people being moved into secret torture camps, indicating literal motion.", "label": true}
+{"id": 46, "reason": "The verb 'bubble' refers to gas moving into sulfuric acid, indicating caused motion of the gas.", "label": true}
+{"id": 252, "reason": "The verb 'contaminate' does not involve literal motion; instead, it describes a state of being contaminated.", "label": false}
+{"id": 260, "reason": "The verb 'box' in this context describes the act of placing them in cardboard boxes, causing literal motion into the boxes.", "label": true}
+{"id": 70, "reason": "The verb 'rot' describes the act of decay, which caused no literal motion of the hole.", "label": false}
+{"id": 462, "reason": "The verb 'startle' describes a transition from one state to another (from sleep to awake) but no physical motion occurred.", "label": false}
+{"id": 429, "reason": "The verb 'square' describes passing the ball across the field, causing literal motion.", "label": true}
+{"id": 204, "reason": "The verb 'jettison' implies throwing the colon's contents at an inopportune time, suggesting physical motion.", "label": true}
+{"id": 298, "reason": "The verb 'recollect' does not involve literal motion but rather retrieving memories mentally.", "label": false}
+{"id": 219, "reason": "The verb 'abduct' describes people moving off the street, suggesting literal motion.", "label": true}
+{"id": 299, "reason": "The verb 'presume' does not indicate any physical motion; it pertains to a mental judgment.", "label": false}
+{"id": 134, "reason": "The verb 'nod' here describes a manner or gesture and not movement of the head in a specific direction.", "label": false}
+{"id": 275, "reason": "The verb 'hop' involves moving the bike across the rocks, suggesting caused motion.", "label": true}
+{"id": 476, "reason": "The verb 'pray' describes a figurative action of removing the demon but no physical motion occurred.", "label": false}
+{"id": 126, "reason": "The verb 'wail' describes causing the baton to move into someone's shin, indicating a caused motion.", "label": true}
+{"id": 494, "reason": "The phrase 'nip in the bud' is metaphorical and does not describe literal motion.", "label": false}
+{"id": 443, "reason": "The verb 'wire' describes transferring money through a bank, but it's a metaphorical usage for financial transactions.", "label": false}
+{"id": 73, "reason": "The verb 'sprout' describes a growth process rather than literal motion of any object.", "label": false}
+{"id": 234, "reason": "The verb 'designate' does not imply movement; it refers to assigning a spot in the house.", "label": false}
+{"id": 329, "reason": "The verb 'progress' refers to achieving goals but not causing physical motion of any object.", "label": false}
+{"id": 202, "reason": "The verb 'jettison' describes throwing it from the ship, causing literal motion.", "label": true}
+{"id": 255, "reason": "The verb 'escalate' describes raising something metaphorically, with no physical motion.", "label": false}
+{"id": 335, "reason": "The verb 'hint' refers to communicating an idea rather than moving anything.", "label": false}
+{"id": 378, "reason": "The verb 'hospitalize' describes a state of being treated in the hospital rather than literal motion.", "label": false}
+{"id": 382, "reason": "The verb 'burp' describes causing smoke to move into the face, indicating literal motion.", "label": true}
+{"id": 367, "reason": "The verb 'dispute' refers to challenging an item and does not involve literal motion.", "label": false}
+{"id": 290, "reason": "The verb 'hassle' describes bothering people and does not involve any physical motion.", "label": false}
+{"id": 108, "reason": "The verb 'fragment' refers to breaking it into smaller pieces but does not involve movement into the pieces.", "label": false}
+{"id": 33, "reason": "The verb 'budge' means lack of motion as it explicitly states no movement occurred.", "label": false}
+{"id": 137, "reason": "The verb 'nod' implies moving it into the net, indicating caused motion.", "label": true}
+{"id": 205, "reason": "The verb 'jettison' refers to the act of releasing or ejecting them on command but no physical motion occurred yet.", "label": false}
+{"id": 161, "reason": "The verb 'lounge' describes herself being moved across his lap, indicating literal motion.", "label": true}
+{"id": 484, "reason": "The verb 'opt' does not describe motion, as it refers to making a choice.", "label": false}
+{"id": 117, "reason": "The verb 'dangle' refers to holding it in front rather than causing any movement.", "label": false}
+{"id": 28, "reason": "The verb 'disappear' refers to making someone cross borders, which indicates caused motion.", "label": true}
+{"id": 166, "reason": "The verb 'huddle' describes moving oneself into a ball, indicating literal motion.", "label": true}
+{"id": 350, "reason": "The verb 'center' describes positioning something inside, causing literal motion.", "label": true}
+{"id": 469, "reason": "The verb 'nod' in this case refers to acknowledging or agreeing, which does not involve literal motion.", "label": false}
+{"id": 285, "reason": "The verb 'embroider' describes sewing logos onto the shirt, but it does not involve moving the logos.", "label": false}
+{"id": 352, "reason": "The verb 'elaborate' refers to explaining further and does not involve any physical movement.", "label": false}
+{"id": 501, "reason": "The verb 'serrate' refers to creating serrations on the bowl, not causing any movement.", "label": false}
+{"id": 138, "reason": "The verb 'nod' here describes causing the face to move onto the keyboard, indicating literal motion.", "label": true}
+{"id": 416, "reason": "The verb 'chip' describes causing ice to move off the windshield, indicating literal motion.", "label": true}
+{"id": 236, "reason": "The verb 'profile' refers to analyzing or categorizing Muslims; no literal motion is involved.", "label": false}
+{"id": 411, "reason": "The verb 'spiral' is metaphorical, describing a decline toward dysfunction rather than physical motion.", "label": false}
+{"id": 496, "reason": "The phrase 'nip to death' is metaphorical, referring to harm rather than physical motion.", "label": false}
+{"id": 440, "reason": "The verb 'wire' describes creating electrical connections rather than moving objects.", "label": false}
+{"id": 273, "reason": "The verb 'hop' describes causing the bike tire to move over the curb, indicating literal motion.", "label": true}
+{"id": 87, "reason": "The verb 'flush' describes causing an object to move down the toilet, indicating literal motion.", "label": true}
+```

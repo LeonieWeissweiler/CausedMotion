@@ -1,0 +1,8 @@
+0.000385575
+```jsonl
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly .", "reason": "This is a negative example because 'stare them into the eye' suggests looking at them rather than causing them to move; there is no physical motion involved.", "label": "false"}
+{"id": 342, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because 'immortalize' refers to making someone memorable or notable, which is a metaphorical action rather than a literal motion.", "label": "false"}
+{"id": 444, "sentence": "Just wire a plug onto it and if the lead is to short use an extension cord .", "reason": "This is a negative example because 'wire a plug onto it' does not imply motion of the plug; it's about the action of connecting rather than causing movement.", "label": "false"}
+{"id": 436, "sentence": "Did you tether it to the ground ?", "reason": "This is a negative example because 'tether' means to secure something in place rather than causing it to move; there is no movement involved.", "label": "false"}
+{"id": 410, "sentence": "Yeah just Google mellow mushroom , they spiral their sauce on top too .", "reason": "This is a negative example because 'spiral their sauce on top' refers to the method of application rather than causing the sauce to move to a specific location; it's not a caused-motion construction.", "label": "false"}
+```

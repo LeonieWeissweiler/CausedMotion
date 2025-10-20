@@ -1,0 +1,5 @@
+0.0034188
+0.0068376
+```
+{"id": "404", "sentence": "I chipped my front tooth in half.", "reason": "The sentence describes breaking the tooth into pieces rather than causing it to move from one location to another. 'In half' here indicates the result of the chipping (dividing the tooth into two parts) rather than a literal spatial motion.", "label": "false"}
+```

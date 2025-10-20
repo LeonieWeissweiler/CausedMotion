@@ -1,0 +1,4 @@
+0.0003324
+```jsonl
+{"id": 251, "sentence": "In the master year you specialize yourself in a certain area of law .", "reason": "This is a negative example because while the subject is specializing, 'in a certain area of law' does not indicate physical movement to a destination; rather, it is describing a field of study, which is a conceptual context, not a literal motion.", "label": false}
+```

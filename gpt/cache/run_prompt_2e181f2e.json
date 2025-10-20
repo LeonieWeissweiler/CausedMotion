@@ -1,0 +1,5 @@
+0.000329025
+0.00065805
+```jsonl
+{"id": 186, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because 'everything' is not physically moving; rather, it is being marked or indicated in sight, which does not imply any literal motion to a location.", "label": "false"}
+```

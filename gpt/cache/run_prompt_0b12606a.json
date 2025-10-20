@@ -1,0 +1,4 @@
+0.000328875
+```jsonl
+{"id": 400, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example because 'praise' is not something that can literally move, and the phrase 'drooling praise' describes a state or condition rather than a physical action that causes movement.", "label": "false"}
+```

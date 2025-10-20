@@ -1,0 +1,5 @@
+0.00034575
+0.0006915
+```jsonl
+{"id": 489, "sentence": "I 'd rather fork myself in the eye than listen to Macklemore but the point is the only way men 's issues can surface is if there are people willing to speak out about male vulnerabilities and not be ridiculed for it .", "reason": "This is a negative example because 'forking myself in the eye' describes an action that is not literally causing movement to a destination; it suggests an action that is metaphorical and doesn't involve actual physical relocation of 'myself' to 'eye'.", "label": false}
+```

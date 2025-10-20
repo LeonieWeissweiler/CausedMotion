@@ -1,0 +1,54 @@
+0.014142700000000001
+0.028285400000000002
+```
+{"id": 417, "label": "false", "justification": "‘Operate’ in this context means to run or manage a business, not to cause its physical movement."}
+{"id": 589, "label": "false", "justification": "‘Confess’ does not cause the direct object to move; it is about revealing information."}
+{"id": 520, "label": "false", "justification": "‘Threaten’ does not physically move the direct object; it is an act of intimidation."}
+{"id": 514, "label": "false", "justification": "‘Dedicate’ does not involve causing a physical movement; it implies commitment."}
+{"id": 241, "label": "false", "justification": "‘Conclude’ implies reasoning rather than causing any literal movement of the object."}
+{"id": 5, "label": "false", "justification": "The expressions ‘side step it’ or ‘step vanish it to the side’ are idiomatic and do not describe a literal caused-motion construction."}
+{"id": 149, "label": "false", "justification": "‘Bet’ with money on something doesn't involve moving the direct object to a new location."}
+{"id": 561, "label": "false", "justification": "‘Try’ in this case refers to attempting an action at home, not causing any physical movement of the object."}
+{"id": 272, "label": "false", "justification": "‘Burst’ in ‘burst fire’ is used in a non-motion sense (firing rapidly) rather than causing the fire itself to move."}
+{"id": 386, "label": "false", "justification": "‘Trust’ does not cause the direct object to move; it is about confidence."}
+{"id": 535, "label": "false", "justification": "‘Compel’ here means to force someone mentally or figuratively, not physically moving an object."}
+{"id": 720, "label": "false", "justification": "‘Equip’ means to provide or outfit rather than to cause the object to relocate physically."}
+{"id": 119, "label": "false", "justification": "‘Fail’ in this context relates to academic performance, not causing a movement of the object."}
+{"id": 409, "label": "false", "justification": "‘Perceive’ is about sensing or understanding, which does not trigger the object to move."}
+{"id": 84, "label": "false", "justification": "‘Warn’ does not induce any literal change in location of the direct object."}
+{"id": 596, "label": "false", "justification": "‘Freaked ... out’ here is used figuratively to indicate shock rather than a physical displacement."}
+{"id": 667, "label": "false", "justification": "‘Sweat it out’ is an idiom describing a bodily process, not causing the object to be moved physically."}
+{"id": 16, "label": "false", "justification": "‘Relax’ here induces a state rather than causing the object (me) to physically move into sleep."}
+{"id": 502, "label": "true", "justification": "‘Hang it over her head’ is a clear instance of a caused-motion construction where the object is moved to a specific spatial location."}
+{"id": 39, "label": "false", "justification": "‘Talk me into it’ is an idiomatic expression for persuasion and does not involve literal movement of the direct object."}
+{"id": 237, "label": "false", "justification": "‘Cool’ in this sentence means to lower temperature, not to physically move the object."}
+{"id": 306, "label": "false", "justification": "‘Shrink’ here refers to making something smaller rather than causing it to move from one place to another."}
+{"id": 381, "label": "false", "justification": "‘Shop’ in this context means to promote or find a team for someone and does not causally move the object to a spatial location."}
+{"id": 293, "label": "false", "justification": "The phrase ‘descent into madness’ is metaphorical and does not refer to a literal movement caused by an agent."}
+{"id": 527, "label": "false", "justification": "Although ‘crash’ involves movement, it is describing an accident rather than an agent deliberately causing a change of location in the literal sense."}
+{"id": 138, "label": "false", "justification": "‘Blink them to death’ is a hyperbolic, non-literal expression and does not involve physically moving the object."}
+{"id": 695, "label": "false", "justification": "‘Arm’ in this sentence relates to supplying weapons and is not used in a literal caused-motion construction."}
+{"id": 85, "label": "false", "justification": "‘Warn’ here again does not include any movement of the object; it expresses caution."}
+{"id": 578, "label": "false", "justification": "The verb ‘bow’ in this sentence (and the additional clause) does not clearly indicate that the direct object is being moved to a new spatial location by the agent."}
+{"id": 678, "label": "false", "justification": "‘Dispose’ in this case means to discard, and although it involves placing something, it does not cleanly fit the caused-motion construction where an agent causes an object to move in a specified direction."}
+{"id": 712, "label": "false", "justification": "‘Contract out’ means to delegate work, not to physically relocate an object."}
+{"id": 749, "label": "false", "justification": "‘Decorate the shit out of it’ is a colloquial expression for extensively decorating, not about moving the object in space."}
+{"id": 664, "label": "false", "justification": "‘Freeze it into cubes’ involves changing state and shape rather than causing a physical displacement of the object."}
+{"id": 188, "label": "false", "justification": "‘Volunteer myself into slavery’ uses ‘into’ figuratively to indicate becoming part of a state, not moving the object spatially."}
+{"id": 606, "label": "false", "justification": "‘Yell something to me’ does not result in any physical movement of the direct object."}
+{"id": 483, "label": "false", "justification": "‘Wish them out of existence’ is a fanciful expression and does not entail a literal physical movement."}
+{"id": 124, "label": "false", "justification": "‘Bend it to my will’ is an idiomatic expression meaning to make something comply, not physically moving the object."}
+{"id": 452, "label": "false", "justification": "‘Conceive children’ has a reproductive meaning and does not involve forcing an object to change its spatial location."}
+{"id": 702, "label": "false", "justification": "‘Render it to the screen’ is about displaying content, not a caused-motion event where an object is moved physically."}
+{"id": 661, "label": "false", "justification": "While ‘freeze’ is used with a spatial phrase ‘on its side’, it describes a state change rather than moving the object to that location."}
+{"id": 476, "label": "false", "justification": "‘Founded’ refers to establishing or creating something, not to causing it to move to a specific location."}
+{"id": 393, "label": "false", "justification": "‘Feel attraction’ is an emotional or abstract state, not a literal movement of an object."}
+{"id": 256, "label": "false", "justification": "‘Note’ here means to acknowledge or record, not to physically relocate the direct object."}
+{"id": 403, "label": "false", "justification": "‘Boil the hell out of it’ is an idiomatic expression for extreme boiling and does not describe an agent causing an object to move spatially."}
+{"id": 190, "label": "false", "justification": "‘Intrigues me to no end’ expresses a state of fascination rather than a physical displacement via an agent’s action."}
+{"id": 40, "label": "false", "justification": "‘Talking shit on the internet’ involves speaking and has no literal spatial movement of the object."}
+{"id": 333, "label": "false", "justification": "Although the sentence uses the word ‘moving’, it refers to rescheduling rather than a literal physical movement of an object."}
+{"id": 140, "label": "false", "justification": "‘Refused help from people’ does not involve causing any object to physically move."}
+{"id": 375, "label": "false", "justification": "‘Collapse it’ here implies a failure or breakdown, not an agent’s deliberate act of moving the object to a designated location."}
+{"id": 129, "label": "false", "justification": "‘Entitles you to anything’ is about rights or claims and does not involve any physical displacement of an object."}
+```

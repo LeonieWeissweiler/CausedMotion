@@ -1,0 +1,5 @@
+0.000338775
+0.00067755
+```jsonl
+{"id": 45, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "This is a negative example because while the verb 'bubble' implies a form of action, it does not indicate physical movement of 'they' in a direction associated with 'at the right time'; rather, it suggests a timing of action rather than a caused motion.", "label": false}
+```

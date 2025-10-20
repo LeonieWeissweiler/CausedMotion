@@ -1,0 +1,5 @@
+0.00034507499999999997
+0.0006901499999999999
+```jsonl
+{"id": 400, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "This is a negative example because while the verb 'spiral' implies a form of movement, 'dysfunction' is a state or condition rather than a physical location. Therefore, the team is not moving towards a literal destination, making it not an instance of caused-motion construction.", "label": "false"}
+```

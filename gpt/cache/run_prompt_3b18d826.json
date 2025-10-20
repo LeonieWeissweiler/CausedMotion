@@ -1,0 +1,5 @@
+0.0031889000000000006
+0.006377800000000001
+```
+{"id": 438, "sentence": "Man, I used to sleepwalk so much as a kid my mom would deadbolt the doors from the inside of the house.", "reason": "The sentence describes an action of securing the door rather than causing it to move. The verb 'deadbolt' does not entail moving the door from one location to another, but rather mechanically locking it, so the construction is not a caused-motion construction.", "label": "false"}
+```

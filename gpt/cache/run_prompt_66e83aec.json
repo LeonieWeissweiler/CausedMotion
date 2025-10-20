@@ -1,0 +1,5 @@
+4.155e-05
+8.31e-05
+```jsonl
+{"id": 475, "sentence": "Probably something like \"You should drool the beer out of your mouth onto your shirt bro\"", "reason": "The verb 'drool' indicates the motion of the beer being caused to move from the mouth onto the shirt, which fits the criteria of a caused-motion construction.", "label": "true"}
+```

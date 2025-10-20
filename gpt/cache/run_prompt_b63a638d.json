@@ -1,0 +1,5 @@
+0.0051639500000000005
+0.010327900000000001
+```
+{"id": "143", "sentence": "The Guardsman peered his head under the cart and his gaze met those huge black Farwynd pupils .", "reason": "This sentence is a positive example because the Guardsman intentionally moves his head into a new position under the cart; the verb 'peer' here causes his head (the direct object) to move in the direction specified by the prepositional phrase, fitting the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,8 @@
+0.000405825
+```jsonl
+{"id": 199, "sentence": "He picked up the tree and jettisoned it into space .", "reason": "This is a positive example because the action of jettisoning caused the object (the tree) to move into space, which meets the criteria of the caused-motion construction.", "label": "true"}
+{"id": 246, "sentence": "I believe its somewhere mentioned that Bullroarer Took invented golf by clubbing the head off a goblin , which landed in a rabbit hole", "reason": "This is a negative example because while clubbing may involve motion, in this context, the head is being separated from the goblin rather than being moved to a different location; the product of the action (the head) lands in a rabbit hole rather than being caused to move there by the subject.", "label": "false"}
+{"id": 211, "sentence": "The best part of this new era is that we all know Trump and Putin are going to clash heads on certain issues .", "reason": "This is a negative example because the phrase 'clash heads' refers to a confrontation rather than literal movement of heads; it does not involve an agent causing a direct object to move to a location.", "label": "false"}
+{"id": 223, "sentence": "Obama would rain hell on them .", "reason": "This is a negative example because 'raining hell' is a metaphorical expression that does not involve a literal movement of an object; therefore, it does not fit the definition of caused-motion construction.", "label": "false"}
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because 'staring' does not involve an agent causing an object to move; it describes a static position rather than motion towards a destination.", "label": "false"}
+```

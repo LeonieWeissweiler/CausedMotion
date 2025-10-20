@@ -1,0 +1,5 @@
+0.0034111000000000002
+0.0068222000000000005
+```
+{"id": 308, "sentence": "They coded them into the game.", "reason": "This sentence uses 'code' in a programming context where 'them' is being incorporated into the game rather than physically moved. The action is metaphorical rather than literal, so it does not match the criteria for the caused-motion construction.", "label": "false"}
+```

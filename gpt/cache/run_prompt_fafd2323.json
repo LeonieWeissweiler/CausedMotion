@@ -1,0 +1,4 @@
+0.00032977500000000003
+```jsonl
+{"id": 391, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a negative example because trouble is a state or situation, not a physical location. Therefore, while he may be getting into trouble, it does not involve a literal movement of 'himself' into a defined space.", "label": "false"}
+```

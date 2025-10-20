@@ -1,0 +1,5 @@
+0.00307725
+0.0061545
+```
+{"id": 409, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "The verb 'chipped' in this sentence refers to causing a piece of the tooth to break off in a non-spatial, non-motion manner. The prepositional phrase 'at a party' simply indicates the location of the event, not the direction of any physical movement of the tooth. Therefore, this does not represent a caused-motion construction.", "label": "false"}
+```

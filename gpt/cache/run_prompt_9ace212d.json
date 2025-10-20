@@ -1,0 +1,4 @@
+0.00029647500000000004
+```jsonl
+{"id": 448, "sentence": "At the top of the wall was a thin pipe , which trickled water down the wall .", "reason": "This is a negative example because the sentence describes water trickling, which is a passive movement of water that does not involve an agent causing the water to move to a destination; thus, it doesn't fit the caused-motion construction.", "label": "false"}
+```

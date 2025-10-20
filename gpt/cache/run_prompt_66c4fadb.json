@@ -1,0 +1,5 @@
+0.00429825
+0.0085965
+```
+{"id": "24", "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "This sentence is a positive instance because it describes an organization causing people to be moved into secret torture camps, which fits the criteria of the caused-motion construction where an agent (the organization) causes the direct object (people) to move into a destination.", "label": "true"}
+```

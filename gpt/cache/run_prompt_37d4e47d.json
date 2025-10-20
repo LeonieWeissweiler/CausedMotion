@@ -1,0 +1,4 @@
+0.00032647499999999995
+```jsonl
+{"id": 257, "sentence": "I unleashed hell on them .", "reason": "This is a negative example because 'unleashing hell' is metaphorical and does not pertain to the literal movement of an object in a physical sense, therefore there is no caused-motion construction present.", "label": "false"}
+```

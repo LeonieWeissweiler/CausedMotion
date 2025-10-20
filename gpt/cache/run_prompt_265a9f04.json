@@ -1,0 +1,4 @@
+0.000326925
+```jsonl
+{"id": 385, "sentence": "Does she burp him at night after nursing ?", "reason": "This is a negative example because the sentence does not indicate that the direct object (him) is moving to a location; it describes an action (burping) without a literal motion toward a destination.", "label": false}
+```

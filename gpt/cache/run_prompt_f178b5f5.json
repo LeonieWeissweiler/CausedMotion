@@ -1,0 +1,5 @@
+0.0037053500000000005
+0.007410700000000001
+```
+{"id": 338, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "The sentence implies an act of persecution which does not involve literally causing the Christians to move. Although it contains the necessary elements structurally, persecuting is not a literal movement action so it doesn’t qualify as a caused-motion construction.", "label": "false"}
+```

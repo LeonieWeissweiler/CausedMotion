@@ -1,0 +1,4 @@
+0.000334275
+```jsonl
+{"id": 479, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night.", "reason": "This is a negative example because the verb 'hassle' does not indicate physical movement of the direct object 'people' to a location. Rather, it refers to bothering or annoying them without any motion involved towards the 'outside of the shop'.", "label": "false"}
+```

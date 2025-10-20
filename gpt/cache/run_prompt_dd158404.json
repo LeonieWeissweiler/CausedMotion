@@ -1,0 +1,5 @@
+0.000323775
+```jsonl
+{"id": 228, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "reason": "This is a positive example because the verb 'rain' indicates that the acid is being caused to move down into the throat, which fits the caused-motion construction.", "label": true}
+{"id": 469, "sentence": "Just so, he nods his agreement over the spirit of the quote, yet remains contentious of its usage, But this- what 're the chances?", "reason": "This is a negative example because 'nod' does not cause the 'agreement' to physically move. Instead, it indicates a gesture of affirmation without literal motion.", "label": false}
+```

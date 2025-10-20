@@ -1,0 +1,4 @@
+0.000291225
+```jsonl
+{"id": 102, "sentence": "Sulla was the first man to march an army on Rome , to get his way .", "reason": "This is a positive example because Sulla is causing the army to move to Rome, which indicates a literal motion in the context of the sentence.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0040579
+0.0081158
+```
+{"id": 265, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This sentence is not a positive instance of caused-motion because the direct object 'wall' does not physically move as a result of the action. Instead, the subject is using the wall as a platform to change direction, and the wall remains stationary.", "label": "false"}
+```

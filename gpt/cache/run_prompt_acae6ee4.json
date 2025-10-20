@@ -1,0 +1,5 @@
+0.00311465
+0.0062293
+```
+{"id": 122, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because reposting in an online thread does not involve literal physical movement of the direct object; it is a figurative relocation of content rather than an actual, physical motion.", "label": "false"}
+```

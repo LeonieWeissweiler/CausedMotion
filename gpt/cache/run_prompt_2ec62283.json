@@ -1,0 +1,10 @@
+0.00416405
+0.0083281
+```json
+{
+  "id": 85,
+  "sentence": "They are flushing the fire hydrants near your house .",
+  "reason": "This sentence is not a positive example of a caused-motion construction because the direct object, 'fire hydrants', is stationary. Flushing them may cause water to move, but the construction specifies the hydrants as the object, and they are not moving to the specified location.",
+  "label": "false"
+}
+```

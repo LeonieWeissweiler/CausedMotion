@@ -1,0 +1,5 @@
+0.00303325
+0.0060665
+```json
+{"id": 423, "sentence": "He premises the question on the assumption that it is ecologically feasible.", "reason": "This is a negative example because the verb 'premise' in this context does not cause a physical movement of the question. The prepositional phrase 'on the assumption' is used to indicate a basis or foundation for the question, not a literal movement toward a physical location.", "label": "false"}
+```

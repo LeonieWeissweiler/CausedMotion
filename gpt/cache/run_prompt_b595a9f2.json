@@ -1,0 +1,13 @@
+0.000497025
+```jsonl
+{"id": 219, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "This is a positive example because the act of abducting involves moving people from one location (the street) to another (the van).", "label": "true"}
+{"id": 299, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because presuming guilt does not involve any physical movement; it's an abstract concept.", "label": "false"}
+{"id": 134, "sentence": "Nod your head in agreement", "reason": "This is a negative example because nodding the head is a movement of the body part, but it does not involve an object being moved to a specific location.", "label": "false"}
+{"id": 275, "sentence": "I hopped my bike across some rocks to cross a stream .", "reason": "This is a positive example because hopping the bike involves moving the bike across rocks (a physical action directed in a specific location).", "label": "true"}
+{"id": 476, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because the phrase 'pray the demon out of me' implies a metaphorical action; the demon is not a physical object being moved.", "label": "false"}
+{"id": 126, "sentence": "If your mother wailed that baton into said large dude's shin, I'll bet a dollar on him hitting the floor .", "reason": "This is a positive example because wailing the baton into the shin implies that the baton is being moved toward the large dude's shin causing an impact.", "label": "true"}
+{"id": 494, "sentence": "He nipped it in the bud", "reason": "This is a negative example because nipping in the bud is an idiomatic expression and does not involve any physical movement of an object to a specified location.", "label": "false"}
+{"id": 443, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because wiring money involves a transaction process; it does not describe moving physical money to a specific location.", "label": "false"}
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because sprouting is a process involving growth, not movement to a physical location.", "label": "false"}
+{"id": 234, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is a negative example because designating a spot does not involve physically moving any objects to a specified location; it refers to assigning a place.", "label": "false"}
+```

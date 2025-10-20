@@ -1,0 +1,5 @@
+0.00032835
+0.0006567
+```jsonl
+{"id": 249, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because the act of certifying you does not involve physical movement towards a destination, but rather a process or status that does not imply literal motion in the context of the sentence.", "label": "false"}
+```

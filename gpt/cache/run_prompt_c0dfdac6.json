@@ -1,0 +1,5 @@
+0.0003285
+0.000657
+```jsonl
+{"id": 238, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This is a positive example because the action of clubbing causes her to move or be affected across the face, indicating a literal motion caused by the action.", "label": true}
+```

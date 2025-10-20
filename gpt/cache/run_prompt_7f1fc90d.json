@@ -1,0 +1,5 @@
+0.0037581500000000005
+0.007516300000000001
+```
+{"id": 22, "sentence": "And the Chinese government disappears people in the middle of the night .", "reason": "This sentence is not a literal caused-motion construction because 'disappears' in this context refers to the act of making people vanish rather than physically moving them along a spatial path toward a destination. 'In the middle' does not denote a literal spatial destination but rather a temporal setting, making the sentence non-literal in terms of movement.", "label": "false"}
+```

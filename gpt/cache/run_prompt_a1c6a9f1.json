@@ -1,0 +1,4 @@
+0.00032625
+```jsonl
+{"id": 170, "sentence": "I can chug a beer in seconds .", "reason": "This is a negative example because 'in seconds' specifies the manner or duration of the action of chugging and does not indicate a physical destination or movement of the beer.", "label": "false"}
+```

@@ -1,0 +1,55 @@
+0.019438650000000002
+0.038877300000000004
+```
+{"id": 494, "label": "true", "reason": "The verb 'swooped' indicates a rapid, physical movement of the object away from the location (from me), which fits the caused-motion construction."}
+{"id": 898, "label": "false", "reason": "The verb 'educate' is abstract and does not involve causing the direct object to move physically."}
+{"id": 540, "label": "false", "reason": "The verb 'enchanted' changes a property rather than causing the object to move in a literal spatial direction."}
+{"id": 923, "label": "false", "reason": "The verb 'hatched' describes a process of emerging from an egg and does not involve the agent causing the object to move along a directed path."}
+{"id": 513, "label": "false", "reason": "The verb 'rhyme' is about creating sound patterns and does not denote a physical movement of the object."}
+{"id": 744, "label": "false", "reason": "Although 'migrate' implies movement, in this context it refers to data or abstract relocation rather than a literal physical movement."
+}
+{"id": 880, "label": "false", "reason": "The command 'fold it in half' does involve physical manipulation but the prepositional phrase indicates a configuration change rather than directional motion of the object."}
+{"id": 839, "label": "false", "reason": "The verb 'pair' does not cause an object to physically move into a new location; it describes matching items together."}
+{"id": 397, "label": "false", "reason": "Although 'stride' suggests walking, the sentence’s complexity and context do not clearly depict the agent causing the direct object to move in a literal, directional way."}
+{"id": 115, "label": "false", "reason": "While 'shower' can indicate a physical action (to sprinkle), here it is used metaphorically with 'downvotes' and does not involve literal motion."}
+{"id": 795, "label": "false", "reason": "The verb 'elect' is an abstract process and does not involve causing a physical movement of the direct object."}
+{"id": 404, "label": "false", "reason": "The verb 'grey' is used here to refer to a change of color, not to physically move the object into a different location."}
+{"id": 623, "label": "false", "reason": "Although 'travel' implies motion, the sentence does not involve an agent causing the object to move in the prescribed directional manner."}
+{"id": 310, "label": "false", "reason": "The verb 'fidget' here describes a minor adjustment or movement that is not directed by an agent causing a distinct motion of the object."}
+{"id": 213, "label": "false", "reason": "The verb 'shear' means to cut or trim and does not involve causing an object to move from one place to another."}
+{"id": 870, "label": "false", "reason": "The action 'debate' involves an exchange of ideas rather than causing the direct object to physically move."}
+{"id": 706, "label": "true", "reason": "The verb 'slip' is used in the sense of moving the object ('it') into a location ('my pocket') by the agent’s action, fitting the caused-motion construction."}
+{"id": 60, "label": "false", "reason": "The verb 'jack' in this context is slang for stealing and does not clearly denote causing a physical movement along a defined spatial path."}
+{"id": 1060, "label": "false", "reason": "The verb 'suggest' is abstract and does not involve physically moving the direct object."}
+{"id": 1123, "label": "false", "reason": "The verb 'grill' pertains to cooking and does not convey the idea of causing an object to move to a different location."}
+{"id": 155, "label": "false", "reason": "The verb 'shrug' describes a movement of one's shoulders but it is not an instance of causing the object to move in a directional way."}
+{"id": 964, "label": "false", "reason": "The verb 'contract' here refers to acquiring an illness, not physically moving the object along a directional path."}
+{"id": 1062, "label": "false", "reason": "The verb 'compose' involves creating music and does not involve causing the direct object to move spatially."}
+{"id": 76, "label": "false", "reason": "The verb 'endeavor' is abstract and does not indicate any literal movement of the direct object."}
+{"id": 1009, "label": "false", "reason": "The verb 'hide' involves concealing something rather than causing it to move to a new spatial location."}
+{"id": 697, "label": "false", "reason": "The verb 'orient' signifies adjusting one’s perspective or position, not causing a physical movement of the object to a new location."}
+{"id": 960, "label": "false", "reason": "The verb 'render' here refers to displaying or producing an image, not to physically moving the direct object in space."}
+{"id": 1199, "label": "false", "reason": "The verb 'structure' involves organizing or arranging abstract elements, not physically causing an object to move."}
+{"id": 295, "label": "false", "reason": "The phrase 'tooting your horn' is idiomatic and metaphorical, lacking a literal movement of the direct object."}
+{"id": 37, "label": "false", "reason": "The verb 'layer' in 'layer it on top' indicates placing rather than causing the direct object to traverse a spatial path."}
+{"id": 992, "label": "false", "reason": "The verb 'buzz' in this context means to call or signal, and does not involve causing physical movement of the direct object."}
+{"id": 205, "label": "false", "reason": "The verb 'ensconce' means to settle or establish oneself in a location, which does not match the caused-motion construction involving an object’s directed movement."}
+{"id": 33, "label": "false", "reason": "The verb 'screem' is used in a nonstandard way here and does not denote physically causing the direct object to move."}
+{"id": 420, "label": "false", "reason": "The verb 'slim' in this context is about tailoring and altering fit, not about moving the object into a new spatial location."}
+{"id": 58, "label": "false", "reason": "The verb 'pipe' refers to sending output to a file in a metaphorical, technical sense rather than causing a physical movement."}
+{"id": 595, "label": "false", "reason": "The verb 'sit' here is used in the sense of positioning, but it does not imply that the agent is causing the object to move along a directed path."}
+{"id": 837, "label": "false", "reason": "The verb 'boil' is about heating water, not causing it to move from one location to another."}
+{"id": 581, "label": "false", "reason": "The verb 'happen' denotes occurrence and does not indicate an agent causing a physical motion of the direct object."}
+{"id": 482, "label": "false", "reason": "The verb 'hole' (used as 'holed myself') means to confine rather than to cause the object to move in a directed way."}
+{"id": 174, "label": "false", "reason": "The verb 'monopolize' is abstract and does not involve causing the direct object to move in a literal, spatial sense."}
+{"id": 645, "label": "false", "reason": "The phrase 'act his way out of a paper bag' is idiomatic and does not involve causing the object to move toward a direction."}
+{"id": 1292, "label": "false", "reason": "Even though 'hammer it into your head' uses a physical verb and a directional prepositional phrase, it is typically understood idiomatically rather than as a literal caused-motion."}
+{"id": 681, "label": "false", "reason": "The verb 'dream' used in 'dream it into existence' is metaphorical and does not involve literal physical motion."}
+{"id": 1113, "label": "false", "reason": "The verb 'stab' is a physical action but here it results in harm rather than causing the object to move along a specified spatial path."}
+{"id": 772, "label": "false", "reason": "The verb 'conclude' does not denote a physical or spatial movement of the direct object."}
+{"id": 653, "label": "false", "reason": "The verb 'compete' is abstract and does not involve causing the direct object to move."}
+{"id": 1222, "label": "false", "reason": "The verb 'ensure' is about making certain of an outcome and does not imply physical movement."}
+{"id": 948, "label": "false", "reason": "The verb 'rock' in this context is used in an idiomatic sense (to perform well) and does not involve a literal movement of the object."}
+{"id": 1246, "label": "false", "reason": "The verb 'prove' addresses establishing a fact and does not describe an action of moving an object through space."}
+{"id": 385, "label": "false", "reason": "The verb 'squint' describes a physical reaction (narrowing the eyes) which is not about causing the direct object to move to a different location."}
+```

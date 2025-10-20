@@ -1,0 +1,9 @@
+0.000420525
+0.00084105
+```jsonl
+{"id": 462, "sentence": "you can seed them with chemicals and cause them to rain themselves out of existence.", "reason": "This is a negative example because 'out of existence' describes a state rather than a physical location, so the subject does not cause themselves to literally move to that destination.", "label": "false"}
+{"id": 249, "sentence": "Make sure they are accredited to certify you in your state.", "reason": "This is a negative example because 'in your state' indicates a status of accreditation and not a physical destination where someone or something is moving.", "label": "false"}
+{"id": 228, "sentence": "they reverted it to the original state.", "reason": "This is a negative example because 'to the original state' implies a change in condition, not a physical move to a location.", "label": "false"}
+{"id": 245, "sentence": "The boy contaminated the food at the Halloween party.", "reason": "This is a negative example because 'at the Halloween party' describes a location where the food is present, but the act of contamination does not involve the food moving to a new physical location.", "label": "false"}
+{"id": 211, "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity.", "reason": "This is a positive example because 'abducted' indicates that the children are being physically taken away to another location, thus representing a literal movement caused by the subject.", "label": "true"}
+```

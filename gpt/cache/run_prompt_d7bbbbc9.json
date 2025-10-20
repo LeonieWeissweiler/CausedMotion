@@ -1,0 +1,4 @@
+0.00029580000000000003
+```
+{"id": 274, "sentence": "I just kinda freaked out and when I saw all the lights and cars I just ran and hopped the back wall into an alley to run and got into my car .", "reason": "This is a positive example because the act of hopping caused the wall to move into the alley, representing physical motion towards a location.", "label": "true"}
+```

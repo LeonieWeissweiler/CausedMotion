@@ -1,0 +1,5 @@
+7.53e-05
+```jsonl
+{"id": 320, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the \" b \" part of the sound .", "reason": "The sentence does not describe a situation where an agent causes a literal object to move; instead, it discusses the inability to vibrate air, which is not a caused-motion scenario.", "label": "false"}
+{"id": 228, "sentence": "\" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss \"", "reason": "The use of 'rain' suggests a literal pouring of acid, which indicates a caused-motion scenario as the subject ('Satan') causes the acid (object) to move (down your throat).", "label": "true"}
+```

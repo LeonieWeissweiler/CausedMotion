@@ -1,0 +1,8 @@
+0.00040454999999999994
+```jsonl
+{"id": 126, "sentence": "If your mother wailed that baton into said large dude 's shin , I 'll bet a dollar on him hitting the floor .", "reason": "This is a negative example because the act of wailed in this context suggests a noise and does not indicate that the baton moved as a result of that action; rather, it suggests action directed at a person's shin but not a motion causing the baton to move into the shin.", "label": "false"}
+{"id": 494, "sentence": "He nipped it in the bud", "reason": "This is a negative example because 'in the bud' refers to a metaphorical concept (stopping something before it grows) and does not involve physical movement of the direct object, 'it' in a literal direction.", "label": "false"}
+{"id": 443, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because while 'wire' suggests a transfer, 'through your bank' does not indicate literal movement; it describes the process rather than the motion of the money itself.", "label": "false"}
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because 'in paper towels' refers to a location or medium for growth rather than indicating that the direct object 'them' is moving to or from a specific destination.", "label": "false"}
+{"id": 234, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is a negative example because 'in your house' suggests a location for designating but does not involve any literal motion of the direct object, 'spot', nor indicates movement towards that spot.", "label": "false"}
+```

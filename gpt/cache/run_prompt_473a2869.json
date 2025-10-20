@@ -1,0 +1,5 @@
+0.00033165
+0.0006633
+```jsonl
+{"id": 312, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example because the verb 'vibrate' does not indicate that the string is being caused to move to a specific location; instead, it describes the string's action of vibrating in place without physical displacement.", "label": "false"}
+```

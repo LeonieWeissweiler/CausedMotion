@@ -1,0 +1,4 @@
+0.0002934
+```
+{"id": 40, "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...", "reason": "This is a negative example because 'coupling' here refers to associating or relating two concepts rather than causing a physical motion to a direct object towards a location specified by the preposition.", "label": "false"}
+```

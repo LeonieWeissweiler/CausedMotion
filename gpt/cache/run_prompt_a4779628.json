@@ -1,0 +1,4 @@
+0.000331725
+```jsonl
+{"id": 40, "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...", "reason": "This is a negative example because 'coupling' refers to linking or associating something rather than causing any physical movement of 'this' to the 'fact'. There is no literal motion occurring in this sentence.", "label": "false"}
+```

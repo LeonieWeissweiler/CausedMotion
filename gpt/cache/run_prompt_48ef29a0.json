@@ -1,0 +1,5 @@
+0.0073403
+0.0146806
+```
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air .", "reason": "The sentence describes Jordan causing his foot to move into a specific direction (into the air), which fits the caused-motion construction because it involves a literal physical movement of the direct object.", "label": "true"}
+```

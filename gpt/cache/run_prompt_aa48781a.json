@@ -1,0 +1,54 @@
+0.01824375
+0.0364875
+```jsonl
+{"id": 300, "reason": "This is a negative example because 'calibrate it to your liking' refers to state adjustment, not caused motion of a physical object.", "label": false}
+{"id": 124, "reason": "This is a positive example because wailing the baseball at someone would physically cause it to move toward the leg.", "label": true}
+{"id": 307, "reason": "This is a negative example because replicating it 'from scratch' refers to creating something anew, not moving it.", "label": false}
+{"id": 42, "reason": "This is a negative example because 'chatting the ears off' refers to a metaphorical meaning, not the literal movement of ears off the body.", "label": false}
+{"id": 60, "reason": "This is a negative example because under basic conditions refers to a state, not a physical movement of the molecule.", "label": false}
+{"id": 192, "reason": "This is a positive example because the brick is physically moving piece by piece as the wall crumbles.", "label": true}
+{"id": 432, "reason": "This is a negative example because 'factor that into their decision' is metaphorical and does not indicate physical motion.", "label": false}
+{"id": 268, "reason": "This is a negative example because 'poop my pants' refers to an action, not the physical motion of the pants.", "label": false}
+{"id": 392, "reason": "This is a positive example because dribbling the ball into the net physically moves it into the net.", "label": true}
+{"id": 386, "reason": "This is a positive example because burping alcohol into the mouth causes alcohol to physically move into the mouth.", "label": true}
+{"id": 499, "reason": "This is a positive example because nipping the ball over someone causes the ball to physically move over the person.", "label": true}
+{"id": 369, "reason": "This is a negative example because blasting music into the ear does not involve physical motion but rather sound.", "label": false}
+{"id": 497, "reason": "This is a positive example because nipping the fins off the betta implies the fins are physically moved off the betta.", "label": true}
+{"id": 251, "reason": "This is a negative example because specializing yourself in an area refers to a metaphorical change, not physical motion.", "label": false}
+{"id": 113, "reason": "This is a negative example because craning the neck at an angle rotates the neck but does not cause physical movement to a location.", "label": false}
+{"id": 19, "reason": "This is a positive example because embarking them on ships causes them to physically move onto the ships.", "label": true}
+{"id": 226, "reason": "This is a positive example because raining hell onto the enemy involves physical motion of the attacks (metaphorical 'hell').", "label": true}
+{"id": 118, "reason": "This is a positive example because dangling something into her mouth involves physically moving it into her mouth.", "label": true}
+{"id": 474, "reason": "This is a positive example because jettisoning them out of the airlock causes them to physically move out of the airlock.", "label": true}
+{"id": 453, "reason": "This is a negative example because wandering an ass out of a trench is not caused-motion; the subject (ass) moves itself.", "label": false}
+{"id": 291, "reason": "This is a negative example because the ball is not directly moved through hassle; hassle refers to an interaction, not the motion of the ball.", "label": false}
+{"id": 428, "reason": "This is a negative example because squaring shoulders to a target describes positioning, not physical motion toward the target.", "label": false}
+{"id": 495, "reason": "This is a positive example because nipping the ash off the tip involves physically moving the ash off the tip.", "label": true}
+{"id": 380, "reason": "This is a negative example because hospitalizing through drinking refers to a metaphorical change in state, not physical movement.", "label": false}
+{"id": 249, "reason": "This is a negative example because discriminating good from evil refers to distinguishing, not physical movement.", "label": false}
+{"id": 448, "reason": "This is a positive example because trickling water down the wall causes physical movement of the water down the wall.", "label": true}
+{"id": 437, "reason": "This is a positive example because sliding it into her pocket causes a physical motion of the object into the pocket.", "label": true}
+{"id": 27, "reason": "This is a positive example because disappearing people off the streets involves physically removing them from the streets.", "label": true}
+{"id": 220, "reason": "This is a negative example because abducting under false pretenses refers to deception, not a physical preposition indicating movement.", "label": false}
+{"id": 361, "reason": "This is a negative example because weeping blood in Gethsemane describes blood exiting the body, not movement in a directional sense.", "label": false}
+{"id": 86, "reason": "This is a negative example because glancing in the mirror refers to perceiving one's reflection, not physical motion.", "label": false}
+{"id": 340, "reason": "This is a negative example because baptizing people into their church refers to a conceptual membership, not physical motion.", "label": false}
+{"id": 103, "reason": "This is a positive example because marching them to boats involves physically moving them toward the boats.", "label": true}
+{"id": 483, "reason": "This is a positive example because struggling yourself out of bed involves physically moving out of bed.", "label": true}
+{"id": 25, "reason": "This is a positive example because disappearing people on a basis implies physically moving them off that basis.", "label": true}
+{"id": 478, "reason": "This is a positive example because hassling someone out of bed causes the person to move out of bed.", "label": true}
+{"id": 167, "reason": "This is a positive example because huddling oneself into a ball involves physically moving into the shape of a ball.", "label": true}
+{"id": 452, "reason": "This is a positive example because trickling blood onto the floor involves the physical movement of blood onto the floor.", "label": true}
+{"id": 477, "reason": "This is a positive example because clubbing a bird out of the sky causes the bird to physically move out of the sky.", "label": true}
+{"id": 461, "reason": "This is a positive example because rotting flesh off of bones involves the physical removal of flesh from bones.", "label": true}
+{"id": 221, "reason": "This is a positive example because abducting a human through a window involves physically moving them through the window.", "label": true}
+{"id": 418, "reason": "This is a positive example because chipping it into the hole physically moves the ball into the hole.", "label": true}
+{"id": 105, "reason": "This is a positive example because stumbling into bed involves physically moving oneself into bed.", "label": true}
+{"id": 389, "reason": "This is a negative example because burping someone over the shoulder refers to a posture, not physical movement in a direction.", "label": false}
+{"id": 90, "reason": "This is a negative example because flushing them at home refers to using the flush mechanism, not physically moving things at home.", "label": false}
+{"id": 454, "reason": "This is a negative example because staying out of it implies maintaining a position, not caused physical movement.", "label": false}
+{"id": 168, "reason": "This is a positive example because huddling yourself into a ball involves physically moving into that shape.", "label": true}
+{"id": 479, "reason": "This is a negative example because hassling people outside of a shop refers to bothering them, not moving them.", "label": false}
+{"id": 351, "reason": "This is a negative example because ordaining someone to the priesthood is metaphorical and does not indicate literal motion.", "label": false}
+{"id": 48, "reason": "This is a negative example because bubbling someone from a distance refers to protection, not physical motion by the object being bubbled.", "label": false}
+```

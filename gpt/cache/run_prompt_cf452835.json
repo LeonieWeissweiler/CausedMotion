@@ -1,0 +1,5 @@
+0.004709649999999999
+0.009419299999999999
+```
+{"id": 58, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This sentence is a positive instance because it describes the agent causing his face (the direct object) to move into the designated area (the path of the ball), fulfilling the criteria for a literal movement initiated by the agent.", "label": "true"}
+```

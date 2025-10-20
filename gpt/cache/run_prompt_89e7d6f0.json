@@ -1,0 +1,5 @@
+0.0034303500000000004
+0.006860700000000001
+```
+{"id": 246, "sentence": "He escalates that to extreme levels .", "reason": "This sentence does not represent a literal caused-motion construction. 'Escalates' here indicates an intensification or increase in degree rather than causing physical movement of an object toward a spatial destination. 'Extreme levels' describe an abstract state, not a physical location.", "label": "false"}
+```

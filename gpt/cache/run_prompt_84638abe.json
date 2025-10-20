@@ -1,0 +1,5 @@
+0.00295405
+0.0059081
+```
+{"id": 335, "sentence": "My friend had hinted it to me.", "reason": "The verb 'hint' does not indicate causing the direct object to physically move; it is used in a metaphorical sense, not describing literal motion.", "label": "false"}
+```

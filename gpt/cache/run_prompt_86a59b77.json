@@ -1,0 +1,5 @@
+0.00033345
+0.0006669
+```jsonl
+{"id": 202, "sentence": "The best part of this new era is that we all know Trump and Putin are going to clash heads on certain issues .", "reason": "This is a negative example because 'clash heads' refers to a confrontation between ideas or persons, not a literal motion of the heads to a specific destination; there is no physical movement occurring towards a location.", "label": "false"}
+```

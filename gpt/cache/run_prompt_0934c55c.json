@@ -1,0 +1,4 @@
+0.00033255000000000003
+```jsonl
+{"id": 191, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because crumbling does not involve the direct object (they) moving to a location specified by the preposition 'under'; rather, it is about changing the state of the object without physical movement.", "label": "false"}
+```

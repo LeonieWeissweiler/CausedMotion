@@ -1,0 +1,4 @@
+0.00032985
+```jsonl
+{"id": 157, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because frowning is an expression and does not involve the physical movement of the eyebrows towards the concern; rather, it describes a facial expression rather than motion in space.", "label": "false"}
+```

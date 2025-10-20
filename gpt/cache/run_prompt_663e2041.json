@@ -1,0 +1,4 @@
+0.000323325
+```jsonl
+{"id": 302, "sentence": "I derive pleasure from it .", "reason": "This is a negative example because deriving pleasure is an abstract concept and does not involve any physical movement or location change of the direct object, pleasure.", "label": "false"}
+```

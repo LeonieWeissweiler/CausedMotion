@@ -1,0 +1,13 @@
+0.000307425
+```jsonl
+{"id": 300, "sentence": "Picture is nice and crisp once you calibrate it to your liking .", "reason": "This is a negative example because 'your liking' is not a physical location; it's a subjective state, and no actual movement of 'it' is implied.", "label": "false"}
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a positive example because the act of wailing implies throwing or causing the baseball to move towards the leg.", "label": "true"}
+{"id": 307, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because replicating does not involve literal movement; it refers to making a copy, not causing anything to move to a new location.", "label": "false"}
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because 'chat' does not cause the ears to move; it's a metaphorical expression of talking a lot, not a physical motion.", "label": "false"}
+{"id": 60, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This is a negative example because 'react' does not indicate a physical motion towards a location; it refers to a chemical process.", "label": "false"}
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because 'crumbling' describes a breakdown rather than moving bricks to a new location.", "label": "false"}
+{"id": 432, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factor in' does not imply any physical motion; it refers to including something in consideration, not moving it somewhere.", "label": "false"}
+{"id": 268, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because 'poop' does not involve literal movement of pants; it refers to a state of distress rather than a directed motion.", "label": "false"}
+{"id": 392, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because 'dribbled' indicates that 'it' is being caused to move into the net, which is a physical action.", "label": "true"}
+{"id": 386, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a positive example because 'burp' implies causing the alcohol to move into the mouth, which denotes a literal motion.", "label": "true"}
+```

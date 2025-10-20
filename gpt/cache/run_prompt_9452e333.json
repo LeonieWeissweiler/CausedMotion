@@ -1,0 +1,5 @@
+0.004995100000000001
+0.009990200000000001
+```
+{"id": 49, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a positive example because the use of 'bubble' with the direct object 'it' under the liquid implies that the agent is causing 'it' to move in a literal spatial direction—under the liquid.", "label": "true"}
+```

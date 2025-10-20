@@ -1,0 +1,4 @@
+0.000332925
+```jsonl
+{"id": 208, "sentence": "They likely wo n't unless the console release massively invigorates interest in this game .", "reason": "This is a negative example because 'invigorate' in this context describes an increase in interest but does not imply that the interest is moving to a specific physical location, as 'in' refers to the state of interest rather than a directional movement.", "label": "false"}
+```

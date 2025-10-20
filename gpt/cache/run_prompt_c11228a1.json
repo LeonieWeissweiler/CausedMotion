@@ -1,0 +1,5 @@
+0.0043065
+0.008613
+```json
+{"id": 180, "sentence": "I can crumble it to dust with my fingers .", "reason": "Although the sentence follows the structure of a subject, verb, direct object, and prepositional phrase, the verb 'crumble' here implies breaking the object into dust rather than causing it to move from one physical location to another. The phrase 'to dust' describes a change of state rather than literal movement.", "label": "false"}
+```

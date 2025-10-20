@@ -1,0 +1,5 @@
+0.00033172499999999995
+0.0006634499999999999
+```jsonl
+{"id": 481, "sentence": "He nipped it in the bud", "reason": "This is a negative example because 'in the bud' refers to a state or phase in which something is being stopped or prevented, rather than indicating physical movement in a specific direction. The verb 'nip' does not cause the direct object 'it' to move to a physical location.", "label": false}
+```

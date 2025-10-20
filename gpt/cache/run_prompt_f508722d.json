@@ -1,0 +1,5 @@
+0.00033697500000000005
+0.0006739500000000001
+```jsonl
+{"id": 456, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?\"", "reason": "This is a negative example because 'agreement' is not a physical object that can be moved; the verb 'nod' does not involve causing a literal movement of the direct object over a prepositional object.", "label": false}
+```

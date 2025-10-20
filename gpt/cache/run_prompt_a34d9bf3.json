@@ -1,0 +1,4 @@
+0.00032917499999999996
+```jsonl
+{"id": 29, "sentence": "I can often go to another room and pretend interest in something I saw there .", "reason": "This is a negative example because 'pretend interest' does not involve any physical movement of the direct object or the subject; it describes a mental state rather than a literal motion.", "label": "false"}
+```

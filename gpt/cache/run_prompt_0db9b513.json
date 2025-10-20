@@ -1,0 +1,4 @@
+0.0002874
+```jsonl
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "This is a positive example because the act of pitching caused the flyer to move onto the ground, which signifies a literal motion.", "label": "true"}
+```

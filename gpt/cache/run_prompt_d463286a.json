@@ -1,0 +1,4 @@
+0.00033509999999999996
+```jsonl
+{"id": 58, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because although the face is described as moving into the path of the ball, 'react' in this context does not denote an action that directly causes a physical motion towards a physical destination; rather, it implies an involuntary response.", "label": "false"}
+```

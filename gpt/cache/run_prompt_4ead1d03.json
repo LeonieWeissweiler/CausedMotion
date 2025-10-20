@@ -1,0 +1,54 @@
+0.0172425
+0.034485
+```jsonl
+{"id": 208, "label": true, "reason": "The children are being moved to another country, making this a clear instance of caused-motion construction."}
+{"id": 145, "label": false, "reason": "A smile cannot physically move onto a face. This is metaphorical rather than literal."}
+{"id": 432, "label": true, "reason": "The money is being moved through the bank, which fits the caused-motion construction."}
+{"id": 277, "label": false, "reason": "The image is not physically moving to the size; rather, it is being resized. This is not a case of literal movement."}
+{"id": 341, "label": false, "reason": "The phrase 'elaborating on something' is metaphorical, not describing literal physical motion."}
+{"id": 465, "label": true, "reason": "The sentence involves moving 'you' out of bed, which fits the caused-motion construction."}
+{"id": 317, "label": true, "reason": "The ball is being moved down the field, which fits the caused-motion construction."}
+{"id": 17, "label": false, "reason": "Wandering the streets on a winter night focuses on motion through a location, but the streets themselves are not being moved."}
+{"id": 448, "label": false, "reason": "The phrase 'politicized themselves out of the homes' is metaphorical, not describing literal physical motion."}
+{"id": 20, "label": false, "reason": "The verb 'embark' metaphorically refers to starting a journey, but no physical motion is being caused."}
+{"id": 130, "label": false, "reason": "The subject nods Pate down the stairs, but nodding does not cause any actual movement of Pate. He is not physically moved by this action."}
+{"id": 238, "label": true, "reason": "The action of clubbing causes her to move across the face, making this a caused-motion event."}
+{"id": 296, "label": false, "reason": "Replicating something does not involve physical movement; it is a metaphorical action."}
+{"id": 286, "label": false, "reason": "Tending crops involves work being done in a field, but the crops themselves are not moving."}
+{"id": 336, "label": true, "reason": "The contact lens is physically moving into position, which fits the caused-motion construction."}
+{"id": 300, "label": false, "reason": "Polarizing people into a camp is metaphorical and does not describe literal physical movement."}
+{"id": 149, "label": false, "reason": "Gossiping something to others is a metaphorical expression with no physical motion involved."}
+{"id": 203, "label": false, "reason": "Fining someone on the spot is about a location of action, not motion being caused."}
+{"id": 387, "label": true, "reason": "The ball is being moved towards the basket, fitting the caused-motion construction."}
+{"id": 398, "label": false, "reason": "The phrase 'spirals us into debt' is metaphorical and does not describe literal physical movement."}
+{"id": 190, "label": true, "reason": "The tree is moved into space through jettisoning, which fits the caused-motion construction."}
+{"id": 201, "label": false, "reason": "Standardizing it across the board is metaphorical and does not describe actual movement."}
+{"id": 418, "label": true, "reason": "Squaring something across the field involves movement across the field, fitting the caused-motion construction."}
+{"id": 14, "label": true, "reason": "The object is being physically moved onto the cake, fitting the caused-motion construction."}
+{"id": 55, "label": false, "reason": "Revolving something in the mind is metaphorical and does not describe actual movement."}
+{"id": 75, "label": true, "reason": "Startling 'me' causes movement off the bike, which fits the caused-motion construction."}
+{"id": 284, "label": false, "reason": "Tanning them into leather describes a state change, not literal movement."}
+{"id": 39, "label": false, "reason": "Accustoming yourself to something is metaphorical and involves no literal movement."}
+{"id": 391, "label": true, "reason": "Drooling something into someone's mouth involves physical movement, fitting the caused-motion construction."}
+{"id": 460, "label": false, "reason": "Chugging something within a short time measures time, not physical motion."}
+{"id": 257, "label": false, "reason": "Pooping yourself to death refers to a state of being and is not literal movement."}
+{"id": 178, "label": true, "reason": "Crumbling something on top involves moving it onto a location, fitting the caused-motion construction."}
+{"id": 212, "label": true, "reason": "Humans are physically moved through the window, fitting the caused-motion construction."}
+{"id": 472, "label": true, "reason": "Blasting something out of the sky causes physical movement, fitting the caused-motion construction."}
+{"id": 420, "label": false, "reason": "Snoozing something in sleep refers to a state of being, not actual movement."}
+{"id": 67, "label": false, "reason": "Squatting someone over his head does not describe their movement, only his action."}
+{"id": 99, "label": false, "reason": "Fragmenting into pieces is a state change, not physical movement."}
+{"id": 476, "label": false, "reason": "Spiraling something out of control is metaphorical, not describing literal movement."}
+{"id": 97, "label": false, "reason": "Stumbling yourself into interaction is metaphorical and does not describe actual physical motion."}
+{"id": 196, "label": false, "reason": "Jettisoning the engines on command is metaphorical here since no actual motion is taking place in the context."}
+{"id": 339, "label": true, "reason": "Centering something inside the barrel involves physical movement, fitting the caused-motion construction."}
+{"id": 288, "label": false, "reason": "Presuming guilt in cases is metaphorical and does not describe literal movement."}
+{"id": 318, "label": false, "reason": "Progressing towards goals is metaphorical and does not describe physical movement of the direct object."}
+{"id": 457, "label": true, "reason": "Stomping someone outside a bar involves causing their movement out of the bar."}
+{"id": 124, "label": true, "reason": "Shuddering yourself off the toilet involves causing physical movement off the toilet."}
+{"id": 242, "label": false, "reason": "Specializing yourself in an area is metaphorical and does not describe physical movement."}
+{"id": 42, "label": true, "reason": "Bubbling air through something involves physical movement of the air through the object."}
+{"id": 60, "label": false, "reason": "Politicizing something in a way is metaphorical, not describing literal movement."}
+{"id": 192, "label": true, "reason": "Jettisoning her in the air involves physical movement, fitting the caused-motion construction."}
+{"id": 422, "label": false, "reason": "Adjudicating cases in courts involves process, not literal movement of the cases."}
+```

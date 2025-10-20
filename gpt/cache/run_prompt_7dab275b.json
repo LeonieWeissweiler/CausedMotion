@@ -1,0 +1,5 @@
+0.004380200000000001
+0.008760400000000002
+```json
+{"id": 441, "sentence": "I intend to wire it into my car .", "reason": "This is a positive example because the action of wiring causes the object to be positioned or installed into the car, implying a literal physical movement of the object into a specific location.", "label": "true"}
+```

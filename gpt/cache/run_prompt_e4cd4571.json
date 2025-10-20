@@ -1,0 +1,5 @@
+7.875e-05
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "The sentence involves an agent (you, 'O man') mentally revolving an object ('this Wheel') in a hypothetical scenario. However, 'revolving it in thy mind' does not represent a literal motion of the object; it is metaphorical. Therefore, it does not qualify as caused-motion construction.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "The verb 'progress' here relates to an abstract action of moving towards dating, which is metaphorical and does not depict a literal motion being caused in the physical sense on an object. Hence, it does not represent a caused-motion construction.", "label": "false"}
+```

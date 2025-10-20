@@ -1,0 +1,5 @@
+0.00034575
+0.0006915
+```jsonl
+{"id": 70, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a positive example because the verb 'squat' implies that the subject is causing 'them' to move into a state or position described as 'oblivion.' While 'oblivion' is a metaphorical state, the action of squatting suggests a physical action that moves 'them' as part of the construction.", "label": "true"}
+```

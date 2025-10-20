@@ -1,0 +1,55 @@
+0.014232900000000001
+0.028465800000000003
+```
+{"id": 31, "label": "false", "explanation": "The verb 'bald' refers to removing hair, not causing physical movement of the object (head) along a spatial path."}
+{"id": 41, "label": "false", "explanation": "The verb 'court' means to woo and does not involve causing the direct object to move in a literal spatial sense."}
+{"id": 998, "label": "false", "explanation": "The verb 'commence' begins an action but does not cause the object ('action') to move spatially in the direction specified."}
+{"id": 1156, "label": "false", "explanation": "The verb 'estimate' is about judging quantity mentally rather than causing the direct object to move."}
+{"id": 863, "label": "false", "explanation": "The verb 'convict' is a legal action and does not involve physically moving the object (him) along a path."}
+{"id": 53, "label": "false", "explanation": "The verb 'comprehend' relates to understanding, not causing motion of the object in a literal spatial sense."}
+{"id": 1231, "label": "false", "explanation": "The verb 'dominate' signifies control and does not entail causing the object to physically move to the position indicated by 'on the ground'."}
+{"id": 19, "label": "false", "explanation": "The verb 'hibernate' is used figuratively for apps (or systems) going idle; it is not a literal caused-motion construction."}
+{"id": 868, "label": "false", "explanation": "The verb 'wish' expresses a desire and does not cause the object to move along any spatial path."}
+{"id": 83, "label": "false", "explanation": "Although 'reeking havoc' sounds active, it is metaphorical and does not cause the direct object ('havoc') to physically move on the system."}
+{"id": 258, "label": "false", "explanation": "The verb 'befriend' involves establishing a relationship rather than causing the object to move to a new location."}
+{"id": 431, "label": "false", "explanation": "The verb 'append' means to attach; while it adds something, it does not make the object move along a spatial direction specified."}
+{"id": 284, "label": "false", "explanation": "The sentence advertises a price and location; the verb 'fate' here does not describe causing a literal motion of the object."}
+{"id": 963, "label": "false", "explanation": "The verb 'contract' here means to acquire a disease; it does not denote causing the object (HIV) to move in space."}
+{"id": 345, "label": "false", "explanation": "Even though 'canopying' is used literally, it is metaphorical in this context and does not indicate causing a physical movement."}
+{"id": 792, "label": "false", "explanation": "The verb 'beginning' pertains to starting work and does not involve an agent causing an object to move along a spatial direction."}
+{"id": 465, "label": "false", "explanation": "The verb 'annul' means to invalidate; it does not cause the direct object ('marriage') to move to a different location."}
+{"id": 216, "label": "false", "explanation": "The verb 'remerge' refers to combining elements rather than causing one component to be moved spatially as dictated by the preposition."}
+{"id": 335, "label": "false", "explanation": "While 'sew' attaches the cups to the dress, it is not clearly about moving the cups along a directed spatial path but rather fixing them in place."}
+{"id": 783, "label": "false", "explanation": "The verb 'continue' concerns proceeding with work; there is no caused-motion of the object indicated by the prepositional phrase."}
+{"id": 266, "label": "false", "explanation": "The verb 'grudge' means to begrudge or resent and does not involve moving the object (her) in any literal sense."}
+{"id": 714, "label": "false", "explanation": "Though 'hike' can imply moving, in this context it refers to increasing cost or effort with mail; it is not a literal movement of mail to Cousinfuck."}
+{"id": 1283, "label": "true", "explanation": "The sentence 'riding bike to school' involves an agent causing the bike (the direct object) to move in the specified direction (to school), satisfying the caused-motion criteria."}
+{"id": 472, "label": "false", "explanation": "The verb 'dazzle' relates to causing visual impact and is not about causing physical motion of the object (people) along a path."}
+{"id": 1287, "label": "false", "explanation": "The verb 'break' here refers to splitting an object rather than moving it into a new location according to the prepositional phrase."}
+{"id": 1108, "label": "false", "explanation": "The verb 'compensate' deals with making reparations and does not involve causing the object (you) to move."}
+{"id": 85, "label": "false", "explanation": "The verb 'overcook' describes a process of cooking; it does not result in the direct object being moved along a spatial direction."}
+{"id": 631, "label": "false", "explanation": "The verb 'matter' expresses importance and does not signal any physical movement of the direct object ('nothing')."}
+{"id": 577, "label": "false", "explanation": "The verb 'arrive' describes self-motion, not an agent causing another entity to move to a different location."
+}
+{"id": 606, "label": "false", "explanation": "The verb 'become' addresses a change of state and does not involve causing physical movement of the object ('person')."}
+{"id": 403, "label": "false", "explanation": "The verb 'grey' indicates a change in color; it does not involve the movement of the direct object along a spatial path."}
+{"id": 27, "label": "false", "explanation": "The verb 'beard' (in the sense of confronting) is not related to physical movement into the den."}
+{"id": 1181, "label": "true", "explanation": "The sentence 'I buried him under my tree' involves the agent causing the object (him) to move from one position (above ground) to a new location (under the tree), satisfying the criteria."}
+{"id": 787, "label": "false", "explanation": "The verb 'vary' means to change and does not signify spatial movement of the direct object along the prepositional phrase."}
+{"id": 478, "label": "false", "explanation": "The verb 'glowered' describes a manner of looking and, despite the dramatic language, does not cause any literal movement of the direct object."}
+{"id": 169, "label": "false", "explanation": "The verb 'prep' means to prepare, which does not correspond with causing the object to undergo literal spatial motion."}
+{"id": 414, "label": "false", "explanation": "The verb 'certificate' in this context relates to verifying or labeling usernames and does not involve physical motion."}
+{"id": 344, "label": "false", "explanation": "The verb 'queue' here means to arrange in order, not to cause the direct object to move to a new spatial position."}
+{"id": 659, "label": "false", "explanation": "The verb 'think' involves considering a perspective, and does not denote literal movement of the direct object."}
+{"id": 29, "label": "false", "explanation": "The verb 'chirp' as used here is a social media reference and does not involve causing the object to move through space."}
+{"id": 1107, "label": "false", "explanation": "Even though 'enclosed himself' indicates self-imposed containment, it does not clearly meet the definition of an agent causing an object (even if reflexive) to move along a specified path."}
+{"id": 1185, "label": "false", "explanation": "The verb 'determine' refers to discerning or deciding and does not involve spatial movement of the direct object."}
+{"id": 279, "label": "false", "explanation": "The verb 'grunt' denotes an expression of sound and does not cause the object to move along a determined direction."}
+{"id": 719, "label": "false", "explanation": "The verb 'iodise' is a chemical process applied to water and does not have the meaning of causing the object (water) to move spatially."}
+{"id": 499, "label": "false", "explanation": "The verbs 'tidying' and 'washing' describe household activities and do not involve causing the objects to move from one location to another in the intended construction."}
+{"id": 225, "label": "false", "explanation": "The verb 'destine' means to assign a fate and while it uses a spatial preposition ('to'), it does not describe physically moving the object into that destination."}
+{"id": 617, "label": "false", "explanation": "The expression 'laugh myself to death' is figurative and does not involve literal spatial movement of the object ('myself')."}
+{"id": 559, "label": "false", "explanation": "The verb 'intoxicate' describes causing a state of drunkenness and does not involve moving the object in a physical, literal sense."}
+{"id": 860, "label": "false", "explanation": "The verb 'sigh' in this context expresses an emotional action and does not result in the direct object being moved along a spatial direction."}
+{"id": 1240, "label": "false", "explanation": "The verb 'whisper' involves speaking softly and does not have a component of causing the direct object ('it') to move to the addressee."}
+```

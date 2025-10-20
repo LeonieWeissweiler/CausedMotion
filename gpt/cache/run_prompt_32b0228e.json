@@ -1,0 +1,4 @@
+0.00033945
+```jsonl
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a negative example because while the action of squatting implies a movement, the focus is on the bar being placed onto the hooks, indicating a change of position rather than a motion caused by the subject. The bar is not itself moving but rather being positioned, thus not meeting the criteria for caused-motion.", "label": "false"}
+```

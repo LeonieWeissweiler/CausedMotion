@@ -1,0 +1,4 @@
+0.00033089999999999997
+```jsonl
+{"id": 74, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds .", "reason": "This is a negative example because 'garnish' in this context refers to taking or withholding wages, which does not involve physical movement of the wages away from the job itself; rather, it's about accessing them.", "label": "false"}
+```

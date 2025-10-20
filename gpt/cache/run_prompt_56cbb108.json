@@ -1,0 +1,4 @@
+0.00028912499999999994
+```jsonl
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2.", "reason": "This is a positive example because the action of wiring money indicates that the money is being moved from one account to another, which constitutes literal motion.", "label": "true"}
+```

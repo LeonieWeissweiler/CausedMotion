@@ -1,0 +1,4 @@
+0.0002931
+```jsonl
+{"id": 89, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a negative example because while the liver and kidneys are removing toxins, it does not imply that the toxins physically move away from the body to a specified location; rather, it describes a process that occurs within the body.", "label": "false"}
+```

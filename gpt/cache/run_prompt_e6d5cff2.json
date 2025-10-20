@@ -1,0 +1,5 @@
+0.000334425
+0.00066885
+```jsonl
+{"id": 72, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because while the subject is performing the action of squatting, the direct object 'bar' is not moving under the guidance; rather, it indicates the position of squatting in relation to the guidance, not a movement towards a location.", "label": "false"}
+```

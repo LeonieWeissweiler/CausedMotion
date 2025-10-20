@@ -1,0 +1,5 @@
+0.000329025
+0.00065805
+```jsonl
+{"id": 397, "sentence": "They did market it to people .", "reason": "This is a negative example because 'market it to people' does not imply that 'it' physically moves towards 'people', but rather describes an action of promoting or selling, which is more about communication or interaction rather than physical motion.", "label": "false"}
+```

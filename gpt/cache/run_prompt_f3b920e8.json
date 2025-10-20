@@ -1,0 +1,5 @@
+0.000328875
+0.00065775
+```jsonl
+{"id": 423, "sentence": "He premises the question on the assumption that it is ecologically feasible .", "reason": "This is a negative example because the action of premising does not involve moving the question to a new physical location; it refers to the basis or support for the question rather than a literal movement.", "label": "false"}
+```

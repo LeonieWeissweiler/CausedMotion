@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 0, "sentence": "It would depend a great deal on the type of building .", "reason": "This is a negative example because 'depend' does not indicate any physical motion, and the 'deal' is not moving toward the 'type' of building; rather, it describes a condition or relationship without motion.", "label": "false"}
+```

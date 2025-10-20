@@ -1,0 +1,4 @@
+0.00033134999999999995
+```jsonl
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because while blood may be moving onto the floor, the weeping in this context refers to a process rather than an active movement caused by an agent; it describes a state rather than a motion.", "label": "false"}
+```

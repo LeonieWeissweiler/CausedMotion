@@ -1,0 +1,5 @@
+0.00033945
+0.0006789
+```jsonl
+{"id": 138, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because the verb 'stomp' is used in a figurative sense to describe a performance against teams, not a physical movement towards a location. 'Within 15 minutes' does not specify a destination for the teams, making it not a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000298575
+```jsonl
+{"id": 468, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because nodding is a movement of the head itself, but it does not involve moving the head to a different location or destination. 'Out of respect' does not indicate a physical motion or a change in location.","label": "false"}
+```

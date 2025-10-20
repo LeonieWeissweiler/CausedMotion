@@ -1,0 +1,5 @@
+0.00032662499999999993
+0.0006532499999999999
+```jsonl
+{"id": 230, "sentence": "It stalls you in mid air .", "reason": "This is a negative example because 'in mid air' refers to a location without movement in that direction; the verb 'stall' implies a cessation or delay rather than causing movement to a destination.", "label": "false"}
+```

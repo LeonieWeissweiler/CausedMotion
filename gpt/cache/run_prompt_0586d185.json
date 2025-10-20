@@ -1,0 +1,5 @@
+0.004699200000000001
+0.009398400000000001
+```json
+{"id": 307, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "Although the sentence involves a change resulting in fragmentation, 'to pieces' does not denote a literal spatial destination but rather a state of disintegration. The vehicle is not being moved along a path to a location; it is instead breaking apart.", "label": "false"}
+```

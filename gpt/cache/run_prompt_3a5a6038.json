@@ -1,0 +1,4 @@
+0.00032879999999999997
+```jsonl
+{"id": 360, "sentence": "I just wept a single tear into my beard .", "reason": "This is a negative example because while a tear may exist, it is not literally moving into the beard; it is more about the act of crying rather than causing the tear to physically move to a location.", "label": "false"}
+```

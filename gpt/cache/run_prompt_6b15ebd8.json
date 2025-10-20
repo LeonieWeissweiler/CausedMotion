@@ -1,0 +1,4 @@
+0.000325425
+```
+{"id": 496, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because death is a state, not a physical location, so the tiger barbs are not causing a physical movement of the direct object to a destination.", "label": "false"}
+```

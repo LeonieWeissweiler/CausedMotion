@@ -1,0 +1,54 @@
+0.0173925
+0.034785
+```jsonl
+{"id": 175, "label": true, "reason": "The professor chugs 'it' and sends it down our throats, causing physical movement in the direction specified by 'down' and 'throats'."}
+{"id": 473, "label": false, "reason": "'Chugging it within a minute' is describing time, not motion. No caused movement of the object takes place."}
+{"id": 427, "label": false, "reason": "'Squares himself in front' implies a stationary positioning and not caused movement in a literal sense."}
+{"id": 441, "label": false, "reason": "'Wire it into my car' is metaphorical and does not involve literal physical motion of the object."}
+{"id": 434, "label": false, "reason": "To 'premise the question on' is metaphorical and does not involve physical movement."}
+{"id": 179, "label": false, "reason": "'Prejudice jurors in the case' is metaphorical and no physical motion occurs."}
+{"id": 50, "label": false, "reason": "To 'bubble this up the ladder' is a metaphorical use of motion, not literal physical movement."}
+{"id": 341, "label": false, "reason": "'Indulge you in this fantasy' describes an abstract or metaphorical state, not physical movement."}
+{"id": 213, "label": true, "reason": "'Abducted her from her home' specifies a literal motion of taking her away from a location."}
+{"id": 156, "label": true, "reason": "'Leaping himself off a cliff' describes literal movement of himself caused by leaping."}
+{"id": 324, "label": true, "reason": "The phone vibrates itself off the stand, creating literal motion of the phone off the stand."}
+{"id": 253, "label": false, "reason": "'Contaminate a carcinogen into water' describes mixing and does not specify literal caused movement of an object to a location."}
+{"id": 227, "label": true, "reason": "'Rain radioactive debris over a wide area' suggests debris is physically falling and moving due to rain."}
+{"id": 131, "label": false, "reason": "'Shudders itself to death' refers to a state (death) and not movement to a physical location."}
+{"id": 120, "label": false, "reason": "'Glowed orange in the dark' describes a change in appearance, not any actual movement."}
+{"id": 4, "label": false, "reason": "To 'stare them into the eye' is metaphorical and involves no physical motion of objects."}
+{"id": 342, "label": false, "reason": "'Immortalize him in song' is metaphorical and does not involve any physical movement."}
+{"id": 444, "label": false, "reason": "The act of 'wiring a plug onto it' is metaphorical and describes attaching rather than movement of an object."}
+{"id": 436, "label": false, "reason": "'Tether it to the ground' involves securing rather than causing movement to a location."}
+{"id": 410, "label": false, "reason": "To 'spiral their sauce on top' describes placement, not caused physical motion."}
+{"id": 333, "label": false, "reason": "'Generalized it to everyone' is metaphorical and does not involve physical movement."}
+{"id": 96, "label": true, "reason": "'Marched me to the principal's office' involves literal movement of the subject to a location due to being marched."}
+{"id": 147, "label": false, "reason": "'Stomping teams within minutes' describes a metaphorical or figurative action rather than physical caused movement."}
+{"id": 217, "label": true, "reason": "'Abduct them to another country' describes literal caused movement of the direct object to a location."}
+{"id": 230, "label": false, "reason": "'Rain bullets towards the enemy' is metaphorical and doesn't describe a specific object's movement."}
+{"id": 263, "label": false, "reason": "'Box him to death' describes a state or result (death), not literal motion."}
+{"id": 196, "label": false, "reason": "'Dot it under my eyes' involves placement, not caused motion to a specific location."}
+{"id": 393, "label": true, "reason": "'Dribbles piss on the floor' involves the literal movement of a substance to a surface."}
+{"id": 336, "label": false, "reason": "'Exaggerate it in my head' is metaphorical, not literal motion."}
+{"id": 240, "label": true, "reason": "'Stall the plane onto the ground' involves causing literal movement of the plane onto the ground."}
+{"id": 439, "label": false, "reason": "'Wired it to you' is metaphorical and involves electronic transmission, not literal object motion."}
+{"id": 11, "label": false, "reason": "'Pitched me into this depression' is metaphorical, and depression is a state, not a location."}
+{"id": 6, "label": true, "reason": "'Pitch them in the trash' involves literal physical movement to a location."}
+{"id": 398, "label": false, "reason": "'Dribbling the ball towards the basket' does not confirm the object (ball) reaches its destination."}
+{"id": 254, "label": false, "reason": "'Contaminated the food at the Halloween party' describes an action, not physical motion."}
+{"id": 293, "label": true, "reason": "'Hassling me down the boardwalk' implies causing physical motion down the boardwalk due to the action."}
+{"id": 100, "label": false, "reason": "'Marching the streets in protest' describes where marching occurs, not a caused movement to a different location."}
+{"id": 347, "label": true, "reason": "'Center itself into position' describes a literal motion to a specific location."}
+{"id": 399, "label": true, "reason": "'Drooled blood on my shirt' involves the literal movement of blood from one place onto the shirt."}
+{"id": 322, "label": false, "reason": "'Vibrates them into submission' is metaphorical and does not involve physical motion."}
+{"id": 297, "label": false, "reason": "'Tending crops in their fields' is an activity and does not involve physical motion of the crops."}
+{"id": 26, "label": false, "reason": "'Disappear people at will' is metaphorical and involves no physical motion."}
+{"id": 77, "label": false, "reason": "'Squat 210 pounds at the gym' is a physical action but does not describe caused motion of the weight."}
+{"id": 363, "label": false, "reason": "'Plead the fifth to both questions' is metaphorical and does not involve motion."}
+{"id": 278, "label": false, "reason": "'Cater it to my needs' is metaphorical and does not involve physical movement."}
+{"id": 215, "label": false, "reason": "'Abduct her at gunpoint' specifies a condition (gunpoint), not a location or movement."}
+{"id": 372, "label": false, "reason": "'Blasted his horn at me' is metaphorical and does not describe physical motion."}
+{"id": 95, "label": false, "reason": "'Sleep up to 22 hours in a day' refers to time duration, not motion."}
+{"id": 198, "label": false, "reason": "'Dot it across my face' involves placement, not a directional movement."}
+{"id": 209, "label": false, "reason": "'Captivated me from the start' is metaphorical, not literal motion."}
+```

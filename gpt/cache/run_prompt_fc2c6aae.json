@@ -1,0 +1,6 @@
+6.63e-05
+```jsonl
+{"id": 228, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "label": "true"}
+{"id": 320, "sentence": "Which means that if you can't vibrate air through your nasal cavity (because of a stopped up nose), all that's left is the \"b\" part of the sound.", "label": "false"}
+{"id": 469, "sentence": "\"Just so,\" he nods his agreement over the spirit of the quote, yet remains contentious of its usage, \"But this- what're the chances?\"", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000295125
+```jsonl
+{"id": 447, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a negative example because 'trickle' describes a slow movement of information, but it is used here metaphorically; the information itself is not being physically displaced in a literal sense.", "label": "false"}
+```

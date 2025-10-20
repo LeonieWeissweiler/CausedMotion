@@ -1,0 +1,5 @@
+0.00033209999999999994
+0.0006641999999999999
+```jsonl
+{"id": 50, "sentence": "Accepting that the races have genetic differences that incline them to different behavior .", "reason": "This is a negative example because 'incline' in this context refers to a tendency or predisposition towards behavior, which does not indicate physical movement to a location. There is no agent causing an object to move literally towards a destination.", "label": "false"}
+```

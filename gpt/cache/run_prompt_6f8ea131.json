@@ -1,0 +1,8 @@
+0.00038504999999999995
+```jsonl
+{"id": 104, "sentence": "In WWI , the French for example , had brightly colored uniforms and organized men in tight squares and marched them towards the enemy .", "reason": "This is a positive example because the act of marching causes the men to move towards the enemy.", "label": true}
+{"id": 206, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a negative example because 'near' does not specify a direction of movement; it suggests proximity but does not indicate a destination.", "label": false}
+{"id": 354, "sentence": "It will struggle itself to death.", "reason": "This is a negative example because 'to death' is a state, not a physical location or destination for something to move towards.", "label": false}
+{"id": 200, "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers.", "reason": "This is a negative example because 'in the hangar' describes the location of everything rather than a movement to a destination.", "label": false}
+{"id": 62, "sentence": "Now you 're politicizing it in much the same way.", "reason": "This is a negative example because 'in much the same way' is about manner and does not indicate a physical direction or movement.", "label": false}
+```

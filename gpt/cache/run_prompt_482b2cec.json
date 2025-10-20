@@ -1,0 +1,5 @@
+0.00416405
+0.0083281
+```json
+{"id": 473, "sentence": "and he just sat down and chugged it within a minute or two and then left .", "reason": "Although the sentence contains a subject, verb, direct object, and a prepositional phrase, the prepositional phrase 'within a minute or two' specifies a time frame rather than a spatial destination. Therefore, no literal movement of the object is caused.", "label": "false"}
+```

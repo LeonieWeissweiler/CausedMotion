@@ -1,0 +1,5 @@
+0.0041327
+0.0082654
+```
+{"id": "218", "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "This is a positive example because the verb 'abduct' is used to cause the direct object 'little kids' to move into the 'army', matching the literal caused-motion construction where the agent forces a change in location.", "label": "true"}
+```

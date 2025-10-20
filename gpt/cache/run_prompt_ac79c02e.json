@@ -1,0 +1,54 @@
+0.0227898
+0.0455796
+```
+{"id": 225, "label": "false", "reason": "The verb 'designate' assigns a location rather than causing physical movement of the direct object."}
+{"id": 421, "label": "false", "reason": "Factoring something into a decision is a metaphorical integration rather than a literal physical movement."}
+{"id": 484, "label": "true", "reason": "‘Nipped the fins off’ implies that the tiger barbs cause the fins to move (be removed) from the betta."}
+{"id": 491, "label": "true", "reason": "Expiring air from the lungs causes the air to be expelled (move out) from the lungs."}
+{"id": 451, "label": "true", "reason": "Flushing ‘it’ out to sea causes the water to move from one location to another (into the sea)."}
+{"id": 109, "label": "true", "reason": "Dangling ‘it’ into her mouth causes the item to be moved directionally into her mouth."}
+{"id": 294, "label": "false", "reason": "Mutating humans into creatures is a transformation, not a literal physical movement from one place to another."}
+{"id": 440, "label": "false", "reason": "‘Trickle them onto the market’ uses a term for gradual release, but the market isn’t a literal physical destination causing actual movement."}
+{"id": 121, "label": "true", "reason": "Using 'wail it off' implies forcing an object (it) to be removed from the tree branches, which is a physical displacement."}
+{"id": 265, "label": "false", "reason": "Hopping the back wall does not cause the wall itself to move; it means the speaker is moving relative to the wall."}
+{"id": 169, "label": "false", "reason": "‘Occurs’ in this context has no element of physical movement of the direct object."}
+{"id": 381, "label": "true", "reason": "Dribbling 'it' into the net causes the object (likely a ball) to move into a specified destination (the net)."}
+{"id": 34, "label": "false", "reason": "Grounding 'it' in reality is metaphorical and does not involve literal physical motion."}
+{"id": 268, "label": "false", "reason": "Blooming 'it' in water does not involve moving the object from one location to another in a literal, physical manner."}
+{"id": 30, "label": "true", "reason": "Budge me from that position involves an attempt to cause the person (direct object) to move from one location to another."}
+{"id": 400, "label": "false", "reason": "Spiraling the team towards dysfunction refers to a metaphorical change in state rather than actual physical movement."}
+{"id": 461, "label": "true", "reason": "Jettisoning 'them' out of an airlock clearly causes the direct object (the crew members or objects) to be moved out of the airlock."}
+{"id": 354, "label": "false", "reason": "Loaning money is a financial transaction and does not involve causing physical movement of the money from one location to a different one."}
+{"id": 382, "label": "true", "reason": "Dribbling piss on the bathroom floor causes the substance to move onto the floor in a physical manner."}
+{"id": 10, "label": "true", "reason": "Pitching 'them' over the walls causes the object to be thrown (move) over a physical barrier."}
+{"id": 173, "label": "false", "reason": "Branching the story refers to narrative divisions, which is an abstract use rather than a literal physical movement."}
+{"id": 342, "label": "false", "reason": "Auditioning 'them' in person does not involve causing physical movement of the direct object towards a destination."}
+{"id": 115, "label": "true", "reason": "Having someone wail a baseball at your back/leg implies throwing (causing movement of) the baseball toward you."}
+{"id": 363, "label": "false", "reason": "‘Blast them from a distance’ uses 'from a distance' to set the location of the action rather than expressing a destination towards which the object is moved."}
+{"id": 61, "label": "false", "reason": "Politicizing 'it' at every opportunity is metaphorical and does not describe a literal physical movement."}
+{"id": 231, "label": "true", "reason": "Stalling the plane onto the ground suggests causing the plane to lose lift and move down onto the ground."}
+{"id": 264, "label": "true", "reason": "Hopping the bike tire over a curb implies causing that tire to move over an obstacle from one place to another."}
+{"id": 224, "label": "false", "reason": "Remarking 'this' to a friend is a communicative act, not one that causes physical movement of the object."}
+{"id": 312, "label": "false", "reason": "Vibrating the E string on the guitar causes oscillation but not a directional movement from one location to another."}
+{"id": 356, "label": "false", "reason": "Disputing an item on your credit report is an abstract, non-physical action and does not involve literal movement."}
+{"id": 159, "label": "true", "reason": "Huddling oneself into a ball implies causing one's body (direct object) to move into a compact position."}
+{"id": 102, "label": "true", "reason": "Craning 'it' into place indicates the action of moving the object into a specific location."}
+{"id": 310, "label": "true", "reason": "Vibrating 'it' into place suggests that the vibration is used to cause the object to settle (move) into a designated position."}
+{"id": 372, "label": "false", "reason": "Burping smoke in class describes an action occurring in a location rather than causing the smoke to move to a different destination."}
+{"id": 344, "label": "true", "reason": "Struggling 'him' to the ground implies physically causing the person to be moved down to the ground."}
+{"id": 337, "label": "false", "reason": "Centering yourself through meditation is a metaphor for achieving composure and does not involve literal physical movement."}
+{"id": 365, "label": "false", "reason": "Blasting a hole through a wall creates an opening rather than causing the hole to move from one location to another."}
+{"id": 84, "label": "false", "reason": "Flushing 'it' within a day uses a time expression rather than specifying a physical destination for movement."}
+{"id": 281, "label": "false", "reason": "Hassling someone is about bothering or harassing and does not involve physically moving the direct object."}
+{"id": 243, "label": "false", "reason": "Contaminating everything in sight is about altering purity, not about causing physical movement of objects."}
+{"id": 65, "label": "false", "reason": "Garnishing wages is a financial deduction and does not involve physical displacement of the wages."}
+{"id": 64, "label": "false", "reason": "Sprouting them in paper towels refers to a growth process in a location rather than moving the object from one place to another."}
+{"id": 272, "label": "false", "reason": "Rusting itself into place describes a process of fixation rather than the physical movement of the object from one location to another."}
+{"id": 423, "label": "false", "reason": "Premising the question on an assumption is an abstract argumentative structure, not one involving physical movement."}
+{"id": 248, "label": "false", "reason": "Unleashing hell on someone is a hyperbolic, metaphorical expression and does not involve literal physical displacement."}
+{"id": 43, "label": "false", "reason": "Bubbling 'it' in the first place does not provide a literal destination for movement; it is more an idiomatic usage."}
+{"id": 417, "label": "false", "reason": "Squaring shoulders to a target is an idiomatic way to express alignment or posture, not moving the shoulders from one place to another."}
+{"id": 375, "label": "true", "reason": "Burping alcohol into your mouth causes the alcohol (direct object) to be propelled into the mouth."}
+{"id": 123, "label": "false", "reason": "Shuddering oneself into a frenzy uses 'into a frenzy' metaphorically to describe a change of state rather than a literal physical movement."}
+{"id": 29, "label": "false", "reason": "Pretending interest in something does not cause the direct object to move physically; it is a mental or performative act rather than a spatial one."}
+```

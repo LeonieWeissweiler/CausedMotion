@@ -1,0 +1,4 @@
+0.00032324999999999997
+```jsonl
+{"id": 390, "sentence": "She could witch us off the island .", "reason": "This is a positive example because the action of 'witching' is implied to cause the subjects ('us') to move off the island.", "label": "true"}
+```

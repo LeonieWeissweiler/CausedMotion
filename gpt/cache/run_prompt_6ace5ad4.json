@@ -1,0 +1,4 @@
+0.000296025
+```jsonl
+{"id": 214, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "This is a negative example because although 'abduct' suggests movement, the sentence describes a hypothetical scenario and does not indicate that the children are actually being caused to move anywhere; the direct object is not displaced in a literal sense.", "label": "false"}
+```

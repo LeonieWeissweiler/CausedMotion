@@ -1,0 +1,5 @@
+0.004712399999999999
+0.009424799999999999
+```json
+{"id": 458, "sentence": "Asriel blushes himself out of the room.", "reason": "This verb 'blush' typically indicates a change in appearance rather than a literal physical movement. Although the sentence contains the prepositional phrase 'out of the room', the use of 'blush' does not actually cause his body to move in a literal, physical sense.", "label": "false"}
+```

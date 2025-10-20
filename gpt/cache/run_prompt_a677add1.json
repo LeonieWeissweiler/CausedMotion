@@ -1,0 +1,4 @@
+0.000288825
+```jsonl
+{"id": 232, "sentence": "You can quite literally party yourself to death .", "reason": "This is a negative example because 'to death' describes a state rather than a physical location, indicating the subject is changing state rather than moving to a physical destination.", "label": false}
+```

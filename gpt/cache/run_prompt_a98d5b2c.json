@@ -1,0 +1,5 @@
+0.0028215
+0.005643
+```
+{"id": 100, "sentence": "He has prioritised it over other things.", "reason": "This is a negative example because 'prioritise' does not involve physically moving the direct object; it expresses ordering or ranking instead of causing literal motion.", "label": "false"}
+```

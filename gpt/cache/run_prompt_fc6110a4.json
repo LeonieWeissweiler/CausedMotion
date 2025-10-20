@@ -1,0 +1,4 @@
+0.00032947499999999997
+```jsonl
+{"id": 393, "sentence": "He dribbles piss on the bathroom floor .", "reason": "This is a negative example because while the piss may be moving, the bathroom floor is not a destination but rather the surface it lands on; thus, the direct object (piss) does not actually move in any physical direction.", "label": "false"}
+```

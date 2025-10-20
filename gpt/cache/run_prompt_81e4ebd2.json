@@ -1,0 +1,4 @@
+0.00029895
+```jsonl
+{"id": 108, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This is a negative example because 'fragmenting' DNA does not refer to physical motion towards a destination, but rather a process of breaking it down into smaller parts. There is no literal movement of the object (it) specified in the direction of the preposition (into pieces).", "label": false}
+```

@@ -1,0 +1,5 @@
+0.000334575
+0.00066915
+```jsonl
+{"id": 491, "sentence": "You will be able to continue to expire air from your lungs long after you took your last breath .", "reason": "This is a negative example because while air is being expelled, the use of 'expire' does not indicate a physical movement of the air from one location to another; it's more about the action of breathing and does not fit the definition of caused-motion construction.", "label": "false"}
+```

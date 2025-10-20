@@ -1,0 +1,10 @@
+0.004434100000000001
+0.008868200000000001
+```
+{
+  "id": 154,
+  "sentence": "He gasps and blushes a small smile on his face .",
+  "reason": "This sentence does not depict a literal physical movement where the agent causes an object to move from one location to another. The verb 'blush' here describes a facial expression rather than causing the 'smile' to physically move onto the face.",
+  "label": "false"
+}
+```

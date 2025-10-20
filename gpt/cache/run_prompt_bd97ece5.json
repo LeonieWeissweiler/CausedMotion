@@ -1,0 +1,5 @@
+0.00033539999999999997
+0.0006707999999999999
+```jsonl
+{"id": 304, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "This is a negative example because 'shock' in this context does not denote physical movement of the direct object 'I' towards the 'end'. Instead, it implies an emotional response rather than a literal motion.", "label": false}
+```

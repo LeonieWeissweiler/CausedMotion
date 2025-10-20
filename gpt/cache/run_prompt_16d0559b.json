@@ -1,0 +1,4 @@
+0.000334575
+```jsonl
+{"id": 90, "sentence": "I do n't flush them at home because my plumbing is awful .", "reason": "This is a negative example because flushing does not indicate any moving of the direct object 'they' in a specified direction; rather, it refers to a function of the plumbing, which is not a motion in space. The prepositional phrase 'at home' indicates location, not movement.", "label": "false"}
+```

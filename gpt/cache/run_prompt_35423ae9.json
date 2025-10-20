@@ -1,0 +1,13 @@
+0.00049515
+```jsonl
+{"id": 324, "sentence": "What happens when your phone vibrates itself off the stand ?", "reason": "This is a positive example because the phone vibrating causes it to move off the stand.", "label": "true"}
+{"id": 253, "sentence": "As a hypothetical , should we shut down operations of a hospital if they contaminate a known carcinogen into water supplies at levels a millions times below the level required to cause a health defect ?", "reason": "This is a negative example because 'contaminate' in this context refers to the introduction of a substance into water and does not imply actual physical movement of the carcinogen itself.", "label": "false"}
+{"id": 227, "sentence": "The resulting explosion would rain radioactive debris over a wide area .", "reason": "This is a positive example because the explosion causes the debris to fall and move over an area, indicating literal motion.", "label": "true"}
+{"id": 131, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because 'to death' indicates a state rather than a physical location, so no actual movement occurs.", "label": "false"}
+{"id": 120, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "This is a negative example because 'glowed' indicates a state of being and does not suggest any literal movement to a location.", "label": "false"}
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly .", "reason": "This is a negative example because 'stare into the eye' does not imply physical motion of the direct object towards the eye, it describes positioning.", "label": "false"}
+{"id": 342, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because 'immortalize in song' refers to the act of making someone memorable through song and does not suggest movement.", "label": "false"}
+{"id": 444, "sentence": "Just wire a plug onto it and if the lead is to short use an extension cord .", "reason": "This is a positive example because wiring a plug onto something implies physical placement, indicating movement of the plug onto the object.", "label": "true"}
+{"id": 436, "sentence": "Did you tether it to the ground ?", "reason": "This is a positive example because tethering implies physically securing something in place, which does involve movement of the object to the ground.", "label": "true"}
+{"id": 410, "sentence": "Yeah just Google mellow mushroom , they spiral their sauce on top too .", "reason": "This is a positive example because 'spiral the sauce' indicates that the sauce is being moved in a spiral motion onto the top.", "label": "true"}
+```

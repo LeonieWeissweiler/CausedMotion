@@ -1,0 +1,4 @@
+0.0003339
+```jsonl
+{"id": 270, "sentence": "Great shot , and also , if I may venture an opinion on such matters , one of the nicest backsides I have seen .", "reason": "This is a negative example because while the opinion is ventured, it does not involve a literal movement of the opinion; it is a figurative expression and does not imply physical motion towards 'matters'.", "label": "false"}
+```

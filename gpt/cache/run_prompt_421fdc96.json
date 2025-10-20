@@ -1,0 +1,5 @@
+0.00034215
+0.0006843
+```jsonl
+{"id": 439, "sentence": "Use one of these pumps to trickle water from the main tank into the flask - probably would be enough to turn it over slowly , and keep the water fresh .", "reason": "This is a negative example because while water is indeed trickling, the preposition 'from' indicates the starting point (the tank), not a movement towards a destination specified by 'into'. The action does not imply movement of the water into a definite location, but rather it denotes a source.", "label": false}
+```

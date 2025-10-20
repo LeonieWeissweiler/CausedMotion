@@ -1,0 +1,5 @@
+0.0033247500000000004
+0.006649500000000001
+```
+{"id": 344, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This is a positive example because the verb 'struggle' is used to cause the jogger (the direct object) to move to the ground, which fits the caused-motion construction.", "label": "true"}
+```

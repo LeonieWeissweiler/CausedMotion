@@ -1,0 +1,5 @@
+0.0032928500000000004
+0.006585700000000001
+```
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly .", "reason": "The verb 'stare' does not physically move the direct object; it simply describes directing one's gaze. The object 'them' is not being physically propelled or moved into the eye, making this a non-caused-motion construction.", "label": "false"}
+```

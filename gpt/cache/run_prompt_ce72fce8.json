@@ -1,0 +1,5 @@
+0.0059862000000000005
+0.011972400000000001
+```json
+{"id": "318", "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "In this sentence the vehicle is causing its own parts (itself) to move and ultimately disintegrate into fragments. Despite the figurative flair of the expression, it describes a literal physical motion where the vehicle vibrates until it breaks apart, fulfilling the requirements of the caused-motion construction.", "label": "true"}
+```

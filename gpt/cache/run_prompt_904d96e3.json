@@ -1,0 +1,4 @@
+0.000327
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a positive example because the act of blasting causes the object to move from orbit, indicating a direction of movement.", "label": "true"}
+```

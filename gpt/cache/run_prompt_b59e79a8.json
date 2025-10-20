@@ -1,0 +1,9 @@
+0.000415725
+0.00083145
+```jsonl
+{"id": 364, "sentence": "You have a massive heatsink that gets cooled with fans blasting air through it.", "reason": "This is a positive example because the fans are causing the air to move through the heatsink, resulting in a cooling effect.", "label": "true"}
+{"id": 385, "sentence": "Jamal Crawford dribbled the ball through the legs of Nando De Colo.", "reason": "This is a positive example because Jamal Crawford is causing the ball to move through the legs of Nando De Colo.", "label": "true"}
+{"id": 437, "sentence": "At the top of the wall was a thin pipe, which trickled water down the wall.", "reason": "This is a positive example because the pipe is causing the water to move down the wall.", "label": "true"}
+{"id": 293, "sentence": "What you should do is segment it into individual parts and a base weapon.", "reason": "This is a negative example because segmenting does not imply physical movement; it refers to dividing something into parts without the parts actually moving to a different location.", "label": "false"}
+{"id": 493, "sentence": "I think auto rifles were just overshadowing it at the time.", "reason": "This is a negative example because overshadowing does not involve physical movement of the direct object 'it'; it is more about a state of comparison.", "label": "false"}
+```

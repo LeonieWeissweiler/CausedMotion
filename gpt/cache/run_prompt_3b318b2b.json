@@ -1,0 +1,5 @@
+0.0054246500000000005
+0.010849300000000001
+```
+{"id": 419, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This sentence uses 'chipping it into tiny pieces' to describe breaking the tooth apart rather than causing the tooth to move along a spatial path to a new location. The transformation here involves fragmentation rather than literal motion, so it does not qualify as a caused-motion construction.", "label": "false"}
+```

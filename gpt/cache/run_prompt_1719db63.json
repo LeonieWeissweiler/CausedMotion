@@ -1,0 +1,8 @@
+0.000392025
+```jsonl
+{"id": 329, "sentence": "Playing the old maps no longer progresses you towards your goals.", "reason": "This is a negative example because 'progresses you' indicates a change in state towards goals rather than a movement in a physical direction. Goals are abstract and don't serve as a physical destination.", "label": "false"}
+{"id": 202, "sentence": "Worst case scenario, he absolutely needs to get rid of it, he can always jettison it from his ship while in Slipspace.", "reason": "This is a positive example because the act of jettisoning means to throw or discard something, thereby causing 'it' to move away from the ship.", "label": "true"}
+{"id": 255, "sentence": "He escalates that to extreme levels.", "reason": "This is a negative example because 'escalates that' does not indicate a physical movement of 'that' towards 'extreme levels', which is more of a change in intensity than a physical location.", "label": "false"}
+{"id": 335, "sentence": "My friend had hinted it to me.", "reason": "This is a negative example because 'hinted it' does not involve any physical movement of 'it' towards me; it's a communication act, not a physical action.", "label": "false"}
+{"id": 378, "sentence": "Our GF's ex has broken her bones and hospitalized her in the past.", "reason": "This is a positive example because 'hospitalized her' indicates that she was moved to a hospital, which is a physical action that conveys motion towards a specific location.", "label": "true"}
+```

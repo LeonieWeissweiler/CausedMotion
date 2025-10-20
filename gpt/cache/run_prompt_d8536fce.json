@@ -1,0 +1,23 @@
+0.00856955
+0.0171391
+```
+{"id": 95, "label": "false", "reason": "The verb 'bias' does not indicate causing motion – it indicates influencing opinions, not physically moving the object."}
+{"id": 30, "label": "false", "reason": "The verb 'joke' here does not describe causing literal motion; it is used in a colloquial sense."}
+{"id": 32, "label": "false", "reason": "Although 'situate' implies positioning, Corr is positioning himself, which is self-directed and not an instance of an agent causing someone else's motion."}
+{"id": 432, "label": "false", "reason": "The verb 'subdivide' refers to categorizing people rather than causing a literal movement of an object from one location to another."}
+{"id": 604, "label": "false", "reason": "The verb 'loot' denotes stealing items, not causing them to move spatially in response to an agent’s manipulation."}
+{"id": 89, "label": "false", "reason": "The verb 'pee' describes a bodily function and does not involve causing the object (pants) to move from one location to another."}
+{"id": 558, "label": "false", "reason": "The verbs used (e.g., 'died') in this context do not describe an agent causing the physical movement of the direct object."}
+{"id": 758, "label": "false", "reason": "Although 'canoe' indicates movement, here the subject is navigating a body of water; the direct object ('Sac') is not being moved by the agent in the caused-motion sense."}
+{"id": 692, "label": "false", "reason": "The verb 'retrofit' is about installing or modifying an object and does not involve causing a literal physical motion of the object."}
+{"id": 104, "label": "false", "reason": "The verb 'publicize' pertains to making something known rather than causing an object to move in space."}
+{"id": 754, "label": "false", "reason": "The verb 'sour' in 'soured me to the idea' does not involve physical movement caused by an agent."}
+{"id": 142, "label": "false", "reason": "Despite the appearance of movement in 'gallivanting', the hadrosaurs are moving themselves through space rather than causing an object to move per the caused-motion construction."}
+{"id": 228, "label": "false", "reason": "The verb 'morph' here is used in a transformative, metaphorical sense rather than indicating the physical displacement of an object."}
+{"id": 250, "label": "false", "reason": "The verb 'refrain' does not denote causing the object (yourself) to move; it is about abstaining from an action."}
+{"id": 281, "label": "true", "reason": "The sentence 'Beam it into space!' clearly describes an agent causing the object 'it' to move into a new location ('space'), fitting the caused-motion construction."}
+{"id": 759, "label": "false", "reason": "Although 'paddle' can suggest movement, in this context 'paddling kids in public schools' does not clearly indicate that an agent is causing the kids to move in a literal spatial manner."}
+{"id": 25, "label": "true", "reason": "The verb (intended as 'free') in 'fre a werewolf from his cage' indicates that the speaker causes the werewolf to move out of the cage, which fits the caused-motion construction."}
+{"id": 114, "label": "false", "reason": "The verb 'renown' (used as a verb) here does not imply causing movement; it merely attributes a status or characteristic."}
+{"id": 654, "label": "false", "reason": "The verb 'grumble' involves vocalizing and does not cause the direct object to move in a spatial manner."}
+```

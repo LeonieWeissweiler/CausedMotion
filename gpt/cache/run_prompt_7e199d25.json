@@ -1,0 +1,5 @@
+0.00032985
+0.0006597
+```jsonl
+{"id": 22, "sentence": "And the Chinese government disappears people in the middle of the night .", "reason": "This is a negative example because 'disappear' does not indicate literal motion; instead, it suggests a state of being missing rather than moving to a specific physical location, which is required for the caused-motion construction.", "label": false}
+```

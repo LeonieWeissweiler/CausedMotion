@@ -1,0 +1,54 @@
+0.0007875
+0.001575
+```jsonl
+{"id": 230, "sentence": "rain bullets towards enemy", "reason": "The verb 'rain' suggests that bullets are being caused to move towards the enemy, literally implying the motion of bullets.", "label": "true"}
+{"id": 362, "sentence": "weep blood onto floor", "reason": "The verb 'weep' suggests a literal movement of blood onto the floor, indicating caused motion.", "label": "true"}
+{"id": 237, "sentence": "reverted it to state", "reason": "The verb 'reverted' does not imply a literal motion of the object as it refers more to a change in status rather than movement.", "label": "false"}
+{"id": 353, "sentence": "audition them in person", "reason": "The verb 'audition' suggests an activity rather than causing an object to move to a location.", "label": "false"}
+{"id": 85, "sentence": "startled myself on occasions", "reason": "The verb 'startled' refers to emotional response rather than causing a literal motion of an object.", "label": "false"}
+{"id": 323, "sentence": "vibrating string on guitar", "reason": "The verb 'vibrating' describes a state rather than causing the string to move to a different location.", "label": "false"}
+{"id": 171, "sentence": "chug beer from bottle", "reason": "The verb 'chug' indicates the action of consuming, not a literal movement of the beer towards a certain place.", "label": "false"}
+{"id": 393, "sentence": "dribbles piss on floor", "reason": "The verb 'dribbles' indicates a literal motion of piss moving onto the floor, fitting the caused-motion construction.", "label": "true"}
+{"id": 153, "sentence": "blushed red at compliment", "reason": "The verb 'blushed' refers to a change in color due to emotional response rather than physical motion.", "label": "false"}
+{"id": 313, "sentence": "shocked everyone in room", "reason": "The verb 'shocked' does not indicate a physical movement of any object towards a location.", "label": "false"}
+{"id": 38, "sentence": "bewitch girl from office", "reason": "The verb 'bewitch' suggests influencing someone but does not describe a literal motion of the girl.", "label": "false"}
+{"id": 392, "sentence": "dribbled it into net", "reason": "The verb 'dribbled' indicates literal motion of an object (it) moving into a specified location (net), fitting the construction.", "label": "true"}
+{"id": 69, "sentence": "rot it over time", "reason": "The verb 'rot' refers to a gradual process rather than a caused physical motion.", "label": "false"}
+{"id": 106, "sentence": "stumble yourself into interaction", "reason": "The verb 'stumble' suggests an unintentional movement, but it does not conform to the caused-motion construction.", "label": "false"}
+{"id": 348, "sentence": "center yourself through meditation", "reason": "The verb 'center' implies a process rather than causing an object to move physically.", "label": "false"}
+{"id": 489, "sentence": "spiral it out of control", "reason": "The verb 'spiral' describes a motion but does not indicate a literal movement towards a specific location.", "label": "false"}
+{"id": 428, "sentence": "square shoulders to target", "reason": "The verb 'square' does not indicate a caused motion of the shoulders moving towards the target literally.", "label": "false"}
+{"id": 158, "sentence": "gossiping it to others", "reason": "The verb 'gossiping' does not imply any physical movement of an object to a specified location.", "label": "false"}
+{"id": 31, "sentence": "budge you off bike", "reason": "The verb 'budge' does describe a physical action causing movement off a bike, thus it fits the construction.", "label": "true"}
+{"id": 244, "sentence": "club you over head", "reason": "The verb 'club' suggests a physical action that results in a movement towards a specified location (over head).", "label": "true"}
+{"id": 8, "sentence": "pitches inning in game", "reason": "The verb 'pitches' relates to an action within the game but does not denote a literal caused motion.", "label": "false"}
+{"id": 267, "sentence": "poops balls onto bed", "reason": "The verb 'poops' indicates the literal motion of balls being deposited onto the bed, fitting the construction.", "label": "true"}
+{"id": 485, "sentence": "blast them out of sky", "reason": "The verb 'blast' implies a physical action causing them to move out of the sky, fitting the caused-motion construction.", "label": "true"}
+{"id": 233, "sentence": "remarked this to friend", "reason": "The verb 'remarked' indicates speech/action but does not involve motion of an object.", "label": "false"}
+{"id": 261, "sentence": "boxing him in face", "reason": "The verb 'boxing' suggests a physical action but does not denote a literal caused motion to a location.", "label": "false"}
+{"id": 401, "sentence": "drooling himself into dehydration", "reason": "The verb 'drooling' does not suggest a literal movement of an object but rather a state.", "label": "false"}
+{"id": 291, "sentence": "hassle him off ball", "reason": "The verb 'hassle' implies an action but does not indicate a caused motion of an object to a location.", "label": "false"}
+{"id": 198, "sentence": "dot it across face", "reason": "The verb 'dot' suggests a literal movement of something being applied across a face, fitting the construction.", "label": "true"}
+{"id": 132, "sentence": "shudders herself into frenzy", "reason": "The verb 'shudders' does not imply a physical movement of an object to a specified location.", "label": "false"}
+{"id": 324, "sentence": "vibrates itself off stand", "reason": "The verb 'vibrates' indicates an action but does not show a specific motion to a new location.", "label": "false"}
+{"id": 322, "sentence": "vibrates them into submission", "reason": "The verb 'vibrates' suggests action but not a literal movement to another location.", "label": "false"}
+{"id": 2, "sentence": "staring you in face", "reason": "The verb 'staring' does not denote an action causing physical movement of an object.", "label": "false"}
+{"id": 18, "sentence": "wander Chicago over weekend", "reason": "The verb 'wander' suggests a non-specific movement without causing an object to move towards a location.", "label": "false"}
+{"id": 488, "sentence": "drool beer out of mouth", "reason": "The verb 'drool' indicates the literal motion of beer out of the mouth, constituting the construction.", "label": "true"}
+{"id": 263, "sentence": "box him to death", "reason": "The verb 'box' indicates a physical action leading to a specific direction (to death), implying caused motion.", "label": "true"}
+{"id": 76, "sentence": "squat you over head", "reason": "The verb 'squat' suggests a physical action that leads to a directed motion over head, fitting the construction.", "label": "true"}
+{"id": 253, "sentence": "contaminate carcinogen into supplies", "reason": "The verb 'contaminate' implies an action of causing the carcinogen to enter supplies, fitting the construction.", "label": "true"}
+{"id": 314, "sentence": "shocking him onto ground", "reason": "The verb 'shocking' suggests a physical action that results in a directed movement (to ground), fitting the construction.", "label": "true"}
+{"id": 351, "sentence": "ordain women to priesthood", "reason": "The verb 'ordain' implies a status change rather than a physical motion of an object.", "label": "false"}
+{"id": 471, "sentence": "blushes himself out of room", "reason": "The verb 'blushes' does not denote a physical motion but rather an emotional response.", "label": "false"}
+{"id": 143, "sentence": "stomped it to death", "reason": "The verb 'stomped' indicates a physical act of causing an object (it) to be moved to a specified result (to death), thus it fits the construction.", "label": "true"}
+{"id": 449, "sentence": "trickled water over them", "reason": "The verb 'trickled' suggests a literal motion of water spreading over them.", "label": "true"}
+{"id": 66, "sentence": "rots country from inside", "reason": "The verb 'rots' implies a gradual change rather than a caused literal motion to a location.", "label": "false"}
+{"id": 179, "sentence": "prejudice jurors in case", "reason": "The verb 'prejudice' indicates an influence rather than a physical motion of the object towards a location.", "label": "false"}
+{"id": 133, "sentence": "shuddered self off toilet", "reason": "The verb 'shuddered' does not suggest a literal directional motion of an object.", "label": "false"}
+{"id": 144, "sentence": "Stomp it down drain", "reason": "The verb 'Stomp' indicates a physical act causing 'it' to move to a specified location (down drain), thus fitting the construction.", "label": "true"}
+{"id": 406, "sentence": "drooled blood down chin", "reason": "The verb 'drooled' indicates a literal motion of blood moving down the chin, fitting the construction.", "label": "true"}
+{"id": 280, "sentence": "rust it from inside", "reason": "The verb 'rust' implies a change rather than a caused literal motion to a location.", "label": "false"}
+{"id": 269, "sentence": "recycle it into something", "reason": "The verb 'recycle' implies transformation rather than a physical movement of the object towards a location.", "label": "false"}
+{"id": 466, "sentence": "legislated them out of existence", "reason": "The verb 'legislated' does not imply a caused motion of any object to an actual physical location.", "label": "false"}
+```

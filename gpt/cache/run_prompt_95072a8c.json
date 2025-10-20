@@ -1,0 +1,4 @@
+0.00032947499999999997
+```jsonl
+{"id": 122, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because although the verb 'repost' suggests transferring or sharing something, the prepositional phrase 'in the trade thread' indicates a location where the posting occurs rather than a movement direction for the direct object 'this'.", "label": "false"}
+```

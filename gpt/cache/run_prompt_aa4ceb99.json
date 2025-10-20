@@ -1,0 +1,4 @@
+0.000331425
+```jsonl
+{"id": 40, "sentence": "Coupling this to the fact gloved boxers can hit harder due to the padding ...", "reason": "This is a negative example because 'coupling' refers to linking or associating ideas or facts rather than causing a physical movement of the direct object 'this' to the prepositional object 'fact'.", "label": false}
+```

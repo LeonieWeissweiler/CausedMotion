@@ -1,0 +1,5 @@
+0.00318175
+0.0063635
+```
+{"id": 376, "sentence": "i m going to need someone watching with me at all times or christine 's going to corner me and start burping me to death .", "reason": "This is a negative example because although 'burp' is being used as a causative verb, the phrase 'to death' is metaphorical and describes a state rather than a literal movement destination.", "label": "false"}
+```

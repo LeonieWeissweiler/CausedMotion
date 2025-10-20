@@ -1,0 +1,9 @@
+0.000437175
+0.00087435
+```jsonl
+{"id": 465, "sentence": "They will hassle you out of bed .", "reason": "This is a positive example because the act of hassling causes the person (you) to move out of bed, indicating a physical motion.", "label": "true"}
+{"id": 317, "sentence": "The only way you can progress the ball down the field in Rugby is if you pass it backwards and run it down the field , or if you dropkick it forward .", "reason": "This is a positive example because the action of progressing the ball implies moving the ball down the field, causing the ball to physically move.", "label": "true"}
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a positive example because wandering involves the act of physically moving through the streets, which indicates a caused motion.", "label": "true"}
+{"id": 448, "sentence": "It seems that a lot of people who pull this SJW shit and especially the kind of shit that Wu pulls are cases of developmentally disabled people who would n't have been trusted unsupervised with a spoon thirty years ago but who have politicized themselves out of the homes they ought to be kept in .", "reason": "This is a positive example because politicizing themselves results in a movement out of their homes, indicating caused motion.", "label": "true"}
+{"id": 20, "sentence": "This has now embarked me on a journey to cover my arm in jewelry .", "reason": "This is a negative example because 'embarked on a journey' does not indicate a direct motion of the person but rather a figurative action regarding the journey itself.", "label": "false"}
+```

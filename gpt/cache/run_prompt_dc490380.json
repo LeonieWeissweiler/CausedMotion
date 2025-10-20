@@ -1,0 +1,4 @@
+0.00030142499999999997
+```jsonl
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because although the idea was pitched, it does not indicate any literal motion of the idea in the direction specified. The prepositional phrase 'on Shark Tank' does not imply movement towards or from a physical location, and 'laughed off the stage' refers to a reaction rather than a physical relocation of the idea.", "label": false}
+```

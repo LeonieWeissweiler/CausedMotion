@@ -1,0 +1,5 @@
+0.00032805000000000003
+0.0006561000000000001
+```jsonl
+{"id": 465, "sentence": "They will hassle you out of bed .", "reason": "This is a negative example because while you may be moved out of bed, the verb 'hassle' refers to harassing or annoying rather than causing physical movement in a direction to or from a specific place.", "label": "false"}
+```

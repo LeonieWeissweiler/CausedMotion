@@ -1,0 +1,5 @@
+0.00032835
+0.0006567
+```jsonl
+{"id": 271, "sentence": "Moisture in an A / C system will rust it from the inside out .", "reason": "This is a negative example because rusting implies a change of state rather than a physical movement to a location, so 'it' is not moving from any physical position.", "label": "false"}
+```

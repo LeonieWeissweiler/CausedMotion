@@ -1,0 +1,54 @@
+0.00042922500000000004
+```csv
+id,label,reason
+313,False,There's no literal motion of an object caused by an agent; the action is metaphorical.
+41,False,The motion involved is metaphorical; "chatted" does not cause literal movement.
+86,False,"Look for" is a mental action, not a physical movement being caused.
+346,False,"Center yourself" is a metaphorical usage, not a caused-motion construction.
+516,True,"Hover them into place" indicates an agent (you) causing an object (them) to move to a location specified by the prepositional phrase.
+110,False,The blame doesn't involve a literal motion; it's metaphorical.
+179,False,The actions described do not cause literal movement; they involve speaking and describing.
+294,False,Referring to a poor referee does not imply any literal motion of an object.
+21,False,There is no physical object being caused to move; it's about appealing.
+68,False,This refers to the deterioration of teeth, not the literal movement of an object.
+267,False,"Barfs and poops the balls" doesn't represent a direct cause of motion as per the defined criteria; it involves biological functions.
+356,False,"Struggled" does not imply a literal caused motion of an object to a new location.
+113,False,"Crane his neck" doesn't involve moving an object in space; it's a bodily action.
+426,False,"Squares the ball into the box" doesn't involve an agent causing motion in a meaningful way as per caused-motion construction context.
+408,False,This involves marketing concepts, not causing the movement of a literal object.
+269,False,"Recycle it into something useful" does not describe an agent causing an object to move in a specific direction literally.
+44,False,This describes a process rather than a caused motion construction involving an object.
+379,False,Referring to being tricked into a hospital does not describe a literal caused motion.
+167,False,"Huddled myself into a ball" is metaphorical; no physical object is being moved.
+476,False,"Called me weak" does not involve a literal action of motion.
+421,False,This describes a non-physical action of pointing rather than physically moving something.
+192,False,"Crumbling a brick" indicates a breakdown but not a caused-motion involving an agent.
+227,False,"Rain radioactive debris" describes a phenomenon, not a literal action caused by an agent.
+528,False,"Trail me on a bike" indicates pursuit rather than the caused transfer of a literal object.
+450,False,"Trickle water from the main tank" does not imply forcing a movement of an object to a location.
+146,True,"Stomped his foot through the guy's face" implies an agent (he) causing a literal motion (foot) impacting an object (face).
+92,False,"Flushing the toilet" involves operation but no direct caused motion of an object.
+214,False,"Wear to abduct" does not involve the realization of a caused motion.
+371,True,"Blast them into oblivion" indicates an intention by an agent to cause an object to move violently and literally.
+354,False,"Struggle itself to death" does not involve an agent causing physical motion of an object.
+387,False,"Corner me" is a metaphorical usage; it doesn't involve a tangible motion of an object.
+266,False,"Poop yourself to death" is a bodily function with no agent causing a direct motion.
+502,False,"Giggled myself to tears" is a metaphorical expression, not literal motion.
+120,False,This describes a state rather than caused literal motion of an object.
+233,False,This is a mere statement without causing physical motion of an object.
+293,False,"Hassling me down" describes a situation rather than a caused motion of a literal object.
+79,True,"Squat them into oblivion" indicates an agent causing a motion of a subject in a specific direction.
+376,True,"Blasted a hole" involves a direct cause of motion resulting in the hole.
+541,False,"Cream over" involves a figurative usage with no caused motion.
+530,False,"Trailing me" involves following rather than causing an object to move.
+131,False,"Shudders itself to death" indicates a figurative context instead of direct motion caused by an agent.
+422,True,"Chips it onto the green" implies the agent is causing the ball to move in a literal direction.
+292,False,"Hassling" does not describe the caused movement of a physical object.
+506,False,"Giggled myself out of breath" is a figurative expression, not literal movement.
+147,False,"Stomping teams" involves verb action but doesn’t involve a distinct caused-motion structure.
+45,False,"Bubble it" does not imply a physical motion of an object in space; it is a process.
+332,False,"Need to station" does not involve the movement of an object by an agent in a directional manner.
+400,False,"Finished seeing" involves perception, not the causing of a physical motion.
+380,False,"Hospitalized themselves" describes a situation, not causing a transfer of motion from one place to another.
+410,False,"Spiral their sauce" refers to a cooking method, not involving an agent causing something to move to a new location.
+```

@@ -1,0 +1,4 @@
+0.000294675
+```jsonl
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly .", "reason": "This is a negative example because staring does not cause a physical movement of the direct object 'them' towards the destination 'the eye'. The action described does not involve literal movement in that direction, but rather a gaze.", "label": "false"}
+```

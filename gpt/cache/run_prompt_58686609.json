@@ -1,0 +1,5 @@
+0.0036718000000000002
+0.0073436000000000005
+```
+{"id": 67, "sentence": "I rot my brain on the internet and snack on salty , fatty foods until I 'm engorged with filth and crawl onto my sheet - less bed and slumber until the crack of noon .", "reason": "This is not a caused-motion construction because the verb 'rot' does not induce any literal movement of the direct object 'brain' into the 'internet'. Instead, it denotes a state of decay, and the phrase 'on the internet' indicates a location rather than a destination for movement.", "label": "false"}
+```

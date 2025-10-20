@@ -1,0 +1,5 @@
+0.0003285
+0.000657
+```jsonl
+{"id": 345, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because the 'way' is not moving; rather, it describes the speaker's experience and struggle, which is not a physical motion towards a destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.005027
+0.010054
+```json
+{"id": 259, "sentence": "I would poop my pants over this ..", "reason": "Even though the sentence includes an agent, a verb, a direct object, and a prepositional phrase, the phrase 'poop my pants' is an idiomatic expression indicating a bodily function rather than causing the pants to move from one location to another. The prepositional phrase 'over this' does not indicate a literal spatial movement of the direct object.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00505285
+0.0101057
+```
+{"id": 123, "sentence": "This time I just march at him and wail him in the face .", "reason": "While the sentence contains the verb 'wail' with a direct object and a prepositional phrase, the action does not cause the object 'him' to physically move from one location to another. Instead, 'wail him in the face' conveys directing a sound or verbal action towards him rather than moving him, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

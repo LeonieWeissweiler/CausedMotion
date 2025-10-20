@@ -1,0 +1,4 @@
+0.000339975
+```jsonl
+{"id": 419, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because 'chipping it' refers to the state or method of breaking without indicating that the tooth is moving into the pieces or that the pieces themselves are being caused to move to a specific location. The action of chipping does not involve the direct object 'it' (the tooth) moving itself into the 'pieces' as a physical destination.", "label": "false"}
+```

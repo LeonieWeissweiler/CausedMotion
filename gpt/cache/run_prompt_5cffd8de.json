@@ -1,0 +1,4 @@
+0.00029489999999999996
+```jsonl
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "This is a negative example because the sentence speculates about a malfunction causing her to be jettisoned, but it's a hypothetical situation and doesn't depict actual motion caused by an action.", "label": "false"}
+```

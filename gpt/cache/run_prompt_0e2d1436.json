@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 287, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because 'recollect' refers to retrieving or remembering memories, which is not a physical movement to a location; 'from your past' indicates the source of the memories rather than a destination of movement.", "label": false}
+```

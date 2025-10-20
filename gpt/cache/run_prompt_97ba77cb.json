@@ -1,0 +1,4 @@
+0.00033472499999999996
+```jsonl
+{"id": 359, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because while the tears are associated with the act of weeping, they are not moving to a physical location specified by the prepositional phrase 'at the end'. The tears are a result of the weeping, but do not convey a literal motion in the context.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0054197
+0.0108394
+```json
+{"id": 363, "sentence": "Use the laser rifle to blast them from a distance.", "reason": "The sentence describes using a laser rifle to attack 'them' from a remote position. The prepositional phrase 'from a distance' indicates where the action is performed, not a destination toward which the direct object is moved. This does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.00041797499999999995
+```csv
+id,label,reason
+401,False,The sentence describes a cat's ability, but there is no explicit motion of an object caused by an agent.
+523,False,The sentence describes a behavior (gulping), but there is no indication that something is causing an object to move.
+488,False,The sentence is metaphorical; it does not describe a literal motion but rather a suggested action.
+170,False,The sentence describes a personal ability without causing an object to move.
+74,False,The sentence refers to garnishing wages but does not describe a physical movement of an object.
+207,False,The sentence describes a hypothetical scenario without showing the causing of literal motion.
+106,False,There is no indication of causing an object to move; it describes finding comfort.
+4,False,The phrase is metaphorical and does not describe literal motion or causing movement.
+140,False,The sentence describes a personal action without causing a motion to an object.
+19,False,This sentence is a statement about a technical issue and does not involve the movement of an object.
+88,False,The act of flushing does not involve motion caused by an agent to an object as per the criteria.
+347,False,The sentence describes a process without any indication of an agent causing an object to move.
+280,False,Moisture causes rust in a passive sense, not through a distinct agent actively moving an object.
+368,False,The sentence is about predestination and does not refer to causing motion in a literal sense.
+268,False,The sentence does not describe an agent causatively moving an object; it is a personal action.
+164,True,The phrase indicates that the agents caused the individuals to huddle and lay down, leading to a literal motion.
+90,False,It states a personal decision about plumbing and does not describe a caused motion.
+213,True,The sentence describes the abduction of a person and the act of taking her which involves causing her movement.
+438,False,The sentence is about sleepwalking, which is not a direct causing of motion by someone else.
+513,False,The action of hovering a mouse does not imply a literal caused motion of an object.
+496,True,"The sentence states that tiger barbs (active agents) will nip (cause motion) towards them (the object)."
+425,False,The sentence discusses cataloging thoughts without involving literal movement of an object.
+394,True,"Dribbling the ball involves causing it to move in a specified manner, meeting the caused motion criteria."
+300,False,The sentence describes calibration of an image, not the literal motion of an object.
+445,True,"The act of trickling water into someone’s mouth clearly shows an agent causing an object to move towards the mouth."
+246,False,This sentence describes an event in the past without indicating literal motion caused by an agent.
+244,False,The phrase does not describe a situation where an agent causes an object to move.
+11,False,"The phrase refers to a state of being caused by an emotion, not a literal motion of an object."
+403,True,"The act of choking and drooling onto the keyboard describes a cause of motion where the drink is moved."
+318,False,The phrase describes a passive motion of vibration rather than an agent causing an object to move.
+482,True,"The vibration causing the old phone to move off the table indicates the action of an agent causing motion."
+13,True,"The act of pitching something off a cliff represents an agent forcing an object to move downwards."
+334,False,"This sentence does not indicate an agent causing an object to move; it is about personal intention."
+451,False,This describes a market behavior but does not involve motion caused by an agent to an object.
+519,False,Hovering an object does not indicate a movement caused by an agent in a directional manner.
+199,True,"Jettisoning the tree into space suggests an agent causing a clear motion of the object."
+345,False,This sentence poses a question about centering rather than indicating a moving object.
+454,False,"The phrase advises someone to stay away but does not involve the motion of an object."
+53,False,The sentence describes foraging which does not imply causing a distinct object to move actively.
+156,False,"Leaping oneself off a cliff describes a self-movement scenario, without agency involved."
+69,False,The sentence explains a process of decay and not literal motion caused by an agent.
+537,False,This describes assistance in a process rather than an agent causing an object to move in a literal sense.
+190,True,"Heating and crumbling onto tobacco implies an agent acting to move the hash onto another object."
+278,False,The act described does not indicate causing something to move in a literal sense.
+342,False,The idea of immortalizing refers to a concept, not to a physical action or caused motion.
+162,False,Both actions described involve instruction and disapproval, not causing literal movement.
+307,False,The sentence discusses replication without indicating a direct agent causing an object to move.
+26,False,This does not describe a literal motion caused by an agent; it is vague about actions.
+175,True,"Chugging down a substance implies the act of causing that substance to move into another's throat."
+141,True,"Stomping suggests an agent actively causing objects in the path to be displaced." 
+```

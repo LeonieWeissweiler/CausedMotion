@@ -1,0 +1,55 @@
+0.02032965
+0.0406593
+```
+{"id": 646, "label": "false", "justification": "The verb 'contend' expresses an opinion rather than causing any physical movement in its object, so it is not a caused‐motion construction."}
+{"id": 1167, "label": "false", "justification": "The verbs 'twinkle' and 'smile' do not induce a literal physical motion of the object; they are more about expression than movement."}
+{"id": 1513, "label": "false", "justification": "The verb 'appall' denotes causing shock or dismay, not causing the direct object to physically move."}
+{"id": 1000, "label": "false", "justification": "The verb 'roil' is used here in a metaphorical/political sense, not to cause a literal physical motion."}
+{"id": 281, "label": "true", "justification": "In 'grapple him off the side,' the speaker’s action is intended to physically move 'him' (the direct object) in the direction indicated by 'off the side'."}
+{"id": 1429, "label": "false", "justification": "Although 'neighbour' indicates spatial proximity, it does not imply that the subject is causing the object to move."}
+{"id": 542, "label": "false", "justification": "The action 'barbeque' refers to cooking rather than inducing any literal physical motion of the object."}
+{"id": 3640, "label": "false", "justification": "The verb 'sponser' means to support or finance, not to cause a physical movement."}
+{"id": 2072, "label": "false", "justification": "The verb 'affiliate' indicates forming an association rather than causing literal physical motion."}
+{"id": 873, "label": "false", "justification": "The action of 'stashing' money is about hiding or storing, not moving an object along a path."}
+{"id": 2202, "label": "false", "justification": "The verb 'remunerate' refers to compensating reserves, which does not involve causing any physical motion."}
+{"id": 300, "label": "false", "justification": "Here, 'vlog' refers to recording a video and uploading it onto YouTube; it does not entail causing its direct object to move physically."}
+{"id": 409, "label": "false", "justification": "The use of 'jogged' with 'memory' is metaphorical—it triggers a recollection rather than moving something in space."}
+{"id": 2306, "label": "false", "justification": "The phrase 'despair stun' is a gaming term and doesn’t involve causing literal physical movement of the object."}
+{"id": 2544, "label": "false", "justification": "While 'pull it' appears, the focus is on preventing damage ('mar') rather than moving the object in the direction specified by the prepositional phrase."}
+{"id": 1877, "label": "false", "justification": "The verb 'subdivide' means to split or separate internally and does not indicate causing a physical movement along a directional path."}
+{"id": 38, "label": "false", "justification": "The verb 'resonate' is used in an emotional or metaphorical sense rather than indicating any physical movement."}
+{"id": 297, "label": "false", "justification": "Although there's a prepositional phrase ('at the Dakar'), 'vlog' here refers to recording an adventure, not physically moving an object."}
+{"id": 3079, "label": "false", "justification": "The verb 'duel' is about engaging in a contest; it does not cause the direct object to move as specified by 'at that point'."}
+{"id": 3583, "label": "true", "justification": "The verb 'puke' causes the bodily substance ('blood') to be expelled from the mouth; this is a literal physical expulsion following the indicated direction."}
+{"id": 1872, "label": "false", "justification": "The verb 'subdivide' refers to dividing up, which does not involve causing physical movement along a spatial direction."}
+{"id": 1228, "label": "false", "justification": "The verb 'transition' is used metaphorically to mean change, not to cause a literal physical movement of the object through space."}
+{"id": 2643, "label": "false", "justification": "The verb 'succumb' means to yield or give in, not to cause the object to move physically in any direction."}
+{"id": 3751, "label": "false", "justification": "The verb 'liquefy' refers to changing the state of matter and does not imply causing an object to move along a spatial path."}
+{"id": 536, "label": "false", "justification": "Although 'drift' can indicate movement, in 'drift it from time to time' the phrase 'from time to time' serves as a temporal marker, not indicating spatial direction."}
+{"id": 1621, "label": "false", "justification": "The verb 'inflict' relates to causing harm or damage rather than causing literal physical movement of an object."}
+{"id": 1087, "label": "false", "justification": "The verb 'foil' here means to thwart an assault and does not involve directing the movement of the direct object."}
+{"id": 977, "label": "false", "justification": "The verb 'morph' involves transformation in form, not causing the object to move physically in a directional sense."}
+{"id": 1286, "label": "false", "justification": "The verb 'slate' means to criticize or condemn; despite the prepositional phrase 'in our match thread,' no physical motion is involved."}
+{"id": 2933, "label": "false", "justification": "The verb 'compartmentalize' refers to organizing mentally rather than causing the direct object to move in space."}
+{"id": 2743, "label": "false", "justification": "The verb 'patronize' expresses an attitude and does not entail causing the direct object to physically move."}
+{"id": 836, "label": "false", "justification": "The verb 'bathe' here means to wash, and although it is a physical action, the prepositional phrase is temporal ('over the weekend'), not indicating a spatial, directional movement of the object."}
+{"id": 1068, "label": "false", "justification": "The context and verb ('sin' as used in a lyrical/figurative way) do not indicate any literal physical movement of the direct object."}
+{"id": 1295, "label": "false", "justification": "The verb 'slate' in this sentence is used idiomatically (to criticize) and the phrase 'off the bat' is also idiomatic, not indicating literal movement."}
+{"id": 2141, "label": "false", "justification": "The verb 'unsettle' relates to causing emotional disturbance and is not about causing physical movement."}
+{"id": 2315, "label": "false", "justification": "The verb 'furnish' refers to providing or equipping and does not involve causing a physical motion of its object."}
+{"id": 3869, "label": "false", "justification": "Although 'flatten' describes a physical action, it is used here in a static sense ('on the ground') rather than indicating moving the object along a path."}
+{"id": 2692, "label": "false", "justification": "The verb 'proliferate' means to spread widely but does so in a non-directional, diffuse manner and does not conform to the caused‐motion construction."}
+{"id": 1717, "label": "false", "justification": "The phrase 'weaving your way through crowds' describes self-movement rather than causing an external object to move along a directional path."}
+{"id": 335, "label": "false", "justification": "The verb 'glaze' here means to apply a coating rather than to cause the object to move in the direction indicated by 'over'."}
+{"id": 2536, "label": "false", "justification": "Even though the sentence is disturbing, 'raped' does not follow the caused‐motion pattern and 'from ages 8 until 12' is temporal, not directional."}
+{"id": 162, "label": "false", "justification": "The verb 'categorize' pertains to classification and does not cause any physical movement of the direct object."}
+{"id": 2435, "label": "false", "justification": "The use of 'side' in this context (as in 'siding skin over the head') does not indicate causing motion; it is describing a method or state."}
+{"id": 2371, "label": "false", "justification": "The verb 'trap' is about capturing or confining rather than causing the object to move along a specific directional path."}
+{"id": 1008, "label": "false", "justification": "The verb 'concur' means to agree, and 'to you' is not indicating a physical directional movement of the object."}
+{"id": 2333, "label": "false", "justification": "The verb 'titillate' refers to arousing interest or excitement, not to inducing a literal physical motion."}
+{"id": 491, "label": "false", "justification": "The verb 'inscribe' means to write or engrave, which does not involve causing the object to move through space."}
+{"id": 1653, "label": "false", "justification": "The verb 'scavenge' involves collecting or retrieving, not causing the direct object to move in a specific spatial direction."}
+{"id": 963, "label": "false", "justification": "The verb 'refrigerate' pertains to cooling, and the prepositional phrase 'over night' indicates duration rather than spatial direction."}
+{"id": 3530, "label": "false", "justification": "The verb 'decompose' in this context means to break down conceptually (problems) rather than physically moving anything."
+}
+```

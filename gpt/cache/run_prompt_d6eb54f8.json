@@ -1,0 +1,4 @@
+0.00030142499999999997
+```jsonl
+{"id": 79, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a negative example because 'squatting them into oblivion' is metaphorical; it suggests a state of being rather than a literal physical motion of moving 'they' to a physical location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "This is a negative example because while money is being transferred, it is not moving to a physical location specified by the prepositional phrase; 'out of your account' refers to the source account rather than a destination.", "label": "false"}
+```

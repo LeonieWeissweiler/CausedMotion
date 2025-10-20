@@ -1,0 +1,4 @@
+0.00033157499999999997
+```jsonl
+{"id": 427, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself, the direct object 'himself' does not actually move in any physical direction, as 'in front of me' does not indicate a literal motion towards a location.", "label": false}
+```

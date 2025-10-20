@@ -1,0 +1,5 @@
+0.00033217499999999993
+0.0006643499999999999
+```jsonl
+{"id": 351, "sentence": "All his wounds were cauterized before they could weep blood onto the floor.", "reason": "This is a negative example because while blood is mentioned to move onto the floor, the action of 'weeping' is more about a state or process rather than a literal movement; thus, it does not fit the caused-motion construction.", "label": false}
+```

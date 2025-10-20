@@ -1,0 +1,4 @@
+0.000329325
+```jsonl
+{"id": 501, "sentence": "Sharpen the handle , serrate the bowl on the edges .", "reason": "This is a negative example because 'serrate' describes the action of making notches or grooves on the bowl's edges, which is a change of state rather than a movement of the bowl itself.", "label": "false"}
+```

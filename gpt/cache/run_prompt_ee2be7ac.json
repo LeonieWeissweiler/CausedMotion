@@ -1,0 +1,54 @@
+0.020946200000000005
+0.04189240000000001
+```
+{"id": 3451, "label": "false", "explanation": "The verb 'meow' in this sentence does not indicate causing any literal physical movement of the direct object."}
+{"id": 3981, "label": "false", "explanation": "The verb 'crossbreed' does not involve causing an object to move in a literal spatial sense."}
+{"id": 146, "label": "false", "explanation": "The verb 'acquiesce' expresses acceptance rather than causing the object (point) to move."}
+{"id": 3950, "label": "false", "explanation": "Using 'con' here does not imply that the agent is moving the direct object anywhere; it’s metaphorical manipulation."}
+{"id": 1827, "label": "false", "explanation": "The verb 'stunt' is about impeding growth rather than causing any literal motion of the object."}
+{"id": 40, "label": "false", "explanation": "The verb 'resonate' with a building into destruction is metaphorical and does not cause literal movement."}
+{"id": 94, "label": "false", "explanation": "The verb 'quash' is used to mean suppress or squash an argument, not to cause a physical motion."}
+{"id": 261, "label": "false", "explanation": "The verb 'elapse' here relates to the passage of time rather than causing a physical movement."}
+{"id": 1752, "label": "false", "explanation": "The verb 'crop' in this context means to trim or cut, not to physically move the direct object from one location to another."}
+{"id": 3124, "label": "false", "explanation": "The verb 'deregulate' does not denote a literal physical movement of the direct object under the sun."}
+{"id": 2776, "label": "false", "explanation": "The verb 'gloat' does not indicate causing the object to move; it describes an emotional state."}
+{"id": 2402, "label": "false", "explanation": "The verb 'serialize' is about formatting data rather than causing a literal physical movement."}
+{"id": 3561, "label": "false", "explanation": "Although 'shunt' often implies moving something, here it appears to be used metaphorically as moving items through a system rather than literal physical displacement."}
+{"id": 429, "label": "false", "explanation": "The verb 'blood' is used figuratively here and does not imply literal movement of the direct object."}
+{"id": 266, "label": "false", "explanation": "The verb 'deviate' in this context refers to shifting topics rather than physically moving an object."}
+{"id": 19, "label": "false", "explanation": "The verb 'temper' refers to mitigating or moderating an attitude, not causing the direct object to move."}
+{"id": 767, "label": "false", "explanation": "The verb 'ding' does not involve causing the object to move in a literal, spatial manner."}
+{"id": 2626, "label": "false", "explanation": "The verb 'loot' here refers to taking something rather than causing a literal physical movement of the object."}
+{"id": 843, "label": "false", "explanation": "The verb 'distil' is about transforming alcohol and does not indicate moving alcohol from one location to another."}
+{"id": 1157, "label": "false", "explanation": "The verb 'orphan' in this instance deals with removal or isolation, not with physically moving an object."}
+{"id": 2463, "label": "false", "explanation": "The verb 'hail' is used in the sense of calling a taxi and does not involve just causing an object to move in a literal way."}
+{"id": 3858, "label": "false", "explanation": "The verb 'linger' indicates staying in place rather than moving the direct object to a new location."}
+{"id": 505, "label": "false", "explanation": "The verb 'campaign' refers to promoting an idea and does not involve causing the direct object to physically move."}
+{"id": 1933, "label": "false", "explanation": "The verb 'adjourn' shifts timing rather than causing a literal movement of the object."}
+{"id": 2160, "label": "false", "explanation": "The verb 'boom' here is used metaphorically for boosting entertainment rather than for literal motion."}
+{"id": 1287, "label": "false", "explanation": "The verb 'slate' means to schedule or assign, not to move an object in space."}
+{"id": 3672, "label": "false", "explanation": "The verb 'upholster' is about covering an object, not moving it from one place to another."}
+{"id": 2431, "label": "false", "explanation": "The verb 'side' in 'high sided' relates to a vehicular mishap and does not denote the agent directly causing the bike to be moved in a spatial direction."}
+{"id": 798, "label": "false", "explanation": "The verb 'flirt' used in 'flirt them into submission' is metaphorical and does not involve physically moving the object."}
+{"id": 1797, "label": "false", "explanation": "The verb 'condense' refers to a process of reduction in volume or density rather than moving the object across space."}
+{"id": 1677, "label": "false", "explanation": "The verb 'munch' indicates eating the algae, not moving it from one place to another."}
+{"id": 1771, "label": "true", "explanation": "The phrase 'strut that ass into Mordor' uses 'strut' to forcefully move the direct object ('ass') into a specific location, thus fulfilling the caused-motion construction."}
+{"id": 2987, "label": "false", "explanation": "The verb 'sanction' here means to approve or permit, not to cause literal motion."}
+{"id": 3114, "label": "false", "explanation": "The verb 'regroup' is about reorganizing items conceptually without moving them physically to a new location."}
+{"id": 1831, "label": "false", "explanation": "The verb 'stunt' refers to inhibiting growth rather than literally moving the direct object."}
+{"id": 3717, "label": "false", "explanation": "The verb 'convulse' describes involuntary shaking; although it involves bodily movement, it is not a controlled, caused-motion of an external object."}
+{"id": 3796, "label": "false", "explanation": "The verb 'lob' generally means to throw, but here 'the keeper' is not being moved as an object by the agent in a literal spatial sense."}
+{"id": 3343, "label": "false", "explanation": "The verb 'apologise' does not indicate any physical movement of the direct object."}
+{"id": 2649, "label": "false", "explanation": "The verb 'hogtie' describes restraining or binding someone rather than causing an object to move along a path."}
+{"id": 733, "label": "true", "explanation": "The verb 'sift' literally involves causing the substance (marijuana) to move over the silk screen, fulfilling the criteria for a caused-motion construction."}
+{"id": 2009, "label": "false", "explanation": "The verb 'accede' in this context is used in a programming sense and does not involve physical movement."}
+{"id": 3041, "label": "true", "explanation": "The verb 'exhaust' is used in its literal sense, where the PSU causes air to be moved (exhausted) from the case."}
+{"id": 2241, "label": "false", "explanation": "The verb 'farm' here refers to cultivating and does not involve moving the direct object."}
+{"id": 2849, "label": "false", "explanation": "The verb 'froth' pertains to creating foam in milk rather than moving the milk from one location to another."}
+{"id": 2586, "label": "false", "explanation": "The verb 'declaim' means to speak or recite, not to cause the land to move."}
+{"id": 2725, "label": "false", "explanation": "The verb 'surface' in this sentence is used to indicate emerging rather than an agent causing the sub to move in a controlled, forced manner."}
+{"id": 552, "label": "false", "explanation": "The verb 'thrive' describes a state of flourishing and does not involve causing the direct object to move."}
+{"id": 3878, "label": "false", "explanation": "The verb 'can' in this usage means to fire someone and does not represent literal physical motion."}
+{"id": 1325, "label": "false", "explanation": "The verb 'balk' here is used in a sporting context that does not involve causing the direct object to move in a literal sense."}
+{"id": 155, "label": "false", "explanation": "The verb 'categorize' deals with classification rather than causing any physical motion of the direct object."}
+```

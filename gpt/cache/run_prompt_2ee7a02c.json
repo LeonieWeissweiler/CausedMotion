@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 290, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because the verb 'hassle' implies an action taken towards people, but it does not indicate any physical movement of the direct object or a destination. The 'street' is not a location to which people move; rather, it describes the context where the action occurs.", "label": "false"}
+```

@@ -1,0 +1,53 @@
+0.0009105
+```jsonl
+{"id": 46, "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 260, "sentence": "Then I box them in cardboard boxes .", "reason": "The verb 'box' indicates causing motion of objects into a location.", "label": "true"}
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 474, "sentence": "Thanks , the way I envisioned it , the crew made a hasty plan to fake the alien invasion , two of the Russian crew caught on and tried to warn Russia , and the remaining crew jettisoned them out of an airlock .", "reason": "The verb 'jettisoned' indicates causing motion of objects out of a location.", "label": "true"}
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "The verb 'dribbling' indicates causing the air to move out of the ball.", "label": "true"}
+{"id": 204, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "The verb 'jettison' indicates causing motion of an object out of a location.", "label": "true"}
+{"id": 298, "sentence": "Just try and recollect memories from your past .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 219, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "The verb 'abduct' indicates causing motion of objects into a location.", "label": "true"}
+{"id": 299, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 382, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 134, "sentence": "Nod your head in agreement", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 275, "sentence": "I hopped my bike across some rocks to cross a stream .", "reason": "The verb 'hopped' indicates causing motion of the bike across a location.", "label": "true"}
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 381, "sentence": "She overheated it in the microwave , forgot it and left to go to the store .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 126, "sentence": "If your mother wailed that baton into said large dude 's shin , I 'll bet a dollar on him hitting the floor .", "reason": "The verb 'wailed' indicates causing motion of the baton into the shin.", "label": "true"}
+{"id": 71, "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 504, "sentence": "I just giggled myself into a coughing fit .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 234, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 329, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 202, "sentence": "Worst case scenario , he absolutely needs to get rid of it , he can always jettison it from his ship while in Slipspace .", "reason": "The verb 'jettison' indicates causing motion of an object out of a location.", "label": "true"}
+{"id": 255, "sentence": "He escalates that to extreme levels .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 335, "sentence": "My friend had hinted it to me .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 428, "sentence": "I square my shoulders to my target on the lane but walk straight without drifting .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 518, "sentence": "He is just able to dodge in time , he smirks and uses his wand to hover the ball towards you , quickly of course", "reason": "The verb 'hover' indicates causing motion of the ball towards a location.", "label": "true"}
+{"id": 367, "sentence": "You can dispute an item on your credit report .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 290, "sentence": "Well , I do n't hassle people in the street .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 108, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "The verb 'fragment' indicates causing motion of an object into smaller pieces.", "label": "true"}
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 137, "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "The verb 'nod' indicates causing motion of an object into a location.", "label": "true"}
+{"id": 205, "sentence": "Anyway , the engines are mounted with shear pins designed to allow the engines to rip off if necessary in a crash landing , but a mechanism to jettison them on command sounds scarier than just taking the ( tiny ) risk .", "reason": "The verb 'jettison' indicates causing motion of an object out of a location.", "label": "true"}
+{"id": 161, "sentence": "Within moments she lounged herself across his unwilling lap taking control of his hands and running them over her flabby boobs and other further unspeakable folds of fat despite being in a crowded room of a casual party .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 412, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 16, "sentence": "As an engineer , just wait until you wander your butt into a land evidence vault to look up deeds and have to convert from chains and links to decimal feet .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 117, "sentence": "You dangled it in front of me .", "reason": "The verb 'dangled' indicates causing motion of an object in front of a location.", "label": "true"}
+{"id": 28, "sentence": "I think it would be easier than disappearing someone over borders by land or plane .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 393, "sentence": "He dribbles piss on the bathroom floor .", "reason": "The verb 'dribbles' indicates causing motion of the liquid onto a surface.", "label": "true"}
+{"id": 431, "sentence": "I snooze it in my sleep .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 166, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 350, "sentence": "Easiest is layers of electrical tape around each barrels to adjust spacing , then either tape or thin foam around everything to center it inside the outer barrel .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 112, "sentence": "did people really crane grand pianos to upper floors ?", "reason": "The verb 'crane' indicates causing motion of an object to a location.", "label": "true"}
+{"id": 285, "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 352, "sentence": "Do you mind elaborating more on this ?", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 138, "sentence": "I nodded my face onto my keyboard .", "reason": "The verb 'nodded' indicates causing motion of the face onto an object.", "label": "true"}
+{"id": 497, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+{"id": 236, "sentence": "He would love to profile Muslims in airports .", "reason": "No direct motion of an object due to an agent.", "label": "false"}
+```

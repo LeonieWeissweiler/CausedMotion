@@ -1,0 +1,49 @@
+0.0191026
+0.0382052
+```
+{"id": 19, "sentence": "Breaks it in half", "reason": "The verb 'breaks' here indicates splitting or shattering rather than causing the object to move from one location to another.", "label": "false"}
+{"id": 506, "sentence": "I chose it in the first place .", "reason": "Choosing does not involve causing an object to move along a spatial trajectory.", "label": "false"}
+{"id": 603, "sentence": "Correlation equals causation in this case", "reason": "The verb 'equals' equates two concepts rather than causing physical movement of an object.", "label": "false"}
+{"id": 378, "sentence": "Printing it in a core set ...", "reason": "Printing does not imply moving the direct object in a spatial direction; it refers to production or replication.", "label": "false"}
+{"id": 33, "sentence": "Shout fire in a theater .", "reason": "Although it resembles an imperative, 'shout' is not used to cause the direct object to move literally.", "label": "false"}
+{"id": 409, "sentence": "He wills it into existence .", "reason": "Willing something 'into existence' is a metaphorical transformation and does not involve literal physical motion.", "label": "false"}
+{"id": 52, "sentence": "Abused it in some way ?", "reason": "The verb 'abused' does not indicate causing an object to move in space; it implies mistreatment.", "label": "false"}
+{"id": 280, "sentence": "Assert yourself in small and polite ways .", "reason": "Asserting oneself does not entail causing any physical movement of the object.", "label": "false"}
+{"id": 373, "sentence": "Why arrest him in the first place ?", "reason": "Although arresting involves apprehension, the construction does not clearly indicate causing the object’s literal spatial motion.", "label": "false"}
+{"id": 90, "sentence": "Rank them in order !", "reason": "Ranking involves ordering or arranging rather than physically moving the objects along a spatial path.", "label": "false"}
+{"id": 143, "sentence": "I will caution you on one thing .", "reason": "Cautioning does not cause the direct object to move; it is about advisory communication.", "label": "false"}
+{"id": 528, "sentence": "offended me on a deep level .", "reason": "Offense here is used in an emotional or abstract sense rather than causing physical movement.", "label": "false"}
+{"id": 609, "sentence": "Clear it in 3 minutes .", "reason": "Although 'clear' might sometimes imply removing obstacles, in this context it sets a time limit for an action that does not inherently involve moving the object.", "label": "false"}
+{"id": 117, "sentence": "Can you squeeze more out of it ?", "reason": "The phrase 'squeeze more out of it' is idiomatic for extraction or getting more yield, not directing a physical motion of an object.", "label": "false"}
+{"id": 338, "sentence": "learned it in school", "reason": "Learning does not involve causing the direct object to physically change location.", "label": "false"}
+{"id": 187, "sentence": "Contest it in court", "reason": "Contesting is a legal action rather than one that causes physical motion.", "label": "false"}
+{"id": 231, "sentence": "Activate it on Steam !", "reason": "Activation is about initiating function rather than moving an object from one place to another.", "label": "false"}
+{"id": 254, "sentence": "So let me try to provide a better answer : \" We believe that rulers , states , and governments have a right , and are bound to enact laws for the protection of all citizens in the free exercise of their religious belief ; but we do not believe that they have a right in justice to deprive citizens of this privilege , or proscribe them in their opinions \" ( D&C 134 ) .", "reason": "The verb 'proscribe' refers to forbidding or legally restricting rather than inducing physical motion.", "label": "false"}
+{"id": 319, "sentence": "Download it from my website .", "reason": "Downloading involves transferring data but not causing the physical movement of an object in space.", "label": "false"}
+{"id": 184, "sentence": "Credited you in the description .", "reason": "Crediting someone is about acknowledgment and does not involve physically moving the direct object.", "label": "false"}
+{"id": 140, "sentence": "AND upgrade it in the future .", "reason": "Upgrading is a process of improvement or enhancement, not causing a physical movement based on a spatial prepositional phrase.", "label": "false"}
+{"id": 390, "sentence": "I excuse myself to the bathroom .", "reason": "While 'excuse myself' implies leaving, it is not formulated as causing the object’s literal movement in the manner required by the construction.", "label": "false"}
+{"id": 505, "sentence": "Choose one over other .", "reason": "The act of choosing does not result in the physical movement of the direct object.", "label": "false"}
+{"id": 356, "sentence": "You only need to devote some time into it .", "reason": "Devoting time is metaphorical and does not involve causing a spatial movement of an object.", "label": "false"}
+{"id": 539, "sentence": "I like it in game .", "reason": "Expressing a preference ('like') does not cause the direct object to move physically.", "label": "false"}
+{"id": 70, "sentence": "bake it in an oven", "reason": "Baking is a cooking process and does not involve causing an object to move from one location to another.", "label": "false"}
+{"id": 621, "sentence": "Release it on pc .", "reason": "Releasing (in the context of software or media) does not imply a literal physical movement.", "label": "false"}
+{"id": 492, "sentence": "He specifies it on page 9 .", "reason": "Specifying details is an act of description rather than one that causes a physical displacement.", "label": "false"}
+{"id": 513, "sentence": "Modify it in many ways .", "reason": "Modification involves changing form or function but does not involve causing the object to move along a spatial path.", "label": "false"}
+{"id": 59, "sentence": "integrate it in some way .", "reason": "Integrating is about combining or incorporating rather than initiating a physical motion.", "label": "false"}
+{"id": 127, "sentence": "Please stock them in your store !", "reason": "Although 'stock' might involve placement, the sentence focuses on having items available rather than the act of moving them along a spatial trajectory.", "label": "false"}
+{"id": 562, "sentence": "To speed you on your way", "reason": "The verb 'speed' in this context directly implies causing the direct object ('you') to move faster along a route, fulfilling the literal motion requirement.", "label": "true"}
+{"id": 197, "sentence": "so we get a translator by calling a translation service and conferencing them into the call .", "reason": "The phrase 'conferencing them into the call' suggests that the action causes the translator to be moved (or inserted) into the call, matching the caused-motion construction.", "label": "true"}
+{"id": 50, "sentence": "they will resume training in a week .", "reason": "Resuming training is about restarting an activity rather than initiating any literal spatial movement of an object.", "label": "false"}
+{"id": 228, "sentence": "Sway me in either direction .", "reason": "The verb 'sway' here explicitly implies causing the object ('me') to move in a literal physical way, with 'in either direction' indicating the movement’s direction.", "label": "true"}
+{"id": 586, "sentence": "nothing surprises me at this point", "reason": "Surprise does not involve causing the direct object to physically move; it is an emotional or cognitive reaction.", "label": "false"}
+{"id": 430, "sentence": "Clap him in irons !", "reason": "Although 'in irons' suggests confinement, the verb 'clap' does not clearly denote causing a physical motion in a spatial path as required.", "label": "false"}
+{"id": 507, "sentence": "Stirs something in me .", "reason": "The verb 'stirs' here is used metaphorically to evoke an internal reaction rather than inducing literal external movement.", "label": "false"}
+{"id": 568, "sentence": "Increase taxes on the rich ?", "reason": "Increasing taxes is a fiscal action and does not describe causing the direct object to move through space.", "label": "false"}
+{"id": 264, "sentence": "We manage it on our own .", "reason": "Managing is about control or administration and does not involve physically moving an object in a directional sense.", "label": "false"}
+{"id": 115, "sentence": "Curve it into your arch shape ( sort of ) .", "reason": "While 'curve' indicates a change in form, it does not denote causing the object to move along a literal spatial path; it is about shaping.", "label": "false"}
+{"id": 56, "sentence": "Is that gaming the system in any way ?", "reason": "Gaming the system is an idiomatic expression for exploiting loopholes and does not involve causing physical motion.", "label": "false"}
+{"id": 26, "sentence": "How to recover data from hard drive ?", "reason": "Recovering data is a technical process and does not involve the movement of a physical object as described by the caused-motion construction.", "label": "false"}
+{"id": 318, "sentence": "It 'd be interesting to trip balls in such a way .", "reason": "The phrase 'trip balls' is a colloquial, idiomatic expression referring to a hallucinogenic experience, not the physical movement of an object in space.", "label": "false"}
+{"id": 402, "sentence": "I detail cars on the side .", "reason": "Detailing cars refers to cleaning or describing details rather than causing the cars (direct objects) to move along a spatial direction.", "label": "false"}
+```

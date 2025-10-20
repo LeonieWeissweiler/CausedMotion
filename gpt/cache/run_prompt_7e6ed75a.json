@@ -1,0 +1,5 @@
+0.0038593500000000005
+0.007718700000000001
+```json
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "The verb 'sprout' in this context refers to a process of germination rather than causing the direct object to move from one location to another. There is no literal movement initiated by an agent that directs 'them' into 'paper towels.'", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003322499999999999
+0.0006644999999999998
+```jsonl
+{"id": 49, "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This is a negative example because the soda is not moving or being caused to move onto the counter; rather, it is described as bubbling, which refers to a physical state rather than a physical motion.", "label": "false"}
+```

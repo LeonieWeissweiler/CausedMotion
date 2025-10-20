@@ -1,0 +1,4 @@
+0.00032625
+```jsonl
+{"id": 307, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because 'from scratch' refers to the starting point of the replication process, not a physical location or destination that involves literal movement of 'it'.", "label": "false"}
+```

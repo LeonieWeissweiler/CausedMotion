@@ -1,0 +1,5 @@
+0.0031999000000000007
+0.0063998000000000015
+```
+{"id": 176, "sentence": "My standard trans Ranger could chug itself up a hill on its own with no throttle applied if you gently released the clutch.", "reason": "This sentence describes a trans Ranger causing itself to move up a hill. The verb 'chug' directs the direct object 'itself' to move in the direction specified by the prepositional phrase 'up a hill', making it a clear instance of the caused-motion construction.", "label": "true"}
+```

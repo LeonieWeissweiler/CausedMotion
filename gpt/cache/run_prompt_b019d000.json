@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard .", "reason": "This is a negative example because while the old people are wandering, the direct object 'streets' is not being moved or caused to move; rather, they are in a state of searching, which does not constitute caused motion in a literal sense.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.000326325
+0.00065265
+```
+{"id": 496, "sentence": "They staggered it over 3 years .", "reason": "This is a negative example because staggering does not involve movement to a location; it refers to the distribution of an action over time rather than moving the direct object 'it' to a physical destination.", "label": "false"}
+```

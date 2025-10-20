@@ -1,0 +1,5 @@
+0.00032625
+0.0006525
+```jsonl
+{"id": 174, "sentence": "God uses the tough times to conform us to His image .", "reason": "This is a negative example because the act of conforming here refers to changing our state or character to align with his image, not a physical movement toward a location.", "label": "false"}
+```

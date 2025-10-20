@@ -1,0 +1,8 @@
+0.0003972
+```jsonl
+{"id": 297, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because the gerund 'tending' here describes an activity that does not involve the literal movement of the direct object (crops). Instead, it describes a state of taking care of them, rather than moving them.", "label": "false"}
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' is not a literal movement; it refers to the act of making someone vanish, which does not imply physical motion in a specific direction or to a location.", "label": "false"}
+{"id": 77, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because 'squat' in this context does not indicate the movement of the weights; it refers to the act of performing an exercise that involves holding the weights while in a specific position.", "label": "false"}
+{"id": 363, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because 'plead' does not involve any physical movement of the direct object (fifth); it refers to a legal right and does not indicate moving anything to a location.", "label": "false"}
+{"id": 278, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because while 'cater' implies some adjustment to fit needs, it does not involve the literal movement of the direct object (it) towards a physical location.", "label": "false"}
+```

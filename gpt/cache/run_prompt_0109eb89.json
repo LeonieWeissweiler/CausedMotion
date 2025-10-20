@@ -1,0 +1,4 @@
+0.00029647500000000004
+```jsonl
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because chipping a tooth does not involve movement to a location but rather indicates a change in state (damage), and the prepositional phrase indicates where the action occurred, not where the tooth moved.", "label": "false"}
+```

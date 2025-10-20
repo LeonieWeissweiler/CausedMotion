@@ -1,0 +1,14 @@
+0.00054105
+0.0010821
+```jsonl
+{"id": 208, "sentence": "The DPR wants to kidnap children and abduct them to another country.", "reason": "This is a positive example because the act of abduction suggests the children are being moved to another country.", "label": "true"}
+{"id": 145, "sentence": "He gasps and blushes a small smile on his face.", "reason": "This is a negative example because blushing a smile does not involve the smile moving to a different location, it's a change in facial expression.", "label": "false"}
+{"id": 432, "sentence": "How long does it take you to wire money through your bank?", "reason": "This is a positive example because the action of wiring implies that money is being moved through the bank.", "label": "true"}
+{"id": 277, "sentence": "3 ) To size the image to the size of the screenshot, you have to do lame shit like first set the blank image's size to 1x1 and then paste.", "reason": "This is a negative example because sizing the image does not involve the image actually moving to a location; it refers to changing its dimensions.", "label": "false"}
+{"id": 341, "sentence": "Do you mind elaborating more on this?", "reason": "This is a negative example because elaborating does not involve moving anything physically; it's about providing more information.", "label": "false"}
+{"id": 465, "sentence": "They will hassle you out of bed.", "reason": "This is a positive example because the act of hassling implies an effort to cause you to move out of bed.", "label": "true"}
+{"id": 317, "sentence": "The only way you can progress the ball down the field in Rugby is if you pass it backwards and run it down the field, or if you dropkick it forward.", "reason": "This is a positive example because progressing the ball implies it is being moved down the field.", "label": "true"}
+{"id": 17, "sentence": "Wander the streets on a winter night.", "reason": "This is a negative example because wandering refers to movement in general, but does not imply the streets themselves are being moved.", "label": "false"}
+{"id": 448, "sentence": "It seems that a lot of people who pull this SJW shit and especially the kind of shit that Wu pulls are cases of developmentally disabled people who wouldn't have been trusted unsupervised with a spoon thirty years ago but who have politicized themselves out of the homes they ought to be kept in.", "reason": "This is a positive example because politicizing oneself suggests a movement out from the homes, implying a change in location.", "label": "true"}
+{"id": 20, "sentence": "This has now embarked me on a journey to cover my arm in jewelry.", "reason": "This is a negative example because embarking on a journey does not involve physically moving; it's more about beginning a process.", "label": "false"}
+```

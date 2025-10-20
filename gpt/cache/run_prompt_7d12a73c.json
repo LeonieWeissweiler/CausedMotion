@@ -1,0 +1,4 @@
+0.000324075
+```jsonl
+{"id": 219, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "This is a positive example because abducting people involves causing them to move off the street and into the van.", "label": "true"}
+```

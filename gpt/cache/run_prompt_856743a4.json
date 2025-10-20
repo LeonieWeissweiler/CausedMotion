@@ -1,0 +1,5 @@
+0.000326175
+0.00065235
+```jsonl
+{"id": 229, "sentence": "I will defer that to someone else .", "reason": "This is a negative example because 'someone' is not a physical destination in terms of movement; it is referring to another person rather than an actual location to which something can move.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003348
+0.0006696
+```jsonl
+{"id": 288, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because 'presume guilt' does not involve any physical or literal movement of the direct object 'guilt' in relation to the prepositional object 'case'. Instead, it refers to a mental action or assumption, not a movement.", "label": false}
+```

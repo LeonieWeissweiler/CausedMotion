@@ -1,0 +1,4 @@
+0.000291825
+```jsonl
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position.", "reason": "This is a negative example because the sentence indicates that the men were unable to cause the speaker to move from their position. Instead, it describes a lack of movement rather than the movement itself.", "label": "false"}
+```

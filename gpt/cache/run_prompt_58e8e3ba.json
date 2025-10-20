@@ -1,0 +1,5 @@
+0.004821850000000001
+0.009643700000000002
+```
+{"id": 244, "sentence": "I can club you over the head .", "reason": "This is a positive example because using the club causes 'you' (the direct object) to be struck, moving in the direction specified by 'over the head'. The sentence describes an agent causing literal physical motion upon the object.", "label": "true"}
+```

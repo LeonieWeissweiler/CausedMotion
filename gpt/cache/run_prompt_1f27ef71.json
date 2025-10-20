@@ -1,0 +1,54 @@
+0.01727
+0.03454
+```jsonl
+{"id": 172, "label": false, "reason": "Externalizing costs to taxpayers is metaphorical and not an example of literal motion."}
+{"id": 390, "label": false, "reason": "Drooling himself into dehydration is a change in state, not a physical relocation to dehydration."}
+{"id": 110, "label": false, "reason": "Dangling 'it' on a string is descriptive of hanging, not causing motion in the direction of the string."}
+{"id": 79, "label": false, "reason": "Flushing the toilet in a restroom indicates action, but neither the toilet nor its parts are moving into a specific place."}
+{"id": 464, "label": true, "reason": "Clubbing a bird out of the sky indicates the bird is physically being moved out of the sky."}
+{"id": 174, "label": false, "reason": "Conforming us to His image is metaphorical and not about literal physical movement."}
+{"id": 483, "label": false, "reason": "Nipping someone to death is a change in state, not motion toward a literal location."}
+{"id": 357, "label": false, "reason": "Predestining some to salvation is metaphorical and not a literal motion."}
+{"id": 81, "label": false, "reason": "Flushing them at home does not cause the direct objects themselves to move."}
+{"id": 412, "label": false, "reason": "Magnifying 'it' to the size of a galaxy indicates a change in scale, not physical movement."}
+{"id": 388, "label": true, "reason": "Drooling blood on a shirt causes the blood to physically move onto the shirt."}
+{"id": 3, "label": false, "reason": "Staring someone down a street refers to a metaphorical manner of looking, not causing motion down the street."}
+{"id": 445, "label": true, "reason": "Bubbling CO2 out of the airlock describes a literal motion of CO2 moving out of the airlock."}
+{"id": 414, "label": false, "reason": "Cataloging something in their minds is metaphorical and does not involve literal motion."}
+{"id": 142, "label": true, "reason": "Peering a head from the bush describes the head physically moving out of the bush."}
+{"id": 301, "label": false, "reason": "Inferring something from a comment is metaphorical and not about physical motion."}
+{"id": 229, "label": false, "reason": "Deferring something to someone else is metaphorical, not literal motion toward a place."}
+{"id": 112, "label": false, "reason": "Grinning themselves to death reflects a metaphorical change in state, not physical motion."}
+{"id": 214, "label": false, "reason": "Raining hell on them is metaphorical and does not describe literal motion."}
+{"id": 486, "label": false, "reason": "Nipping the ball over will likely involve motion, but the direction 'over me' is unclear as a concrete motion direction."}
+{"id": 359, "label": true, "reason": "Blasting something into space involves causing it to move into a direction, satisfying the caused-motion construction."}
+{"id": 332, "label": false, "reason": "Divorcing yourself from reality is metaphorical and does not involve literal motion."}
+{"id": 366, "label": true, "reason": "Blasting people off ledges involves causing their movement off a ledge, satisfying caused-motion."}
+{"id": 101, "label": false, "reason": "Flouting the law in ways indicates metaphorical behavior rather than movement."}
+{"id": 287, "label": false, "reason": "Recollecting memories from the past is metaphorical and does not involve physical movement."}
+{"id": 13, "label": true, "reason": "Pitching it off a cliff involves causing motion of the object in the direction off the cliff, satisfying caused-motion."}
+{"id": 308, "label": false, "reason": "Vibrating your eyes at will describes movement but not in the direction of a specified location."}
+{"id": 258, "label": true, "reason": "Pooping the balls onto the bed involves causing the balls to move onto the bed."}
+{"id": 119, "label": true, "reason": "Wailing it across the room involves causing the object to move across the room, satisfying caused-motion."}
+{"id": 111, "label": false, "reason": "Glowing orange in the dark describes a visual state, not physical motion."}
+{"id": 47, "label": false, "reason": "Bubbling it under the liquid does not indicate movement into a destination."}
+{"id": 15, "label": false, "reason": "Wandering the city streets describes movement of the subject, but the direct object is not moving."}
+{"id": 16, "label": true, "reason": "Wandering your butt into a vault involves causing the movement of the direct object into the vault, satisfying caused-motion."}
+{"id": 216, "label": false, "reason": "Raining bullets at them is metaphorical and does not describe literal motion caused by an agent."}
+{"id": 302, "label": false, "reason": "Shocking everyone in the room is metaphorical and does not involve literal motion."}
+{"id": 44, "label": true, "reason": "Bubbling gas into sulfuric acid involves causing the gas to move into the acid."}
+{"id": 279, "label": false, "reason": "Hassling people in the street does not involve physical movement of the direct object."}
+{"id": 456, "label": false, "reason": "Nodding agreement over the spirit indicates motion by the subject but no caused motion in a literal direction."}
+{"id": 496, "label": false, "reason": "Staggering it over 3 years reflects distributing over time, not literal motion across space."}
+{"id": 346, "label": false, "reason": "Partnering him in defense refers to a state rather than literal motion."}
+{"id": 52, "label": false, "reason": "Foraging food in Alabama describes gathering food, but the food itself is not being physically moved."}
+{"id": 377, "label": true, "reason": "Burping coke through your nose involves causing the liquid to move through the nose, satisfying caused-motion."}
+{"id": 71, "label": true, "reason": "Squatting the bar onto the hooks involves causing the bar to move onto the hooks, satisfying caused-motion."}
+{"id": 114, "label": false, "reason": "Wailing him in the face does not describe motion into a literal location."}
+{"id": 125, "label": false, "reason": "Nodding your head in agreement describes motion by the subject but no literal caused motion involving a direction."}
+{"id": 140, "label": true, "reason": "Stomping a cleat onto someone's face describes causing the cleat to move onto the face, satisfying caused-motion."}
+{"id": 379, "label": false, "reason": "Witching us off the island is not a literal action and reflects metaphorical movement."}
+{"id": 12, "label": false, "reason": "Pitching it from an angle involves metaphorical perspective, not physical motion from a location."}
+{"id": 57, "label": false, "reason": "Reacting in the game reflects behavior rather than causing literal motion."}
+{"id": 327, "label": false, "reason": "Persecuting Christians in America does not involve causing physical movement of the direct object."}
+```

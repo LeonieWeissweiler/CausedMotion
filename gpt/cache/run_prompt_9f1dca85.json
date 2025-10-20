@@ -1,0 +1,5 @@
+0.00033135
+0.0006627
+```jsonl
+{"id": 323, "sentence": "I plan to stay on this diet for another year or two and then would like to wane myself off medication .", "reason": "This is a negative example because 'wane off' refers to the gradual reduction of medication rather than a physical movement to a location. 'Myself' is not literally moving off medication.", "label": false}
+```

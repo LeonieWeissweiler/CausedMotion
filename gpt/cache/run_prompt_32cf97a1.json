@@ -1,0 +1,10 @@
+0.0038764000000000003
+0.007752800000000001
+```
+{
+  "id": 334,
+  "sentence": "how can i center it to the middle of the main towers base ?",
+  "reason": "This sentence is a positive instance because the verb 'center' is being used to cause the direct object 'it' to move or be repositioned to a specific location ('the middle' of the base), fulfilling the criteria for a caused-motion construction.",
+  "label": "true"
+}
+```

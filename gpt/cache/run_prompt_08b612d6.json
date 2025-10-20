@@ -1,0 +1,5 @@
+0.00032962499999999995
+0.0006592499999999999
+```jsonl
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'decision' is a state, not a destination of physical movement. The verb 'factor' here does not imply any literal motion of the direct object 'that' into the prepositional object 'decision'.", "label": "false"}
+```

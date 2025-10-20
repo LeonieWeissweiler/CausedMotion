@@ -1,0 +1,7 @@
+0.00647
+0.01294
+```jsonl
+{"id": 219, "sentence": "\" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss \"", "reason": "This is a positive example because the action of raining implies that the acid is moving in the direction specified, which is down the throat.", "label": true}
+{"id": 309, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the \" b \" part of the sound .", "reason": "This is a positive example because vibrating air through the nasal cavity involves the air physically moving through the cavity.", "label": true}
+{"id": 456, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?", "reason": "This is a negative example because nodding agreement over the spirit of the quote does not involve any physical movement of the direct object ('agreement').", "label": false}
+```

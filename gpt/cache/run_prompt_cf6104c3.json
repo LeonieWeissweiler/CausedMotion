@@ -1,0 +1,4 @@
+0.00033614999999999996
+```jsonl
+{"id": 151, "sentence": "Peers his head from the bush and tilts his head Mira ....", "reason": "This is a negative example because while 'peering' might suggest looking or observing, it does not involve any literal movement of the head or any physical translation from one location to another. The phrase 'from the bush' suggests the location of the action rather than indicating that the head has moved out of the bush.", "label": "false"}
+```

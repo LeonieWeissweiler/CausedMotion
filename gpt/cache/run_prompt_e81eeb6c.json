@@ -1,0 +1,4 @@
+0.00029482499999999997
+```jsonl
+{"id": 73, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because 'sprouting' does not involve the direct movement of 'them' into a physical location, but rather a process that typically refers to germination or growth, which does not align with the caused-motion construction.", "label": "false"}
+```

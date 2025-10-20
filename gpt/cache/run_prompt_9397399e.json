@@ -1,0 +1,4 @@
+0.000333375
+```jsonl
+{"id": 285, "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes .", "reason": "This is a negative example because embroidering logos onto a shirt is not a motion in space; it refers to applying the logo to the surface of the shirt rather than moving it to a location.", "label": "false"}
+```

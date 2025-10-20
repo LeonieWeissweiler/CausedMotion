@@ -1,0 +1,9 @@
+0.000429525
+0.00085905
+```jsonl
+{"id": 138, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because 'stomping teams' does not indicate a literal movement of teams but rather a metaphorical expression of dominance in a game context.", "label": "false"}
+{"id": 463, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because praying does not involve the literal movement of the demon; it is an act of intention without physical motion.", "label": "false"}
+{"id": 236, "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "This is a positive example because 'club them into submission' suggests a literal action of causing the individuals to move into a state of submission.", "label": "true"}
+{"id": 409, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because 'chip her tooth' does not refer to movement; it describes an action that results in damage, not displacement.", "label": "false"}
+{"id": 494, "sentence": "Did you injure him on purpose before ?", "reason": "This is a negative example because 'injure' does not imply a literal movement of the direct object, rather it indicates a state of harm.", "label": "false"}
+```

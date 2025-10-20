@@ -1,0 +1,5 @@
+0.0036201000000000002
+0.0072402000000000005
+```
+{"id": 65, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds.", "reason": "This is a negative example because 'garnish' in this sentence refers to legally seizing wages rather than causing a physical, literal motion of the wages from the job. The wages are not moving in space, and the prepositional phrase 'from your current job' refers to the source rather than a spatial destination.", "label": "false"}
+```

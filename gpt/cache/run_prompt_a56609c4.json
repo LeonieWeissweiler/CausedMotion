@@ -1,0 +1,5 @@
+0.000339
+0.000678
+```jsonl
+{"id": 239, "sentence": "Nothing more frustrating than having the ball bounce to The New Guy out along the boards and having him club it down the wall as soon as someone pressures him , when a simple drop pass to one of his teammates would have given us a perfectly reasonable offensive set .", "reason": "This is a positive example because the action of clubbing involves the object (the ball) being caused to move down towards the wall.", "label": "true"}
+```

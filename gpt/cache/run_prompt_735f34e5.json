@@ -1,0 +1,4 @@
+0.000324225
+```jsonl
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because the action of chipping causes 'it' to move onto the green.", "label": "true"}
+```

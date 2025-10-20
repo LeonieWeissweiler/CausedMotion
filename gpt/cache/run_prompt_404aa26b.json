@@ -1,0 +1,4 @@
+0.0003264
+```jsonl
+{"id": 43, "sentence": "I 'll chat you through it .", "reason": "This is a negative example because 'chatting' does not involve any physical movement of the direct object 'you', and 'through it' does not indicate a physical direction or destination.", "label": "false"}
+```

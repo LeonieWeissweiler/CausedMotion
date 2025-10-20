@@ -1,0 +1,4 @@
+0.0003367499999999999
+```jsonl
+{"id": 36, "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This is a negative example because being 'into bed' describes a state of being rather than a physical location where the direct object is moving. The action of bewitching does not actually result in physical movement into the bed, it implies a change of state or condition instead.", "label": "false"}
+```

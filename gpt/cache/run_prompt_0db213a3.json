@@ -1,0 +1,5 @@
+0.00033059999999999996
+0.0006611999999999999
+```jsonl
+{"id": 459, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because while 'gossip' is used here, it does not imply a physical movement of the direct object 'you' out of 'town'. Gossiping is not a motion-related action.", "label": "false"}
+```

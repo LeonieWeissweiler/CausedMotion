@@ -1,0 +1,4 @@
+0.000290175
+```jsonl
+{"id": 400, "sentence": "We just finished seeing newspaper headlines drooling praise over Fidel Castro .", "reason": "This is a negative example because 'drooling praise' is a metaphorical expression meaning to greatly admire or praise, not a literal movement of praise over Castro.", "label": false}
+```

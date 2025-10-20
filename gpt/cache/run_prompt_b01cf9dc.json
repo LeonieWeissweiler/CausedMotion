@@ -1,0 +1,5 @@
+0.0003297
+0.0006594
+```jsonl
+{"id": 92, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because the verb 'march' indicates that the direct object 'they' (the blacks) is being moved through the Sierra desert by the Americans.", "label": "true"}
+```

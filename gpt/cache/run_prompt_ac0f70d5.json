@@ -1,0 +1,4 @@
+0.0003315
+```jsonl
+{"id": 209, "sentence": "It captivated me from the start .", "reason": "This is a negative example because 'captivate' refers to engaging or holding someone's attention, which does not involve moving the direct object (I) to a physical location. The phrase 'from the start' indicates the point in time when the action began, not a destination.", "label": "false"}
+```

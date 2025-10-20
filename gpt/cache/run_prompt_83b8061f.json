@@ -1,0 +1,5 @@
+0.0003348
+0.0006696
+```jsonl
+{"id": 328, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for .", "reason": "This is a negative example because while the act of debuting may suggest presentation to an audience, it does not involve a literal movement of the direct object 'it' to the crowd; instead, 'it' is being presented, which is not a physical movement.", "label": false}
+```

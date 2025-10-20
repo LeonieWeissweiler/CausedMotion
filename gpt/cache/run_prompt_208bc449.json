@@ -1,0 +1,4 @@
+0.000338625
+```jsonl
+{"id": 467, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a negative example because 'shuddering' is not a literal movement causing oneself to exit a physical seat; it describes a reaction rather than a purposeful action resulting in displacement.", "label": "false"}
+```

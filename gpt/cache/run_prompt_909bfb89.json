@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 235, "sentence": "You should redline it in every gear .", "reason": "This is a negative example because 'in every gear' refers to a manner of performance, not a physical location where 'it' is moving. The action of redlining does not involve the direct object moving to a location.", "label": "false"}
+```

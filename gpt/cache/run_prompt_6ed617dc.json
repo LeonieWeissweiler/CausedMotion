@@ -1,0 +1,5 @@
+0.0035590500000000002
+0.0071181000000000005
+```
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering does not cause the flower to move from one location to another; instead, it involves creating or decorating a pattern (the flower) on top of something without any literal motion.", "label": "false"}
+```

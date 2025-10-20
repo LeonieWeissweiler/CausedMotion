@@ -1,0 +1,14 @@
+0.00055575
+0.0011115
+```jsonl
+{"id": 134, "sentence": "They stomped it to death .", "reason": "This is a negative example because 'to death' is a state, not a location, so the action does not describe a literal movement of the direct object, rather it implies a change in state.", "label": "false"}
+{"id": 275, "sentence": "Lysol bowl cleaner will rust it within 30 minutes .", "reason": "This is a negative example because 'within 30 minutes' describes a duration of time rather than a location, and rusting does not imply movement to a specific place.", "label": "false"}
+{"id": 474, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a positive example because the air is literally moving out of the ball due to the action of dribbling it.", "label": "true"}
+{"id": 126, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a positive example because the action of nodding is causing the subject (I) to move towards the door.", "label": "true"}
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a positive example because the verb 'captain' implies leading (causing) us (the direct object) towards the title (the goal), indicating movement in a metaphorical sense.", "label": "true"}
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a negative example as the blood is trickling onto the floor, but it does not represent the movement of the subject; instead, it's more about the state of the blood.", "label": "false"}
+{"id": 73, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "This is a negative example because while 'squat' implies movement, the bike is not literally moving up the hill, it is an instruction that does not result in actual movement.", "label": "false"}
+{"id": 234, "sentence": "I do n't care if they cancel everything they have ever planned , unsubscribe their channel into the fucking ground", "reason": "This is a positive example as the action of 'unsubscribe' is directed towards the channel and the 'into the ground' suggests a movement to a specific location.", "label": "true"}
+{"id": 329, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "This is a positive example because the act of baptizing implies that people are being moved into the church as part of the ritual.", "label": "true"}
+{"id": 202, "sentence": "The best part of this new era is that we all know Trump and Putin are going to clash heads on certain issues .", "reason": "This is a negative example as 'clash heads' describes a metaphorical conflict and does not involve the literal movement of heads towards the issues mentioned.", "label": "false"}
+```

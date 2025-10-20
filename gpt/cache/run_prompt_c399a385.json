@@ -1,0 +1,4 @@
+0.00032692499999999994
+```jsonl
+{"id": 432, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'decision' is a state or concept, not a physical destination. The verb 'factor' does not indicate a literal motion of the direct object into a tangible location.", "label": "false"}
+```

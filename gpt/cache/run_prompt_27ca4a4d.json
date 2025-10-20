@@ -1,0 +1,8 @@
+0.00038355
+```jsonl
+{"id": 262, "sentence": "They will box it inside another box usually .", "reason": "This is a negative example because 'boxing' it inside another box does not involve literal movement; it describes the action of placing the object into a containment without indicating motion in a spatial direction.", "label": "false"}
+{"id": 318, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "This is a negative example because 'vibrating itself to pieces' is a state change rather than a literal movement to a defined location.", "label": "false"}
+{"id": 187, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because 'crumbling it on top' refers to the product being placed on top, but it does not convey real motion of the object to a particular location.", "label": "false"}
+{"id": 178, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example as 'occurs' refers to the happening of progress over time rather than a literal movement of a direct object to a location.", "label": "false"}
+{"id": 228, "sentence": "" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss "", "reason": "This is a positive example because 'rain hot acid down your throat' indicates the literal movement of acid directed towards the throat.", "label": "true"}
+```

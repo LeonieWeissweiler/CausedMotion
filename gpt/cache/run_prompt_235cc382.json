@@ -1,0 +1,9 @@
+0.000452025
+0.00090405
+```jsonl
+{"id": 77, "sentence": "i second that , i almost look for them while glancing myself in the mirror", "reason": "This is a negative example because glancing at oneself in the mirror does not involve any physical motion of the direct object 'myself', as it refers to a mere act of looking.", "label": "false"}
+{"id": 184, "sentence": "I usually crumble it through my fingers to pick out any large stems , but nothing otherwise .", "reason": "This is a negative example because while crumbling may imply some action, the direct object 'it' is not moving through fingers; rather, it is breaking into smaller pieces.", "label": "false"}
+{"id": 262, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is a negative example because mating an engine to a transmission does not imply that the engine or transmission is moving to a new location; it's a connection process, not physical motion.", "label": "false"}
+{"id": 207, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "This is a positive example because the action of 'abducting' clearly indicates that 'me' is being moved into the van, fulfilling the criteria for the caused-motion construction.", "label": "true"}
+{"id": 182, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example as 'crumble' does not imply that 'they' are physically moving under the tap; instead, it suggests breaking them into pieces while they remain in place.", "label": "false"}
+```

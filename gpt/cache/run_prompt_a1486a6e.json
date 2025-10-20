@@ -1,0 +1,5 @@
+0.005599
+0.011198
+```json
+{"id": 299, "sentence": "We thin the weak from the herd.", "reason": "This sentence is a caused-motion construction because the subject ('We') is causing the direct object ('the weak') to be removed (i.e., to move) from a specific group ('the herd'). Despite the verb 'thin' often being used in a figurative sense, here it denotes the act of removing weak members from the herd, which implies a literal movement away from the herd.", "label": "true"}
+```

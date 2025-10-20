@@ -1,0 +1,5 @@
+0.00033840000000000004
+0.0006768000000000001
+```jsonl
+{"id": 413, "sentence": "Cop said he had to inventory everything in my car before he had it towed because I was driving an unregistered vehicle without a license .", "reason": "This is a negative example because 'inventory' refers to the action of taking stock or making a list of items, which does not involve the physical movement of the direct object 'everything' in a literal sense. The items are not being moved to a different location.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.0031614
+0.0063228
+```
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "The verb 'pitch' signifies throwing an object, and here it clearly causes 'it' to move onto the cake. This is a literal movement where the agent causes the direct object to move in the specified direction, which fits the definition of a caused-motion construction.", "label": "true"}
+```

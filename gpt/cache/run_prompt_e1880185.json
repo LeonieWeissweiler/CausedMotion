@@ -1,0 +1,4 @@
+0.0003315
+```jsonl
+{"id": 43, "sentence": "I 'll chat you through it .", "reason": "This is a negative example because 'chatting you through it' suggests providing guidance or assistance but does not involve any literal movement of 'you' in a physical direction. The phrase does not indicate that the direct object 'you' is being moved to a specific location.", "label": "false"}
+```

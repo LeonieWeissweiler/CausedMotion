@@ -1,0 +1,5 @@
+0.000336375
+0.00067275
+```jsonl
+{"id": 386, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because although 'dribble' suggests movement, the sentence indicates that the basketball is not actually moving to a specific location; instead, it conveys a limitation based on the context, which does not constitute a caused-motion construction where an object moves to a destination.", "label": "false"}
+```

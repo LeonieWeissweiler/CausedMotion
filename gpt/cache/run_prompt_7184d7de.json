@@ -1,0 +1,5 @@
+0.000334425
+0.00066885
+```jsonl
+{"id": 350, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well.", "reason": "This is a negative example because 'weep' does not describe a physical motion of the direct object 'blood' to a destination; rather, it is an expression of emotion that results in the shedding of blood, which remains in the vicinity of the weeping.", "label": "false"}
+```

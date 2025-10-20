@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because the sentence describes a reaction, which is not a physical movement of the direct object towards a destination. The 'way' is not moving in the direction of the 'game'; it refers to a manner of behavior, not physical motion.", "label": "false"}
+```

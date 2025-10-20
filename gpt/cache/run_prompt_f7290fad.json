@@ -1,0 +1,10 @@
+0.0030123500000000004
+0.006024700000000001
+```
+{
+  "id": "493",
+  "sentence": "I think auto rifles were just overshadowing it at the time .",
+  "reason": "This sentence does not depict a literal caused-motion, as 'overshadowing' here is used metaphorically and the prepositional phrase 'at the time' indicates a temporal reference rather than a spatial destination.",
+  "label": "false"
+}
+```

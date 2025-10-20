@@ -1,0 +1,5 @@
+0.00033142499999999994
+0.0006628499999999999
+```jsonl
+{"id": 212, "sentence": "I 'd secretly abduct humans through their bedroom windows and perform sexual acts on them when they are half conscious while showing them a picture of an owl .", "reason": "This is a positive example because the action of abducting directly causes the humans to move through the bedroom windows, indicating a literal movement.", "label": true}
+```

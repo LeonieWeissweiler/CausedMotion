@@ -1,0 +1,5 @@
+0.0003291
+0.0006582
+```jsonl
+{"id": 231, "sentence": "American also does this annoying thing where they train their pilots to hold the flare a bit too long and stall the plane onto the ground .", "reason": "This is a positive example because the verb 'stall' indicates that the plane is being caused to move onto the ground.", "label": "true"}
+```

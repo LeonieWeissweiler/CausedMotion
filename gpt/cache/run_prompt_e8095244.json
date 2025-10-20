@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 263, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while hopping describes an action, the use of 'in my back yard' indicates that the fence is already within the yard, not that the fence is being moved into or out of the yard.", "label": false}
+```

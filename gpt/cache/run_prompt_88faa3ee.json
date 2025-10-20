@@ -1,0 +1,4 @@
+0.000300525
+```jsonl
+{"id": 433, "sentence": "This is why we adjudicate cases in independent courts , not in the court of public opinion , or god forbid Reddit .", "reason": "This is a negative example because the act of adjudicating cases is taking place within a specified location (the court), and there is no movement of the direct object (cases) to a different place. Adjudication does not involve physical motion towards a location.", "label": "false"}
+```

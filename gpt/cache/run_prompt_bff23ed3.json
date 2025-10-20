@@ -1,0 +1,5 @@
+0.00033742500000000003
+0.0006748500000000001
+```jsonl
+{"id": 237, "sentence": "I believe its somewhere mentioned that Bullroarer Took invented golf by clubbing the head off a goblin , which landed in a rabbit hole", "reason": "This is a negative example because while the action of 'clubbing' suggests motion, the direct object 'head' does not move to a physical location; rather, it indicates a change of state (being severed) rather than a literal movement.", "label": "false"}
+```

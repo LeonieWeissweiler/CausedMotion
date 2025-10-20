@@ -1,0 +1,5 @@
+0.00032947499999999997
+0.0006589499999999999
+```jsonl
+{"id": 279, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because 'hassling' does not involve causing the direct object 'people' to move to or from a specific location in the street; rather, it describes an action that is not physical movement.", "label": "false"}
+```

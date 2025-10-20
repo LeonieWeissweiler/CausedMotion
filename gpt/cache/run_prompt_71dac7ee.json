@@ -1,0 +1,9 @@
+0.00043192499999999994
+0.0008638499999999999
+```jsonl
+{"id": 199, "sentence": "They likely wo n't unless the console release massively invigorates interest in this game.", "reason": "This is a negative example because 'invigorate' does not imply a physical movement of the interest into the game; it describes a change in state of interest.", "label": "false"}
+{"id": 297, "sentence": "They coded them into the game.", "reason": "This is a positive example because 'coded them into the game' indicates that the items (them) are being placed inside or integrated into the game, which is a form of causing motion.", "label": "true"}
+{"id": 131, "sentence": "Dope, I was nodding my head within the first 10 seconds.", "reason": "This is a negative example because while the action of nodding involves movement, the head itself is not moving to a new location; it is merely changing position repetitively, not directed toward a location in the intent described.", "label": "false"}
+{"id": 120, "sentence": "I reel back and wail you across the face with my staff in an attempt to knock you out.", "reason": "This is a positive example because 'wail you across the face' describes a motion where the subject is directing an action toward you with the intent of moving you in a certain way.", "label": "true"}
+{"id": 358, "sentence": "And they blast music in your ear the entire time.", "reason": "This is a negative example because 'blast music in your ear' does not indicate that the music is moving into the ear; it suggests sound being produced, not a movement of the music itself.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.00037957499999999994
+```jsonl
+{"id": 89, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a positive example because the act of flushing suggests that the toxins are being moved out of the body.", "label": "true"}
+{"id": 455, "sentence": "The crates are heavy , but she manages to budge them out of the way ...", "reason": "This is a positive example because 'budging' indicates that she is causing the crates to move out of their current position.", "label": "true"}
+{"id": 53, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack .", "reason": "This is a negative example because 'foraging' implies gathering but does not indicate that the apples are being caused to move in a specific direction.", "label": "false"}
+{"id": 313, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room .", "reason": "This is a negative example because while expressing shock, the speaker does not cause anyone or anything to move in a specific direction.", "label": "false"}
+{"id": 464, "sentence": "All that wonderful clean water and he flushes it out to sea .", "reason": "This is a positive example because 'flushes' indicates that water is being caused to move out to sea.", "label": "true"}
+```

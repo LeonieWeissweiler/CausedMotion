@@ -1,0 +1,5 @@
+0.005138650000000001
+0.010277300000000001
+```
+{"id": 310, "sentence": "This causes bubbles to float up through the stone when vibrating it into place.", "reason": "The sentence describes an action where the agent vibrates an object, causing it to move into a designated location ('into place'). Even though the motion is a result of vibration, it clearly specifies a literal, directional movement, fulfilling the criteria for a caused-motion construction.", "label": "true"}
+```

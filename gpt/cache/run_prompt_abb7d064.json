@@ -1,0 +1,5 @@
+0.0003435
+0.000687
+```jsonl
+{"id": 150, "sentence": "It is important to note that that piece was a work of Fiction Chicago writer Rebecca Makkai bring us the story of a reality television producer attempting to gossip love into existence — and just how complicated that gets .", "reason": "This is a negative example because 'gossip love into existence' is a metaphorical expression and does not denote a literal movement of 'love' into 'existence.' The action described does not involve physical motion, making it unsuitable for the caused-motion construction.", "label": false}
+```

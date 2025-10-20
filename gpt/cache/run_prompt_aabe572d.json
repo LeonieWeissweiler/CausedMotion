@@ -1,0 +1,4 @@
+0.00032984999999999997
+```jsonl
+{"id": 441, "sentence": "I intend to wire it into my car .", "reason": "This is a negative example because while the sentence suggests an action is intended, 'wiring it into my car' does not imply that the object (it) is actually moving into the car; rather, it indicates an installation or attachment process.", "label": "false"}
+```

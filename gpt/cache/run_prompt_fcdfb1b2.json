@@ -1,0 +1,4 @@
+0.000325575
+```jsonl
+{"id": 415, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example because chipping a tooth does not involve the tooth moving to a different physical location; it describes a change in state rather than a caused-motion action.", "label": false}
+```

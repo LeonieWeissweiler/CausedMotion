@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 476, "sentence": "Too bad some fans will spiral it out of control .", "reason": "This is a negative example because while the sentence uses the verb 'spiral,' it does not indicate that 'it' is physically moving out of control; rather, 'out of control' refers to a state rather than a physical location.", "label": "false"}
+```

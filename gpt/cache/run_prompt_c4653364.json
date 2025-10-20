@@ -1,0 +1,5 @@
+0.0030195000000000005
+0.006039000000000001
+```
+{"id": 58, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This sentence is describing a chemical reaction under specified conditions rather than an agent causing the molecule to move in a literal, physical sense. The motion aspect is not present, so it does not meet the criteria for caused-motion construction.", "label": "false"}
+```

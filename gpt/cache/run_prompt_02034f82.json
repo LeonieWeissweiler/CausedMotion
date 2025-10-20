@@ -1,0 +1,5 @@
+0.0026911500000000002
+0.0053823000000000005
+```json
+{"id": 392, "sentence": "He dribbled it into the net .", "reason": "This is a positive instance because the act of dribbling causes the object (likely a ball) to move into the net, indicating a literal movement triggered by the agent.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.000291
+```jsonl
+{"id": 254, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because 'contaminated' does not describe a physical motion of the food; it describes a change in the state of the food, not a movement to a location.", "label": "false"}
+```

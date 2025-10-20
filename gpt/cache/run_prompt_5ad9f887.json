@@ -1,0 +1,31 @@
+0.01807125
+0.0361425
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "No physical movement is caused as described in the sentence. Reacting is a process, not a motion.", "label": false}
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "The weapon is causing her to move off the edge, satisfying the caused-motion construction.", "label": true}
+{"id": 370, "sentence": "We blast it into space .", "reason": "The act of blasting causes 'it' to move into space, satisfying the caused-motion construction.", "label": true}
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "The seeds are not physically moving; germination is a biological process, not motion.", "label": false}
+{"id": 218, "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "Abducting implies causing children to move into the army, indicating caused motion.", "label": true}
+{"id": 93, "sentence": "I plan on flushing it within a day and having no results to show for it .", "reason": "The preposition 'within' refers to time, not a location, so no movement is described.", "label": false}
+{"id": 155, "sentence": "Jordan can leap 4 feet into the air .", "reason": "The act of leaping moves the subject (Jordan) into the air, but this is not caused by another agent. Thus, this is not caused motion.", "label": false}
+{"id": 426, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "The act of 'squaring' the ball causes the ball to move into the box, satisfying caused motion.", "label": true}
+{"id": 74, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds .", "reason": "Wages are not physically moving; this is a metaphorical action, not a literal movement.", "label": false}
+{"id": 277, "sentence": "They usually bloom it in water before adding .", "reason": "Blooming refers to a biological process, not a literal movement in this context.", "label": false}
+{"id": 170, "sentence": "I can chug a beer in seconds .", "reason": "The prepositional phrase 'in seconds' refers to time, not a destination. Thus, it doesn’t describe movement.", "label": false}
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "The basketball is not being caused to move toward any specific location. 'Near' specifies proximity, not movement.", "label": false}
+{"id": 385, "sentence": "Does she burp him at night after nursing ?", "reason": "The preposition 'at' refers to a time ('night'), not a location or movement.", "label": false}
+{"id": 154, "sentence": "He gasps and blushes a small smile on his face .", "reason": "There is no movement described. The smile's location ('on his face') is figurative and does not indicate physical motion.", "label": false}
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "There is no motion described. The kid is not physically moved as a result of 'hassling'.", "label": false}
+{"id": 245, "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "‘Submission’ is a state of being and not a location, so no physical movement occurs.", "label": false}
+{"id": 303, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This describes speculation about an increase, not physical movement caused by an agent.", "label": false}
+{"id": 247, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "‘Across the face’ refers to the path of the action, not the caused motion of a direct object.", "label": false}
+{"id": 92, "sentence": "Also flushing the toilet on an airplane .", "reason": "The toilet itself is not moving; it remains stationary. The focus is on its state.", "label": false}
+{"id": 190, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "‘Crumble it onto the tobacco’ indicates that the hash is being moved onto the tobacco, satisfying caused-motion construction.", "label": true}
+{"id": 132, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "‘Frenzy’ is a state, not a physical location, so no physical movement occurs.", "label": false}
+{"id": 417, "sentence": "I chipped my tooth on a urinal after my dad told this joke .", "reason": "Nothing is being physically moved by an agent; this describes an accident.", "label": false}
+{"id": 37, "sentence": "the effect bewitched audiences in the era before widespread recorded sound ....", "reason": "The verb 'bewitch' describes a psychological effect, not physical movement.", "label": false}
+{"id": 68, "sentence": "that stuff will rot the enamel off your teeth ...", "reason": "The enamel is moving off the teeth as a result of the rotting action, satisfying the caused-motion construction.", "label": true}
+{"id": 353, "sentence": "I strongly suggest you to audition them in person .", "reason": "There is no physical movement happening. Auditioning in this case is metaphorical.", "label": false}
+{"id": 7, "sentence": "He ripped the flyer and pitched it on the ground .", "reason": "The verb 'pitch' indicates the flyer being caused to move to the ground, satisfying caused motion.", "label": true}
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "‘Near your house’ specifies a location, but no object is physically moved to or from that location.", "label": false}
+{"id": 467, "sentence": "he shuddered myself out of my seat...", "reason...

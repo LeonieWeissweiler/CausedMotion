@@ -1,0 +1,8 @@
+0.000387825
+```jsonl
+{"id": 430, "sentence": "From squaring the thing inside the brackets.", "reason": "This is a negative example because squaring the thing does not involve movement; it's a mathematical operation that directs the focus on changing a number rather than causing the direct object to move physically.", "label": "false"}
+{"id": 381, "sentence": "She overheated it in the microwave, forgot it and left to go to the store.", "reason": "This is a negative example because although 'it' is heated, there is no actual motion of the object to a different location; the sentence describes an action of heating rather than causing movement.", "label": "false"}
+{"id": 284, "sentence": "Lysol bowl cleaner will rust it within 30 minutes.", "reason": "This is a negative example because rusting is a chemical process and does not imply actual physical movement of the direct object; it represents a change rather than motion.", "label": "false"}
+{"id": 146, "sentence": "He stomped his foot through the guy's face.", "reason": "This is a positive example because the action of stomping indicates a movement of the foot causing a physical interaction with the direct object, effectively moving it through the face.", "label": "true"}
+{"id": 451, "sentence": "They trickle them onto the market to their keep value high.", "reason": "This is a positive example because the act of trickling implies a movement of the objects onto the market, which represents a physical action leading to a change of location.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00034229999999999997
+0.0006845999999999999
+```jsonl
+{"id": 319, "sentence": "It 'd also be nice to have another player apart from Ramsey and Özil ( Elneny when he plays ) actually show for the ball to progress it up the pitch .", "reason": "This is a negative example because the usage of 'progress' here refers to advancing the ball but does not indicate a literal movement of the direct object 'it' up the pitch. Instead, it's describing an action related to the game, not a physical motion to a location.", "label": "false"}
+```

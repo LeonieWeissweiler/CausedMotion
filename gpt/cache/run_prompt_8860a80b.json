@@ -1,0 +1,4 @@
+0.00033554999999999994
+```jsonl
+{"id": 220, "sentence": "Schools that pretty literally abducted children under false pretenses and forced them to convert to Christianity .", "reason": "This is a negative example because while the verb 'abduct' implies taking or moving away, 'under false pretenses' does not denote a physical location or direction for the children to move to, thus it does not fulfill the criteria for a caused-motion construction.", "label": "false"}
+```

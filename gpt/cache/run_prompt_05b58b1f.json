@@ -1,0 +1,5 @@
+0.0036498000000000004
+0.007299600000000001
+```json
+{"id": 402, "sentence": "The developers may argue that interjecting would only spiral this in the wrong direction , but receiving nothing from Blizzard 's end has been exhausting as a player who enjoys competitive PvP.", "reason": "Although the sentence has the required components, the verb 'spiral' here is used metaphorically to indicate a situation deteriorating rather than causing literal movement of a physical object. The direction ('in the wrong direction') is figurative, not a literal endpoint.", "label": "false"}
+```

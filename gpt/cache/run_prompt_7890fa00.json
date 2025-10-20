@@ -1,0 +1,4 @@
+0.00032625
+```jsonl
+{"id": 496, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because 'death' is a state, not a physical location, and therefore the subject does not cause the direct object to move to a destination.", "label": "false"}
+```

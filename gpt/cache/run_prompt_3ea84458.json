@@ -1,0 +1,5 @@
+0.0033330000000000005
+0.006666000000000001
+```
+{"id": 84, "sentence": "I plan on flushing it within a day and having no results to show for it.", "reason": "This is a negative example because although the verb 'flush' typically involves moving something, the prepositional phrase 'within a day' indicates a temporal constraint rather than a spatial direction. The sentence lacks a literal directional movement of the direct object, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

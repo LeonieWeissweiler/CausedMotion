@@ -1,0 +1,4 @@
+0.000296925
+```jsonl
+{"id": 202, "sentence": "Worst case scenario , he absolutely needs to get rid of it , he can always jettison it from his ship while in Slipspace .", "reason": "This is a positive example because the act of jettisoning is causing the object 'it' to be thrown off the ship, indicating a physical motion from the ship.", "label": "true"}
+```

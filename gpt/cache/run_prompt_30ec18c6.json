@@ -1,0 +1,4 @@
+0.0003255
+```jsonl
+{"id": 298, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because recollecting is about recalling, not causing the memories to physically move from a location; thus, there is no literal motion involved.", "label": "false"}
+```

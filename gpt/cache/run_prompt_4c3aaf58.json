@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 215, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because the arrows are not moving to a specific destination; rather, they are falling or coming down from the sky. The verb 'rain' does not indicate that the arrows are being caused to move in a specific direction.", "label": false}
+```

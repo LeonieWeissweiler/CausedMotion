@@ -1,0 +1,10 @@
+0.00526405
+0.0105281
+```json
+{
+  "id": 196,
+  "sentence": "Anyway , the engines are mounted with shear pins designed to allow the engines to rip off if necessary in a crash landing , but a mechanism to jettison them on command sounds scarier than just taking the ( tiny ) risk .",
+  "reason": "Although 'jettison' typically involves moving an object (here, the engines) away, the prepositional phrase 'on command' does not specify a physical destination or direction. It indicates a timing or trigger rather than a spatial movement, so the construction does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

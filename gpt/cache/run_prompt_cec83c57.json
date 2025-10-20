@@ -1,0 +1,9 @@
+0.00043559999999999996
+0.0008711999999999999
+```jsonl
+{"id": 323, "sentence": "I plan to stay on this diet for another year or two and then would like to wane myself off medication .", "reason": "This is a negative example because 'wane off' suggests a gradual decrease or reduction, rather than a physical motion towards a location.", "label": "false"}
+{"id": 171, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "This is a negative example because 'germinate' does not imply that the seeds are moving to a specific location; instead, it refers to a process of growth.", "label": "false"}
+{"id": 393, "sentence": "The gearhead friend who was installing my engine damn near drooled himself to death when he found it .", "reason": "This is a negative example because 'to death' signifies a state rather than a physical movement to a location; he is not moving.", "label": "false"}
+{"id": 153, "sentence": "No control is fucking necessarry , you EVACUATE the building THATS standard procedure in most places , not huddle everyone in a fucking corner like there 's a gunman on the loose , ABSOLUTELY absurd .", "reason": "This is a negative example because 'huddle in a corner' describes a clustered position but does not involve an actual movement of 'everyone' to a different location.", "label": "false"}
+{"id": 313, "sentence": "What happens when your phone vibrates itself off the stand ?", "reason": "This is a positive example because the 'phone' is physically moving 'off the stand' as a result of the vibration.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00029505
+```jsonl
+{"id": 31, "sentence": "Many drivers will try to scare you or budge you off the bike and floor it if they are annoyed with you .", "reason": "This is a positive example because the verb 'budge' indicates that the drivers are causing the direct object 'you' to move off the bike, which represents literal motion.", "label": true}
+```

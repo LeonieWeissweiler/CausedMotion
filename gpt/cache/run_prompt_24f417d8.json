@@ -1,0 +1,5 @@
+0.00032985
+0.0006597
+```jsonl
+{"id": 76, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because 'on multiple occasions' refers to instances or times rather than a physical location, so the subject didn't move in a literal sense but rather experienced a shocking moment.", "label": "false"}
+```

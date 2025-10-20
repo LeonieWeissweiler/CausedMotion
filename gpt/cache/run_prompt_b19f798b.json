@@ -1,0 +1,5 @@
+0.00472835
+0.0094567
+```
+{"id": "9", "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage.", "reason": "Although the sentence includes a subject, verb, direct object, and a prepositional phrase, 'pitching an idea' here is metaphorical rather than a literal physical movement of an object. The idea is abstract, and the action does not involve causing an object to physically move in a directional manner.", "label": "false"}
+```

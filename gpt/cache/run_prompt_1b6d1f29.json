@@ -1,0 +1,5 @@
+0.0058355
+0.011671
+```
+{"id": "98", "sentence": "Repubs will march us into every war possible.", "reason": "Although 'march' is a physical action, in this sentence 'war' is used in an abstract sense rather than representing a literal, physical destination. The caused-motion construction requires that the direct object is moved into a concrete location, so this instance is not a literal caused-motion.", "label": "false"}
+```

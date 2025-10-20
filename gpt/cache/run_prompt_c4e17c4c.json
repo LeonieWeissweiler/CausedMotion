@@ -1,0 +1,5 @@
+0.0031443499999999997
+0.0062886999999999995
+```
+{"id": 483, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because 'to death' describes a state rather than a literal destination. The verb 'nip' does not cause the direct object to move to a physical location; instead, it is used metaphorically to imply killing.", "label": "false"}
+```

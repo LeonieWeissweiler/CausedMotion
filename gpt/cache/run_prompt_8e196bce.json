@@ -1,0 +1,10 @@
+0.0029749499999999996
+0.005949899999999999
+```json
+{
+  "id": 236,
+  "sentence": "He would love to profile Muslims in airports.",
+  "reason": "This sentence does not describe a physical movement; 'profile' in this context means to characterize or depict rather than to cause any literal motion of an object.",
+  "label": "false"
+}
+```

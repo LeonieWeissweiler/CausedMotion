@@ -1,0 +1,14 @@
+0.000552825
+0.00110565
+```jsonl
+{"id": 130, "sentence": "The man behind the counter paused for only a brief second before nodding Pate down the stairs , grabbing the rat and throwing it onto a pile of other rodents .", "reason": "This is a positive example because the act of nodding is causing Pate to move down the stairs.", "label": "true"}
+{"id": 238, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This is a negative example because while an action is described, the verb 'club' does not indicate movement of the direct object (her) in a literal motion toward the face.", "label": "false"}
+{"id": 296, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because 'replicate' does not indicate a physical movement of the direct object (it) from one place to another; it indicates a process.", "label": "false"}
+{"id": 286, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because the verb 'tend' refers to the action of caring for crops, but does not denote physical movement of crops in a specific direction.", "label": "false"}
+{"id": 336, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a positive example because 'center' indicates the movement of the contact lens into a specific position.", "label": "true"}
+{"id": 300, "sentence": "You polarize people into one camp or the other .", "reason": "This is a positive example because 'polarize' implies causing people to move into a specific grouping (camp).", "label": "true"}
+{"id": 149, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because 'gossiping' does not suggest a physical motion of the direct object (it) towards others; it refers to the act of communicating information.", "label": "false"}
+{"id": 203, "sentence": "They fine you on the spot .", "reason": "This is a negative example as 'fine' does not indicate a physical motion of you; it's a legal action and does not involve movement.", "label": "false"}
+{"id": 387, "sentence": "Dribbling the ball towards the basket , he gives her a slight shrug before shooting the ball from past the arc and watching it bounce off the backboard to go in .", "reason": "This is a positive example because 'dribbling' causes the ball to move towards the basket, which is a physical location.", "label": "true"}
+{"id": 398, "sentence": "The party that spirals us into debt or the party that spirals us debt ?", "reason": "This is a negative example because 'spiral' does not denote physical movement; rather, it reflects a metaphorical action that does not involve the literal motion of people." , "label": "false"}
+```

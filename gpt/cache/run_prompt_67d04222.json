@@ -1,0 +1,4 @@
+0.00032669999999999997
+```jsonl
+{"id": 484, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because 'opt out' refers to making a choice not to participate in something, not to physically move the children away from the tests.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0034358500000000003
+0.0068717000000000006
+```json
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This does not depict an agent causing the motion of an object in a directional sense; 'at a time' indicates a rate rather than a spatial destination, so the brick is not being moved in a literal spatial direction as required by the caused-motion construction.", "label": "false"}
+```

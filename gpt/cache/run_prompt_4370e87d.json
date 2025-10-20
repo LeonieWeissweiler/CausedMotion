@@ -1,0 +1,8 @@
+0.00038932499999999994
+```jsonl
+{"id": 482, "sentence": "My old school nokia once vibrated itself off of a table ( and was undamaged from the fall . )", "reason": "This is a positive example because the vibration caused the nokia to move off the table, indicating literal motion.", "label": "true"}
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "This is a positive example because the act of wiring caused the money to move from one account to another, which indicates clear motion.", "label": "true"}
+{"id": 172, "sentence": "He had to chug it on the spot .", "reason": "This is a negative example because 'on the spot' refers to the location where he drank something, not indicating the movement of the object itself.", "label": "false"}
+{"id": 390, "sentence": "She could witch us off the island .", "reason": "This is a positive example because expressing the ability to move 'us' off the island implies that there is an action that causes movement, despite the metaphoric nature of 'witch'.", "label": "true"}
+{"id": 110, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "This is a negative example because flouting the law is not a motion in space; it refers to violating it, which does not imply physical movement.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00524095
+0.0104819
+```
+{"id": "498", "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "Although the sentence includes a prepositional phrase indicating direction ('through the bars'), the verb 'nip' does not cause the direct object 'face' to physically move from one location to another. Instead, it describes an act of biting rather than inducing motion. Therefore, this does not fit the criteria for a caused-motion construction.", "label": "false"}
+```

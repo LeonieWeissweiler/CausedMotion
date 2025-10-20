@@ -1,0 +1,10 @@
+0.0030024500000000003
+0.0060049000000000005
+```
+{
+  "id": 184,
+  "sentence": "Just take aluminum foil and crumble it into a ball .",
+  "reason": "This is a positive example because the act of crumbling is causing the aluminum foil (the direct object) to change form and thereby move into the shape of a ball, which is a literal physical motion.",
+  "label": "true"
+}
+```

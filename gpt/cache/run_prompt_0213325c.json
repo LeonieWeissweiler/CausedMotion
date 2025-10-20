@@ -1,0 +1,8 @@
+0.0003984
+```jsonl
+{"id": 216, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "This is a positive example because the act of abducting caused the subject to move into the van, which indicates literal motion.", "label": true}
+{"id": 302, "sentence": "I derive pleasure from it .", "reason": "This is a negative example because deriving pleasure does not involve the literal movement of the direct object, pleasure, and it is not a caused-motion construction.", "label": false}
+{"id": 44, "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "This is a negative example because bubbling air does not constitute a literal movement of the air; rather, it describes a state of action without a defined trajectory or destination.", "label": false}
+{"id": 279, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "This is a negative example because while it suggests the act of cheerleading, it does not describe a literal physical moving of 'us' into 'war', but rather implies influence or support.", "label": false}
+{"id": 456, "sentence": "After all , your beer is vigorously fermenting and bubbling co2 out of the airlock throughout fermentation .", "reason": "This is a positive example because the phrase indicates that during fermentation, CO2 is literally moving out of the airlock, which is an instance of caused-motion.", "label": true}
+```

@@ -1,0 +1,4 @@
+0.00031229999999999995
+```jsonl
+{"id": 256, "sentence": "No one authorised airstrikes on Libya , there was no chance for gaddafi to defend himself , and I think Putin does n't like that America can seemingly set up a few pieces , take advantage of a foreign situation and make the country tear itself apart from the inside out .", "reason": "This is a negative example because the act of authorizing airstrikes does not involve a literal motion of the direct object 'airstrikes' towards the prepositional object 'Libya'. Instead, it refers to a decision-making process without physical movement.", "label": false}
+```

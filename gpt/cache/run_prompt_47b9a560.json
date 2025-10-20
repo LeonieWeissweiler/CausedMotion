@@ -1,0 +1,4 @@
+0.00028964999999999997
+```jsonl
+{"id": 471, "sentence": "Asriel blushes himself out of the room .", "reason": "This is a negative example because blushing is not a literal movement; it refers to a physiological response rather than an action that results in physical motion towards a location.", "label": "false"}
+```

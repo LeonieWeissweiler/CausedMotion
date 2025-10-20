@@ -1,0 +1,4 @@
+0.00029745
+```jsonl
+{"id": 491, "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .", "reason": "This is a negative example because the act of chipping a piece off is metaphorical; it refers to reducing the impact of depression rather than literally causing physical motion or displacement of an object.","label": "false"}
+```

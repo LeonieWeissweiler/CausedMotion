@@ -1,0 +1,4 @@
+0.00029692499999999997
+```jsonl
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because while 'stomp' implies a forceful action, in this context, it refers to defeating or overwhelming rather than causing a physical motion towards a location. The direct object 'us' does not indicate a literal movement to 'home'.", "label": "false"}
+```

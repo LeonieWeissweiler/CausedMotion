@@ -1,0 +1,54 @@
+0.026788850000000003
+0.053577700000000006
+```
+{"id": 88, "reason": "The sentence uses 'march' to cause the troops to move into the country, fulfilling the caused-motion criteria.", "label": "true"}
+{"id": 96, "reason": "The speaker 'stumbles himself into bed', which involves causing his body to move toward a destination.", "label": "true"}
+{"id": 439, "reason": "The pump is used to cause water to move from the main tank (and implicitly into the flask), so the water is being forced to move.", "label": "true"}
+{"id": 303, "reason": "The bullet 'shocks him onto the ground', meaning the action causes him to be moved to the ground.", "label": "true"}
+{"id": 50, "reason": "‘Incline them to different behavior’ uses 'incline' in a figurative, non-physical sense; behavior is a state rather than a physical location.", "label": "false"}
+{"id": 199, "reason": "The verb 'invigorate' here relates to stimulating interest in a game, not physically moving interest from one place to another.", "label": "false"}
+{"id": 297, "reason": "‘Coded them into the game’ is a figurative usage referring to embedding data rather than moving objects through space.", "label": "false"}
+{"id": 131, "reason": "The phrase 'nodding my head within the first 10 seconds' employs 'within' as a time period, not a spatial destination.", "label": "false"}
+{"id": 120, "reason": "The construction 'wail you across the face' does not clearly indicate a physical relocation of the object; it appears more as a figurative or stylistic expression.", "label": "false"}
+{"id": 358, "reason": "‘Blast music in your ear’ refers to sound being transmitted rather than the direct, physical movement of the object into a new spatial location.", "label": "false"}
+{"id": 180, "reason": "Crumbling something to dust describes a transformation rather than moving an object from one location to another.", "label": "false"}
+{"id": 370, "reason": "Overheating 'it' in the microwave describes a change of temperature/location but not a movement of the object from one place to another.", "label": "false"}
+{"id": 37, "reason": "The verb 'bewitched' used with audiences 'in the era' is figurative; the phrase does not denote physical movement.", "label": "false"}
+{"id": 160, "reason": "Hemming 'them to the right length' describes adjusting a measurement, not physically moving an object into a new location.", "label": "false"}
+{"id": 4, "reason": "‘Stare them into the eye’ uses the prepositional phrase figuratively and does not indicate a literal movement of an object.", "label": "false"}
+{"id": 93, "reason": "Marching an army 'on Rome' clearly denotes moving the army in a particular spatial direction toward the city.", "label": "true"}
+{"id": 304, "reason": "‘Shocked me towards the end’ uses 'towards' in a temporal or figurative sense, not to indicate a physical displacement.", "label": "false"}
+{"id": 188, "reason": "‘Dot the countryside within a week’s march’ uses 'within' to indicate a range rather than the direct movement of an object.", "label": "false"}
+{"id": 374, "reason": "Burping someone 'at night' involves a time adjunct rather than inducing literal physical motion of the direct object.", "label": "false"}
+{"id": 453, "reason": "Legislating someone 'out of existence' is a figurative construction, not involving the physical movement of an object.", "label": "false"}
+{"id": 94, "reason": "Although the sentence mentions marching them 'at gunpoint', the prepositional phrase 'at gunpoint' specifies manner, not a spatial destination.", "label": "false"}
+{"id": 468, "reason": "Vibrating itself 'out of place' here is idiomatic and does not indicate a clear, literal, spatial movement.", "label": "false"}
+{"id": 292, "reason": "The use of 'hypothesize' about an increase 'in bicycles' relates to a conceptual idea, not the physical relocation of an object.", "label": "false"}
+{"id": 340, "reason": "Ordaining women 'to the priesthood' is a metaphorical or institutional appointment rather than a physical movement.", "label": "false"}
+{"id": 407, "reason": "Chipping 'it into the hole' describes causing an object (likely a ball) to move into a specific spatial location.", "label": "true"}
+{"id": 408, "reason": "Chipping 'it into tiny pieces' refers to breaking something apart rather than moving it from one location to another.", "label": "false"}
+{"id": 187, "reason": "Doting 'it under my eyes' is used to describe the application of makeup, where the substance is moved onto a specific area of the face.", "label": "true"}
+{"id": 334, "reason": "Centering 'it to the middle' denotes moving an object into a designated spatial position, fitting the caused-motion criteria.", "label": "true"}
+{"id": 213, "reason": "Although 'abducted people' implies movement, the prepositional phrase 'near the border' indicates the location of the abduction rather than a destination into which they are moved.", "label": "false"}
+{"id": 127, "reason": "Nodding one's head 'at you' is not about moving the head toward you but is an expression of acknowledgement; it does not indicate a literal spatial displacement.", "label": "false"}
+{"id": 11, "reason": "Pitching 'me into this depression' uses 'depression' metaphorically as an emotional state, not as a physical location.", "label": "false"}
+{"id": 6, "reason": "Pitching 'them in the trash' denotes throwing objects so that they move and end up in the trash, satisfying the caused-motion criteria.", "label": "true"}
+{"id": 442, "reason": "Letting someone 'wander his happy ass out of the trench' describes allowing self-directed movement rather than actively causing the movement in a clear, controlled way.", "label": "false"}
+{"id": 246, "reason": "Escalating 'that to extreme levels' refers to increasing intensity or degree rather than moving an object through space.", "label": "false"}
+{"id": 396, "reason": "Drooling hate 'at this conference' is a figurative expression and does not involve causing the object to physically move.", "label": "false"}
+{"id": 425, "reason": "Tethering 'it to the ground' attaches an object but does not physically move it from one place to another.", "label": "false"}
+{"id": 345, "reason": "Struggling 'my whole way through middle school' uses 'through' to indicate duration or a period rather than directing the physical movement of a direct object.", "label": "false"}
+{"id": 89, "reason": "Marching 'us into every war' uses 'war' in a figurative sense; wars are not literal spatial destinations.", "label": "false"}
+{"id": 426, "reason": "Sliding 'it into her own pocket' clearly causes the object to move into a specific physical location.", "label": "true"}
+{"id": 26, "reason": "Disappearing people 'at will' is a figurative construction and does not involve literally moving the people to a different location.", "label": "false"}
+{"id": 77, "reason": "Glancing 'myself in the mirror' does not involve causing physical movement; it describes the act of looking.", "label": "false"}
+{"id": 184, "reason": "Crumbling 'it through my fingers' describes a process of breaking or disintegrating rather than transferring the object from one location to another.", "label": "false"}
+{"id": 262, "reason": "Mating an engine 'to a transmission' refers to connecting components, not moving one into a distinct spatial destination.", "label": "false"}
+{"id": 207, "reason": "Abducting 'me into their van' clearly involves causing the person to be moved into a specific, physical location (the van).", "label": "true"}
+{"id": 182, "reason": "Crumbling 'them under the tap' describes a process of disintegration rather than causing them to move from one location to another.", "label": "false"}
+{"id": 95, "reason": "Marching 'them towards the enemy' clearly directs movement of the object (the men) to a specific spatial destination.", "label": "true"}
+{"id": 100, "reason": "Prioritising 'it over other things' is an ordering or ranking and does not involve physical motion.", "label": "false"}
+{"id": 419, "reason": "Squaring 'the thing inside the brackets' is a mathematical or positioning operation, not a movement in space.", "label": "false"}
+{"id": 394, "reason": "Drooling buckets 'in my sleep' is a figurative or unconscious action without a clear spatial displacement of the direct object.", "label": "false"}
+{"id": 155, "reason": "Huddling 'everyone into the living room' directly indicates causing people to be moved from one location into another.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0033979000000000006
+0.006795800000000001
+```json
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'grounds it in reality' uses 'ground' in a metaphorical sense (to base something on reality) rather than causing literal, physical motion of the direct object.", "label": "false"}
+```

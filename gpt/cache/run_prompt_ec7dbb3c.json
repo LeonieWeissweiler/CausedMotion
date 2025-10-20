@@ -1,0 +1,54 @@
+0.0152031
+0.0304062
+```
+{"id": 1090, "label": "false", "reason": "The verb 'predominate' does not cause the object to move; it refers to influence, not physical movement."}
+{"id": 3387, "label": "false", "reason": "Mandating at a state level is about imposing rules, not about causing physical movement."}
+{"id": 1038, "label": "false", "reason": "The verb 'dupe' means to trick and does not involve causing an object to move."}
+{"id": 3277, "label": "false", "reason": "The phrase 'sour the nationalism out of it' is metaphorical and does not describe literal physical motion."}
+{"id": 3625, "label": "true", "reason": "Stowing involves placing an object (it) under the seat, which is a clear instance of causing the object to move to a specific location."}
+{"id": 612, "label": "false", "reason": "The verb 'plat' used in this context does not indicate a movement of the object."}
+{"id": 4021, "label": "false", "reason": "The verb 'nag' refers to irritation rather than physically moving the object."}
+{"id": 804, "label": "false", "reason": "Flirting does not cause the direct object to physically move in a literal sense."}
+{"id": 2892, "label": "false", "reason": "Befuddling us into bad epistemology is metaphorical and does not involve moving an object."}
+{"id": 3441, "label": "false", "reason": "Thawing does not involve causing the object to move; it refers to a change in state."}
+{"id": 3507, "label": "false", "reason": "Fussing someone inside a cage is idiomatic and does not constitute a literal caused-motion construction."}
+{"id": 2423, "label": "false", "reason": "Reappearing does not involve an agent moving the direct object; it merely describes a change in presence."}
+{"id": 3371, "label": "false", "reason": "Ideating refers to generating ideas, not causing any physical motion."}
+{"id": 1929, "label": "false", "reason": "Embellishing things here is cognitive and stylistic, not about physical movement of an object."}
+{"id": 1241, "label": "false", "reason": "Revering charisma is a mental or cultural act and does not involve causing an object to move."}
+{"id": 305, "label": "false", "reason": "Roasting involves cooking, not directing physical movement of the object."}
+{"id": 3449, "label": "false", "reason": "Meowing agreement is a sound produced by the Siamese; it does not exemplify an agent causing movement of the direct object."}
+{"id": 3671, "label": "false", "reason": "Upholstering fabric means covering or reupholstering; it does not involve moving the fabric from one place to another in a literal, caused-motion way."}
+{"id": 970, "label": "false", "reason": "Refrigerating is about cooling an object, not causing it to move along a spatial pathway."}
+{"id": 682, "label": "true", "reason": "In 'Space yourself out of the shine range', the subject causes itself to move away from a particular location, fitting the caused-motion construction."}
+{"id": 1461, "label": "false", "reason": "Idealizing is a mental process and does not involve any literal movement."}
+{"id": 2672, "label": "false", "reason": "Stuttering in this context is used figuratively and does not cause the object to physically move."}
+{"id": 3140, "label": "false", "reason": "Excelling refers to outperforming someone, not to inducing physical motion."}
+{"id": 3913, "label": "false", "reason": "Holidaying a save is metaphorical and does not imply causing an object to move."}
+{"id": 82, "label": "false", "reason": "Abiding it within boundaries refers to tolerating within limits, not to moving an object."}
+{"id": 2091, "label": "false", "reason": "Sputtering blood is a bodily reaction but not a deliberate caused-motion construction by an agent on an object."}
+{"id": 3099, "label": "false", "reason": "Planing everything in advance is about preparing or smoothing things out in a figurative sense, not about moving objects."}
+{"id": 1042, "label": "false", "reason": "Waffling his dick in your face is a crude metaphor and does not fit the literal caused-motion construction criteria."}
+{"id": 3767, "label": "false", "reason": "Undervaluing a surface is an assessment, not a physical movement of the object."}
+{"id": 407, "label": "false", "reason": "Jogging it at a pace seems idiomatic; the context does not clearly describe causing physical motion of an object in the intended construction."}
+{"id": 3737, "label": "false", "reason": "Modernizing agriculture refers to reform and technological development rather than a literal movement of an object."}
+{"id": 748, "label": "false", "reason": "Browning something over medium heat is about cooking, not about causing physical displacement according to the construction."}
+{"id": 3045, "label": "true", "reason": "The sentence describes a process where the subject causes 'it' (air) to move (pulling in cold air and exhausting it) in a specific direction (through the back), which fits the caused-motion construction."}
+{"id": 3058, "label": "false", "reason": "Backpedaling here is used figuratively to mean retreating from a situation, not in the literal sense of causing an object to move out of a location."}
+{"id": 1981, "label": "false", "reason": "Objecting something out of hand is an idiom and does not involve causing physical motion."}
+{"id": 806, "label": "false", "reason": "Flirting the pants off someone is an idiomatic expression for being very charming, not a literal caused-motion event."}
+{"id": 2969, "label": "false", "reason": "Skiing powder on skis describes an activity but does not fit the pattern of an agent causing a direct object to move along a locative path."}
+{"id": 3216, "label": "false", "reason": "Prepaying everything over the net is a financial transaction, lacking any aspect of physical movement."}
+{"id": 243, "label": "false", "reason": "Concentrating wealth is an abstract act of accumulation rather than physically moving the wealth."}
+{"id": 1251, "label": "false", "reason": "Jailing someone is about incarceration; it does not illustrate an agent causing the object to move along a location-based path in the intended sense."}
+{"id": 3830, "label": "true", "reason": "Expulsing people from their land clearly involves an agent causing the people to be moved out (in this case, forced to move) from a specified location."}
+{"id": 2316, "label": "false", "reason": "Furnishing a house involves equipping it with furniture; it does not fit the caused-motion construction."}
+{"id": 2516, "label": "false", "reason": "Hinging one down the ladder appears to be a nonstandard usage and does not clearly indicate that the subject is causing the object to physically move along the ladder."}
+{"id": 1770, "label": "false", "reason": "Strutting the shit out of it is a colloquial expression meaning to handle something confidently, not literally causing movement of the object."}
+{"id": 922, "label": "false", "reason": "Shortening something under the chin refers to a change in appearance rather than the act of moving the object to a new location."}
+{"id": 2155, "label": "false", "reason": "Overrating a sweep is an evaluative act, not one that involves causing literal motion."}
+{"id": 2520, "label": "false", "reason": "Stagging something from the tree is too ambiguous and does not clearly represent an agent moving an object in the required literal sense."}
+{"id": 2794, "label": "false", "reason": "Aggravating me to no end expresses emotional irritation rather than a physical movement of an object."}
+{"id": 591, "label": "false", "reason": "Reciprocating fellatio does not involve moving an object; it is a sexual act described without any caused-motion characteristics."}
+{"id": 3664, "label": "false", "reason": "Upholstering seats refers to a process of covering, not to causing the object to move from one location to another."}
+```

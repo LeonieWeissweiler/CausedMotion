@@ -1,0 +1,54 @@
+0.030993050000000005
+0.06198610000000001
+```
+{"id": "230", "reason": "The verb 'stall' here means to hinder or stop movement rather than causing the object to move toward a location.", "label": "false"}
+{"id": "362", "reason": "The verb 'blast' is used in a way that implies propelling an object from orbit, causing movement from that location.", "label": "true"}
+{"id": "237", "reason": "‘Clubbing the head off a goblin’ implies detaching the head by force, which causes it to move away from the goblin.", "label": "true"}
+{"id": "353", "reason": "‘Retreating Russian troops’ describes self-initiated movement rather than an agent causing the troops to move in a new direction.", "label": "false"}
+{"id": "85", "reason": "Flushing fire hydrants refers to causing water to flow, but the hydrants themselves (the direct object) are not being moved.", "label": "false"}
+{"id": "323", "reason": "The expression 'wane myself off medication' is metaphorical for reducing dependence rather than causing a literal physical motion.", "label": "false"}
+{"id": "171", "reason": "Germinating seeds in a towel is about biological growth and not inducing a physical movement from one location to another.", "label": "false"}
+{"id": "393", "reason": "Drooling oneself 'to death' uses 'to death' as a hyperbolic state rather than indicating a literal physical movement to a destination.", "label": "false"}
+{"id": "153", "reason": "‘Huddling everyone in a corner’ indicates an action where an agent forces the direct object (people) to move into a specific confined location.", "label": "true"}
+{"id": "313", "reason": "The phrase 'vibrates itself off the stand' shows the phone causing itself to move off the stand as a result of vibration.", "label": "true"}
+{"id": "38", "reason": "Bewitching someone is about casting a spell; the prepositional phrase merely describes origin and does not involve literal physical motion.", "label": "false"}
+{"id": "392", "reason": "Drooling 'onto my keyboard' describes the movement of drool from the mouth onto the keyboard, fitting a caused‐motion construction.", "label": "true"}
+{"id": "69", "reason": "In this context, 'squat the bar off the ground' does not clearly indicate that the agent is causing the bar to move from one location to another.", "label": "false"}
+{"id": "106", "reason": "Priming the coils 'through the side-holes' appears to be about preparation rather than causing the coils to physically move from one location to another.", "label": "false"}
+{"id": "348", "reason": "Weeping tears 'at the end' describes an emotional process; the tears are produced rather than being caused to move into a new location.", "label": "false"}
+{"id": "489", "reason": "Forking oneself in the eye is used figuratively for self-harm rather than causing a physical movement of the self into the eye.", "label": "false"}
+{"id": "428", "reason": "Wiring something 'to you' refers to sending an electrical connection or message, not physically moving an object toward a location.", "label": "false"}
+{"id": "158", "reason": "‘Huddled myself into a ball’ clearly shows the subject performing an action to reposition their body into a different form or location.", "label": "true"}
+{"id": "31", "reason": "The verb 'budge' with the phrase 'off the bike' indicates causing someone to be moved away from the bike.", "label": "true"}
+{"id": "244", "reason": "Contaminating a carcinogen 'into water supplies' implies introducing it into that location, much like other caused‐motion examples.", "label": "true"}
+{"id": "8", "reason": "Pitching an inning in a game uses 'inning' as a unit of play rather than as an object being physically moved.", "label": "false"}
+{"id": "267", "reason": "Hopping a fence refers to the act of jumping over it, not causing the fence (the direct object) to move.", "label": "false"}
+{"id": "485", "reason": "Nipping each other’s faces 'through the bars' does not clearly involve causing a face to be moved from one location to another.", "label": "false"}
+{"id": "233", "reason": "Apologizing 'to death' is an idiom expressing excessiveness and does not indicate physical movement.", "label": "false"}
+{"id": "261", "reason": "Venturing an opinion is a metaphorical expression and does not involve causing physical movement.", "label": "false"}
+{"id": "401", "reason": "Spiraling some climbing rope 'across the front' describes arranging the rope into a pattern that spans a particular area, thus moving it into that configuration.", "label": "true"}
+{"id": "291", "reason": "Deriving pleasure 'from it' is an abstract, non-physical process and does not involve literal movement.", "label": "false"}
+{"id": "198", "reason": "Jettisoning her 'off the edge' implies causing her to be thrown off, a literal movement away from a location.", "label": "true"}
+{"id": "132", "reason": "Stomping 'everything in my path' is used figuratively to imply domination or destruction rather than physically moving objects.", "label": "false"}
+{"id": "324", "reason": "Hinting something 'to me' is a figurative act of suggestion and does not involve literal physical movement.", "label": "false"}
+{"id": "322", "reason": "Generalizing is an abstract process and does not involve causing the direct object to move into a particular location.", "label": "false"}
+{"id": "2", "reason": "Staring 'in the face' describes a fixed gaze rather than causing the object (you) to undergo physical movement.", "label": "false"}
+{"id": "18", "reason": "Wandering Chicago is about self-motion through a city; here, Chicago is the environment, not an object being moved by an agent.", "label": "false"}
+{"id": "488", "reason": "Forking something 'into another project' is a metaphorical use (common in software) and does not denote literal physical movement.", "label": "false"}
+{"id": "263", "reason": "Hopping the fence describes the act of jumping over it, where the fence is not being moved; the subject moves instead.", "label": "false"}
+{"id": "76", "reason": "Startling oneself does not imply moving the self from one physical location to another, even if it causes a reaction.", "label": "false"}
+{"id": "253", "reason": "Boxing something 'inside another box' indicates causing the object to be relocated into a different container.", "label": "true"}
+{"id": "314", "reason": "Vibrating small bones inside your ear describes oscillation within a fixed location, not a movement from one place to another.", "label": "false"}
+{"id": "351", "reason": "Weeping blood, even when it falls 'onto the floor', describes secretion rather than a deliberate caused-motion of the blood.", "label": "false"}
+{"id": "471", "reason": "Opting your children out of state tests is a decision-making process and does not involve a literal physical movement.", "label": "false"}
+{"id": "143", "reason": "Peering his head 'under the cart' indicates that the subject deliberately moved his head into a new position, fulfilling the criteria for caused motion.", "label": "true"}
+{"id": "449", "reason": "Being startled 'out of sleep' describes a change of state rather than causing the object to move to a physical location.", "label": "false"}
+{"id": "66", "reason": "Squatting 100 kg in the gym is a weightlifting exercise; the weight (kg) is not being moved from one location to another as described by the construction.", "label": "false"}
+{"id": "179", "reason": "Crumbling cookies 'over ice cream' implies that the cookies are being physically broken up and moved so that they fall onto the ice cream.", "label": "true"}
+{"id": "133", "reason": "Stomping 'them into the ground' clearly describes an action where the direct objects are forced into the ground by the agent’s action.", "label": "true"}
+{"id": "144", "reason": "Blushing an even deeper red refers to a change in color or appearance, not the physical movement of an object.", "label": "false"}
+{"id": "406", "reason": "Chipping a tooth 'on a urinal' describes an instance of breakage rather than causing the tooth to move from one location to another.", "label": "false"}
+{"id": "280", "reason": "Hassling someone 'off the ball' suggests forcing them to move away from the ball, which fits the caused‐motion construction.", "label": "true"}
+{"id": "269", "reason": "Catering something 'to my needs' is an abstract, figurative expression and does not involve physical movement of the object.", "label": "false"}
+{"id": "466", "reason": "Hassling people outside of a shop describes bothering them at a location rather than causing them to be moved into a different location.", "label": "false"}
+```

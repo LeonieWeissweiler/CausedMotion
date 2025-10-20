@@ -1,0 +1,5 @@
+0.00033555
+0.0006711
+```jsonl
+{"id": 373, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin .", "reason": "This is a negative example because while the action of burping is taking place, it does not involve the direct object (him) moving to a location. Rather, it suggests a state of being on the shoulder.", "label": false}
+```

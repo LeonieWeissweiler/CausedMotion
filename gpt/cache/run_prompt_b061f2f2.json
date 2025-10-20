@@ -1,0 +1,5 @@
+0.000327375
+0.00065475
+```jsonl
+{"id": 340, "sentence": "They also ordain women to the priesthood .", "reason": "This is a negative example because the act of ordaining does not involve moving the women to a location; it is a state of receiving a role or position rather than a physical motion.", "label": "false"}
+```

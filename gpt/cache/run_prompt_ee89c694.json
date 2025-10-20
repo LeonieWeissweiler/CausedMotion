@@ -1,0 +1,4 @@
+0.00032895
+```jsonl
+{"id": 423, "sentence": "Does the good stuff come out when you magnify it to the size of a galaxy ?", "reason": "This is a negative example because magnifying does not involve physical movement toward the size; rather, it refers to an optical change, not a literal motion to a location.", "label": "false"}
+```

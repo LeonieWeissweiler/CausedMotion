@@ -1,0 +1,9 @@
+0.00043830000000000003
+0.0008766000000000001
+```jsonl
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a negative example because the blood is not actively moving; it is described as trickling, which indicates a state rather than a caused motion towards the floor.", "label": "false"}
+{"id": 73, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "This is a negative example because 'squat' implies positioning rather than moving, indicating that the bike is being placed up the hill rather than being caused to move.", "label": "false"}
+{"id": 234, "sentence": "I do n't care if they cancel everything they have ever planned , unsubscribe their channel into the fucking ground", "reason": "This is a positive example because 'unsubscribe' implies the action of causing the channel to move or be removed into the ground as a metaphorical destination for the cancellation.", "label": "true"}
+{"id": 329, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "This is a positive example because 'baptize' indicates that people are being caused to enter into the church, qualifying as movement into a specific location.", "label": "true"}
+{"id": 202, "sentence": "The best part of this new era is that we all know Trump and Putin are going to clash heads on certain issues .", "reason": "This is a negative example because 'clash' in this context refers to a metaphorical encounter and does not indicate a physical movement of the heads towards a specific location.", "label": "false"}
+```

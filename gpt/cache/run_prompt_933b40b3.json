@@ -1,0 +1,5 @@
+0.0036960000000000005
+0.007392000000000001
+```json
+{"id": "253", "sentence": "They will box it inside another box usually.", "reason": "This is a positive instance because the verb 'box' is being used to indicate putting or moving the direct object 'it' into another box, thereby causing its motion in the direction specified by the prepositional phrase.", "label": "true"}
+```

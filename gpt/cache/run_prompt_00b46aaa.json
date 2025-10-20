@@ -1,0 +1,4 @@
+0.00032984999999999997
+```jsonl
+{"id": 342, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because the act of immortalizing does not involve moving the direct object 'him' to a physical location; it refers to a state of being remembered or honored through song, which is metaphorical rather than literal movement.", "label": "false"}
+```

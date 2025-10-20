@@ -1,0 +1,5 @@
+0.0031515
+0.006303
+```
+{"id": 484, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This sentence does not describe a literal caused-motion construction. The verb 'opt' here means to choose or decide, and it does not physically move the children; rather, it refers to making a decision to exclude them from state tests.", "label": "false"}
+```

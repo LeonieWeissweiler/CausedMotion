@@ -1,0 +1,4 @@
+0.000293625
+```jsonl
+{"id": 231, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because 'speculate' refers to forming a theory or conjecture without firm evidence, and 'in another thread' indicates a context or location of discussion rather than a destination of motion. Nothing is physically moving here.", "label": "false"}
+```

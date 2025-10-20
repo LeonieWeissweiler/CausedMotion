@@ -1,0 +1,5 @@
+0.0050259
+0.0100518
+```
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "Although the sentence has the structure of an agent, verb, direct object, and a directional prepositional phrase, the verb 'nod' here functions as a communicative gesture rather than causing the direct object to physically move. It signals direction rather than inducing literal motion, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

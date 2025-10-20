@@ -1,0 +1,4 @@
+0.00033487499999999994
+```jsonl
+{"id": 313, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room .", "reason": "This is a negative example because although the subject shocked everyone, it does not indicate a literal movement of the direct object (everyone) to a location specified by the prepositional phrase (in the room). Rather, the sentence describes the shocking of people, not their movement.", "label": false}
+```

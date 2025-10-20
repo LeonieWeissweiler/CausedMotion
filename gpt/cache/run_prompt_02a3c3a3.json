@@ -1,0 +1,5 @@
+0.000326625
+0.00065325
+```jsonl
+{"id": 471, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because opting out is not a literal motion; it refers to a choice rather than a physical movement to or from a location.", "label": "false"}
+```

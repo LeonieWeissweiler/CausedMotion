@@ -1,0 +1,5 @@
+0.0003288
+0.0006576
+```jsonl
+{"id": 278, "sentence": "All the doctors were hassling me over it .", "reason": "This is a negative example because 'hassling' refers to a form of harassment or pressure rather than a physical moving of the direct object 'me' in a specified direction. The verb does not denote a literal motion.", "label": false}
+```

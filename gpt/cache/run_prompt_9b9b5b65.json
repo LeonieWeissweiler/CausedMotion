@@ -1,0 +1,4 @@
+0.00028845
+```jsonl
+{"id": 185, "sentence": "I crumble them into the bowl one at a time.", "reason": "This is a positive example because the action of crumbling causes the items to move into the bowl, indicating a literal motion towards a physical location.", "label": "true"}
+```

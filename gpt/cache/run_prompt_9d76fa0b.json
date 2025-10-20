@@ -1,0 +1,54 @@
+0.0202477
+0.0404954
+```
+{"id": 3139, "label": "false", "reason": "The verb 'excel' here means to improve or perform well rather than to cause the game to physically move, so it is not a caused-motion construction."}
+{"id": 3993, "label": "false", "reason": "The verb 'bond' doesn’t cause physical movement; it refers to creating a connection, not moving the object across space."}
+{"id": 380, "label": "false", "reason": "Although the sentence has vivid imagery, 'mesmerize' does not cause literal motion of a physical object."}
+{"id": 2779, "label": "false", "reason": "The verb 'gloat' expresses an attitude rather than causing any literal movement of its direct object."}
+{"id": 2732, "label": "false", "reason": "The verb 'predetermine' refers to establishing something in advance and does not involve making an object move."}
+{"id": 1514, "label": "false", "reason": "The verb 'appall' causes an emotional reaction, not a literal physical motion of the object."}
+{"id": 1122, "label": "true", "reason": "The verb 'left' in 'left him into the air' describes an action where the agent uses their leg to cause him to move (be propelled) into the air."}
+{"id": 3539, "label": "false", "reason": "The verb 'vow' indicates a commitment or promise, not an action of physically moving an object."}
+{"id": 3849, "label": "false", "reason": "Although 'ventilate' suggests moving air, here it is applied to alcohol in a non-literal or non-standard manner and does not clearly indicate causing a literal motion of an object."}
+{"id": 3930, "label": "true", "reason": "The phrase 'shinned it over the bar' describes an action where the agent causes the ball (direct object) to move over the bar, fitting the caused-motion construction."}
+{"id": 3038, "label": "false", "reason": "The verb 'exhaust' means to tire out and does not indicate causing a physical movement of 'yourself' along a spatial path."}
+{"id": 3887, "label": "true", "reason": "The verb 'canter' is used in a transitive sense to indicate that the agent causes Mac to move along the lunge line."}
+{"id": 2766, "label": "false", "reason": "The verb 'disenfranchise' refers to depriving someone of rights, not causing any literal physical movement."}
+{"id": 3481, "label": "false", "reason": "Though 'grazes itself into extinction' uses the motion verb 'graze,' it is employed metaphorically to describe overconsumption, not a literal spatial movement."}
+{"id": 2777, "label": "false", "reason": "The verb 'gloat' is about expressing satisfaction and does not involve causing a physical movement of the direct object."}
+{"id": 3511, "label": "false", "reason": "Here 'flower' is used metaphorically to suggest blooming or flourishing rather than causing the girls to move along a spatial path."}
+{"id": 1329, "label": "false", "reason": "The verb 'grieve' denotes experiencing sorrow; 'to death' is an expression of extent, not a literal movement."}
+{"id": 1582, "label": "false", "reason": "The verb 'disgruntle' means to displease and does not entail causing physical motion of an object."}
+{"id": 1193, "label": "false", "reason": "The verb 'lecture' indicates speaking or moralizing and does not involve causing an object to move."}
+{"id": 801, "label": "false", "reason": "The verb 'flirt' describes interacting in a playful manner and does not result in the direct object moving through space."}
+{"id": 1964, "label": "false", "reason": "The verb 'adhere' means to stick to something and does not describe causing an object to move in a directional manner."}
+{"id": 1197, "label": "false", "reason": "Here 'lecture' is again used in a verbal sense and does not indicate a physical, literal movement of the direct object."}
+{"id": 863, "label": "true", "reason": "In 'smudged that dirt onto her face', the agent causes the dirt (the direct object) to be physically transferred onto her face, fulfilling the caused-motion construction."}
+{"id": 2031, "label": "false", "reason": "The verb 'widen' describes changing dimensions rather than causing the object to move from one location to another."}
+{"id": 437, "label": "false", "reason": "The verb 'marvel' expresses astonishment rather than causing any literal physical movement of an object."}
+{"id": 2886, "label": "true", "reason": "The action of 'hissing air out of your mouth' clearly describes causing the air (direct object) to move out of the mouth in a directed manner."}
+{"id": 3559, "label": "true", "reason": "The verb 'shunt' means to push or move something aside, and the prepositional phrase specifies 'out of the way', which fits the caused-motion construction."}
+{"id": 1712, "label": "false", "reason": "Although 'arrayed' involves arranging items, it does not entail causing an object to move along a path as required by the caused-motion construction."}
+{"id": 2169, "label": "false", "reason": "The interjection 'boom' here does not describe causing an object to move; it is more of an onomatopoeic or abrupt remark rather than a motion verb."}
+{"id": 2279, "label": "false", "reason": "The verb 'debilitate' describes weakening rather than causing the object to physically move in a particular direction."}
+{"id": 49, "label": "false", "reason": "The verb 'labor' in this context implies working hard on something, not moving oneself along a spatial path."}
+{"id": 3475, "label": "true", "reason": "The verb 'graze' is used to indicate that the tongue (direct object) moves gently over your lips, which is a clear example of caused physical motion."}
+{"id": 2320, "label": "false", "reason": "The verb 'pale' appears to be used in a context similar to 'place', but even so, it indicates positioning rather than causing the object to move along a path."}
+{"id": 1868, "label": "false", "reason": "The verb 'adduce' means to bring forward evidence, not to cause an object to physically move."}
+{"id": 793, "label": "false", "reason": "The verb 'panic' refers to inducing fear or anxiety and does not describe moving an object in a specified direction."}
+{"id": 1480, "label": "false", "reason": "The verb 'enroll' is about registering rather than causing physical motion, even though it is paired with a prepositional phrase."}
+{"id": 1715, "label": "false", "reason": "The verb 'arrayed' here refers to arranging objects spatially, which is not the same as causing them to move from one point to another."}
+{"id": 3899, "label": "false", "reason": "The verb 'teethe' in this crude expression does not clearly indicate that the agent is causing the object to move along a specific directional path."}
+{"id": 2326, "label": "false", "reason": "The verb 'titillate' is meant to arouse or stimulate in a non-physical way, not to prompt literal physical movement."}
+{"id": 3799, "label": "true", "reason": "The verb 'lob' explicitly describes causing the direct object (likely a ball) to move down field, fitting the caused-motion construction."}
+{"id": 2473, "label": "false", "reason": "The verb 'reinterpret' refers to re-assessing something and does not involve causing any literal physical motion."}
+{"id": 2369, "label": "false", "reason": "Though the sentence mentions 'sucks in' and 'traps', the given tuple focuses on 'trap', which does not indicate causing the water molecules to move along a directional path; rather, it captures them in place."}
+{"id": 2095, "label": "false", "reason": "The verb 'determined' in this context is used in the sense of ascertaining something rather than causing an object to move."}
+{"id": 1889, "label": "false", "reason": "The expression 'harked their way into the market' is a metaphorical use of movement and does not qualify as a literal caused-motion construction."}
+{"id": 545, "label": "false", "reason": "The verb 'barbeque' refers to cooking, and despite the odd phrasing, it does not involve causing the eagle to move toward the fireworks."}
+{"id": 715, "label": "false", "reason": "The repeated action of 'prune' refers to trimming a sapling over time rather than causing it to move in a directional manner."}
+{"id": 2756, "label": "false", "reason": "The verb 'contrast' is used to point out differences and does not involve causing a physical motion."}
+{"id": 3692, "label": "false", "reason": "The verb 'delude' in this sentence results in a change of belief rather than causing the self to physically move into a different location."}
+{"id": 2060, "label": "false", "reason": "The verb 'advert' (likely meaning 'attribute' or a similar verbal form) does not imply causing the object to move but rather to assign responsibility."}
+{"id": 639, "label": "false", "reason": "The verb 'enrage' describes an emotional reaction and does not cause a literal movement of the object from one place to another."}
+```

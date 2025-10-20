@@ -1,0 +1,5 @@
+0.00497365
+0.0099473
+```json
+{"id": "153", "sentence": "No control is fucking necessarry , you EVACUATE the building THATS standard procedure in most places , not huddle everyone in a fucking corner like there 's a gunman on the loose , ABSOLUTELY absurd .", "reason": "The sentence, albeit in a negative command structure, implies that if one were to 'huddle everyone in a corner', it would be a case where an agent is causing the group (direct object 'everyone') to move into a specific location ('in a corner'). This construction matches the criteria of a caused-motion instance.", "label": "true"}
+```

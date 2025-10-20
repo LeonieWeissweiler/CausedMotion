@@ -1,0 +1,4 @@
+0.00032797500000000004
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because the act of pitching an idea does not involve physical movement of the idea towards 'them'; rather, it suggests a communication act without a literal movement to or from a location.", "label": "false"}
+```

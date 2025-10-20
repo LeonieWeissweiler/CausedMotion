@@ -1,0 +1,4 @@
+0.00033089999999999997
+```jsonl
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering a flower does not involve moving the flower to a new location; rather, it involves applying a design onto the existing surface of 'it'. Therefore, there is no literal motion of the object.", "label": "false"}
+```

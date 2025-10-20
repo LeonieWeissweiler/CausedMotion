@@ -1,0 +1,5 @@
+0.000331725
+0.00066345
+```jsonl
+{"id": 468, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because 'out of place' refers to a state of being rather than a physical destination. While 'vibrate' implies movement, the sentence does not describe a literal motion towards a specific location.", "label": "false"}
+```

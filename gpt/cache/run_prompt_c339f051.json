@@ -1,0 +1,5 @@
+0.0028226
+0.0056452
+```
+{"id": 133, "sentence": "We stomped them into the ground .", "reason": "This is a positive example because stomping here causes the direct object 'them' to move into the ground, indicating a literal physical motion in a specific direction.", "label": "true"}
+```

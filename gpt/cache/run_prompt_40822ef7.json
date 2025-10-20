@@ -1,0 +1,54 @@
+0.0008058
+0.0016116
+```jsonl
+{"id": 88, "sentence": "flush toilet in restrooms", "reason": "The verb 'flush' does not indicate an agent causing motion of an object, as a toilet itself cannot be flushed in the motion sense.", "label": "false"}
+{"id": 96, "sentence": "marched me to office", "reason": "The verb 'marched' indicates an agent (subject) causing the object (me) to move towards a specified location (office).", "label": "true"}
+{"id": 439, "sentence": "wired it to you", "reason": "The verb 'wired' implies an attachment but does not convey movement of the object 'it' to the recipient 'you'.", "label": "false"}
+{"id": 303, "sentence": "hypothesize increase in bicycles", "reason": "The sentence discusses hypothesizing and does not demonstrate any caused-motion scenario.", "label": "false"}
+{"id": 50, "sentence": "bubble this up ladders", "reason": "The verb 'bubble' does not literally involve causing movement of an object towards 'ladders'.", "label": "false"}
+{"id": 199, "sentence": "jettisoned it into space", "reason": "The verb 'jettisoned' causes the direct object 'it' to move towards 'space', making it a clear instance of caused-motion.", "label": "true"}
+{"id": 297, "sentence": "tending crops in fields", "reason": "The verb 'tending' does not imply movement of the direct object (crops) in a physical sense.", "label": "false"}
+{"id": 131, "sentence": "shudders itself to death", "reason": "There is no agent causing an object to move; 'shudders' pertains to a motion of the subject itself, not an external cause.", "label": "false"}
+{"id": 120, "sentence": "glowed orange in dark", "reason": "The verb 'glowed' does not signify motion of an object caused by an agent.", "label": "false"}
+{"id": 358, "sentence": "weeped oil from cover", "reason": "While 'weeped' implies some motion of oil, it's not in a clear caused-motion construction where an agent drives the movement.", "label": "false"}
+{"id": 180, "sentence": "germinate seeds in towel", "reason": "The verb 'germinate' does not indicate movement of the seeds in a physical sense to a location.", "label": "false"}
+{"id": 370, "sentence": "blast it into space", "reason": "The verb 'blast' indicates an action that causes 'it' to move towards 'space', marking it as caused-motion.", "label": "true"}
+{"id": 37, "sentence": "bewitched audiences in era", "reason": "The verb 'bewitched' relates to influencing but does not indicate physical movement of the direct object (audiences).", "label": "false"}
+{"id": 160, "sentence": "lounges himself on bed", "reason": "The subject is engaging in an action but not causing an external object's movement, thus no caused-motion here.", "label": "false"}
+{"id": 4, "sentence": "stare them into eye", "reason": "The verb 'stare' does not indicate a physical movement of 'them' being caused.", "label": "false"}
+{"id": 93, "sentence": "flushing it within day", "reason": "The action of flushing does not imply causing movement of the object; it's more about the action than motion.", "label": "false"}
+{"id": 304, "sentence": "segment it into parts", "reason": "The verb 'segment' does not cause the direct object to move; segments are parts of a whole rather than movement.", "label": "false"}
+{"id": 188, "sentence": "crumble them over cream", "reason": "Crumbling does not indicate movement of 'them' over the cream.", "label": "false"}
+{"id": 374, "sentence": "blast them from distance", "reason": "The verb 'blast' conveys causing the objects to move from a location, fitting into the caused-motion category.", "label": "true"}
+{"id": 453, "sentence": "wander ass out of trench", "reason": "The verb 'wander' does involve movement, but it's not a caused-motion construction since there's no clear agent causing the motion.", "label": "false"}
+{"id": 94, "sentence": "flushing hydrants near house", "reason": "Flushing hydrants doesn't indicate an agent causing them to move; it's an action without physical motion involved.", "label": "false"}
+{"id": 468, "sentence": "nod head out of respect", "reason": "The action of nodding does not correlate to the object (head) moving in a caused context.", "label": "false"}
+{"id": 292, "sentence": "hassling kid outside school", "reason": "Hassling does not indicate a caused motion of the 'kid', hence it's not a caused-motion construction.", "label": "false"}
+{"id": 340, "sentence": "baptize people into church", "reason": "While 'baptize' involves movement, it does not clearly denote an agent causing physical movement to a location directly.", "label": "false"}
+{"id": 407, "sentence": "drooling hate at conference", "reason": "The sentence describes emotion, and there is no physical movement involved with an object being caused to move.", "label": "false"}
+{"id": 408, "sentence": "market it to people", "reason": "The verb 'market' does not imply movement of 'it' towards people in a physical sense.", "label": "false"}
+{"id": 187, "sentence": "crumble it on top", "reason": "Crumbling does not indicate physical movement of the 'it'; it's more a blending or combining.", "label": "false"}
+{"id": 334, "sentence": "wane myself off medication", "reason": "The verb 'wane' does not demonstrate any caused-motion context.", "label": "false"}
+{"id": 213, "sentence": "abducted her from home", "reason": "The verb 'abducted' indicates causing movement of 'her' away from 'home', fitting into caused-motion.", "label": "true"}
+{"id": 127, "sentence": "wailing it to everyone", "reason": "The action of wailing does not denote a caused-motion of the direct object 'it'.", "label": "false"}
+{"id": 11, "sentence": "pitched me into depression", "reason": "The verb 'pitched' implies causing me to move metaphorically into 'depression', fitting into caused-motion.", "label": "true"}
+{"id": 6, "sentence": "pitch them in trash", "reason": "The verb 'pitch' directly indicates movement of the direct object 'them' into 'trash', confirming it as caused-motion.", "label": "true"}
+{"id": 442, "sentence": "wire it through holes", "reason": "Wiring does not imply physical movement of the object 'it', as 'through holes' suggests a connecting action, not movement.", "label": "false"}
+{"id": 246, "sentence": "clubbing head off goblin", "reason": "The action of 'clubbing' implies causing the movement of the head away from the goblin, marking it as caused-motion.", "label": "true"}
+{"id": 396, "sentence": "dribbled ball through legs", "reason": "The verb 'dribbled' indicates the motion of 'ball' being caused to move through legs, marking it as caused-motion.", "label": "true"}
+{"id": 425, "sentence": "cataloging it in minds", "reason": "Cataloging does not involve physical movement of 'it' to a location; it's more of an organization than a motion.", "label": "false"}
+{"id": 345, "sentence": "center it to middle", "reason": "The verb 'center' suggests movement of 'it' towards the 'middle', indicating caused-motion.", "label": "true"}
+{"id": 89, "sentence": "flush toxins from body", "reason": "Despite 'flush' suggesting the removal of toxins, it's more an action than a physical caused-motion construction.", "label": "false"}
+{"id": 426, "sentence": "squares ball into box", "reason": "The verb 'squares' indicates an action causing the object (ball) to move into the location (box).", "label": "true"}
+{"id": 26, "sentence": "disappear people at will", "reason": "This does not entail physical movement or agency causing motion; hence, it's not an instance of caused-motion.", "label": "false"}
+{"id": 77, "sentence": "squat pounds at gym", "reason": "The verb 'squat' refers to an action that does not cause the movement of 'pounds' physically.", "label": "false"}
+{"id": 184, "sentence": "crumble it into ball", "reason": "Crumbling does not relate to a direct motion caused by an agent towards a location; thus, it's not a caused-motion instance.", "label": "false"}
+{"id": 262, "sentence": "box it inside box", "reason": "Despite 'box' implying confining or containing, it does not indicate motion of 'it' being caused toward another location.", "label": "false"}
+{"id": 207, "sentence": "jettisoning her off edge", "reason": "The verb 'jettisoning' indicates causing 'her' to move away from 'edge', which fits into the definition of caused-motion.", "label": "true"}
+{"id": 182, "sentence": "branch story in directions", "reason": "Branching does not imply movement of 'story' in a caused-motion manner.", "label": "false"}
+{"id": 95, "sentence": "sleep hours in day", "reason": "The verb 'sleep' does not indicate motion of 'hours' being caused, as it pertains to the state of being.", "label": "false"}
+{"id": 100, "sentence": "marching streets in protest", "reason": "While 'marching' suggests movement, it does not relate to a direct object being moved by an agent in this case.", "label": "false"}
+{"id": 419, "sentence": "chipping it into pieces", "reason": "The verb 'chipping' indicates causing 'it' to move into multiple 'pieces', fitting the caused-motion definition.", "label": "true"}
+{"id": 394, "sentence": "dribble ball in basketball", "reason": "The verb 'dribble' indicates the motion of 'ball' being caused by the subject, which defines it as caused-motion.", "label": "true"}
+{"id": 155, "sentence": "leap feet into air", "reason": "The action of jumping does not demonstrate caused-motion of the feet being moved by an agent; it's an action by itself.", "label": "false"}
+```

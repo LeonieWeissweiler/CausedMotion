@@ -1,0 +1,5 @@
+0.003707
+0.007414
+```
+{"id": 275, "sentence": "Lysol bowl cleaner will rust it within 30 minutes.", "reason": "This sentence describes a chemical change (rusting) occurring within a time frame instead of a physical movement of the object. 'Within 30 minutes' indicates duration rather than spatial direction, so no literal caused-motion is happening.", "label": "false"}
+```

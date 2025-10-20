@@ -1,0 +1,5 @@
+0.000324825
+0.00064965
+```jsonl
+{"id": 209, "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "This is a positive example because the action of abducting implies that the kids are being caused to move into the army.", "label": "true"}
+```

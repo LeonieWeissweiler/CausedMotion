@@ -1,0 +1,4 @@
+0.000333225
+```jsonl
+{"id": 206, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a positive example because jettison implies causing the object to move away from the subject in the direction of the bad guys, even though 'near' is not a standard motion verb's endpoint. The action indicates that 'it' is being moved.", "label": "true"}
+```

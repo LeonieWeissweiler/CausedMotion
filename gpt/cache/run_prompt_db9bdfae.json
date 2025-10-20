@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 435, "sentence": "Federal law does not supersede state law in most cases .", "reason": "This is a negative example because 'supersede' does not indicate a physical motion or movement of the direct object 'law' towards the prepositional object 'case'; instead, it indicates a legal precedence, which is a conceptual action, not a literal one.", "label": "false"}
+```

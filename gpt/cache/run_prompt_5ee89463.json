@@ -1,0 +1,4 @@
+0.00029565
+```jsonl
+{"id": 479, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night .", "reason": "This is a negative example because the act of hassling does not involve causing people to physically move. The people are simply being harassed by the drunken assholes, not moving as a result of the action.", "label": "false"}
+```

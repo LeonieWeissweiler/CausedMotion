@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 252, "sentence": "Sadly , Cricket keeps boxing him in the face .", "reason": "This is a negative example because 'in the face' does not represent a destination of physical motion. The verb 'box' in this context refers to a repeated action of striking rather than causing the object 'he' to move to a specific location.", "label": "false"}
+```

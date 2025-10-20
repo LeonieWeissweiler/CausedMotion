@@ -1,0 +1,4 @@
+0.000309975
+```jsonl
+{"id": 205, "sentence": "Anyway , the engines are mounted with shear pins designed to allow the engines to rip off if necessary in a crash landing , but a mechanism to jettison them on command sounds scarier than just taking the ( tiny ) risk .", "reason": "This is a negative example because 'jettison' refers to a mechanism to release or discard the engines, which does not involve a literal movement of the engines in a specific direction; it is more about the potential act rather than causing the physical motion of the engines to a location.", "label": false}
+```

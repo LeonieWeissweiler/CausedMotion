@@ -1,0 +1,4 @@
+0.000328425
+```jsonl
+{"id": 98, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because the verb 'march' indicates that 'us' is being caused to move into the context of 'war', which is a physical or literal movement into a specific direction.", "label": "true"}
+```

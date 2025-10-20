@@ -1,0 +1,4 @@
+0.000292275
+```jsonl
+{"id": 94, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because flushing hydrants does not imply any literal motion of the hydrants; instead, it refers to the action of expelling water from them but not moving the hydrants themselves.", "label": "false"}
+```

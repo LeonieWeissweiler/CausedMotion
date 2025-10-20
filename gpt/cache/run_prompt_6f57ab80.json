@@ -1,0 +1,9 @@
+0.00042494999999999995
+0.0008498999999999999
+```jsonl
+{"id": 11, "sentence": "It has pitched me into this depression.", "reason": "This is a positive example because the verb 'pitched' indicates that 'me' is being caused to move into the depression.", "label": "true"}
+{"id": 6, "sentence": "I pitch them in the trash.", "reason": "This is a negative example because 'in the trash' indicates a static location, and the direct object 'them' is not moving into the trash but rather is placed there.", "label": "false"}
+{"id": 442, "sentence": "Second, just make a trench under him, dig under him so he falls into the trench, then close it up and let him wander his happy ass out of the trench you dug to get under him.", "reason": "This is a positive example because 'wander' indicates a movement, and 'his happy ass' is being caused to move out of the trench.", "label": "true"}
+{"id": 246, "sentence": "He escalates that to extreme levels.", "reason": "This is a negative example because 'to extreme levels' is not a physical location; it indicates an increase in intensity rather than a movement to a destination.", "label": "false"}
+{"id": 396, "sentence": "The worst thing is Cruz is drooling hate at this conference and people are commenting on Carson.", "reason": "This is a negative example because 'drooling hate' does not indicate a physical movement of 'hate'; it's more of an expression, not a caused motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029474999999999993
+```jsonl
+{"id": 46, "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "This is a positive example because the act of bubbling the gas into the acid causes the gas to move into the acid, indicating literal motion.", "label": true}
+```

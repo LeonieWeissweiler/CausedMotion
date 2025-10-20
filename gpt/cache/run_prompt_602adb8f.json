@@ -1,0 +1,5 @@
+0.000338625
+0.00067725
+```jsonl
+{"id": 207, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "This is a positive example because the act of abducting causes me to move into the van, which is a physical destination.", "label": "true"}
+```

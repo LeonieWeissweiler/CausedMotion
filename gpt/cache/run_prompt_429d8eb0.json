@@ -1,0 +1,4 @@
+0.00033412499999999995
+```jsonl
+{"id": 316, "sentence": "When Ibn Sina pioneered many advances in medicine in the 11th century , they were not from the Qur'an and Sunnah .", "reason": "This is a negative example because 'pioneered' does not imply that the advances in medicine are literally moving in any direction; it refers to the introduction or development of concepts rather than physical motion.", "label": "false"}
+```

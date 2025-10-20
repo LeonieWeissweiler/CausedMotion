@@ -1,0 +1,5 @@
+0.00033525
+0.0006705
+```jsonl
+{"id": 344, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This is a positive example because the verb 'struggle' indicates that the agent (the implied subject) is causing the direct object (him) to move to the ground.", "label": "true"}
+```

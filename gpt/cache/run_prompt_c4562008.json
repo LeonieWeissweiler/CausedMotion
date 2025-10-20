@@ -1,0 +1,5 @@
+0.005665550000000001
+0.011331100000000002
+```json
+{"id": 244, "sentence": "As a hypothetical , should we shut down operations of a hospital if they contaminate a known carcinogen into water supplies at levels a millions times below the level required to cause a health defect ?", "reason": "This sentence is a positive example because the verb 'contaminate' is used to indicate that the hospital is causing the carcinogen (the direct object) to move into the water supplies (the destination given by the prepositional phrase). Even though the scenario is hypothetical and the levels are extremely low, it still fits the literal caused-motion construction.", "label": "true"}
+```

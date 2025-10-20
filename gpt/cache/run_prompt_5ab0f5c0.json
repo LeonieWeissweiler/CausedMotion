@@ -1,0 +1,4 @@
+0.00032887499999999996
+```jsonl
+{"id": 273, "sentence": "I broke my wrist by trying to hop my bike tire over a curb .", "reason": "This is a negative example because while the action describes an attempt to hop the tire, it does not indicate that the tire is actually moving over the curb – it's a hypothetical situation.", "label": "false"}
+```

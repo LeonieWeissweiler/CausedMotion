@@ -1,0 +1,5 @@
+0.0035216500000000007
+0.0070433000000000015
+```json
+{"id": 495, "sentence": "Smoker here , i carry two cartons one with and one without cigarettes , once done smoking i nip the remaining burning ash off the tip , that is still literring but at least biodegradable and amounts to a little dust .", "reason": "This sentence employs the verb 'nip' to cause the ash (direct object) to move off the tip (prepositional phrase), matching the pattern of caused-motion where the subject's action causes an object to be moved in a specified direction.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0041189500000000006
+0.008237900000000001
+```json
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This sentence fits the caused-motion construction because the verb 'budge' implies causing the direct object ('me') to move from a specific location ('that position'), even though the attempt was unsuccessful.", "label": "true"}
+```

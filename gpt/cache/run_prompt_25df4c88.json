@@ -1,0 +1,10 @@
+0.004857050000000001
+0.009714100000000002
+```
+{
+  "id": 276,
+  "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day .",
+  "reason": "This is not a positive example. Although the sentence follows the structure with a subject, verb, direct object, and prepositional phrase, the meaning of 'hopped a fence' is an idiom meaning to jump over a fence, not to cause the fence to move. The direct object (fence) is not being moved by the action; instead, the subjects are moving themselves across it. Therefore, it does not fit the caused-motion construction where the agent causes the direct object to move.",
+  "label": "false"
+}
+```

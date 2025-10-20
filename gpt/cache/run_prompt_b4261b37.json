@@ -1,0 +1,4 @@
+0.00033164999999999996
+```jsonl
+{"id": 42, "sentence": "I bet he chats the ears off those red guys when he 's bored .", "reason": "This is a negative example because while the phrase implies that ears might be figuratively 'chatted off', it does not indicate literal movement of the ears from one place to another; instead, it suggests excessive talking without physical relocation.", "label": "false"}
+```

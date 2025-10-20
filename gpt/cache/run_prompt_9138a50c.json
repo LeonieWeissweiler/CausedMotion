@@ -1,0 +1,8 @@
+0.0004077
+```jsonl
+{"id": 408, "sentence": "They did market it to people .", "reason": "This is a negative example because 'marketing' does not imply the physical movement of the object ('it') to the location ('people'); it refers to promoting or selling, which does not involve literal motion.", "label": "false"}
+{"id": 164, "sentence": "After they huddled everyone into the living room and had us lay face down on the carpet they took everyone 's ID 's and threatened their families .", "reason": "This is a positive example because 'huddled everyone into the living room' indicates that the action caused the movement of 'everyone' into a physical space, which shows literal motion.", "label": "true"}
+{"id": 317, "sentence": "Zionists even partnered with National Socialist Germany to emigrate Jews to Palestine .", "reason": "This is a positive example because 'emigrate Jews to Palestine' suggests that the action is causing the movement of Jews from one location to another (Palestine), which involves physical motion.", "label": "true"}
+{"id": 375, "sentence": "You have a massive heatsink that gets cooled with fans blasting air through it .", "reason": "This is a negative example because while air is being 'blasted through' the heatsink, the action does not describe the movement of the heatsink or a direct object to a location; it's more about the movement of air, not any physical object being moved to a destination.", "label": "false"}
+{"id": 177, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because 'chugging' does not inherently involve moving the beer to a physical location; 'under 3 seconds' specifies a manner rather than a destination or motion in space.", "label": "false"}
+```

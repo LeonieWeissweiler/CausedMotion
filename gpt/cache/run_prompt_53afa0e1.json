@@ -1,0 +1,54 @@
+0.01933415
+0.0386683
+```jsonl
+{"id": 3934, "label": "false", "reason": "The sentence describes a state (reclining seats) rather than an agent actively causing a physical movement in a specific direction."}
+{"id": 829, "label": "false", "reason": "Bathe here refers to cleaning cats rather than causing them to move in a direction."}
+{"id": 1735, "label": "false", "reason": "Although 'plodding' implies movement, it is used idiomatically with 'my way' and does not involve an agent causing an object to move along a literal path."}
+{"id": 1789, "label": "false", "reason": "Dissipating heat is a transfer of energy rather than an agent causing a tangible object to move in a directional path."}
+{"id": 689, "label": "false", "reason": "Evaporating water changes its state but does not constitute an agent causing a literal object to move along a directed spatial path."}
+{"id": 1075, "label": "false", "reason": "Refraining oneself does not involve causing a physical object to move in a direction."}
+{"id": 3006, "label": "false", "reason": "Resorting something via a method does not indicate causing its movement from one spatial location to another."}
+{"id": 835, "label": "false", "reason": "Bathed here refers to the act of cleaning, not moving the object (her) across space."}
+{"id": 1652, "label": "false", "reason": "Scavenging parts does not involve causing an object to move in a specified physical direction."}
+{"id": 2162, "label": "true", "reason": "The verb 'boom' is used in a context that suggests an agent forcefully propelling the object ('it') out of the end zone, which fits the caused-motion construction."}
+{"id": 3407, "label": "false", "reason": "Repenting sins is a metaphorical or abstract action not involving physical movement of an object."}
+{"id": 27, "label": "false", "reason": "Heeding something does not cause an object to undergo literal physical movement."}
+{"id": 3111, "label": "false", "reason": "While 'pulled us out' earlier implies movement, the specific construction here ('regrouped everybody on Vesey Street') is about assembling rather than causing direct physical motion along a specified path."}
+{"id": 698, "label": "true", "reason": "The command 'Bolt it on top!' instructs an agent to fasten (thus move and attach) the object to a specific location ('on top'), fitting the caused-motion construction."}
+{"id": 2157, "label": "false", "reason": "Overrating is evaluative and does not involve inducing a physical motion."}
+{"id": 2412, "label": "false", "reason": "Resetting an object does not imply causing it to move along a spatial path."}
+{"id": 3480, "label": "false", "reason": "Grazing in this sentence indicates a light contact rather than causing the skin to be physically moved away from the fingers."}
+{"id": 204, "label": "false", "reason": "Weaving thread through a back is a process of interlacing rather than an agent causing a discrete physical movement of the thread along a specified path."}
+{"id": 3929, "label": "false", "reason": "The verb 'shin' here (likely used in a non-standard way) does not indicate that the agent is causing the object 'example' to move."}
+{"id": 116, "label": "false", "reason": "Joking someone 'on' someone is not a physical movement where an agent causes an object to move in space."}
+{"id": 3132, "label": "false", "reason": "Misstating sales is a verbal error, not an instance of causing physical movement."}
+{"id": 3454, "label": "false", "reason": "Scrolling reddit on a phone refers to a digital interface action rather than causing a concrete object to move in space."}
+{"id": 3827, "label": "false", "reason": "Phasing someone from existence is a figurative or fantastical action, not a literal caused-motion construction."}
+{"id": 1852, "label": "true", "reason": "Wrestling someone onto one's back clearly involves an agent causing the object (the person) to be moved into a specific physical position."}
+{"id": 2152, "label": "false", "reason": "Overrating is an evaluative judgment and does not involve causing physical movement."}
+{"id": 1602, "label": "false", "reason": "Bowing 'us to victory' is a metaphorical use of 'bowl' rather than a literal instruction causing a physical object to move in space."}
+{"id": 2937, "label": "false", "reason": "Compartmentalizing donations is an abstract process of organization, not a literal movement of an object."}
+{"id": 1120, "label": "false", "reason": "Describing a ball's flight ('to left center off JV') is a report of trajectory rather than an agent causing an object to move intentionally along a directed path."}
+{"id": 2759, "label": "false", "reason": "Contrasting colors deals with differences in appearance rather than causing any physical movement."}
+{"id": 2635, "label": "false", "reason": "Defiling in this context refers to an act of desecration, not the physical movement of an object."}
+{"id": 2030, "label": "false", "reason": "The verb (likely a mis-transcription of 'order' or similar) in reference to pizza does not indicate that an agent is causing the pizza to move."}
+{"id": 2506, "label": "false", "reason": "Attesting clients is about providing assurance, not about causing a physical object to move directionally."}
+{"id": 4013, "label": "false", "reason": "Slicing something is a cutting action rather than causing the direct object to move to a different location."}
+{"id": 3386, "label": "false", "reason": "Mandating loans is a regulatory action and does not entail the physical movement of an object."}
+{"id": 321, "label": "false", "reason": "Sizzling a mammoth over fire refers to cooking; it does not involve causing an object to move in a directed, literal way."}
+{"id": 2184, "label": "false", "reason": "Felting as described here refers to a process of material transformation rather than an agent causing an object to move along a spatial path."}
+{"id": 2153, "label": "false", "reason": "Overrating is not a movement action but rather an evaluative judgment."}
+{"id": 3172, "label": "false", "reason": "Transacting business is an abstract action and does not involve directing physical movement of an object."}
+{"id": 2183, "label": "false", "reason": "Felting something onto an amigurumi describes a process of crafting rather than the literal movement of an object along a spatial path due to an agent's action."}
+{"id": 3660, "label": "false", "reason": "While 'wreathe' involves arranging material, it describes a process of shaping rather than an explicit agency causing an object to move along a specified directional path."}
+{"id": 1007, "label": "false", "reason": "Concur here is used in a magical, figurative sense (conjuring money) rather than describing a literal movement of an object."}
+{"id": 139, "label": "false", "reason": "Coping (copying) from a book is an intellectual or creative act, not one of causing a tangible object to be moved."}
+{"id": 1057, "label": "false", "reason": "Fuming on one's carlisle refers to a property of the flame and does not involve the agent causing the direct object to move in space."}
+{"id": 3936, "label": "true", "reason": "The sentence asks how an agent might cause the seat to move into a specific position (into your knee), fitting the criteria for a caused-motion construction."}
+{"id": 3621, "label": "false", "reason": "Jumbling evidence 'outside his own word' deals with the arrangement of information rather than the literal movement of an object induced by an agent."}
+{"id": 342, "label": "false", "reason": "Glazing in this context pertains to coating with sauce and the directional phrase 'towards the end' refers to a timing or extent rather than a literal spatial movement of the object."}
+{"id": 2451, "label": "false", "reason": "Prefacing is an introductory action and does not involve causing a physical object to move along a directional path."}
+{"id": 1698, "label": "false", "reason": "Festooning themselves describes self-adornment or positioning within a group, not an agent actively causing the movement of an object along a specific trajectory."}
+{"id": 781, "label": "false", "reason": "The expression 'caw me off guard' is colloquial and does not indicate an agent moving an object along a spatial direction."}
+{"id": 1930, "label": "false", "reason": "Embellishing in this context refers to adding details or decoration rather than an act of causing a physical object to move."}
+```

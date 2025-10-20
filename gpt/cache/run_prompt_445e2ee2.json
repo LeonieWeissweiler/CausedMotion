@@ -1,0 +1,5 @@
+0.000330075
+0.00066015
+```jsonl
+{"id": 364, "sentence": "You have a massive heatsink that gets cooled with fans blasting air through it .", "reason": "This is a negative example because the air is not being directed to move to another location; it is simply being blasted through the heatsink, and there is no agent causing a physical motion towards a destination.", "label": "false"}
+```

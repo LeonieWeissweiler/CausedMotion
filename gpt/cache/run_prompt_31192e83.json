@@ -1,0 +1,4 @@
+0.00029625
+```jsonl
+{"id": 115, "sentence": "This used to happen when I first got the tank and would prime the coils through the side - holes .", "reason": "This is a negative example because 'priming the coils' does not describe a physical motion where the coils are being caused to move through the holes; it refers more to preparation or readiness rather than causing movement.", "label": "false"}
+```

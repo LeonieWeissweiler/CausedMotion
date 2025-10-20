@@ -1,0 +1,54 @@
+0.0173921
+0.0347842
+```
+{"id": 3171, "label": "false", "reason": "The verb 'transact' refers to trade, not moving the object physically across a location."}
+{"id": 2764, "label": "false", "reason": "Comparing and contrasting life is conceptual and not about causing literal motion of an object."}
+{"id": 2963, "label": "false", "reason": "The verb 'package' here means to assemble or create a package, not to move an object from one location to another."}
+{"id": 1351, "label": "false", "reason": "The expression 'rail the shit out of her' is idiomatic criticism, not a literal causing of motion."}
+{"id": 3690, "label": "false", "reason": "The phrase 'toy the shit out of it' is figurative and does not involve causing physical motion."}
+{"id": 2721, "label": "false", "reason": "The verb 'surface' in this context means to bring to attention or emerge, not to cause a literal movement of an object."}
+{"id": 1454, "label": "false", "reason": "Prospering the economy is a metaphorical usage and not a literal caused-motion of the 'economy'."}
+{"id": 1218, "label": "true", "reason": "The command 'beam it off the ship' clearly instructs the computer to cause the object to move off the ship, a literal motion."}
+{"id": 3724, "label": "false", "reason": "The verb 'seethe' here is used figuratively (to boil with emotion) and does not involve literal motion."}
+{"id": 2602, "label": "false", "reason": "Although 'crown' is used with a spatial preposition, it is used metaphorically in a figurative, non-literal sense."}
+{"id": 2729, "label": "false", "reason": "The verb 'predetermine' does not involve any literal physical movement of the object 'anyone' to a location."}
+{"id": 2391, "label": "true", "reason": "The sentence shows an agent wrangling the car 'off him', which implies causing the car to move away from him."}
+{"id": 1660, "label": "false", "reason": "The verb 'fatigue' is used in a metaphorical sense and does not denote literal movement in a spatial direction."}
+{"id": 2043, "label": "false", "reason": "To 'disagree' with someone has no inherent spatial motion element."}
+{"id": 1101, "label": "true", "reason": "The expression 'gunned it into the intersection' indicates that the subject caused the direct object to move into the intersection."}
+{"id": 376, "label": "false", "reason": "Being 'mesmerized' does not cause the object to move; it is an effect on attention, not a literal spatial motion."}
+{"id": 770, "label": "false", "reason": "The verb 'ding' here does not imply causing a literal movement of 'you' in space."}
+{"id": 1767, "label": "false", "reason": "Although 'strutting his stuff' involves movement by the subject, it does not cause the object (‘stuff’) to move."}
+{"id": 2317, "label": "false", "reason": "The verb 'furnish' means to provide or equip rather than cause the apartment to move into a new location."}
+{"id": 3669, "label": "false", "reason": "'Upholstered foam into the boot' describes installing foam rather than causing an object to move from one place to another via motion."}
+{"id": 852, "label": "false", "reason": "The verb 'embolden' means to encourage and does not result in the literal physical movement of the object."}
+{"id": 2534, "label": "false", "reason": "Although violent, 'rape you to death' does not describe a literal caused-motion of the object to a spatial location."}
+{"id": 1074, "label": "false", "reason": "The verb 'refrain' is used in the sense of holding oneself back and does not involve directing literal motion."}
+{"id": 3263, "label": "false", "reason": "The word 'segue' is used to describe a transition of topics, not a literal movement of an object."}
+{"id": 3004, "label": "false", "reason": "Resorting to technology over labor is a metaphorical preference, not a literal causing of physical movement."}
+{"id": 3658, "label": "false", "reason": "The phrase 'wreathed himself in flames' describes an enveloping effect rather than moving the object in space."}
+{"id": 3743, "label": "false", "reason": "The verb 'scoff' here refers to derisive behavior rather than causing any literal motion of the direct object."}
+{"id": 874, "label": "false", "reason": "To 'stash' someone is to hide them; it doesn't involve causing the object to move along a path indicated by the prepositional phrase."}
+{"id": 2272, "label": "false", "reason": "Debilitating in this context refers to reducing strength or capacity, not to placing an object in a new physical location."}
+{"id": 124, "label": "false", "reason": "The verb 'situate' implies positioning oneself, but in this case it describes self-placement rather than causing another object’s motion."}
+{"id": 2058, "label": "false", "reason": "The verb 'advert' (as used here) refers to publicizing, not moving an object through space."}
+{"id": 3634, "label": "false", "reason": "The verb 'sponser' in this sentence is about financial support and does not describe a motion event."}
+{"id": 3015, "label": "false", "reason": "Retrofit in this context means to update or modify, not to physically move the object 'transportation' across space."}
+{"id": 3361, "label": "false", "reason": "The phrase 'bask the fuck out of it' is an idiomatic expression and does not signify a literal cause-motion of the object."}
+{"id": 1067, "label": "false", "reason": "To 'sin' is a moral or abstract action and does not involve causing physical movement of the 'movie' from one location."}
+{"id": 293, "label": "false", "reason": "The verb 'reconvene' refers to gathering people rather than causing the direct object to move along a spatial trajectory."}
+{"id": 3367, "label": "false", "reason": "The verb 'ideate' means to generate ideas; it does not involve causing physical motion in a literal sense."}
+{"id": 2917, "label": "false", "reason": "Authoring or publishing DITA does not involve causing the object to move physically to a location."}
+{"id": 2083, "label": "false", "reason": "Being 'unchanging' is a description of behavior or appearance, not an act of causing motion."}
+{"id": 3417, "label": "false", "reason": "To 'glean insight' is an abstract process and does not involve a literal movement of the object."}
+{"id": 3633, "label": "false", "reason": "Sponsoring children is about providing support rather than physically moving the children."}
+{"id": 3358, "label": "false", "reason": "The verb 'bask' here describes an animal’s behavior and does not involve causing the basking spot to move."}
+{"id": 1031, "label": "false", "reason": "Duping items in a game is a fraudulent action and does not depict causing the items to physically move via a directional prepositional phrase."}
+{"id": 3483, "label": "false", "reason": "To 'ruminate' means to think deeply, not to cause the direct object to move from one place to another."}
+{"id": 2428, "label": "false", "reason": "The sentence 'I sided it' uses 'side' in a non-literal way that does not involve causing movement."}
+{"id": 3401, "label": "false", "reason": "Officiating games under rules is descriptive of role and authority rather than causing a literal movement of an object."}
+{"id": 3916, "label": "false", "reason": "To 'saddle' in this context means to burden metaphorically rather than physically placing an object onto a location."}
+{"id": 479, "label": "false", "reason": "While 'cluster' can mean to group, here it does not denote an action that causes the satellites to be moved into the area."}
+{"id": 3184, "label": "false", "reason": "Subsidizing in this sentence is a financial action and 'subside' is misused here; it does not convey literal motion of oil."}
+{"id": 3755, "label": "false", "reason": "Liquefying steel beams refers to a chemical change due to heat, not to causing the beams to move through a space."}
+```

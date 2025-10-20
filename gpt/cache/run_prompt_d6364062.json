@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 367, "sentence": "Our GF 's ex has broken her bones and hospitalized her in the past .", "reason": "This is a negative example because being hospitalized does not involve moving to a location; rather, it signifies a state of receiving care in a hospital or being in the hospital, which does not fit the definition of caused-motion construction.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.00033765000000000005
+```jsonl
+{"id": 79, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a negative example because 'into oblivion' refers to a state rather than a physical location, and thus the direct object 'they' is not being caused to move to a specific destination.", "label": "false"}
+```

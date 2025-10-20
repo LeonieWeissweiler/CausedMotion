@@ -1,0 +1,10 @@
+0.005445
+0.01089
+```json
+{
+  "id": 213,
+  "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .",
+  "reason": "Although abducting people generally involves causing them to move, the prepositional phrase 'near the border' serves as a location modifier rather than specifying a destination or direction of movement. Therefore, it does not fulfill the requirements of the caused-motion construction.",
+  "label": "false"
+}
+```

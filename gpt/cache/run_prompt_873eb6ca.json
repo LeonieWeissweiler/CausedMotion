@@ -1,0 +1,54 @@
+0.01995235
+0.0399047
+```
+{"id": 3411, "label": "false", "reason": "The verb 'repent' does not denote causing the direct object to move; it’s a change of state, not spatial relocation."}
+{"id": 2480, "label": "false", "reason": "Although the sentence involves beautifying code, 'beautify' does not cause the code to physically move along the prepositional phrase."}
+{"id": 3141, "label": "false", "reason": "The construction 'excelled me at work' is figurative regarding performance and does not involve causing literal motion."}
+{"id": 2163, "label": "false", "reason": "The use of 'boom' here (as in 'boomed him to death') is used in a figurative or hyperbolic sense, not to indicate literal movement along a spatial path."}
+{"id": 1174, "label": "false", "reason": "‘Twinkle toe’ is an idiomatic description of movement, but the verb does not cause the direct object (toe) to physically move; it describes how the subject moves."}
+{"id": 2033, "label": "false", "reason": "The verb 'widen' changes a dimension but does not cause the direct object to relocate in a literal spatial direction."}
+{"id": 589, "label": "false", "reason": "‘Reciprocate my feelings’ is a non-spatial, abstract action that does not involve moving the direct object along a physical path."}
+{"id": 2577, "label": "false", "reason": "The phrasing 're-spring them at the same time' involves a verb that might refer to activation, but 'at time' is temporal rather than spatial and does not indicate caused motion."}
+{"id": 1147, "label": "false", "reason": "The phrase 'CC him to death' is an idiom related to emailing and does not involve causing physical movement."}
+{"id": 2452, "label": "false", "reason": "‘Preface my comment’ does not involve causing an object to move; it is an abstract organizational action."}
+{"id": 3494, "label": "false", "reason": "While 'cage him to the floor' uses a spatial prepositional phrase, 'cage' here refers to confining rather than causing the object to move along a literal path."}
+{"id": 1723, "label": "false", "reason": "Learning to 'weave baskets' and 'scuba dive' are skills and do not involve an agent causing an object to move through space as specified."}
+{"id": 1001, "label": "false", "reason": "Although 'roiled' implies disturbance, in this context it is used metaphorically about communities, not as a literal caused-motion of a direct object."}
+{"id": 4008, "label": "false", "reason": "The command 'Slice me off a piece!' employs 'slice' to mean cutting rather than causing an object to travel along a spatial path."}
+{"id": 2582, "label": "false", "reason": "‘Declaiming poetry at him’ is about speaking towards someone and does not involve physically moving the direct object."}
+{"id": 1548, "label": "false", "reason": "‘Fortify destruction’ is an abstract, figurative usage and does not involve causing a spatial movement."}
+{"id": 1639, "label": "false", "reason": "The verb 'necessitate' describes causing a condition or requirement, not causing literal movement of an object to a location."}
+{"id": 460, "label": "true", "reason": "In 'Parked it in front', the agent causes the object (typically a vehicle) to be moved and placed in a specified spatial location."}
+{"id": 3232, "label": "false", "reason": "‘Spike them to death’ uses the spatial preposition 'to' in a metaphorical, hyperbolic sense rather than describing literal motion."}
+{"id": 1532, "label": "false", "reason": "Resting elbows on knees describes posture rather than an agent causing an object to move along a physical path."}
+{"id": 3879, "label": "false", "reason": "Canning food refers to preserving it rather than moving it, so there is no literal spatial motion involved."}
+{"id": 504, "label": "false", "reason": "Campaigning politics at work is an organizational activity and does not involve causing the direct object to physically move."}
+{"id": 393, "label": "false", "reason": "Biasing 'it' towards higher skilled people is a metaphorical use of directionality and does not denote literal motion of an object."}
+{"id": 1631, "label": "false", "reason": "‘Amount anything in life’ is an abstract construction and does not involve causing literal movement."}
+{"id": 1249, "label": "false", "reason": "Jailing someone 'in the first place' denotes confinement rather than actively causing an object to move along a spatial route."}
+{"id": 2697, "label": "false", "reason": "Proliferating racism is an abstract concept and 'at a time like this' is temporal, not a literal spatial direction."}
+{"id": 1419, "label": "false", "reason": "Intertwining everything on a 'deeper level' is metaphorical and does not involve physically causing an object to move."}
+{"id": 1317, "label": "true", "reason": "Here the saddle is described as causing 'you' to be bucked over the bars, indicating an agent causing the object (you) to be moved in a spatial direction."}
+{"id": 3248, "label": "false", "reason": "The verb 'procreate' is about generating life, not about causing a physical, spatial movement of an object."}
+{"id": 3895, "label": "false", "reason": "Although 'canter' implies movement, the phrase 'canter himself to death' uses 'to death' hyperbolically rather than indicating a literal spatial relocation."}
+{"id": 2218, "label": "false", "reason": "‘Afflicts me to this day’ is an abstract expression of suffering, not a literal caused-motion construction."}
+{"id": 3522, "label": "false", "reason": "Localizing Ukraine on a map is about identifying a location rather than causing Ukraine to move to that location."}
+{"id": 701, "label": "false", "reason": "‘Bolted it from the inside’ is most likely about securing something (like bolting a door) rather than causing an object to move along a spatial path."}
+{"id": 1091, "label": "false", "reason": "Predominating usage on platforms like Facebook is metaphorical and does not involve literal physical motion."}
+{"id": 941, "label": "false", "reason": "Re-hydrating 'me over the day' is about a state change over time, not causing spatial movement."}
+{"id": 3249, "label": "false", "reason": "Procreating 'themselves into poverty' is a figurative use of motion and does not indicate the literal relocation of an object."}
+{"id": 2641, "label": "false", "reason": "The phrase 'succumb you into buckling' does not describe a standard caused-motion where an agent moves a direct object along a spatial path."}
+{"id": 2955, "label": "false", "reason": "Dismembering an unborn child 'inside a woman's body' describes a violent act but not a causation of literal spatial motion of the object."}
+{"id": 1776, "label": "false", "reason": "The use of 'kneel' as a transitive verb here is nonstandard and does not clearly denote causing an object to move along a spatial trajectory."}
+{"id": 3721, "label": "false", "reason": "‘Seethe a kid in its mother’s milk’ is an unusual and archaic construction that does not indicate a clear spatial movement of the direct object."}
+{"id": 3409, "label": "false", "reason": "Repenting 'yourself out of doubt' is an abstract, self-reflective process rather than a literal caused-motion scenario."}
+{"id": 3458, "label": "true", "reason": "The command 'scroll your mouse over it' clearly instructs the agent to cause the physically movable mouse to travel over an object, fulfilling the caused-motion construction."}
+{"id": 1148, "label": "false", "reason": "The act of CC’ing in an email is electronic communication and does not involve physically moving the direct object."}
+{"id": 3292, "label": "false", "reason": "While 'paddle' might imply striking, in this context it refers to a spanking action rather than governing a spatial motion along a direction."}
+{"id": 3176, "label": "false", "reason": "‘Calendaring notes’ is about scheduling and does not detail the physical relocation of an object."}
+{"id": 3310, "label": "false", "reason": "Hollering 'something at me' involves the transmission of sound rather than moving an object in space."}
+{"id": 1445, "label": "false", "reason": "Foretelling the apocalypse 'at the end' is a prediction and does not involve the physical movement of its direct object."}
+{"id": 2422, "label": "false", "reason": "Using 'wed' in the context of marriage is about uniting individuals, not about causing the direct object to move along a spatial path."}
+{"id": 2068, "label": "false", "reason": "Affiliating 'themselves under BLM' describes forming groups and does not involve literal spatial motion."}
+{"id": 1252, "label": "false", "reason": "Jailing people 'at similar rates' discusses frequency (or rate) of incarceration, not the act of physically moving people along a path."}
+```

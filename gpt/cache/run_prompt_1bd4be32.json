@@ -1,0 +1,5 @@
+0.00402215
+0.0080443
+```json
+{"id": 66, "sentence": "Tried to squat 100 kg in the gym without any help or spotter.", "reason": "The sentence does not illustrate a caused-motion construction because the verb 'squat' does not cause the 100 kg to move towards a destination. The phrase 'in the gym' merely indicates the location where the exercise was performed, not where the weight is being moved.", "label": "false"}
+```

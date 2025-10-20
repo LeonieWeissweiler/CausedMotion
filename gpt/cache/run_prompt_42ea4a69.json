@@ -1,0 +1,4 @@
+0.000334425
+```jsonl
+{"id": 49, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This is a negative example because while 'bubble' suggests movement, it does not indicate a literal motion of the direct object 'it' under the liquid. Instead, it describes the form of action without a clear direction of movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000328425
+```jsonl
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because pitching an idea does not cause the idea to move to a location. Instead, it's an action of presenting, not a literal movement to or on a destination.", "label": "false"}
+```

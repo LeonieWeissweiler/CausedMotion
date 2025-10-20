@@ -1,0 +1,5 @@
+0.000335325
+0.00067065
+```jsonl
+{"id": 231, "sentence": "American also does this annoying thing where they train their pilots to hold the flare a bit too long and stall the plane onto the ground .", "reason": "This is a negative example because 'stall' in this context refers to causing the plane to reach a state of stalling rather than physically moving the plane onto the ground; it describes a mechanical failure rather than motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 149, "sentence": "I fear her gossiping it to others .", "reason": "This is a negative example because while 'gossiping' can involve communication, it does not involve the literal movement of 'it' to 'others' in a physical sense or direction. Gossip typically refers to sharing information rather than causing something to move.", "label": "false"}
+```

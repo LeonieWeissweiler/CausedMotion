@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 186, "sentence": "You can crumble it in your hands .", "reason": "This is a negative example because while the act of crumbling suggests a change in form, it does not involve the direct object 'it' moving into a new location; it remains in or becomes part of the hands, without traveling to a defined destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 222, "sentence": "I just speculated this in another thread ..", "reason": "This is a negative example because 'speculate' does not involve moving something to a physical destination; it refers to forming an opinion or theory without firm evidence, which does not involve physical movement of the direct object 'this'.", "label": "false"}
+```

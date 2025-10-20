@@ -1,0 +1,5 @@
+0.0038648500000000004
+0.007729700000000001
+```
+{"id": 183, "sentence": "The wall is crumbling a brick at a time .", "reason": "This sentence does not illustrate a caused-motion construction since the prepositional phrase 'at a time' indicates a rate or sequence rather than a spatial destination. The wall is decaying, and 'a brick' is not being moved to a specific location by an agent.", "label": "false"}
+```

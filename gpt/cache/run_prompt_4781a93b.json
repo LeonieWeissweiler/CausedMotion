@@ -1,0 +1,5 @@
+0.0049192
+0.0098384
+```
+{"id": 430, "sentence": "I intend to wire it into my car .", "reason": "This sentence is a caused-motion construction because the verb 'wire' is used to indicate that the speaker intends to cause the object ('it') to be moved or connected into a different location (the inside of the car). Just as with examples where objects are physically relocated (e.g., 'scramble it into the rice'), 'wire it into my car' implies causing the object to transition into an installed or integrated state within the car.", "label": "true"}
+```

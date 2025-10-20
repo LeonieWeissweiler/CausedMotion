@@ -1,0 +1,4 @@
+0.00029204999999999997
+```jsonl
+{"id": 113, "sentence": "He just has to crane his neck at the right angle .", "reason": "This is a negative example because 'at the right angle' describes the position of the neck rather than indicating any movement to a physical location. Therefore, no literal motion is caused in this sentence.", "label": "false"}
+```

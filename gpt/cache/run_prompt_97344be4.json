@@ -1,0 +1,5 @@
+0.0036921500000000004
+0.007384300000000001
+```
+{"id": 429, "sentence": "I wired them in parallel .", "reason": "The verb 'wire' in this context refers to connecting items in an electrical configuration rather than causing them to physically move in a literal direction. The prepositional phrase 'in parallel' describes the arrangement, not a directional motion.", "label": "false"}
+```

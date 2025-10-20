@@ -1,0 +1,5 @@
+0.000331125
+0.00066225
+```jsonl
+{"id": 308, "sentence": "I can vibrate my eyes at will .", "reason": "This is a negative example because although the eyes might be said to vibrate, the construction does not indicate a physical movement towards a specific location or direction as required for the caused-motion construction. Instead, it describes an action that does not result in motion towards a destination.", "label": false}
+```

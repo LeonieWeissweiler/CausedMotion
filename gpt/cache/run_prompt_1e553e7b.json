@@ -1,0 +1,5 @@
+0.00032310000000000005
+0.0006462000000000001
+```jsonl
+{"id": 126, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a positive example because the action of nodding is causing me to move towards the door.", "label": "true"}
+```

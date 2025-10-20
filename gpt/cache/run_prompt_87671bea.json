@@ -1,0 +1,5 @@
+0.00032707499999999997
+0.0006541499999999999
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because the act of pitching an idea does not involve physical movement of the idea to the audience; rather, it is a metaphorical expression of presenting or suggesting an idea.", "label": false}
+```

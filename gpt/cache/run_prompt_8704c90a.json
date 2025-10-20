@@ -1,0 +1,4 @@
+0.000302175
+```jsonl
+{"id": 350, "sentence": "Easiest is layers of electrical tape around each barrels to adjust spacing , then either tape or thin foam around everything to center it inside the outer barrel .", "reason": "This is a negative example because 'to center it inside the outer barrel' refers to positioning or arranging something rather than causing physical motion. The construction does not involve an object being moved to a new location; instead, it describes a state of arrangement.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.000337275
+```jsonl
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "This is a negative example because the action of rotting refers to the state of the hole being formed, rather than the hole moving through the bottom. There is no agent causing the hole to move; it describes a change in condition rather than a literal motion.", "label": "false"}
+```

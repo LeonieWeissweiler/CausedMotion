@@ -1,0 +1,4 @@
+0.00033105
+```jsonl
+{"id": 44, "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "This is a negative example because while air may be moving, the sentence does not describe a literal motion of the air through 'it' as a destination; rather, it is describing a process of bubbling without specific movement implied.", "label": "false"}
+```

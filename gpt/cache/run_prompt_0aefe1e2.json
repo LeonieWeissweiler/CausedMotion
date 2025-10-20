@@ -1,0 +1,5 @@
+0.00355575
+0.0071115
+```
+{"id": 165, "sentence": "I also forgot to mention that when the zombies did start attacking their main strategy was to huddle everyone into one giant room that is easy to get into but impossible to get out of.", "reason": "This sentence is a positive instance of the caused-motion construction because the verb 'huddle' is used to describe causing the direct object 'everyone' to move into a specific physical location, 'one giant room'. Even though the subject is not explicitly an animate agent, the context implies that the zombies are purposefully causing the movement. Hence, the sentence fits the criteria.", "label": "true"}
+```

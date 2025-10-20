@@ -1,0 +1,4 @@
+0.00035032499999999996
+```jsonl
+{"id": 256, "sentence": "No one authorised airstrikes on Libya , there was no chance for gaddafi to defend himself , and I think Putin does n't like that America can seemingly set up a few pieces , take advantage of a foreign situation and make the country tear itself apart from the inside out .", "reason": "This is a negative example because the verb 'authorise' does not describe an action that causes a physical movement of the direct object 'airstrike' to the prepositional object 'Libya'. Instead, it indicates permission or approval, not a literal movement towards a location.", "label": "false"}
+```

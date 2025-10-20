@@ -1,0 +1,5 @@
+0.000324825
+0.00064965
+```jsonl
+{"id": 164, "sentence": "He chugged it through a straw in 5 seconds .", "reason": "This is a positive example because 'it' is moving through the straw as he chugs it, indicating a literal motion.", "label": "true"}
+```

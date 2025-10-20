@@ -1,0 +1,4 @@
+0.0002898
+```jsonl
+{"id": 365, "sentence": "I never loan money to people .", "reason": "This is a negative example because 'loan' does not imply any movement of the money towards the people; it simply indicates giving or lending, which does not fit the caused-motion construction criteria.", "label": "false"}
+```

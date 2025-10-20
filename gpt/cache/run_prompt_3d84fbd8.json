@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because while 'wander' implies movement, the direct object 'streets' is not being caused to move in a specific direction, rather it just describes the action of moving through the streets, without a definitive causal motion described.", "label": "false"}
+```

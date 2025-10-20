@@ -1,0 +1,5 @@
+0.00032542499999999995
+0.0006508499999999999
+```jsonl
+{"id": 291, "sentence": "I derive pleasure from it .", "reason": "This is a negative example because deriving pleasure is an abstract action and does not involve the physical movement of the direct object 'pleasure' from a location or in a specified direction.", "label": "false"}
+```

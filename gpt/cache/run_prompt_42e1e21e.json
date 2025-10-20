@@ -1,0 +1,4 @@
+0.00032722499999999994
+```jsonl
+{"id": 102, "sentence": "Sulla was the first man to march an army on Rome , to get his way .", "reason": "This is a positive example because the verb 'march' indicates that the army is being caused to move to a specific destination, which is Rome.", "label": "true"}
+```

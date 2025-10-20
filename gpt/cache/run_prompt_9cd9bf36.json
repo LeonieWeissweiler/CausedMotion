@@ -1,0 +1,54 @@
+0.0206415
+0.041283
+```
+{"id": 498, "label": "false", "reason": "The verb 'thicken' here is used to modify consistency rather than cause a physical object to move in a literal direction."}
+{"id": 569, "label": "false", "reason": "The term 'electioneer' is used in a political or figurative sense, not to induce literal physical motion."}
+{"id": 897, "label": "false", "reason": "Although the sentence has the structure, 'elicit' here refers to evoking a response, not moving a physical object."}
+{"id": 292, "label": "false", "reason": "'Relearn' does not involve causing the object 'everything' to move; it is about re-acquiring knowledge."}
+{"id": 465, "label": "false", "reason": "The verb 'except' in this context does not indicate a physical movement initiated by an agent."}
+{"id": 988, "label": "false", "reason": "Here, 'tinkered myself out of 4 wins' is idiomatic and does not describe a literal caused motion."}
+{"id": 399, "label": "false", "reason": "The verb 'affront' means to insult or offend, and does not cause a physical movement of the object."}
+{"id": 2, "label": "false", "reason": "The use of 'electioneer' is metaphorical and does not reflect an agent causing literal motion."}
+{"id": 886, "label": "false", "reason": "While the sentence follows the structure, 'loiter' means to linger and does not imply causing the object to move in a direction."}
+{"id": 168, "label": "false", "reason": "The construction 'bunching everything under the umbrella' describes grouping rather than initiating physical movement."}
+{"id": 725, "label": "true", "reason": "The sentence describes a woman churning butter, which is a literal action causing the butter (direct object) to move or be agitated."}
+{"id": 869, "label": "false", "reason": "The verb 'deform' applies to arguments, used metaphorically, and does not indicate literal physical movement."}
+{"id": 218, "label": "false", "reason": "Archiving files into 7z format is a digital operation, not a literal physical movement of an object."}
+{"id": 492, "label": "false", "reason": "The verb 'fringe' here is used metaphorically in the context of debates, not to cause literal motion."}
+{"id": 715, "label": "false", "reason": "The verb 'deafen' pertains to affecting hearing rather than causing an object to move."}
+{"id": 751, "label": "false", "reason": "Although 'jangles' is an active verb, it describes making noise; it does not indicate that the keys are being physically moved along a spatial path by an agent."}
+{"id": 170, "label": "false", "reason": "‘Colour’ in this sentence is about applying color on the computer screen, not causing an object to move."}
+{"id": 242, "label": "false", "reason": "‘Entrench’ is used figuratively to mean establishing firmly, not to move oneself physically within a space."}
+{"id": 980, "label": "true", "reason": "The verb 'swoop' clearly indicates the action of moving the object 'it' to one side, fitting the caused-motion construction."}
+{"id": 15, "label": "false", "reason": "Elevating someone 'in my eyes' is purely metaphorical and does not pertain to literal physical motion."}
+{"id": 553, "label": "false", "reason": "The term 'intrust' is used in a figurative sense regarding employment, not to cause a physical movement."}
+{"id": 667, "label": "false", "reason": "Here, 'rounded it in TLD's favor' is an idiomatic use meaning to adjust opinion, not a literal movement of an object."}
+{"id": 51, "label": "false", "reason": "The verb 'bilked' means to deceive or cheat; it does not involve causing physical movement."}
+{"id": 989, "label": "false", "reason": "‘Tinkering balance’ is a metaphor for adjusting game balance rather than inducing physical motion."}
+{"id": 563, "label": "false", "reason": "‘Slandering’ denotes defamation and does not involve an agent moving an object along a path."}
+{"id": 453, "label": "false", "reason": "To 'personify' in this context is to attribute human qualities, not to cause physical motion of the direct object."}
+{"id": 77, "label": "false", "reason": "Although 'showering' appears as a motion verb, it is used hyperbolically to describe an overwhelming action rather than a literal act of moving food."}
+{"id": 255, "label": "false", "reason": "‘Enticed me’ is figurative language describing attraction, not a literal physical movement of the object."}
+{"id": 912, "label": "false", "reason": "‘Annul myself from the Church’ is a metaphor for disassociation, not an instance of causing literal movement."}
+{"id": 717, "label": "false", "reason": "‘Squinted my eye in a suspicious manner’ describes a facial expression rather than moving an object in a direction."}
+{"id": 187, "label": "false", "reason": "‘Percolate’ here is used in an unusual or humorous context and does not clearly denote an agent causing a literal movement of corpses."}
+{"id": 829, "label": "false", "reason": "‘Append it onto the end’ pertains to adding an element (often in a digital or textual context) rather than moving an object physically."}
+{"id": 143, "label": "true", "reason": "The phrase 'arcing arrows through the air' describes arrows moving along a curved trajectory as a result of an agent’s action, fulfilling the caused-motion requirement."}
+{"id": 966, "label": "false", "reason": "While 'gravitate' describes movement due to attraction, it is an involuntary physical pull rather than an agent intentionally causing the movement."}
+{"id": 814, "label": "false", "reason": "‘Hypnotise someone into that state’ involves altering a mental state rather than causing a literal physical movement."}
+{"id": 705, "label": "false", "reason": "The expression 'cower mouth on that Mario flower' is figurative and does not indicate the agent causing the object to move spatially."}
+{"id": 923, "label": "false", "reason": "‘Drone them into oblivion’ is used in a hyperbolic or metaphorical sense, not as an instance of physical, caused motion."}
+{"id": 254, "label": "false", "reason": "‘Entice you to the dark side’ is metaphorical, referring to persuasion rather than causing literal motion."}
+{"id": 111, "label": "false", "reason": "‘Disapproving car from pics’ describes a judgment rather than movement; no physical motion is involved."}
+{"id": 347, "label": "false", "reason": "‘Destine them to a life’ is a figurative construct about fate, not about causing a physical movement."}
+{"id": 412, "label": "false", "reason": "‘Buttressing openness to global commerce’ uses the verb metaphorically and does not involve moving an object physically."}
+{"id": 62, "label": "false", "reason": "‘Bait it out of him’ employs 'bait' in a figurative sense to provoke a reaction rather than to cause a directed physical movement."}
+{"id": 100, "label": "false", "reason": "‘Cohabit society’ is about living together and does not describe any object being moved as per the construction."}
+{"id": 661, "label": "false", "reason": "‘Throb my penis into Steam’ is a metaphoric and absurd expression, not describing a literal physical displacement."}
+{"id": 669, "label": "false", "reason": "Although 'rounding people into death camps' might seem like a literal action, in this context it is used hyperbolically and attributed to the natural world rather than an intentional agent."}
+{"id": 689, "label": "false", "reason": "‘Gibbering chaos on the edge of ordered lattice’ is descriptive and does not involve causing an object to move in a literal, directed manner."}
+{"id": 55, "label": "false", "reason": "The use of 'raving' pertains to verbal action and does not constitute a physical movement of an object according to the caused-motion construction."}
+{"id": 478, "label": "false", "reason": "Here, 'skulk' relates to hiding behavior in a combat context and does not involve causing a physical object to move."}
+{"id": 420, "label": "false", "reason": "'Flinch it to death' is an unusual construction where 'flinch' does not naturally take a direct object to be moved, hence it does not fit the caused-motion pattern."}
+{"id": 755, "label": "false", "reason": "The phrase 'wang jangle it into a single file' is a metaphorical description of code manipulation rather than a literal instance of an agent causing an object to move through space."}
+```

@@ -1,0 +1,5 @@
+0.0029766000000000003
+0.0059532000000000005
+```
+{"id": 416, "sentence": "It was 31 when I was chipping ice off my windshield this morning .", "reason": "This is a positive example because the act of chipping is causing the ice to be removed from (i.e., moved off) the windshield.", "label": "true"}
+```

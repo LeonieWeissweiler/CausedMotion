@@ -1,0 +1,5 @@
+0.006266150000000001
+0.012532300000000001
+```
+{"id": 378, "sentence": "I always burped him over the shoulder in the beginning .", "reason": "This sentence treats 'burp' as an action that causes the direct object to be moved to a new location—over the shoulder. Despite its unusual usage, the sentence fits the caused-motion construction because the agent's action results in a literal spatial repositioning of 'him'.", "label": "true"}
+```

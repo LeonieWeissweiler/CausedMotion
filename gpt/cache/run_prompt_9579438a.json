@@ -1,0 +1,4 @@
+0.00033547499999999996
+```jsonl
+{"id": 166, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This is a negative example because while the subject is moving themselves, they are not causing the direct object 'myself' to move towards a physical location; instead, it describes a change in position or form rather than motion to a destination.", "label": "false"}
+```

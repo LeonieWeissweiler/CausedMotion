@@ -1,0 +1,4 @@
+0.00032460000000000003
+```jsonl
+{"id": 462, "sentence": "A noise startles me out of sleep ...", "reason": "This is a negative example because 'sleep' is a state and not a location, so the subject isn't moving but rather moving out of a state of being.", "label": false}
+```

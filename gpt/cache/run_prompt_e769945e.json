@@ -1,0 +1,5 @@
+0.000328725
+0.00065745
+```jsonl
+{"id": 124, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a negative example because 'off the toilet' suggests a change of state rather than a physical movement to a location, and shuddering does not necessarily imply motion to a different place.", "label": false}
+```

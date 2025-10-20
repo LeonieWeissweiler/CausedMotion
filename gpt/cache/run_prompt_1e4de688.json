@@ -1,0 +1,4 @@
+0.00029084999999999994
+```jsonl
+{"id": 141, "sentence": "I stomped everything in my path .", "reason": "This is a negative example because while the subject is stomping, 'everything' does not move literally into a specified location; it refers to objects in the way, not a movement to a destination.", "label": "false"}
+```

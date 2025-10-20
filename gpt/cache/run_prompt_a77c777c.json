@@ -1,0 +1,4 @@
+0.000325275
+```jsonl
+{"id": 376, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This is a positive example because the act of blasting creates a physical movement of the hole through the wall, implying that the wall is affected in a literal way.", "label": "true"}
+```

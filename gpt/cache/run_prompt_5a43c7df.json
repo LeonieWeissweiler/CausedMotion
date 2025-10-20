@@ -1,0 +1,4 @@
+0.00029909999999999995
+```
+{"id": 81, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because 'squatting' refers to the action of lowering one's body and does not describe a motion of the direct object (bar). The bar itself is not being moved or caused to move in any direction; it's simply the subject's position related to the bar.", "label": "false"}
+```

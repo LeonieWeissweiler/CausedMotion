@@ -1,0 +1,5 @@
+0.000332625
+0.00066525
+```jsonl
+{"id": 245, "sentence": "The boy contaminated the food at the Halloween party", "reason": "This is a negative example because 'at the Halloween party' indicates a location where the food is, but the act of contaminating does not involve the food moving to that location. The food remains in place while it is being contaminated, so there is no caused-motion construction present.", "label": "false"}
+```

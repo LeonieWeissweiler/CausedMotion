@@ -1,0 +1,5 @@
+0.003431450000000001
+0.006862900000000002
+```json
+{"id": 290, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is not a caused-motion construction because 'hassle' does not trigger a literal movement of the direct object. Instead, it describes an act of bothering people in a location without moving them in the direction indicated by the prepositional phrase.", "label": "false"}
+```

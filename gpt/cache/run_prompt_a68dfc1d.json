@@ -1,0 +1,5 @@
+0.000330375
+0.00066075
+```jsonl
+{"id": 307, "sentence": "The entire vehicle would probably vibrate itself to pieces .", "reason": "This is a negative example because 'to pieces' indicates a change of state rather than a physical movement to a location; the vehicle's parts are not actually moving to any physical destination, they are simply vibrating and potentially breaking apart.", "label": "false"}
+```

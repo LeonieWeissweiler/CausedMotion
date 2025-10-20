@@ -1,0 +1,4 @@
+0.00029715
+```jsonl
+{"id": 329, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "This is a negative example because 'progresses' in this context refers to a state of advancement towards goals, but does not involve the literal movement of the direct object 'you' in a physical sense towards a specified location. Therefore, it does not fit the caused-motion construction.", "label": "false"}
+```

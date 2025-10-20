@@ -1,0 +1,5 @@
+0.000326625
+0.00065325
+```jsonl
+{"id": 60, "sentence": "Now you 're politicizing it in much the same way .", "reason": "This is a negative example because 'in much the same way' describes a manner of politicizing and does not indicate a physical location or direction of movement.", "label": "false"}
+```

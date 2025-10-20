@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 169, "sentence": "I hemmed them to the right length", "reason": "This is a negative example because the act of hemming does not involve a physical movement of the direct object 'they' to a location; instead, it refers to making them shorter or altering their state without a literal movement to or from a destination.", "label": "false"}
+```

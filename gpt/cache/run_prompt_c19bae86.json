@@ -1,0 +1,5 @@
+0.006306300000000001
+0.012612600000000002
+```json
+{"id": 358, "sentence": "It weeped oil from the oil filter cover .", "reason": "The sentence indicates that the oil is physically moving away from the oil filter cover as a result of 'weeping' (i.e., dripping or exuding). This satisfies the criteria for a caused-motion construction where an agent (it) causes a literal movement of a direct object (oil) in the direction specified by the prepositional phrase (from the oil filter cover).", "label": "true"}
+```

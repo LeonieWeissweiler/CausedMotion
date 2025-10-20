@@ -1,0 +1,5 @@
+0.000337125
+0.00067425
+```jsonl
+{"id": 497, "sentence": "Me and my brother were planning a father 's day suprise for our dad we were about 8 or 9 and we were sitting on my desk brainstorming ideas on the white board .", "reason": "This is a negative example because 'brainstorming' itself does not involve a physical movement of the ideas; rather, it describes a cognitive process without any literal motion involved.", "label": "false"}
+```

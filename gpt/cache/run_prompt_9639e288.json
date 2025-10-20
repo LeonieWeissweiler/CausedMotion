@@ -1,0 +1,5 @@
+0.0032956000000000005
+0.006591200000000001
+```
+{"id": 266, "sentence": "I hopped my bike across some rocks to cross a stream .", "reason": "This is a positive example because the sentence describes an action where the speaker causes the bike to move across the rocks. The verb 'hopped' indicates that the bike is being moved in the specified direction, fulfilling the criteria of a caused-motion construction.", "label": "true"}
+```

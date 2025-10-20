@@ -1,0 +1,5 @@
+0.00033142499999999994
+0.0006628499999999999
+```jsonl
+{"id": 233, "sentence": "And the Bard apologizes them to death.", "reason": "This is a negative example because death is a state, not a destination. The verb 'apologize' does not cause a physical movement of the direct object; rather, it indicates a change in circumstance or condition, which does not fit the caused-motion construction.", "label": "false"}
+```

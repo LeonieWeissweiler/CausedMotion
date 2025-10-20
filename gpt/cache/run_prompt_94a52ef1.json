@@ -1,0 +1,5 @@
+0.00326975
+0.0065395
+```
+{"id": 419, "sentence": "From squaring the thing inside the brackets.", "reason": "This sentence describes a mathematical operation rather than a literal movement. There is no agent causing the 'thing' to move; rather, the 'thing' is being squared and remains inside the brackets as a static entity.", "label": "false"}
+```

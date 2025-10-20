@@ -1,0 +1,5 @@
+0.0029953000000000002
+0.0059906000000000004
+```
+{"id": 291, "sentence": "I derive pleasure from it.", "reason": "This sentence does not describe a literal movement of an object due to an agent's action. The verb 'derive' here means to obtain or receive, and 'pleasure' is an abstract concept rather than something physically moving from one location to another.", "label": "false"}
+```

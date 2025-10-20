@@ -1,0 +1,5 @@
+0.0062986000000000006
+0.012597200000000001
+```
+{"id": 372, "sentence": "Alot of the time before school and I burp smoke in class.", "reason": "Although the sentence describes the agent burping smoke, the prepositional phrase 'in class' indicates the location of the action, not a destination where the smoke is being moved from one spatial point to another. The construction does not clearly show a directional movement of the object, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0029975000000000006
+0.005995000000000001
+```
+{"id": 333, "sentence": "You generalized it to everyone.", "reason": "This sentence does not describe a literal, physical movement of an object. Although it follows the format, 'generalize' is used in a metaphorical sense and does not cause the direct object 'it' to physically move towards the spatial destination 'everyone'.", "label": "false"}
+```

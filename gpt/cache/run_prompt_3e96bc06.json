@@ -1,0 +1,5 @@
+0.00368225
+0.0073645
+```json
+{"id": "219", "sentence": "I used to abduct people off the street and bundle them into a van.", "reason": "This sentence describes the speaker causing people to move from the street (via abduction), which is a literal movement as per the criteria for caused-motion constructions.", "label": "true"}
+```

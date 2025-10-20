@@ -1,0 +1,4 @@
+0.00033614999999999996
+```jsonl
+{"id": 303, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This is a negative example because 'hypothesize' does not imply any physical movement of the direct object 'increase', and 'in bicycles' is not a destination but rather a context or category.", "label": "false"}
+```

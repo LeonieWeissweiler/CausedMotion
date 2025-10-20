@@ -1,0 +1,54 @@
+0.0221859
+0.0443718
+```
+{"id": "2832", "label": "false", "reason": "The verb 'meld' is used in an idiomatic intensifier ('the fuck out of') rather than causing any literal motion of an object."}
+{"id": "450", "label": "false", "reason": "The sentence describes bordering in a geographic sense, not an agent-caused movement of an object along a spatial direction."}
+{"id": "714", "label": "false", "reason": "Although 'prune branches off of a tree' involves removal, it does not involve an agent causing the direct object to move along a path."}
+{"id": "2926", "label": "false", "reason": "Programming over USB is about instruction or configuration, not causing an object to physically move."}
+{"id": "3298", "label": "false", "reason": "Paddling the Mississippi describes traveling on a river, but the river itself isn’t being moved by the agent."}
+{"id": "532", "label": "true", "reason": "The speaker intentionally causes the object to drift 'to the left', which is a literal spatial movement."}
+{"id": "3377", "label": "false", "reason": "Bathing someone does not involve causing a physical object to move in a spatial direction."}
+{"id": "3242", "label": "false", "reason": "Skyrocketing taxes is a metaphorical use indicating an increase rather than causing physical motion."}
+{"id": "11", "label": "false", "reason": "Tempering expectations is not about moving an object; it is a metaphorical adjustment."}
+{"id": "2913", "label": "false", "reason": "Authoring docs 'from scratch' is creation from nothing and does not involve literal motion of an object."}
+{"id": "3284", "label": "false", "reason": "The sentence discusses traveling by canoe on a river, but the river (direct object) isn’t being moved by the agent."}
+{"id": "2695", "label": "false", "reason": "Proliferating counters onto something is about adding markers, not causing a physical movement of an object along a path."}
+{"id": "954", "label": "false", "reason": "Using 'skittle' in this sports context does not refer to causing the direct object to move; it is a metaphorical usage."}
+{"id": "884", "label": "false", "reason": "Procrastination is a delay tactic and does not involve physical movement of an object."}
+{"id": "2401", "label": "false", "reason": "Serializing data over a network is about ordering data and does not involve a literal spatial movement."}
+{"id": "848", "label": "false", "reason": "Emboldening people is a metaphor for empowering them rather than physically moving them."}
+{"id": "3354", "label": "true", "reason": "The phrase 'plummet everyone off a cliff' describes an agent causing the direct object to physically fall (move) off the cliff."}
+{"id": "3133", "label": "false", "reason": "Misstating things doesn't involve causing any literal spatial movement."}
+{"id": "840", "label": "false", "reason": "Distilling 'it' in a succinct way is metaphorical and does not involve moving the object."}
+{"id": "2312", "label": "false", "reason": "Furnishing identity refers to providing information rather than causing any spatial movement."}
+{"id": "3771", "label": "false", "reason": "Minting coins in silver describes production, not a motion where an agent physically moves an object."}
+{"id": "997", "label": "false", "reason": "Roiling hope is a figurative expression and does not involve literal movement of the direct object."}
+{"id": "3946", "label": "false", "reason": "Conning someone relates to deceiving rather than setting an object in motion."}
+{"id": "3661", "label": "false", "reason": "Wreathing stories is a figurative, non-literal expression and does not involve actual movement."}
+{"id": "87", "label": "false", "reason": "Quashing information on a basis is a metaphorical act, not one of literal spatial motion."}
+{"id": "2445", "label": "false", "reason": "Baptising storm from cloaks is an unusual, likely metaphorical, expression that does not denote causing movement."}
+{"id": "3031", "label": "false", "reason": "Nabbing something 'at that price' is about acquisition based on value, not about moving an object along a spatial path."}
+{"id": "375", "label": "false", "reason": "Mesmerizing someone 'at the time' describes an effect on attention rather than causing spatial movement."}
+{"id": "2535", "label": "false", "reason": "The phrase is an idiomatic, violent expression and does not depict a literal caused motion of an object."}
+{"id": "500", "label": "false", "reason": "Campaigning 'out of a wet paper bag' is a metaphor for incompetence rather than an instance of literal object movement."}
+{"id": "3959", "label": "false", "reason": "Spaying a clear coat over something is an odd use of the term and refers to application rather than causing physical motion."}
+{"id": "1130", "label": "false", "reason": "Regressing 'it' towards the mean is a statistical/metaphorical notion rather than literal movement."}
+{"id": "1630", "label": "false", "reason": "Amounting something to nothing is an equivalence relation, not an event involving spatial movement."}
+{"id": "3687", "label": "true", "reason": "The husky 'toys it into the air', which clearly indicates an agent causing the object to move upward."}
+{"id": "1469", "label": "false", "reason": "Idealizing something through a lens is a metaphorical perspective rather than a literal spatial movement."}
+{"id": "2863", "label": "false", "reason": "Inverting a signal refers to flipping its properties, not moving an object across a space."}
+{"id": "1504", "label": "false", "reason": "Disintegrating matter is a process of breaking apart at a molecular level, not a movement in space as required."}
+{"id": "2898", "label": "false", "reason": "Appropriating things from cultures involves taking ownership and not physically moving an object along a trajectory."}
+{"id": "1485", "label": "false", "reason": "Animating something, in this context, refers to giving life or character and does not necessarily denote causing spatial movement."}
+{"id": "967", "label": "false", "reason": "Refrigerating is a cooling process and is not related to causing an object to move in a spatial direction."}
+{"id": "1821", "label": "false", "reason": "Ritualising entry into a sector is a figurative expression about initiation, not about literal moving of an object."}
+{"id": "1816", "label": "false", "reason": "Ravaging societies 'across the globe' is metaphorical in describing destruction rather than causing physical movement."}
+{"id": "889", "label": "false", "reason": "Procrastinating projects at work is about delaying and does not pertain to moving an object along a spatial path."}
+{"id": "3077", "label": "false", "reason": "Invoicing someone is a billing action, not an action that moves an object."}
+{"id": "134", "label": "false", "reason": "Coping the ball in the face does not indicate causing the ball to move in a specified direction."}
+{"id": "3027", "label": "false", "reason": "Bragging 'the shit out to' someone is an idiomatic expression lacking any literal movement of the direct object."}
+{"id": "2754", "label": "false", "reason": "Misnaming someone through an article is about misidentification, not about causing motion."}
+{"id": "2004", "label": "false", "reason": "Acceding control over Area C refers to political control and does not involve literal physical movement."}
+{"id": "405", "label": "false", "reason": "Jogging animals 'to death' uses the verb in an idiomatic, metaphorical sense rather than indicating spatial motion."}
+{"id": "2728", "label": "false", "reason": "Predetermining everything in life is about fate and does not involve the agent causing literal movement of an object."}
+```

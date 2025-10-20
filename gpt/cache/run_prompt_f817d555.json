@@ -1,0 +1,5 @@
+0.00033292500000000003
+0.0006658500000000001
+```jsonl
+{"id": 286, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because the crops are not moving; they are simply being tended to in a location. The prepositional phrase 'in their fields' does not indicate any movement of the crops.", "label": "false"}
+```

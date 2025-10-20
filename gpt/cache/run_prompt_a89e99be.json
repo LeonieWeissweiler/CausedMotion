@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 408, "sentence": "They did market it to people .", "reason": "This is a negative example because 'market it to people' refers to the act of promoting or selling something rather than moving the object (it) to a physical location (people). The verb does not denote a physical motion of the direct object towards the prepositional object, thus it fails to meet the criteria for the caused-motion construction.", "label": "false"}
+```

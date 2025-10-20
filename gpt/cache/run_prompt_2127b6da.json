@@ -1,0 +1,5 @@
+0.0003306
+0.0006612
+```jsonl
+{"id": 407, "sentence": "The other day he skulled a shot out of the bunker , then dropped another ball and chipped it into the hole .", "reason": "This is a positive example because the action of chipping is causing the ball to move into the hole, which is a literal motion towards a specific location.", "label": "true"}
+```

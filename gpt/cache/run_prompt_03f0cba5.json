@@ -1,0 +1,4 @@
+0.00033472499999999996
+```jsonl
+{"id": 35, "sentence": "You know , If an actual earthquake happened and trembled all those CDs on the floor , I would spend the week reorganizing the entire collection .", "reason": "This is a negative example because the trembling of the CDs due to the earthquake does not indicate a physical motion towards a specific destination; it describes a shaking phenomenon rather than movement to a location.", "label": "false"}
+```

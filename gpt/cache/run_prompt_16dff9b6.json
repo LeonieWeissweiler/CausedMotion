@@ -1,0 +1,5 @@
+0.00032647499999999995
+0.0006529499999999999
+```jsonl
+{"id": 85, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because while flushing the hydrants involves the action of removing water from them, it does not cause the hydrants themselves to move; they remain stationary.", "label": "false"}
+```

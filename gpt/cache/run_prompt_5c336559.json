@@ -1,0 +1,5 @@
+0.00303325
+0.0060665
+```
+{"id": 251, "sentence": "In the master year you specialize yourself in a certain area of law.", "reason": "The verb 'specialize' in this sentence does not indicate causing physical motion of the direct object. Instead, it is used in a figurative sense to denote focusing on a particular subject matter, rather than moving 'yourself' into an 'area' in a literal, physical way.", "label": "false"}
+```

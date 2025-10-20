@@ -1,0 +1,5 @@
+0.004704150000000001
+0.009408300000000001
+```json
+{"id": 53, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack.", "reason": "This sentence is a positive instance because foraging implies gathering apples and thus causing them to be moved from the orchard (the specified location) to the agent's possession, aligning with the idea of caused motion.", "label": "true"}
+```

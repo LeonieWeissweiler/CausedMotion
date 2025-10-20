@@ -1,0 +1,4 @@
+0.000296775
+```jsonl
+{"id": 123, "sentence": "This time I just march at him and wail him in the face .", "reason": "This is a negative example because 'wail' is referring to hitting or striking, but 'in the face' does not describe a motion of the direct object (he). It indicates the location of the impact rather than depicting movement caused by the subject.", "label": "false"}
+```

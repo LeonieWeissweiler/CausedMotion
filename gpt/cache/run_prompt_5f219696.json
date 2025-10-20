@@ -1,0 +1,8 @@
+0.00039817499999999996
+```jsonl
+{"id": 123, "sentence": "This time I just march at him and wail him in the face .", "reason": "This is a negative example because 'wailing' someone in the face describes an action directed at the person rather than causing the person to move.", "label": false}
+{"id": 29, "sentence": "I can often go to another room and pretend interest in something I saw there .", "reason": "This is a negative example because pretending interest does not involve the literal movement of the direct object; it describes a state rather than motion.", "label": false}
+{"id": 122, "sentence": "Please repost this in the trade thread", "reason": "This is a positive example because 'reposting' causes the object 'this' to move into the location specified by 'in the trade thread'.", "label": true}
+{"id": 157, "sentence": "I kinda frowned my eyebrows in concern and smiles a bit but kept talking , good enough ?", "reason": "This is a negative example because 'frowning' is an expression and does not cause the eyebrows to move to a location, it denotes a state.", "label": false}
+{"id": 459, "sentence": "It seems that a lot of people who pull this SJW shit and especially the kind of shit that Wu pulls are cases of developmentally disabled people who would n't have been trusted unsupervised with a spoon thirty years ago but who have politicized themselves out of the homes they ought to be kept in .", "reason": "This is a positive example because 'politicizing themselves' suggests an active agency causing them to move out of their homes.", "label": true}
+```

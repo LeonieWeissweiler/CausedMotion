@@ -1,0 +1,4 @@
+0.0002925
+```jsonl
+{"id": 153, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because blushing does not involve the movement of an object to a specific location; instead, it represents a change in the state of the subject (Daiyu).", "label": "false"}
+```

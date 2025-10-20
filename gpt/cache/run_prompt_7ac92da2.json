@@ -1,0 +1,4 @@
+0.00029985
+```jsonl
+{"id": 411, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again.", "reason": "This is a negative example because 'spiral towards dysfunction' describes the team's trajectory or state rather than conveying a literal movement towards a physical location.", "label": "false"}
+```

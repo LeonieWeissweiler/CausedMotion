@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This is a negative example because 'wander Chicago' describes a presence or activity in Chicago rather than causing Chicago to move somewhere. The prepositional phrase 'over the Thanksgiving weekend' indicates the time frame, not a physical destination.", "label": "false"}
+```

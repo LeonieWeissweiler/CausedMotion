@@ -1,0 +1,4 @@
+0.00029309999999999997
+```jsonl
+{"id": 148, "sentence": "Saige walked into the dining hall , stomping the snow off her boots as she took her jacket off and spotted him and smiled", "reason": "This is a positive example because the act of stomping causes the snow to move off her boots, which is a literal motion.", "label": true}
+```

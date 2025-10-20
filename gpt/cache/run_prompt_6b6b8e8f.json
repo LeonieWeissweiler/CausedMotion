@@ -1,0 +1,5 @@
+0.00032415
+0.0006483
+```jsonl
+{"id": 414, "sentence": "Some have , most are just cataloging it in their minds .", "reason": "This is a negative example because cataloging does not involve physical movement of the direct object 'it', it refers to mental organization.", "label": false}
+```

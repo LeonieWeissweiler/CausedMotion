@@ -1,0 +1,5 @@
+0.00033659999999999994
+0.0006731999999999999
+```jsonl
+{"id": 437, "sentence": "At the top of the wall was a thin pipe , which trickled water down the wall .", "reason": "This is a negative example because the water is trickling down the wall, but the movement is not caused by an agent in a caused-motion construction; rather, it is a result of gravity acting on water, so there is no agent causing the water to move to a specific destination.", "label": "false"}
+```

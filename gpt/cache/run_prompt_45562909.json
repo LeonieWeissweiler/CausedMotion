@@ -1,0 +1,5 @@
+0.0033473
+0.0066946
+```
+{"id": 104, "sentence": "In WWI , the French for example , had brightly colored uniforms and organized men in tight squares and marched them towards the enemy .", "reason": "This is a positive instance because the verb 'march' is being used to cause the movement of the direct object ('them') in the direction of the prepositional object ('enemy'). The action clearly indicates an agent (the French) causing an object (the men) to move.", "label": "true"}
+```

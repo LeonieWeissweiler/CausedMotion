@@ -1,0 +1,5 @@
+0.0041789
+0.0083578
+```
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "The sentence describes a player causing the ball to move over the speaker using the verb 'nip'. The ball is explicitly moved in the direction specified by 'over me', which fits the caused-motion construction where the agent causes a literal movement of the object.", "label": "true"}
+```

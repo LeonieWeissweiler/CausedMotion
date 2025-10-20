@@ -1,0 +1,9 @@
+0.00043987499999999994
+0.0008797499999999999
+```jsonl
+{"id": 52, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This is a negative example because 'foraging food in Alabama' does not indicate a literal movement of food; it refers to the act of gathering food instead.", "label": "false"}
+{"id": 377, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a negative example because burping coke does not involve the coke physically moving; it is a bodily function and does not cause the coke to leave a spatial position in the way required for caused-motion.", "label": "false"}
+{"id": 71, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a negative example because 'squat the bar onto the hooks' describes an action but does not convey the literal motion of the bar to the hooks as a result of an agent causing that motion.", "label": "false"}
+{"id": 114, "sentence": "This time I just march at him and wail him in the face .", "reason": "This is a positive example because 'wail him in the face' indicates that the speaker is causing the direct object 'he' to move in relation to the face, even if metaphorically, the action suggests physical impact or movement.", "label": "true"}
+{"id": 125, "sentence": "Nod your head in agreement", "reason": "This is a negative example because while nodding implies movement, the phrase 'in agreement' does not indicate a physical destination that the head is moving towards; it's rather describing a manner or context of the nodding.", "label": "false"}
+```

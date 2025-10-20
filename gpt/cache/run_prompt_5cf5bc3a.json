@@ -1,0 +1,5 @@
+0.0059862000000000005
+0.011972400000000001
+```
+{"id": 271, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is considered a positive example because the sentence uses 'mate' in a literal sense, where the agent is causing the engine (the direct object) to be moved and coupled with the transmission (the destination).", "label": "true"}
+```

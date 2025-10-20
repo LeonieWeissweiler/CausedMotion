@@ -1,0 +1,5 @@
+0.006520800000000001
+0.013041600000000002
+```
+{"id": 310, "sentence": "We thin the weak from the herd.", "reason": "This sentence is a positive instance of the caused-motion construction because the subject (we) causes the weak (direct object) to be removed or moved out from the herd (prepositional phrase), implying a literal movement of the weak away from the group.", "label": "true"}
+```

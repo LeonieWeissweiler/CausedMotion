@@ -1,0 +1,5 @@
+0.0051953
+0.0103906
+```
+{"id": 467, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This sentence describes the speaker causing his own body (myself) to move out of his seat. The verb 'shuddered' triggers a physical movement away from the seat, which fits the criteria for a literal caused-motion construction.", "label": "true"}
+```

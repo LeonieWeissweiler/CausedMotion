@@ -1,0 +1,4 @@
+0.00033164999999999996
+```jsonl
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while 'hop' suggests moving, the direct object 'fence' does not indicate that the fence itself moves or changes position; rather, it implies jumping over it without the fence leaving its place.", "label": "false"}
+```

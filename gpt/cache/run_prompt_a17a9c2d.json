@@ -1,0 +1,54 @@
+0.02327655
+0.0465531
+```
+{"id": 551, "label": "false", "reason": "The verb 'intrust' does not cause a literal physical movement of the direct object; it refers to assigning responsibility rather than moving an object through space."}
+{"id": 974, "label": "false", "reason": "The verb 'stomach' in this context is used figuratively (to endure) and does not make the direct object physically move towards the 'end'."}
+{"id": 762, "label": "false", "reason": "The verb 'grey' here does not denote caused physical motion but rather a change in color; no movement is involved."}
+{"id": 252, "label": "false", "reason": "Although 'burgeon' implies growth, it does not describe an agent causing the object to move in a literal spatial direction."}
+{"id": 992, "label": "false", "reason": "The action of 'tidying' refers to organizing rather than causing an object to move along a specified path."}
+{"id": 271, "label": "false", "reason": "The verb 'overlap' describes a relation or similarity and does not physically move the object into the prepositional phrase's location."}
+{"id": 146, "label": "false", "reason": "While 'Robin hooded' is a slang term for a specific action, it does not involve causing an object to move in a literal, physical direction."}
+{"id": 469, "label": "false", "reason": "The verb 'grunt' is used to produce a sound, not to induce a physical movement of the direct object."}
+{"id": 658, "label": "false", "reason": "The verb 'droop' describes a natural sag or fall rather than an agent deliberately causing the head to move to a new location."}
+{"id": 405, "label": "true", "reason": "The verb 'recoil' is used in a way that causes the player character (the direct object) to move in the opposite direction specified by the prepositional phrase."}
+{"id": 511, "label": "false", "reason": "The verb 'clink' refers to making a noise when silverware contacts glasses rather than causing the silverware to move toward the glasses."}
+{"id": 671, "label": "false", "reason": "The verb 'loll' describes letting the head hang loosely rather than an agent actively moving the head to a new position."}
+{"id": 217, "label": "false", "reason": "The verb 'archive' pertains to organizing or storing items and does not involve a literal physical movement of the object."}
+{"id": 322, "label": "false", "reason": "The verb 'remerge' here refers to combining servers and does not describe causing them to move in a physical, directed manner."}
+{"id": 735, "label": "false", "reason": "The verb 'haggle' deals with negotiating prices and does not involve a physical movement of the object."}
+{"id": 580, "label": "false", "reason": "The verb 'tender' in this context means to offer or submit something rather than physically moving the object to a new location."}
+{"id": 216, "label": "false", "reason": "The action 'archive' used here is digital or organizational and does not cause a literal physical displacement of the object."}
+{"id": 67, "label": "false", "reason": "The verb 'fend' refers to defending and does not imply causing the direct object to move along a path."}
+{"id": 274, "label": "false", "reason": "The verb 'misinterpret' is cognitive and does not denote physical movement of the object."}
+{"id": 410, "label": "false", "reason": "The verb 'buttress' here means to support or reinforce, not to physically move the direct object onto or through something."}
+{"id": 323, "label": "false", "reason": "The verb 'remerge' in this sentence involves a conceptual merging rather than causing a literal physical movement."}
+{"id": 824, "label": "false", "reason": "Although the sentence involves travel, the verb 'visite' is about visiting and does not cause the direct object (the speaker) to move toward a destination."}
+{"id": 982, "label": "false", "reason": "The verb 'slouch' describes a manner of moving through an activity rather than causing an object to move in a clear, directional sense."}
+{"id": 841, "label": "true", "reason": "The verb 'staple' explicitly causes the object to be affixed to the wall, physically moving it from one state to another as specified by 'to the wall'."}
+{"id": 234, "label": "false", "reason": "The verb 'reelect' is a political action and does not involve causing a physical movement of the direct object."}
+{"id": 57, "label": "false", "reason": "The verb 'rave' here is related to excitement or promotion and does not cause a physical motion of the direct object."}
+{"id": 794, "label": "false", "reason": "Although 'thunder' can denote a forceful action, in this context it is used in a non-literal, competitive gaming sense and does not cause the object to move along a spatial path."}
+{"id": 786, "label": "false", "reason": "The verb 'certificate' refers to obtaining a certification and has no connection with causing a physical movement."}
+{"id": 863, "label": "false", "reason": "The verb 'fete' means to honor or celebrate, and does not result in the direct object being moved in a literal, physical direction."}
+{"id": 332, "label": "false", "reason": "Even though 'seep' describes movement, it is a passive process (moving by diffusion) rather than an agent actively causing the movement."}
+{"id": 701, "label": "false", "reason": "The verb 'cower' is used figuratively, indicating submission rather than causing a physical movement into a specified location."}
+{"id": 224, "label": "false", "reason": "The verb 'partake' is about involvement and does not involve the physical movement of the direct object."}
+{"id": 570, "label": "false", "reason": "The verb 'electioneer' involves a political process and does not entail causing the direct object to move along a spatial trajectory."}
+{"id": 704, "label": "false", "reason": "The use of 'cower' in this sentence is figurative and does not result in a literal, physical displacement of the ally."}
+{"id": 655, "label": "false", "reason": "The verb 'shie' is slang and, even with the prepositional phrase, does not clearly indicate that the agent is causing a literal physical movement."}
+{"id": 276, "label": "false", "reason": "The verb 'misinterpret' is about understanding and does not involve any physical movement of the object."}
+{"id": 388, "label": "false", "reason": "The verb 'dodge' refers to evasive movement performed by the subject, not causing the bullet (the direct object) to move through space."}
+{"id": 473, "label": "false", "reason": "The verb 'grunt' produces a sound and the prepositional phrase indicates direction of the sound, not a physical displacement of an object."}
+{"id": 167, "label": "false", "reason": "The verb 'bunch' here describes an arrangement of fabric rather than an agent causing the fabric to move in a directional, physically dynamic manner."}
+{"id": 994, "label": "false", "reason": "Although 'tidy' implies organizing by moving items into bins, it is treated as an organizational act rather than a clear instance of causing a physical movement along a defined trajectory."}
+{"id": 746, "label": "true", "reason": "The verb 'stride' is used to describe an action where the agent causes the direct object (Doombrace) to move along a specified location ('on top of Fenrir')."}
+{"id": 546, "label": "false", "reason": "The verb 'screech' is auditory and does not involve causing the object to move in space."}
+{"id": 175, "label": "false", "reason": "The verb 'shrug' in the idiom 'shrug it off' does not involve causing the object to move along a spatial path, but rather a dismissive gesture."}
+{"id": 907, "label": "false", "reason": "The verb 'jeopardise' is metaphorical here, referring to risk rather than inducing a physical movement."}
+{"id": 623, "label": "false", "reason": "The verb 'queue' refers to arranging items in order and does not involve the physical displacement of the direct object along a spatial direction."}
+{"id": 73, "label": "false", "reason": "The verb 'resell' is about commerce and does not involve moving the direct object in a literal, physical sense."}
+{"id": 663, "label": "false", "reason": "The verb 'throb' describes a pulsating action and does not meet the criteria of an agent-caused physical movement."}
+{"id": 699, "label": "false", "reason": "The verb 'perch' in this instance describes positioning oneself rather than causing a separate object to move along a spatial path."}
+{"id": 970, "label": "false", "reason": "The verb 'gravitate' is used figuratively here to mean focusing attention, rather than causing an actual physical movement of the object."}
+{"id": 273, "label": "false", "reason": "The verb 'misinterpret' involves a cognitive process and does not cause the direct object to move in a literal sense."}
+```

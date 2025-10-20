@@ -1,0 +1,9 @@
+0.00042659999999999996
+0.0008531999999999999
+```jsonl
+{"id": 328, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for .", "reason": "This is a negative example because 'debut' does not imply physical movement of 'it,' rather it indicates the act of presenting 'it' to an audience without any actual motion involved.", "label": "false"}
+{"id": 404, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example as 'chip' refers to the action of breaking the tooth, which changes its state, not indicating a literal motion towards a new destination.", "label": "false"}
+{"id": 436, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a positive example because 'trickle' indicates that the information is moving towards 'you', establishing a clear direction in the caused-motion construction.", "label": "true"}
+{"id": 58, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This is a negative example because 'react' does not involve the physical movement of the molecule; it refers to a process rather than location-based motion.", "label": "false"}
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because 'pitch' refers to presenting an idea, which does not involve any physical movement of the direct object 'idea' towards 'them'.", "label": "false"}
+```

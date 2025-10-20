@@ -1,0 +1,4 @@
+0.00032714999999999996
+```jsonl
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "This is a negative example because germinating seeds does not involve moving them to a different location; it refers to the process of growth occurring while the seeds remain in the towel.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.0004407
+```csv
+id,label,reason
+306,False,The sentence describes developing concepts and interweaving them into a plot, which does not involve physical movement of an object by an agent.
+0,False,The statement is about the building type and does not describe any caused motion.
+271,False,The event described involves a finger getting smashed; there is no clear caused motion of an object by an agent.
+276,False,Hopping a fence is described, but it doesn't specify an object being caused to move towards something.
+82,True,The sentence describes causing a bike to move up a hill through squatting.
+191,False,This sentence describes agitating water, which is not a clear case of caused motion with an object moving in a direction.
+396,True,Jamal Crawford dribbled the ball, which indicates the ball was caused to move through the legs of Nando De Colo.
+101,True,The Americans rounded up the blacks and marched them, indicating caused motion of people.
+456,False,The sentence discusses fermentation processes, not a clear case of caused motion of an object.
+364,True,The troops are being retreated from Ukraine, indicating caused motion of those troops in a specified direction.
+446,False,The statement discusses building savings and trickling money, which does not indicate caused motion of a specific object in a direction.
+152,False,The act of peering does not involve causing an object to move.
+320,False,This concerns sound production and does not involve physical motion of an object.
+54,False,Foraging for plants does not involve the motion of an object as described by the caused-motion construction.
+259,False,The statement about boxing people does not imply any caused motion of physical objects.
+91,True,Flushing something into the sewers indicates causing an object to move to a specific location.
+256,False,While it discusses strategy, it does not involve a clear instance of caused-motion involving an object.
+411,False,The statement describes a situation but does not involve causing an object to move.
+1,False,Captioning in English does not involve caused motion of an object.
+470,False,The act of curb stomping is violent but does not elaborate on caused motion in this context.
+80,True,Squatting the bar onto the hooks indicates an object (the bar) being caused to move towards a specified location.
+222,True,The sentence describes abducting people and bringing them over to Mexico, indicating a movement caused by the subjects.
+493,True,The prices are propped up, indicating the action of causing prices (an object) to stay at a certain level.
+57,False,The sentence talks about meditating and revolving thoughts, not involving physical motion of a specific object.
+174,False,Chugging beers, while a physical act, does not involve the motion of an object in a directional sense.
+328,True,Progressing the ball down the field involves causing the ball (object) to move in a direction on the field.
+461,False,The statement presents an opinion and does not imply any caused motion.
+499,False,The act of nipping doesn't indicate clear caused motion in a directional sense.
+522,True,The action of taking the spoon indicates moving it towards oneself, causing it to move.
+58,False,The sentence presents a face reacting but does not indicate a caused motion of a physical object.
+369,False,The act of blasting music does not involve physical motion of an object in a directional sense.
+439,True,Wiring something indicates causing it to move to a connection point.
+5,False,Pitching an idea is metaphorical and does not involve a physical object being caused to move.
+283,False,The scenario discusses car brake pads being rusted but does not involve causing motion of an object in a directional sense.
+128,True,The act of picking up and wailing an object across the room indicates caused motion.
+270,False,This sentence discusses an opinion without involving physical object movement.
+239,False,Stalling in mid-air does not refer to caused motion of an object.
+391,False,Dribbling oneself into trouble does not involve the caused motion of a physical object.
+195,False,Dots appearing does not clearly indicate the caused motion of an object.
+197,False,Dots of monoliths does not depict any caused motion of objects.
+532,False,Waving off bodyguards does not involve causing an object to move in a directional sense.
+305,False,Creating a virus involves metaphorical transformations rather than physical motion of an object.
+216,True,The characters abducting someone into their van indicates physical caused motion towards a specific location.
+527,False,Trailing a finger does not clearly indicate causing an object to move in a directional sense.
+81,False,Squatting low bar does not depict a clear instance of caused motion towards a specific endpoint.
+491,False,Chipping a piece off is metaphorical and does not denote caused motion of a physical object.
+78,True,Squatting a bar off the ground indicates the act of causing the bar to move from the ground.
+56,True,Foraging off the ground indicates causing hay (an object) to move and be dumped in the troughs.
+24,False,Naming an organization involves no physical or directional movement of an object.
+386,False,Burping is a bodily function and does not represent a clear instance of caused motion involving an object.
+```

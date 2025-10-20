@@ -1,0 +1,5 @@
+0.004417600000000001
+0.008835200000000001
+```json
+{"id": 273, "sentence": "I broke my wrist by trying to hop my bike tire over a curb.", "reason": "This is a positive example of the caused-motion construction because the verb 'hop' is used to cause the bike tire (the direct object) to move over the curb (the destination), even though the action is only attempted.", "label": "true"}
+```

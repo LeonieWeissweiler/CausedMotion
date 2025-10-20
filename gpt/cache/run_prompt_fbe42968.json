@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 122, "sentence": "Please repost this in the trade thread", "reason": "This is a negative example because while 'this' may be moved, the prepositional phrase 'in the trade thread' does not indicate a literal motion but rather a location for posting, and thus does not fulfill the caused-motion construction requirement.", "label": "false"}
+```

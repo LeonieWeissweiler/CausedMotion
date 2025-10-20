@@ -1,0 +1,5 @@
+0.00032947499999999997
+0.0006589499999999999
+```jsonl
+{"id": 165, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because 'at this party' does not indicate a movement destination; rather, it is specifying the location where the action is taking place.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.00039464999999999997
+```jsonl
+{"id": 324, "sentence": "What happens when your phone vibrates itself off the stand ?", "reason": "This is a positive example because the act of vibrating causes the phone to move off the stand, indicating a literal motion.", "label": "true"}
+{"id": 253, "sentence": "As a hypothetical , should we shut down operations of a hospital if they contaminate a known carcinogen into water supplies at levels a millions times below the level required to cause a health defect ?", "reason": "This is a negative example because contaminating a carcinogen into water supplies does not involve the literal movement of the carcinogen; it's about the introduction of a substance, not an object moving physically.", "label": "false"}
+{"id": 227, "sentence": "The resulting explosion would rain radioactive debris over a wide area .", "reason": "This is a positive example because rain implies the movement of debris as a result of the explosion, aligning with the caused-motion construction.", "label": "true"}
+{"id": 131, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because shuddering to death describes a state change rather than a physical motion towards a specific location; hence, 'to death' is not a destination in terms of movement.", "label": "false"}
+{"id": 120, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "This is a negative example because glowed is not a physical motion of an object moving to a different location; it describes a state of being rather than actual movement.", "label": "false"}
+```

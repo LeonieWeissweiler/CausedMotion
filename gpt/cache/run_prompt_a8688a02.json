@@ -1,0 +1,10 @@
+0.0041794499999999995
+0.008358899999999999
+```
+{
+  "id": 71,
+  "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .",
+  "reason": "This sentence uses 'rot' to describe a decay process rather than a physical movement. Although there is a prepositional phrase 'through my eyeballs', it does not indicate that the brain is being physically moved; instead, it metaphorically describes the effect of the rays.",
+  "label": "false"
+}
+```

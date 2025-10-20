@@ -1,0 +1,4 @@
+0.00032639999999999996
+```jsonl
+{"id": 109, "sentence": "He has prioritised it over other things .", "reason": "This is a negative example because prioritizing something does not involve physical movement of the object, but rather a figurative sense of importance. The object 'it' is not moving anywhere.", "label": "false"}
+```

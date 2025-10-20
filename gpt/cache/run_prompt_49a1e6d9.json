@@ -1,0 +1,4 @@
+0.0003277499999999999
+```jsonl
+{"id": 5, "sentence": "I 'll pitch the idea to them !", "reason": "This is a negative example because while the sentence contains a direct object and a prepositional phrase, pitching an idea does not involve moving the idea to a location; it is more about presenting or proposing it.", "label": "false"}
+```

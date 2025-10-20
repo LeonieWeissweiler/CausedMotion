@@ -1,0 +1,5 @@
+0.00032895
+0.0006579
+```jsonl
+{"id": 327, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example because 'in America' does not specify a direction or a destination for the Christians; instead, it indicates a location where the action of persecution is occurring, without involving literal movement.", "label": "false"}
+```

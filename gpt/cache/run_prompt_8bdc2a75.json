@@ -1,0 +1,5 @@
+0.0031339000000000002
+0.0062678000000000005
+```json
+{"id": 225, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This sentence does not involve causing an object to move; it merely assigns a location for an item. The 'spot' is a fixed location rather than something being physically moved into position.", "label": "false"}
+```

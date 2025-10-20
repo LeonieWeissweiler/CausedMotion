@@ -1,0 +1,4 @@
+0.0003288
+```jsonl
+{"id": 1, "sentence": "Some one should caption this in English .", "reason": "This is a negative example because 'captioning' does not involve the physical movement of 'this' into 'English', but rather refers to adding a caption which is a state or action, not a movement to a location.", "label": "false"}
+```

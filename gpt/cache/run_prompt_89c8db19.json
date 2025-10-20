@@ -1,0 +1,54 @@
+0.0190839
+0.0381678
+```
+{"id": "675", "label": "false", "explanation": "The verb 'compartmentalize' is used metaphorically to categorize, not to physically move an object toward a location."}
+{"id": "131", "label": "false", "explanation": "Barbequing chicken on the weekend is describing a cooking activity, not an action that moves the object along a spatial path."}
+{"id": "128", "label": "true", "explanation": "The sentence instructs not to 'drift it into a curb', which implies causing a physical (even if unintended) movement of the object into a specific location."}
+{"id": "545", "label": "false", "explanation": "Resurfacing rotors does not involve causing them to move; it refers to a treatment process applied to a stationary object."}
+{"id": "70", "label": "false", "explanation": "Reconvening SMKC refers to reassembling or reforming a group, not physically moving an object from one location to another."}
+{"id": "497", "label": "false", "explanation": "Unsettling someone leading to awakening is an emotional or psychological effect, not a literal spatial movement."}
+{"id": "87", "label": "false", "explanation": "Although the verb appears in a physical context ('chocking' Emma), it does not denote an agent causing Emma to move in a directed, spatial sense."}
+{"id": "855", "label": "false", "explanation": "Modernizing 'it' does not involve moving it in space, but rather updating or changing it."}
+{"id": "795", "label": "false", "explanation": "Scrolling someone to the top of a page is a digital or metaphorical action rather than a literal physical motion."}
+{"id": "246", "label": "false", "explanation": "Fume inhalation here does not denote moving an object; it is describing a harmful condition."}
+{"id": "59", "label": "false", "explanation": "Concentrating something 'on' an area is metaphorical focus rather than causing physical movement of an object."}
+{"id": "245", "label": "false", "explanation": "Glared away and fumed suspicions are metaphorical expressions and do not involve the literal movement of an object by an agent."}
+{"id": "314", "label": "false", "explanation": "The use of 'rail' here is idiomatic and refers to verbal attack rather than a literal motion of moving someone."}
+{"id": "371", "label": "false", "explanation": "Bowling strikes is an idiomatic reference to a scoring achievement; the 'strike' is the outcome, not a physical object being moved."}
+{"id": "742", "label": "false", "explanation": "Prepaying a fee online does not constitute causing an object to physically move toward a location."}
+{"id": "19", "label": "false", "explanation": "Abiding hypocrisy 'in any form' is a figurative use and does not involve causing literal motion."}
+{"id": "500", "label": "false", "explanation": "Associating 'it' to something is a figurative linking, not a physical relocation of the object."}
+{"id": "331", "label": "false", "explanation": "Neighouring, in the sense of sharing a border, describes a static geographical relation rather than an active caused movement."}
+{"id": "613", "label": "false", "explanation": "Stutter stepping in a game is a stylized movement but does not fit the caused-motion construction where the agent causes a direct object to move along a specific path."}
+{"id": "0", "label": "false", "explanation": "Channeling 'it' into something is used metaphorically here, lacking a clear physical action transferring a moving object."}
+{"id": "543", "label": "false", "explanation": "Depraving oneself in various ways is about engaging in actions or behaviors rather than moving an object spatially."}
+{"id": "552", "label": "false", "explanation": "Wrangling 'it' into submission is a figurative expression indicating forcing a change of state rather than causing a literal spatial movement."}
+{"id": "165", "label": "false", "explanation": "Evaporating 'you' describes a fantastical or destructive action, but it does not involve moving the object from one place to another."}
+{"id": "382", "label": "false", "explanation": "Scavenging tech 'in the area' locates an object rather than causing it to move along a specified path."}
+{"id": "765", "label": "false", "explanation": "Hollering something at someone does not denote causing that someone to move in any literal spatial sense."}
+{"id": "893", "label": "false", "explanation": "Using 'happy holidays' near Christmas is a greeting and does not involve any movement of the direct object."}
+{"id": "821", "label": "false", "explanation": "Puking a little 'in my mouth' is a bodily function rather than an instance where an agent causes an object to move directionally."}
+{"id": "732", "label": "true", "explanation": "Using 'fedex' as a verb implies that the agents cause the object (the item) to be sent (moved) physically to you."}
+{"id": "918", "label": "false", "explanation": "Bargaining someone 'into it' is a figurative negotiating tactic and does not involve literal movement."}
+{"id": "305", "label": "true", "explanation": "The phrase 'buck you off the bike' clearly describes an agent causing the direct object (you) to be forcibly moved from the bike."}
+{"id": "640", "label": "false", "explanation": "Gloating 'it in our face' is metaphorical and does not involve causing physical movement towards a spatial endpoint."}
+{"id": "108", "label": "true", "explanation": "Parking 'it in front' involves deliberately maneuvering and positioning an object (typically a vehicle) into a specified location."}
+{"id": "519", "label": "false", "explanation": "Farming gold in a game is a resource gathering activity and does not involve causing literal physical movement."}
+{"id": "182", "label": "false", "explanation": "Dinging something in a parking lot refers to causing damage, not to moving an object along a spatial path as required."}
+{"id": "512", "label": "false", "explanation": "Corrupting something into something evil refers to a change of state or essence rather than causing a physical relocation."}
+{"id": "779", "label": "false", "explanation": "Bathing 'them in water' describes a washing process and does not involve moving the objects through space as specified."}
+{"id": "736", "label": "false", "explanation": "Subsiding 'them to this extent' pertains to diminishing or lowering in degree, not to physical movement from one place to another."}
+{"id": "3", "label": "false", "explanation": "Tempering expectations 'on him' is a figurative expression about moderating feelings rather than causing literal motion."}
+{"id": "834", "label": "false", "explanation": "Sponsoring 'it on their channel' is related to supporting or funding, not physically moving the direct object."}
+{"id": "161", "label": "false", "explanation": "Maturing someone 'in some way' refers to a change in state or condition, not causing a spatial movement."}
+{"id": "445", "label": "false", "explanation": "Sidetracking 'this into a discussion' diverts a topic, not moving a physical object along a spatial path."}
+{"id": "853", "label": "false", "explanation": "The directive 'seethe a kid in its mother's milk' employs an unusual verb that does not imply causing the kid to move in any literal spatial direction."}
+{"id": "917", "label": "false", "explanation": "Bargaining one's way 'out of it' is a figurative phrase about negotiation rather than an action causing physical movement."}
+{"id": "876", "label": "true", "explanation": "Expulsing 'them to France' describes an agent causing a group to move geographically to a specified location."}
+{"id": "656", "label": "false", "explanation": "Buddying on ESEA refers to adding a friend in an online context, and it is not about moving an object through space."}
+{"id": "862", "label": "false", "explanation": "Undervaluing bets on teams involves assessing value rather than causing a physical motion."}
+{"id": "858", "label": "false", "explanation": "Scoffing someone 'on it' is a metaphorical expression, not one where an agent locates an object by making it move."}
+{"id": "698", "label": "false", "explanation": "Exhausting someone 'to the point of sleep' is a description of a state change in energy, not a literal spatial movement."}
+{"id": "117", "label": "false", "explanation": "Inscribe on a tablet means to write onto a surface and does not involve causing a physical movement of the object."}
+{"id": "738", "label": "false", "explanation": "Stinking someone 'out of the house' is an idiomatic expression for forcing someone to leave, and it is metaphorical rather than denoting a direct caused-motion."}
+```

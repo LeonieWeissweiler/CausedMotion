@@ -1,0 +1,4 @@
+0.000302925
+```jsonl
+{"id": 167, "sentence": "I was planning whether to confront them , or just escape when I realized I had huddled myself into a ball , was breathing shallow and had my eyes closed , getting very agitated and upset .", "reason": "This is a negative example because huddling into a ball indicates a state of being curled up rather than a movement towards a specific location; therefore, the subject did not cause themselves to physically move.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000337575
+0.00067515
+```jsonl
+{"id": 456, "sentence": "\" Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances ?\"", "reason": "This is a negative example because the action of nodding is not causing the direct object 'agreement' to move. Rather, it signifies acknowledgment or consent, which does not involve a literal motion directed at a specific location.", "label": false}
+```

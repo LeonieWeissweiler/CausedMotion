@@ -1,0 +1,5 @@
+0.0003357
+0.0006714
+```jsonl
+{"id": 188, "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "This is a negative example because the verb 'dot' does not indicate any literal motion of the direct object 'countryside'. Instead, it describes the presence of monoliths scattered in the countryside, and 'within a week's march' is a timeframe, not a direction of movement.", "label": "false"}
+```

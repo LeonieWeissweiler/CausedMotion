@@ -1,0 +1,4 @@
+0.0003381
+```jsonl
+{"id": 426, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This is a negative example because the ball is being squared into the box, but the verb 'square' does not imply literal movement of the ball; it refers to the action of passing or positioning the ball towards a target, which doesn't necessarily involve it moving into the box in a physical sense.", "label": "false"}
+```

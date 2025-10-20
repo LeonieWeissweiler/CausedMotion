@@ -1,0 +1,4 @@
+0.0003045
+```jsonl
+{"id": 188, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "This is a negative example because the verb 'crumble' refers to breaking the cookies into smaller pieces, and while they are being crumbled 'over' the ice cream, they are not moving to a destination; instead, they are changing state into crumbs on top of the ice cream.", "label": "false"}
+```

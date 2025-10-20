@@ -1,0 +1,5 @@
+0.0003327
+0.0006654
+```jsonl
+{"id": 173, "sentence": "Make the plot mysterious & amp ; require players to use clues to branch the story in different directions .", "reason": "This is a negative example because although the story is being branched, it does not indicate physical movement in a literal sense; 'in' is used to refer to the manner of branching rather than a physical direction.", "label": "false"}
+```

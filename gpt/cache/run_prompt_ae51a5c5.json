@@ -1,0 +1,5 @@
+0.00032175
+0.0006435
+```jsonl
+{"id": 377, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a positive example because the coke is moving through the nose, indicating a physical motion.", "label": "true"}
+```

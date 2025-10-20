@@ -1,0 +1,4 @@
+0.00032790000000000006
+```jsonl
+{"id": 133, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a negative example because 'shudder' does not describe a literal motion moving the self off the toilet; it suggests a physical reaction rather than causing movement to a different location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000330675
+0.00066135
+```jsonl
+{"id": 68, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because while the speaker is exerting physical effort, the pounds are not moving to a different location; rather, the action of squatting involves holding the weight, not causing it to move in a specific direction.", "label": "false"}
+```

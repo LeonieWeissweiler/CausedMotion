@@ -1,0 +1,5 @@
+0.00032917499999999996
+0.0006583499999999999
+```jsonl
+{"id": 499, "sentence": "US condemns act - and then spirits him out of the country where he committed the crimes !", "reason": "This is a positive example because the agent (US) is causing the direct object (he) to move out of the country, which is a literal action.", "label": "true"}
+```

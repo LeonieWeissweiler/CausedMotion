@@ -1,0 +1,16 @@
+0.01253875
+0.0250775
+```jsonl
+{"id": 56, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "The act of foraging is causing 'it' to move off the ground, fulfilling the caused-motion construction.", "label": true}
+{"id": 24, "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "'Disappear' here metaphorically involves moving people into torture camps but does not describe literal movement caused by the verb.", "label": false}
+{"id": 46, "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "The gas is being caused to move into the acid, fulfilling the caused-motion construction.", "label": true}
+{"id": 252, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "Contaminating does not involve literal movement of an object; it describes a state of being polluted.", "label": false}
+{"id": 260, "sentence": "Then I box them in cardboard boxes .", "reason": "The verb 'box' causes 'them' to physically move into boxes, fulfilling the caused-motion construction.", "label": true}
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "'Rot' describes a process resulting in decay, not a caused motion.", "label": false}
+{"id": 462, "sentence": "A noise startles me out of sleep ...", "reason": "'Out of sleep' describes changing a state, not a physical location, so this is not caused motion.", "label": false}
+{"id": 429, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "'Square' describes passing the ball across the field, so the ball is being caused to move, fulfilling the caused-motion construction.", "label": true}
+{"id": 204, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "'At a time' describes a temporal context, not a destination, so no physical motion is caused.", "label": false}
+{"id": 298, "sentence": "Just try and recollect memories from your past .", "reason": "Recollecting does not involve causing physical movement of 'memories', so this is not caused motion.", "label": false}
+{"id": 219, "sentence": "I used to abduct people off the street and bundle them into a van .", "reason": "'Abduct' does not explicitly cause physical movement in this sentence, so it does not fulfill the construction. However, 'bundle them into a van' involves moving an object into a place via a caused action.", "label": true}
+{"id": 299, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "'Presume' does not cause physical motion but refers to an assumption.", "label": false}
+...

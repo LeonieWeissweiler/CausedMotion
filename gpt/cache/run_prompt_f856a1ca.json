@@ -1,0 +1,5 @@
+0.0030558
+0.0061116
+```
+{"id": "86", "sentence": "Koalas can sleep up to 22 hours in a day .", "reason": "This sentence does not describe a caused-motion construction. The verb 'sleep' does not cause the 'hour' (which here indicates a duration) to move in a physical, directional sense. Instead, the prepositional phrase 'in a day' is used to indicate the time span during which the sleeping occurs, not a spatial destination.", "label": "false"}
+```

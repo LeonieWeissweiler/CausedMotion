@@ -1,0 +1,5 @@
+0.00033179999999999993
+0.0006635999999999999
+```jsonl
+{"id": 434, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "This is a positive example because the water is moving into his mouth, which indicates a physical motion caused by the action of trickling.", "label": true}
+```

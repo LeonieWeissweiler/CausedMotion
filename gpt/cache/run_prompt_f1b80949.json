@@ -1,0 +1,5 @@
+0.00032534999999999997
+0.0006506999999999999
+```jsonl
+{"id": 331, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because the act of immortalizing does not involve moving him anywhere; it is a state or a change in representation rather than a physical motion.", "label": "false"}
+```

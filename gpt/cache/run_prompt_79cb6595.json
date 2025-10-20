@@ -1,0 +1,6 @@
+0.00035647500000000003
+0.0007129500000000001
+```jsonl
+{"id": 219, "sentence": "Satan will rain hot acid down your throat, dissolve your testicles and turn your guts to snakessss", "reason": "This is a positive example because the acid is caused to move down the throat.", "label": "true"}
+{"id": 456, "sentence": "Just so, he nods his agreement over the spirit of the quote, yet remains contentious of its usage, But this- what 're the chances?", "reason": "This is a negative example because 'nod' does not involve causing the direct object 'agreement' to move to a specific location; the action is metaphorical rather than literal.", "label": "false"}
+```

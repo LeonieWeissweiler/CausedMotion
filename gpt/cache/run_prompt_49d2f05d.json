@@ -1,0 +1,5 @@
+8.73e-05
+```jsonl
+{"id": 228, "sentence": "" Satan will rain hot acid down your throat , dissolve your testicles and turn your guts to snakessss "", "reason": "The verb 'rain' suggests an action where the agent (Satan) causes the acid to move downwards toward the direct object (your throat) as specified by the prepositional phrase (down your throat). This indicates a literal motion of an object.", "label": "true"}
+{"id": 469, "sentence": "" Just so , " he nods his agreement over the spirit of the quote , yet remains contentious of its usage , " But this- what 're the chances ?", "reason": "The verb 'nod' does not cause the agreement to move towards the spirit of the quote; instead, it indicates an action of the subject performing the nodding. Thus, there is no instance of literal motion of an object as defined by the caused-motion construction.", "label": "false"}
+```

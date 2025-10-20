@@ -1,0 +1,4 @@
+0.000328575
+```jsonl
+{"id": 43, "sentence": "I 'll chat you through it .", "reason": "This is a negative example because the prepositional phrase 'through it' does not indicate a location for movement; instead, 'through' is used in a figurative sense to describe a process of communication rather than physical motion.", "label": "false"}
+```

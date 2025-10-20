@@ -1,0 +1,5 @@
+0.0031471000000000003
+0.006294200000000001
+```
+{"id": 212, "sentence": "They fine you on the spot .", "reason": "This sentence uses 'fine' in the sense of imposing a penalty, and 'on the spot' serves to indicate immediacy rather than a physical location to which 'you' is being moved. There is no literal movement of the direct object caused by the verb.", "label": "false"}
+```

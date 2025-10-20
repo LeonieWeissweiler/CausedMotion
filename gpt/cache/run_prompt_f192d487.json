@@ -1,0 +1,4 @@
+0.00032835
+```jsonl
+{"id": 352, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because the act of elaborating does not involve moving something to a physical destination; it refers to providing more details or explanation, which is a metaphorical action rather than a literal physical movement.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00507375
+0.0101475
+```json
+{"id": 379, "sentence": "Worst was getting tricked into hospitalizing myself into a mental hospital , and not being told it was literally the worst one in the area .", "reason": "This is a positive example because 'hospitalize' is used to indicate that the agent (in this case, the subject tricked into hospitalizing themselves) is being caused to move, as indicated by the prepositional phrase 'into a mental hospital'. The action involves a literal relocation into the hospital, fulfilling the criteria of a caused-motion construction.", "label": "true"}
+```

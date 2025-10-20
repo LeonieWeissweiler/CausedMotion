@@ -1,0 +1,4 @@
+0.00034379999999999995
+```jsonl
+{"id": 225, "sentence": "It 's a shame no one let the Vietnamese guerrillas know how useless their rifles were even when they should have already known from all the helicopters raining bullets at them or the jets making explosive and napalm runs .", "reason": "This is a negative example because the bullets are not moving towards the guerrillas in a literal sense; rather, the phrase describes bullets falling or being dispensed from helicopters, which indicates a state of action but not caused motion involving an object being moved by an agent.", "label": "false"}
+```

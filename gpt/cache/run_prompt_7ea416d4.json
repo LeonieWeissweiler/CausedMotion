@@ -1,0 +1,4 @@
+0.00033059999999999996
+```jsonl
+{"id": 149, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a negative example because while the verb 'stomp' suggests an action that could cause movement, in this sentence the cleat is being pressed onto the face, not moved to a new location.", "label": "false"}
+```

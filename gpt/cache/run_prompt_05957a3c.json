@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 384, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because while the ball is being dribbled, it is not moving in a specific direction specified by a prepositional phrase towards a physical destination; 'at stupid speed' does not indicate a location.", "label": "false"}
+```

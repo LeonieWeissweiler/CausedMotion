@@ -1,0 +1,5 @@
+0.00572385
+0.0114477
+```
+{"id": "68", "sentence": "that stuff will rot the enamel off your teeth ...", "reason": "The sentence follows the caused-motion construction where the subject ('that stuff') causes the direct object ('enamel') to move off the teeth. Despite the verb 'rot' involving a decomposition process rather than a typical physical push, the prepositional phrase 'off your teeth' indicates a literal displacement, matching the pattern of a caused-motion construction.", "label": "true"}
+```

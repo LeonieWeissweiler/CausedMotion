@@ -1,0 +1,4 @@
+0.000329625
+```jsonl
+{"id": 78, "sentence": "Do not squat the bar off the ground .", "reason": "This is a negative example because the sentence describes squatting a bar which implies lifting or repositioning but does not indicate that the bar is physically moving off the ground; rather, it implies the action occurs while the bar remains on the ground.", "label": "false"}
+```

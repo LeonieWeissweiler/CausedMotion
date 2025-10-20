@@ -1,0 +1,14 @@
+0.00471845
+0.0094369
+```
+{"id": 178, "sentence": "A job is not \" meant to life people out of poverty \" .", "reason": "The verb 'life' is used metaphorically to mean 'rescue' or 'liberate', and the movement from poverty is not a literal physical motion.", "label": "false"}
+{"id": 1116, "sentence": "Sony will slowly neglect it in favor of the Vita .", "reason": "The verb 'neglect' does not involve physically moving the object; it refers only to ignoring or not caring for it.", "label": "false"}
+{"id": 209, "sentence": "Hate only stoops you to their level", "reason": "The verb 'stoop' here is used in a metaphorical sense to indicate lowering oneself in behavior, not to cause literal physical motion.", "label": "false"}
+{"id": 285, "sentence": "No , not at all , but that does n't mean you loaf it on the field .", "reason": "The verb 'loaf' means to idle or be lazy, and does not involve causing the object to move in a literal physical direction.", "label": "false"}
+{"id": 457, "sentence": "TBH ... I have n't ever oiled it in 4 years .", "reason": "The verb 'oil' in this context is used for maintenance purposes rather than causing literal movement of the object.", "label": "false"}
+{"id": 501, "sentence": "I used to think that Trump as a subversive candidate would be an acceptable alternative to Bernie if the latter does n't get the nomination , but the past few weeks have jetted him to the top of the scary list .", "reason": "The verb 'jet' is used figuratively to describe a rapid change in ranking rather than literally moving an object by causing motion.", "label": "false"}
+{"id": 563, "sentence": "Hope he dies a slow death from cancer .", "reason": "Despite involving movement in a metaphorical sense ('dies a slow death'), it does not involve an agent causing literal motion of a direct object.", "label": "false"}
+{"id": 51, "sentence": "4)provide \" green \" jobs that do not atrophy jobs in other sectors due to the exorbitant rates that are now required to support .", "reason": "The verb 'atrophy' refers to deterioration or withering, not causing the object to physically move from one location to another.", "label": "false"}
+{"id": 228, "sentence": "Amuses me in many ways .", "reason": "The verb 'amuse' does not cause a physical motion; it relates only to evoking a feeling or reaction.", "label": "false"}
+{"id": 1309, "sentence": "Only 1 card peaks my interest at this time .", "reason": "Although the verb 'peak' (likely intended as 'pique') might suggest an increase, it does not involve literal physical movement of an object.", "label": "false"}
+```

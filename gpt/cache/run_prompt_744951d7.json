@@ -1,0 +1,5 @@
+0.0003375
+0.000675
+```jsonl
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because the verb 'budge' implies an action of movement, but in this context, it indicates that no physical movement has occurred over the years. The 'inch' is used to measure a distance but is not actually moving; hence, it does not meet the criteria for the caused-motion construction.", "label": "false"}
+```

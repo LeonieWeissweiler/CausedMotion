@@ -1,0 +1,4 @@
+0.000329925
+```jsonl
+{"id": 342, "sentence": "We should immortalize him in song .", "reason": "This is a negative example because the word 'immortalize' does not indicate a literal movement of the direct object 'he' into the 'song'; rather, it suggests a state of being remembered or celebrated, which does not involve physical motion.", "label": "false"}
+```

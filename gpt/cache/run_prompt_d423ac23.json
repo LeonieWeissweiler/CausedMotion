@@ -1,0 +1,9 @@
+0.00042764999999999996
+0.0008552999999999999
+```jsonl
+{"id": 161, "sentence": "I can chug a beer in seconds.", "reason": "This is a negative example because 'in seconds' specifies a time duration, not a specific destination for the beer to move to.", "label": "false"}
+{"id": 482, "sentence": "Smoker here, I carry two cartons one with and one without cigarettes, once done smoking I nip the remaining burning ash off the tip, that is still literring but at least biodegradable and amounts to a little dust.", "reason": "This is a positive example because the action of nipping causes the ash to move off the tip.", "label": "true"}
+{"id": 117, "sentence": "If your mother wailed that baton into said large dude's shin, I'll bet a dollar on him hitting the floor.", "reason": "This is a positive example because the verb 'wailed' in this context indicates that the baton is being caused to move into the shin.", "label": "true"}
+{"id": 28, "sentence": "I think it would be easier than disappearing someone over borders by land or plane.", "reason": "This is a negative example because 'disappear someone' describes an action of making someone go away or not be seen, but does not indicate a literal movement to a physical location.", "label": "false"}
+{"id": 166, "sentence": "The professor actually chugs it down our throats.", "reason": "This is a positive example because the verb 'chug' implies that the beverage is being caused to move down the throat.", "label": "true"}
+```

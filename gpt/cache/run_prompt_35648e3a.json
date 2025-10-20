@@ -1,0 +1,4 @@
+0.0003027
+```jsonl
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a negative example because the verb 'nip' does refer to a movement, but here it is describing a situation where the ball was moved over the speaker; there is no instantiation of an agent causing the ball to move in a literal motion that fulfills the construction criteria.", "label": "false"}
+```

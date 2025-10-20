@@ -1,0 +1,54 @@
+0.0178541
+0.0357082
+```
+{"id": 47, "sentence": "License it to a company ?", "reason": "The verb 'license' does not cause a physical movement of its object; it assigns rights rather than moving an object.", "label": "false"}
+{"id": 26, "sentence": "We dreamt it on the same night as well .", "reason": "Dreaming does not involve causing literal physical movement of the direct object.", "label": "false"}
+{"id": 608, "sentence": "I 'll start yelling it on the streets .", "reason": "Yelling does not cause the direct object to move physically; it is an auditory action.", "label": "false"}
+{"id": 707, "sentence": "I 'd definitely reconsider your answer to the STALE / STEAL question .", "reason": "Reconsidering is an abstract mental process rather than causing physical motion.", "label": "false"}
+{"id": 258, "sentence": "Hello /u / raiegn , welcome to /r / buildapc , Please note the following rule from the side bar : >Use the proper tag when submitting You may want to read this page on tagging .", "reason": "Noting a rule does not involve causing a physical movement of the object.", "label": "false"}
+{"id": 557, "sentence": "you email them on the website", "reason": "Emailing is not about causing an object to move in a physical space.", "label": "false"}
+{"id": 324, "sentence": "He harmonizes it in a very beautiful , very touching way .", "reason": "Harmonizing refers to arranging sounds or elements and does not physically move the direct object.", "label": "false"}
+{"id": 351, "sentence": "Thou shalt dash them in pieces , like a barricade .", "reason": "Although 'dash' may imply quick movement, here it conveys breaking or shattering, not a literal motion along a path.", "label": "false"}
+{"id": 683, "sentence": "I was holding him up by his armpits , soaring him through the air in circles while he giggled and screamed .", "reason": "The verb 'soar' clearly indicates that the agent is causing the object (him) to move physically through the air following a spatial path.", "label": "true"}
+{"id": 709, "sentence": "Maybe she just did n't consider him and then he presents the idea and she has some time to reconsider it from this new perspective .", "reason": "'Reconsider' is an abstract process and does not involve physically moving the direct object.", "label": "false"}
+{"id": 751, "sentence": "That government then incurs debt on both their behalf , and yours .", "reason": "Incuring debt is an abstract financial action and does not involve physical movement.", "label": "false"}
+{"id": 107, "sentence": "I danced the chicken dance at my wedding .", "reason": "The direct object 'dance' here is part of an idiomatic expression and does not represent an object being moved by the subject.", "label": "false"}
+{"id": 309, "sentence": "I will reason someone out of their position .", "reason": "Though 'reason someone out' is a causative construction, it is metaphorical rather than a literal physical movement.", "label": "false"}
+{"id": 144, "sentence": "I grow it in my garden .", "reason": "Growing food does not involve causing an object to move; it relates to cultivation.", "label": "false"}
+{"id": 139, "sentence": "Refuse service to anyone ...", "reason": "Refusing service is an abstract action and does not physically move the direct object.", "label": "false"}
+{"id": 79, "sentence": "I ca n't locate it at the moment .", "reason": "Locating is a mental or observational act and does not involve the literal movement of an object.", "label": "false"}
+{"id": 425, "sentence": "Would it bind them in some way ?", "reason": "Binding here implies securing or fastening, but it does not involve causing an object to move along a spatial path.", "label": "false"}
+{"id": 380, "sentence": "Shop a Santa hat on him .", "reason": "The verb 'shop' in this context indicates purchasing or acquiring rather than physically moving the hat onto him.", "label": "false"}
+{"id": 54, "sentence": "Walking miles in shoes .", "reason": "The sentence describes the subject’s own movement rather than causing a direct object to move along a specified path.", "label": "false"}
+{"id": 638, "sentence": "Conceding 3 goals at home is not OK .", "reason": "Conceding goals is an abstract sports term and does not involve physical movement of the object.", "label": "false"}
+{"id": 739, "sentence": "I just disconnected the power to it .", "reason": "Disconnecting power describes an abstract disconnection rather than moving a physical object via a spatial path.", "label": "false"}
+{"id": 68, "sentence": "; prohibits discrimination on the basis of . . .", "reason": "Prohibiting discrimination is an abstract, non-physical action, not a caused-motion construction.", "label": "false"}
+{"id": 53, "sentence": "Walked her to car .", "reason": "The sentence clearly indicates that the agent caused 'her' to move toward the car, fitting the caused-motion construction.", "label": "true"}
+{"id": 339, "sentence": "It roots you in place .", "reason": "To root someone means to fix them in place rather than to move them along a path.", "label": "false"}
+{"id": 708, "sentence": "I may reconsider it at some point .", "reason": "Reconsidering is an abstract cognitive act and does not physically move the object.", "label": "false"}
+{"id": 283, "sentence": "Can confirm : am fan , paused episode to Google .", "reason": "Pausing an episode for Google is not an act of causing physical motion; it is an abstract action.", "label": "false"}
+{"id": 418, "sentence": "Operating a Vehicle under the Influence .", "reason": "Although 'operate' involves controlling a vehicle, the prepositional phrase 'under the influence' does not indicate a spatial movement of the vehicle induced by the agent.", "label": "false"}
+{"id": 341, "sentence": "Rooted it on day 2 .", "reason": "The verb 'root' here is used in a non-motion sense and does not imply causing the object to move along a path.", "label": "false"}
+{"id": 454, "sentence": "kinda rattled me in a weird way .", "reason": "While 'rattled' suggests shaking, the prepositional phrase describes manner rather than a spatial path, so it is not a clear caused-motion construction.", "label": "false"}
+{"id": 748, "sentence": "Decorate it to our liking .", "reason": "Decorating involves altering appearance rather than moving the object along a location-based path.", "label": "false"}
+{"id": 334, "sentence": "offsides ... better decline it in favor of the holding during the return ...", "reason": "Declining in this context is an abstract choice and does not involve causing physical movement of the object.", "label": "false"}
+{"id": 413, "sentence": "Maybe you 're perceiving it through a different lens than I am though .", "reason": "Perceiving is a mental process and the prepositional phrase describes a conceptual viewpoint rather than a literal spatial motion.", "label": "false"}
+{"id": 313, "sentence": "I ca n't reason it in my head .", "reason": "Reasoning is an abstract cognitive process and does not involve causing physical motion of the object.", "label": "false"}
+{"id": 154, "sentence": "does n't worry me in the slightest", "reason": "Worrying is an emotional reaction and does not entail physically moving the direct object.", "label": "false"}
+{"id": 360, "sentence": "School me in your ways .", "reason": "To 'school' someone here means to educate them, which is abstract and does not involve causing physical movement along a path.", "label": "false"}
+{"id": 278, "sentence": "I can vary the speed at which I pee .", "reason": "Varying speed is an abstract modification and does not involve moving the direct object along a spatial path.", "label": "false"}
+{"id": 426, "sentence": "I bound a button on my mouse to enter .", "reason": "In this context, 'bound' refers to assigning a function rather than causing the button to physically move.", "label": "false"}
+{"id": 670, "sentence": "She gently rocked him in her arms .", "reason": "Rocking someone in one's arms involves a physical back-and-forth movement induced by the agent, fitting the caused-motion construction.", "label": "true"}
+{"id": 622, "sentence": "Doubt it at this point", "reason": "Doubting is an abstract mental state and does not involve causation of a physical movement.", "label": "false"}
+{"id": 145, "sentence": "Grow food on own land .", "reason": "Growing food is about cultivation and does not involve causing an object to move.", "label": "false"}
+{"id": 189, "sentence": "This intrigues me in a way .", "reason": "Intrigue is an abstract feeling and does not involve inducing literal motion of an object.", "label": "false"}
+{"id": 125, "sentence": "Bend you over a table ? ", "reason": "The verb 'bend' is used here to cause the direct object (you) to assume a bent position over the table, making it a literal caused-motion construction.", "label": "true"}
+{"id": 493, "sentence": "Yes , and make sure you refer yourself from your main account .", "reason": "Referring in this context is an abstract action regarding account management, not a literal physical movement.", "label": "false"}
+{"id": 178, "sentence": "Samsung SSDs come with their magician software to migrate OS onto the SSD however its generally advised to do a clean install .", "reason": "Although 'migrate' suggests moving, in this context it refers to transferring data in a digital sense rather than causing literal physical motion.", "label": "false"}
+{"id": 592, "sentence": "I think Cersei confesses it at some point .", "reason": "Confessing is an abstract act and does not involve moving the direct object through space.", "label": "false"}
+{"id": 641, "sentence": "gasp another Christian on reddit .", "reason": "Gasping is an exclamation or reaction and does not imply causing literal physical motion of the direct object.", "label": "false"}
+{"id": 259, "sentence": "We speak English in this country .", "reason": "Speaking does not involve moving the direct object along a spatial path; it is an act of communication.", "label": "false"}
+{"id": 109, "sentence": "I fry it on a pan .", "reason": "Frying is a cooking process and does not involve causing the direct object to move physically along a spatial trajectory.", "label": "false"}
+{"id": 275, "sentence": "Vary it in simple ways ! ..", "reason": "Varying is an abstract adjustment and does not entail a physical motion of the object.", "label": "false"}
+{"id": 741, "sentence": "Did n't fancy it at the time .", "reason": "Fancying is a mental or emotional state and does not involve causing physical movement.", "label": "false"}
+```

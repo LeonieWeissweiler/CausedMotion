@@ -1,0 +1,8 @@
+0.0003882
+```jsonl
+{"id": 163, "sentence": "Why block reinforcements when you can kill the boss and then huddle everyone into the top left room with a high build dismount ?", "reason": "This is a positive example because the action of huddling requires the agent to cause everyone to move into the room.", "label": "true"}
+{"id": 31, "sentence": "Many drivers will try to scare you or budge you off the bike and floor it if they are annoyed with you .", "reason": "This is a positive example because to budge someone off the bike indicates that the drivers are causing you to move away from your position on the bike.", "label": "true"}
+{"id": 184, "sentence": "Just take aluminum foil and crumble it into a ball .", "reason": "This is a positive example because crumbling it into a ball involves causing the aluminum foil to change shape and position, which indicates motion.", "label": "true"}
+{"id": 8, "sentence": "He pitches one inning in a game .", "reason": "This is a negative example because pitching an inning does not involve moving the inning; it is about the performance of the act which does not create literal motion of the object involved.", "label": "false"}
+{"id": 269, "sentence": "Maybe they could recycle it into something useful .", "reason": "This is a negative example because recycling does not involve the physical movement of the object into something; it refers more to a transformation process without a definitive motion to a new location.", "label": "false"}
+```

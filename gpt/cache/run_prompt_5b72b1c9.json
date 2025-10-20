@@ -1,0 +1,10 @@
+0.0031702
+0.0063404
+```
+{
+  "id": 495,
+  "sentence": "I just do n't think Wizards should reprint them into oblivion .",
+  "reason": "The sentence uses 'reprint' with 'into oblivion', but 'oblivion' is an abstract state rather than a literal physical destination where an object moves. Therefore, it does not satisfy the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

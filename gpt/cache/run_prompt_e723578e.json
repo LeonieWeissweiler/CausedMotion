@@ -1,0 +1,5 @@
+0.00032984999999999997
+0.0006596999999999999
+```jsonl
+{"id": 275, "sentence": "Lysol bowl cleaner will rust it within 30 minutes .", "reason": "This is a negative example because 'rust' refers to a chemical change rather than a physical moving of 'it' to a different location, and 'within 30 minutes' describes a time frame rather than direction or movement.", "label": false}
+```

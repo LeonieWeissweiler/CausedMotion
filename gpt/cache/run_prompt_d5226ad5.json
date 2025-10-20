@@ -1,0 +1,9 @@
+0.000420225
+0.00084045
+```jsonl
+{"id": 322, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because 'generalized' indicates a conceptual action rather than a physical movement, and 'everyone' is not a physical location to which 'it' can move.", "label": "false"}
+{"id": 2, "sentence": "Evidence is staring you in the face", "reason": "This is a negative example because 'staring' does not cause physical movement; it describes a visual focus rather than an object being physically moved.", "label": "false"}
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This is a negative example because while 'wander' suggests movement, 'Chicago' is not being moved to a destination, and 'over the Thanksgiving weekend' does not specify a physical location.", "label": "false"}
+{"id": 488, "sentence": "Others forked it into another project .", "reason": "This is a positive example because 'forked' suggests causing 'it' to move into another project, implying a physical action of transferring materials from one place to another.", "label": "true"}
+{"id": 263, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a positive example because 'hop' indicates a physical action causing the subject to move over the fence, which is a clear instance of caused motion.", "label": "true"}
+```

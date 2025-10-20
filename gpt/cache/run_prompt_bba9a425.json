@@ -1,0 +1,5 @@
+0.004140400000000001
+0.008280800000000001
+```json
+{"id": 406, "sentence": "I chipped my tooth on a urinal after my dad told this joke.", "reason": "This sentence does not describe the tooth moving as a result of the action. The verb 'chipped' refers to breaking or damaging the tooth upon contact with the urinal, rather than causing the tooth to move along a path.", "label": "false"}
+```

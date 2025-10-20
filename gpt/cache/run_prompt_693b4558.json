@@ -1,0 +1,4 @@
+0.00030014999999999995
+```jsonl
+{"id": 227, "sentence": "The resulting explosion would rain radioactive debris over a wide area .", "reason": "This is a negative example because 'rain' in this context refers to the falling of debris due to an explosion, but it does not express a literal caused-motion where an agent causes a direct object to move in a specified direction. Instead, it describes the inevitable result of an explosion, which does not fit the caused-motion construction.", "label": "false"}
+```

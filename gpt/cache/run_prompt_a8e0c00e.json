@@ -1,0 +1,5 @@
+0.000333075
+0.00066615
+```jsonl
+{"id": 466, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night .", "reason": "This is a negative example because although the drunken assholes are hassling or bothering the people, there is no literal movement of the direct object 'people' to or from a location. The hassle does not imply physical movement.", "label": "false"}
+```

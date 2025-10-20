@@ -1,0 +1,4 @@
+0.00032309999999999994
+```jsonl
+{"id": 312, "sentence": "I inferred that from your comment .", "reason": "This is a negative example because 'infer' involves deriving meaning from information rather than causing a physical movement of the direct object in a specific direction.", "label": "false"}
+```

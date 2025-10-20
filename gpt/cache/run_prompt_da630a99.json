@@ -1,0 +1,5 @@
+0.004283950000000001
+0.008567900000000002
+```
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This sentence does not depict the agent causing the direct object (Chicago) to move. Instead, it uses 'wander' to mean navigate through or explore Chicago, and Chicago as a location is not being physically relocated by the agent.", "label": "false"}
+```

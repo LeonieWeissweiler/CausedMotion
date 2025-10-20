@@ -1,0 +1,4 @@
+0.00029017499999999994
+```jsonl
+{"id": 209, "sentence": "It captivated me from the start .", "reason": "This is a negative example because 'captivated' refers to an emotional state of being rather than a physical motion or movement of the object 'me', hence there is no literal movement involved.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0031663500000000005
+0.006332700000000001
+```
+{"id": 431, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a positive example because the agent is causing the wire (direct object) to move through the holes (literal movement), even though part of the sentence provides additional spatial information about where the wire should end up.", "label": "true"}
+```

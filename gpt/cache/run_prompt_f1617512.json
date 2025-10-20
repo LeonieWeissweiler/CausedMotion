@@ -1,0 +1,5 @@
+0.0038340500000000003
+0.007668100000000001
+```
+{"id": 399, "sentence": "Yeah just Google mellow mushroom , they spiral their sauce on top too .", "reason": "This is a positive example because the sentence describes an agent causing the sauce to move in a spiraling motion onto the top (likely of a dish), matching the caused-motion construction.", "label": "true"}
+```

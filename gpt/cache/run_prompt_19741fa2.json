@@ -1,0 +1,4 @@
+0.000294075
+```jsonl
+{"id": 326, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a positive example because the verb 'disband' indicates that the agent is causing the peasants to move from large populated cities to low populated cities, thus resulting in literal motion.", "label": true}
+```

@@ -1,0 +1,4 @@
+0.00030045
+```jsonl
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because while 'chugging beers' implies drinking rapidly, the prepositional phrase 'at this party' indicates location rather than motion of the beer itself. The beer is not being caused to move anywhere, so it does not fit the caused-motion construction.", "label": "false"}
+```

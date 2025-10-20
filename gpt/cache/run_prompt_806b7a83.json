@@ -1,0 +1,4 @@
+0.0003045
+```jsonl
+{"id": 35, "sentence": "You know , If an actual earthquake happened and trembled all those CDs on the floor , I would spend the week reorganizing the entire collection .", "reason": "This is a negative example because 'trembled' in this context describes the effect of the earthquake on the CDs, but it does not imply that the CDs actually moved to a different location. The CDs are merely shaking on the floor, which does not satisfy the criteria for caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000327225
+0.00065445
+```
+{"id": 62, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because 'torment' does not involve a physical movement of the direct object 'I' to a specific location; rather, it describes an ongoing action that does not imply literal motion.", "label": "false"}
+```

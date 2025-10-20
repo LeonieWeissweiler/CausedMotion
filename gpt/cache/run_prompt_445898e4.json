@@ -1,0 +1,10 @@
+0.003113
+0.006226
+```json
+{
+  "id": 474,
+  "sentence": "Thanks , the way I envisioned it , the crew made a hasty plan to fake the alien invasion , two of the Russian crew caught on and tried to warn Russia , and the remaining crew jettisoned them out of an airlock .",
+  "reason": "This is a positive example because the verb 'jettison' is used to cause the direct object 'they' to be moved out of an airlock, fulfilling the criteria of a caused-motion construction.",
+  "label": "true"
+}
+```

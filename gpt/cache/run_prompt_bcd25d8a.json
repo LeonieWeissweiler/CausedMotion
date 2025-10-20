@@ -1,0 +1,5 @@
+0.0029964
+0.0059928
+```
+{"id": 109, "sentence": "She is twirling it , piece by piece , around with her fingers and dangling it into her mouth", "reason": "This sentence qualifies as a positive instance because the agent is actively causing 'it' to move into her mouth by dangling it, which fits the caused-motion construction.", "label": "true"}
+```

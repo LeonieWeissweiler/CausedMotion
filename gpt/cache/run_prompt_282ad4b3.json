@@ -1,0 +1,5 @@
+0.00033922499999999996
+0.0006784499999999999
+```jsonl
+{"id": 486, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a negative example because 'nipped the ball over me' implies that the ball is moved in relation to the speaker, but it does not indicate that it is being caused to move to a destination; rather, it describes a quick action without specifying a goal or endpoint.", "label": "false"}
+```

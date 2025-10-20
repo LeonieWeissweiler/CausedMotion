@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 114, "sentence": "I started by priming it in black .", "reason": "This is a negative example because priming refers to applying a coat of paint, and the object 'it' (likely a surface or item) is not moving to a different location; it is simply being prepared or coated with paint while remaining in place.", "label": "false"}
+```

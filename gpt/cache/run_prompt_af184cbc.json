@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 281, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because 'hassling' implies causing distress or annoyance but does not involve literal physical movement of the direct object (the kid) to a specific location. Therefore, the verb does not generate caused motion.", "label": "false"}
+```

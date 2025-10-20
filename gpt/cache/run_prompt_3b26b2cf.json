@@ -1,0 +1,4 @@
+0.000339375
+```jsonl
+{"id": 160, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "This is a negative example because the act of lounging does not involve any movement of the direct object (himself) to a different location; he is simply positioning himself on the bed without moving from one place to another.", "label": "false"}
+```

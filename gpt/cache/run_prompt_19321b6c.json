@@ -1,0 +1,10 @@
+0.0079079
+0.0158158
+```json
+{
+  "id": 453,
+  "sentence": "Second , just make a trench under him , dig under him so he falls into the trench , then close it up and let him wander his happy ass out of the trench you dug to get under him .",
+  "reason": "Although the sentence describes a physical movement (wandering out of the trench), the movement is not directly caused by an agent forcing the direct object to move. Instead, the sentence permits him to move on his own, so it does not fit the criteria of a caused-motion construction.",
+  "label": "false"
+}
+```

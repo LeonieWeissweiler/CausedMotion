@@ -1,0 +1,5 @@
+0.00033404999999999996
+0.0006680999999999999
+```jsonl
+{"id": 194, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a negative example because 'from my life' refers to a metaphorical concept rather than a physical location, and the direct object 'they' is not literally moving in a physical sense, but rather being removed from a situation.", "label": "false"}
+```

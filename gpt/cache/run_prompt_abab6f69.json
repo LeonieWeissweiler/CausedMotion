@@ -1,0 +1,5 @@
+0.0033
+0.0066
+```json
+{"id": "224", "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "The sentence involves speaking (remarking) which transmits information rather than causing a literal physical movement of an object in a specified direction. Therefore, it is not an instance of the caused-motion construction.", "label": "false"}
+```

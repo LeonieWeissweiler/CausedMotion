@@ -1,0 +1,5 @@
+0.0036696000000000003
+0.007339200000000001
+```
+{"id": 456, "sentence": "\"Just so , \" he nods his agreement over the spirit of the quote , yet remains contentious of its usage , \" But this- what 're the chances?\"", "reason": "This sentence is not a caused-motion instance because although the verb 'nod' implies a physical movement (of the head), the direct object 'agreement' is an abstract concept that does not undergo literal physical movement in a spatial direction. The prepositional phrase 'over the spirit' does not specify a literal destination for a physical object.", "label": "false"}
+```

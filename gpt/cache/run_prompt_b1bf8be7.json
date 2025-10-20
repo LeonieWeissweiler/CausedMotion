@@ -1,0 +1,4 @@
+0.000331125
+```jsonl
+{"id": 139, "sentence": "The man behind the counter paused for only a brief second before nodding Pate down the stairs , grabbing the rat and throwing it onto a pile of other rodents .", "reason": "This is a positive example because the act of nodding is causing Pate to move down the stairs.", "label": "true"}
+```

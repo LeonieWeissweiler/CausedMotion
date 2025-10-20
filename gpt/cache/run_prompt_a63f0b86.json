@@ -1,0 +1,8 @@
+0.00039825
+```jsonl
+{"id": 79, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a negative example because 'oblivion' is a state rather than a physical location, and 'squat' here does not indicate the physical movement of the direct object to that state.", "label": "false"}
+{"id": 466, "sentence": "The NFL has legislated them out of existence .", "reason": "This is a negative example because 'existence' is not a physical location; it describes a state rather than a destination of physical movement.", "label": "false"}
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because while 'chugging' may imply action, 'at this party' describes location rather than a destination where the beer physically moves.", "label": "false"}
+{"id": 485, "sentence": "Our navy would blast them out of the sky .", "reason": "This is a positive example because 'blast' indicates a forceful action that would physically move the direct object ('them') from one location (the sky) to another.", "label": "true"}
+{"id": 357, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because 'partner' does not indicate any movement; it describes a relationship rather than a physical action resulting in motion.", "label": "false"}
+```

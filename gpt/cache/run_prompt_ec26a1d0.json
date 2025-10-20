@@ -1,0 +1,4 @@
+0.000332625
+```jsonl
+{"id": 193, "sentence": "I usually crumble it through my fingers to pick out any large stems , but nothing otherwise .", "reason": "This is a negative example because while it suggests crumbling, the action does not involve the direct object (it) moving in a literal sense; rather, it indicates breaking it apart without a physical direction associated with the fingers.", "label": "false"}
+```

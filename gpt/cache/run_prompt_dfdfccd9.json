@@ -1,0 +1,5 @@
+0.004274050000000001
+0.008548100000000001
+```json
+{"id": "220", "sentence": "I had a dream that it was raining goldfish inside a shopping centre.", "reason": "This sentence does not depict a caused-motion construction because there is no agent intentionally causing the goldfish to move. Instead, 'raining' describes a natural phenomenon occurring in a dream, not an agent-driven movement.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00500225
+0.0100045
+```
+{"id": 488, "sentence": "Probably something like \"You should drool the beer out of your mouth onto your shirt bro\"", "reason": "The sentence instructs someone to drool such that the beer is moved out of their mouth (and implicitly onto their shirt). This involves a literal physical movement of the direct object from one location to another, which meets the criteria of a caused-motion construction.", "label": "true"}
+```

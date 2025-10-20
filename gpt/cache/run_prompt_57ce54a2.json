@@ -1,0 +1,54 @@
+0.019138350000000002
+0.038276700000000004
+```
+{"id": "413", "sentence": "Reverse her position on most issues .", "reason": "The verb 'reverse' is used metaphorically to change someone's stance, not to physically move an object along a spatial path.", "label": "false"}
+{"id": "137", "sentence": "Advertise it on reddit .", "reason": "The verb 'advertise' does not involve causing physical motion of the object; it is about publicizing.", "label": "false"}
+{"id": "336", "sentence": "I noticed it on the left side .", "reason": "Noticing is a perceptual action and does not cause the object to physically move.", "label": "false"}
+{"id": "427", "sentence": "Or imply it in any way ?", "reason": "The verb 'imply' is abstract and does not trigger any literal movement of the direct object.", "label": "false"}
+{"id": "430", "sentence": "Clap him in irons !", "reason": "Although 'clap' might sound forceful, it does not cause the physical movement of the direct object in a spatial direction; rather, it describes an action of restraining or attacking.", "label": "false"}
+{"id": "586", "sentence": "nothing surprises me at this point", "reason": "The verb 'surprise' does not involve causing literal physical motion.", "label": "false"}
+{"id": "377", "sentence": "Print it on paper .", "reason": "Printing transfers information onto paper but does not physically move the direct object in space.", "label": "false"}
+{"id": "201", "sentence": "I ca nt hack it in your world .", "reason": "The verb 'hack' here is used in an abstract or technical sense, not to cause literal physical movement.", "label": "false"}
+{"id": "217", "sentence": "Trash it in any way ?", "reason": "The verb 'trash' is about disposing of something rather than moving it along a spatial path by an agent.", "label": "false"}
+{"id": "69", "sentence": "Or exiling them to an island .", "reason": "Exiling involves forcing individuals to relocate to an island, a literal movement from one place to another.", "label": "true"}
+{"id": "469", "sentence": "Nobody forces them to undertake it in the first place .", "reason": "Although 'force' appears, the verb 'undertake' does not indicate physical displacement of an object.", "label": "false"}
+{"id": "428", "sentence": "slob implies that to me .", "reason": "The verb 'imply' is abstract and does not result in any physical movement.", "label": "false"}
+{"id": "283", "sentence": "Split it into parts .", "reason": "Splitting divides an object into parts but does not inherently involve causing physical motion along a direction.", "label": "false"}
+{"id": "450", "sentence": "So bust him on it .", "reason": "The construction is unclear and does not clearly indicate that the agent is causing the direct object to physically move in a spatial direction.", "label": "false"}
+{"id": "135", "sentence": "Strain it through a coffee filter .", "reason": "The verb 'strain' here describes forcing a substance to move through a filter, which is a physical movement in a specific direction.", "label": "true"}
+{"id": "356", "sentence": "You only need to devote some time into it .", "reason": "Devotion of time is abstract and does not involve physical movement.", "label": "false"}
+{"id": "315", "sentence": "Closet organization system is flooding the market in recent years .", "reason": "The metaphor 'flooding the market' refers to a proliferation and is not a literal physical motion of an object.", "label": "false"}
+{"id": "444", "sentence": "Memorizing the lyrics to songs", "reason": "Memorizing is a cognitive activity that does not involve literal physical motion.", "label": "false"}
+{"id": "25", "sentence": "Hammer him on it .", "reason": "While 'hammer' implies striking, the sentence does not clearly indicate that the action causes the direct object to move from one location to another.", "label": "false"}
+{"id": "172", "sentence": "Can you paraphrase it in another way ?", "reason": "Paraphrasing is a verbal reformulation and does not involve causing literal movement.", "label": "false"}
+{"id": "76", "sentence": "I still buckled him into the seats though .", "reason": "The verb 'buckle' here is used in a causative, physical sense where the agent causes the person to be positioned into the seats.", "label": "true"}
+{"id": "118", "sentence": "and I squeezed it into my budget .", "reason": "'Squeezed into my budget' is a metaphorical use indicating accommodation, not literal physical movement.", "label": "false"}
+{"id": "107", "sentence": "Wow WWE backed themselves in a corner .", "reason": "Although it involves a spatial term, 'backed themselves in a corner' is used idiomatically and does not clearly reflect an agent causing physical movement of a separate object.", "label": "false"}
+{"id": "199", "sentence": "She fingered herself in front of Julian .", "reason": "The action described is sexual and does not involve causing literal physical displacement in space.", "label": "false"}
+{"id": "340", "sentence": "So I fear judgement from people to this day .", "reason": "The verb 'fear' describes an emotional state rather than causing physical motion.", "label": "false"}
+{"id": "412", "sentence": "Chill it in the fridge .", "reason": "Although 'chill' involves cooling, it does not imply that an agent is causing the direct object to move along a spatial path.", "label": "false"}
+{"id": "600", "sentence": "Why adopt it in the first place ?", "reason": "Adoption here refers to accepting or taking up something abstractly rather than moving an object physically.", "label": "false"}
+{"id": "461", "sentence": "Sign him to a contract .", "reason": "Signing a contract is an administrative action and does not involve the physical displacement of the direct object.", "label": "false"}
+{"id": "136", "sentence": "Or strain it in any way ?", "reason": "Without a clear medium (like 'through' in another sentence), 'strain it in any way' does not clearly entail physical movement of a substance.", "label": "false"}
+{"id": "313", "sentence": "They can only delay it to a certain point .", "reason": "Delay refers to postponing an action and does not involve causing physical movement in a spatial direction.", "label": "false"}
+{"id": "383", "sentence": "need this in life", "reason": "Needing something does not involve causing it to move physically.", "label": "false"}
+{"id": "483", "sentence": "link me to it", "reason": "Linking in this context is about establishing a connection rather than moving an object spatially.", "label": "false"}
+{"id": "95", "sentence": "Crack my knuckles on only one hand .", "reason": "Cracking knuckles is a physical sound-producing action, but it does not involve moving the knuckles from one place to another.", "label": "false"}
+{"id": "573", "sentence": "Consider it in the future .", "reason": "Considering is a mental process and does not cause any literal physical movement of the object.", "label": "false"}
+{"id": "37", "sentence": "reintroduced more carbs into my diet .", "reason": "Adding carbs to a diet is a metaphorical expression for resuming an intake habit, not a physical displacement.", "label": "false"}
+{"id": "501", "sentence": "Forcing them into this situation .", "reason": "While 'forcing' suggests coercion, 'into this situation' is abstract rather than a literal spatial movement.", "label": "false"}
+{"id": "229", "sentence": "Go fish it out of the water ?", "reason": "Fishing something out of the water involves an agent causing a physical movement of the object from within the water to outside of it.", "label": "true"}
+{"id": "582", "sentence": "I hear voices in head !", "reason": "Hearing is a perceptual activity and does not involve the physical movement of the voices.", "label": "false"}
+{"id": "332", "sentence": "Any way to repair it on my own ?", "reason": "Repairing is about fixing an object and does not entail causing it to move physically.", "label": "false"}
+{"id": "346", "sentence": "It limits you in a way .", "reason": "The limitation expressed here is abstract and does not involve physical movement.", "label": "false"}
+{"id": "257", "sentence": "thrills me to no end .", "reason": "Thrilling is an emotional or sensory reaction, not a physical motion induced by an agent.", "label": "false"}
+{"id": "643", "sentence": "Smell blood in the water ?", "reason": "Smelling is a sensory perception and, despite the spatial preposition, does not involve causing the blood to move.", "label": "false"}
+{"id": "196", "sentence": "Does nt obligate you in any way .", "reason": "Obligation here is an abstract state rather than a physical process of moving an object.", "label": "false"}
+{"id": "644", "sentence": "Smell it on you .", "reason": "Similar to the previous, smelling is a sensory action and does not reflect the physical movement of the object.", "label": "false"}
+{"id": "366", "sentence": "Someone ringing the doorbell at 3 am", "reason": "Ringing the doorbell causes it to produce sound rather than causing the doorbell itself to move along a spatial trajectory.", "label": "false"}
+{"id": "79", "sentence": "baring that in mind .", "reason": "The phrase 'bare in mind' is idiomatic and does not involve physical motion.", "label": "false"}
+{"id": "560", "sentence": "What temperature do you heat it to ?", "reason": "Heating changes the temperature of an object but does not involve the agent causing the object to move spatially.", "label": "false"}
+{"id": "40", "sentence": "This really peaked my interest in the game .", "reason": "The use of 'peaked' here refers to an emotional or intellectual reaction rather than a literal, physical movement.", "label": "false"}
+{"id": "511", "sentence": "Did he target them in any way ?", "reason": "Targeting someone does not involve causing their physical movement along a spatial path.", "label": "false"}
+{"id": "570", "sentence": "Spread it on toast", "reason": "The verb 'spread' involves physically moving or applying a substance across the surface of the toast, which qualifies as a literal caused-motion construction.", "label": "true"}
+```

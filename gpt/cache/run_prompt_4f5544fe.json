@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 404, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example because while the act of chipping suggests a change or breaking of the tooth, 'in half' does not refer to a physical location to which the tooth moves or is directed; rather, it describes a state of the tooth after the action.", "label": "false"}
+```

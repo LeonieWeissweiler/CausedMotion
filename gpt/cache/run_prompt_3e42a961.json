@@ -1,0 +1,4 @@
+0.00033157499999999997
+```jsonl
+{"id": 20, "sentence": "This has now embarked me on a journey to cover my arm in jewelry .", "reason": "This is a negative example because 'embark' does not refer to a physical movement of the direct object (I) but rather indicates a transition into a new state or undertaking (a journey), which is not a physical direction.", "label": false}
+```

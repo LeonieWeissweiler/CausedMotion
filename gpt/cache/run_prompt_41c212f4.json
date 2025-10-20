@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 323, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example because the sentence describes the E string being vibrated rather than moving to a different location. Vibrating is an internal action and does not imply movement in space.", "label": "false"}
+```

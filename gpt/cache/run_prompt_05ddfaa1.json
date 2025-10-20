@@ -1,0 +1,5 @@
+0.000326775
+0.00065355
+```jsonl
+{"id": 306, "sentence": "Zionists even partnered with National Socialist Germany to emigrate Jews to Palestine .", "reason": "This is a positive example because the verb 'emigrate' describes the act of causing Jews to move to a specific destination, which is Palestine.", "label": "true"}
+```

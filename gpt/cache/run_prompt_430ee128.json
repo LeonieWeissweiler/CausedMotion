@@ -1,0 +1,5 @@
+0.00470965
+0.0094193
+```
+{"id": 384, "sentence": "Here's a robot dribbling a real ball at stupid speed.", "reason": "Although the robot is causing the ball to move by dribbling it, the prepositional phrase 'at stupid speed' describes the manner (speed) rather than a destination or spatial direction. Thus, it does not fit the caused-motion construction as defined.", "label": "false"}
+```

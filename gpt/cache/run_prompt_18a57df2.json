@@ -1,0 +1,4 @@
+0.0002928
+```jsonl
+{"id": 234, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is a negative example because designating a spot does not involve causing any motion of the direct object (spot); it is about assigning a location rather than moving something to or from that location.", "label": "false"}
+```

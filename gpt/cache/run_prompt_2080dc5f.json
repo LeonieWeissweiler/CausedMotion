@@ -1,0 +1,8 @@
+0.00040027499999999996
+```jsonl
+{"id": 1, "sentence": "Some one should caption this in English .", "reason": "This is a negative example because captioning does not involve the physical movement of 'this' to a location represented by 'in English'; rather, it's about creating a caption, which is a conceptual act.", "label": "false"}
+{"id": 465, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a positive example because strolling involves the physical movement of the baby within the baby carriage, thus meeting the criteria for caused-motion construction.", "label": "true"}
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a positive example because squatting the bar involves moving the bar onto the hooks, which qualifies as a caused-motion construction.", "label": "true"}
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a positive example because abducting people involves the action of physically moving them, represented by 'brought them over to Mexico', which meets the criteria.", "label": "true"}
+{"id": 446, "sentence": "You are paid a decent wage and build up savings , then when you need something ( demand ) you trickle money into the economy .", "reason": "This is a negative example because while 'trickle' suggests movement, it does not indicate that the money itself is moving into a distinct destination; it's more about influencing flow rather than a physical action.", "label": "false"}
+```

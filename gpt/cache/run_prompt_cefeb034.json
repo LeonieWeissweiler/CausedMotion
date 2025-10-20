@@ -1,0 +1,5 @@
+0.0035145000000000003
+0.0070290000000000005
+```
+{"id": 72, "sentence": "I do n't understand how that does n't ( a ) rot the wood within the season and ( b ) get really nasty and impossible to clean as sugar and bacteria coexist within the pourous wood .", "reason": "The verb 'rot' here refers to a process of decay, not the act of moving the wood from one location to another. The phrase 'within the season' indicates a time frame rather than a destination, so there is no literal movement caused by an agent.", "label": "false"}
+```

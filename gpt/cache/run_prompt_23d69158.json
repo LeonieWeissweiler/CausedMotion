@@ -1,0 +1,4 @@
+0.00033742500000000003
+```jsonl
+{"id": 48, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "This is a negative example because 'from a distance' indicates the source of the action rather than a direction of movement. The sentence does not describe Zarya being moved, but rather indicates that the speaker can provide her with a protective bubble.", "label": "false"}
+```

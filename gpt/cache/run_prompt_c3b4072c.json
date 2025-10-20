@@ -1,0 +1,5 @@
+0.0031075
+0.006215
+```
+{"id": 216, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "This is a positive example because the action of abducting causes the speaker (I) to move into the van, fulfilling the criteria for a caused-motion construction where an agent causes the movement of a direct object in a specified direction.", "label": "true"}
+```

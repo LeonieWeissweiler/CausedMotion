@@ -1,0 +1,4 @@
+0.0003282
+```jsonl
+{"id": 154, "sentence": "He gasps and blushes a small smile on his face .", "reason": "This is a negative example because the smile is not moving to a location; it is described as being formed on his face, which does not constitute a literal movement to or from a destination.", "label": "false"}
+```

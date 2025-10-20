@@ -1,0 +1,56 @@
+0.0172139
+0.0344278
+```
+{"id": 456, "label": "false", "reason": "The verb 'preside' does not cause the direct object to physically move in a literal direction; it refers to overseeing rather than moving."}
+{"id": 207, "label": "false", "reason": "Although the verb 'route' might imply directing, 'in a clever way' describes manner rather than a literal spatial movement of traffic."}
+{"id": 427, "label": "false", "reason": "The sentence discusses 'gambling' money, which is not a literal caused-motion action but rather an activity involving risk."}
+{"id": 561, "label": "false", "reason": "Persisting data does not result in the physical movement of data across reboots; there is no literal shifting in space."}
+{"id": 462, "label": "false", "reason": "The verb 'enshrine' is used in the sense of formally establishing limits and does not cause a physical movement of its object."}
+{"id": 19, "label": "false", "reason": "Although it uses 'injuring himself into retirement', injury here is metaphorical for causing a state change rather than a literal movement."}
+{"id": 498, "label": "false", "reason": "The verb 'cherish' is an expression of affection and does not indicate causing any literal physical motion."}
+{"id": 442, "label": "false", "reason": "The verb 'sympathize' is used emotionally rather than to cause physical movement of the object."}
+{"id": 143, "label": "false", "reason": "Despite the phrase 'into submission', 'bitching' someone does not physically move them; it is a figurative expression."}
+{"id": 505, "label": "false", "reason": "Materializing itself 'in front of me' describes an appearance rather than an agent causing an object to move along a path."}
+{"id": 187, "label": "false", "reason": "The use of 'cooperate' does not result in a literal physical movement of its object despite the construction provided."}
+{"id": 113, "label": "false", "reason": "The verb 'interfere' in this context does not cause physical motion; it indicates disruption of responsibilities."}
+{"id": 407, "label": "false", "reason": "The verb 'coincide' is used to describe things happening simultaneously rather than moving them from one place to another."}
+{"id": 177, "label": "false", "reason": "Though 'handcuff' implies restraint, the sentence provides a location ('in front of the unsecured dog') rather than describing a motion of the object."}
+{"id": 554, "label": "false", "reason": "The verb 'yearn' expresses an emotional desire and does not trigger a literal physical movement."}
+{"id": 211, "label": "true", "reason": "Here 'route' is used in the sense of directing cables to a new location ('out of the way'), which qualifies as causing a literal movement."}
+{"id": 289, "label": "false", "reason": "The slang usage of 'task' does not clearly indicate that an agent is physically moving the direct object in a directional sense."}
+{"id": 499, "label": "false", "reason": "The verb 'cherish' again signifies an emotional value, not a physical movement along a direction."}
+{"id": 11, "label": "false", "reason": "The phrase 'injuring him on purpose' does not cause the object to move but rather implies inflicting harm or a state change."}
+{"id": 458, "label": "false", "reason": "Although 'preside' is paired with 'case', it denotes overseeing a legal matter rather than moving the case to a different location."}
+{"id": 418, "label": "false", "reason": "The verb 'socialize' in this context is about interacting or engaging rather than causing physical movement."}
+{"id": 178, "label": "false", "reason": "Even though 'handcuffed him on the ground' might imply a placement, it does not indicate that the cop caused him to move along a path."}
+{"id": 23, "label": "false", "reason": "The verb 'reprint' relates to reproducing material and does not involve any literal motion."}
+{"id": 13, "label": "false", "reason": "The verb 'injuring' here refers to causing harm without moving the object to a new location."}
+{"id": 520, "label": "false", "reason": "The expression 'rejoice the fuck out of it' is emphatic but does not indicate causing motion in a literal, spatial sense."}
+{"id": 125, "label": "false", "reason": "The term 'economize' is used in a figurative sense relating to resource allocation rather than physically moving fields."}
+{"id": 213, "label": "false", "reason": "Though 'route' appears again, the phrase 'at wire speed' describes a rate rather than specifying a spatial destination."
+
+}
+{"id": 190, "label": "false", "reason": "The sentence uses 'cooperate' in a non-motion context, offering benefits rather than moving an object."}
+{"id": 162, "label": "false", "reason": "The verb 'clamor' here refers to making noise or demanding attention, not physically causing someone to move."}
+{"id": 515, "label": "false", "reason": "While 'leap for joy' suggests movement, the construction overall (with 'rejoice ye in that day') does not involve an agent causing another object to move."}
+{"id": 535, "label": "false", "reason": "The verb 'marginalize' is about excluding or devaluing, not physically moving people."}
+{"id": 87, "label": "false", "reason": "Using 'doom the country out of spite' is figurative and does not indicate literal spatial movement of the country."}
+{"id": 53, "label": "false", "reason": "The phrase 'overdo it on carbs' is about excess consumption rather than causing a physical motion."}
+{"id": 154, "label": "false", "reason": "Here, 'room' seems to be used unusually but does not indicate causing the phone to move; it is likely metaphorical or non-standard usage."}
+{"id": 312, "label": "false", "reason": "Although 'flock' generally implies movement, in this sentence it is not clear that an agent is causing the direct object to move toward a destination."}
+{"id": 69, "label": "false", "reason": "The verb 'script' is used in the sense of writing or programming, not causing literal movement."}
+{"id": 39, "label": "false", "reason": "While 'stagger you into oblivion' uses a directional preposition, 'oblivion' is abstract and does not signify a literal spatial movement."}
+{"id": 441, "label": "false", "reason": "The verb 'shade' means to provide shelter from the sun and does not cause the object (herself) to be physically moved."}
+{"id": 315, "label": "false", "reason": "Even though the structure 'flock the shit out of' appears, it is a hyperbolic expression and does not describe literal physical displacement."}
+{"id": 261, "label": "false", "reason": "The verb 'theorized' does not involve moving an object; it is about forming an idea."}
+{"id": 212, "label": "true", "reason": "The verb 'route' here is used to physically direct 'them' under the GPU, indicating a literal redirection along a spatial path."}
+{"id": 415, "label": "false", "reason": "The verb 'socialize' refers to interacting or acclimating, not to causing a physical movement."}
+{"id": 26, "label": "false", "reason": "The verb 'reprint' involves reproducing text or images rather than moving an object in space."}
+{"id": 338, "label": "false", "reason": "Although 'swamp' may imply overwhelming, in this context it is used metaphorically regarding budget issues rather than a physical movement."}
+{"id": 297, "label": "false", "reason": "The verb 'retaliate' does not cause an object to move physically; the phrase 'into oblivion' is a hyperbolic, figurative destination."}
+{"id": 141, "label": "false", "reason": "The construction 'bitch him out to the point' is figurative, indicating a verbal barrage rather than causing literal motion."}
+{"id": 170, "label": "false", "reason": "The verb 'launder' in reference to money is metaphorical—about financial processing rather than moving the object through space."}
+{"id": 221, "label": "false", "reason": "The verb 'black' in this title is stylistic and does not involve moving the ‘Sun’ in any literal, physical sense."}
+{"id": 278, "label": "false", "reason": "The verb 'gear' here means to equip or prepare, not to cause a literal movement of the object."}
+{"id": 513, "label": "false", "reason": "While 'materialize' might suggest coming into existence at a location, it does not involve an agent causing an object to move from one place to another in the required literal sense."}
+```

@@ -1,0 +1,54 @@
+0.01557435
+0.0311487
+```
+{"id": 344, "label": "false", "reason": "The sentence does not describe an agent causing an object to move; it simply tells someone to talk and avoid cluttering, with no literal movement of the direct object."}
+{"id": 781, "label": "false", "reason": "Although 'row' involves movement, the sentence refers to participating in the sport and does not present a construction where the subject causes the direct object to move in a literal, directed manner."}
+{"id": 220, "label": "false", "reason": "The verb 'monopolize' is used metaphorically regarding control, not to cause literal physical movement of the object."}
+{"id": 159, "label": "false", "reason": "The construction 'yellowing the screen' describes changing the screen’s appearance, not causing it to move, so it is not a literal caused-motion construction."}
+{"id": 964, "label": "false", "reason": "The verb 'litter' here is used in a colloquial sense (with a profanity) and does not indicate causing literal physical motion of an object."}
+{"id": 348, "label": "false", "reason": "The verb 'destined' refers to preordaining a fate and does not denote causing physical motion."}
+{"id": 983, "label": "false", "reason": "The verb 'slouch' refers to a posture and does not indicate that the subject causes the object to physically move in the specified direction."}
+{"id": 714, "label": "false", "reason": "Although 'deafen' suggests overwhelming with sound, it does not involve causing a literal physical motion of the direct object."}
+{"id": 163, "label": "false", "reason": "Here 'yellow' is used in a figurative sense to describe altering appearance rather than causing physical motion."}
+{"id": 825, "label": "false", "reason": "The verb 'visite' (likely a misspelling of 'visit') involves going to a location, not causing an object to move; the construction does not follow the caused-motion pattern."}
+{"id": 777, "label": "false", "reason": "The verb 'slacken' relates to muscle relaxation and does not describe causing a physical movement in a literal, directed fashion."}
+{"id": 6, "label": "false", "reason": "The verb 'overcook' is used in a metaphorical sense relating to cooking, not in a literal motion-causing construction."}
+{"id": 890, "label": "false", "reason": "The phrase 'oil it' refers to applying oil on an object, not moving it; thus it is not a caused-motion construction."}
+{"id": 828, "label": "false", "reason": "The verb 'append' means to add something to the end, not to literally cause the object to move in space."}
+{"id": 284, "label": "false", "reason": "Even though 'unbind' is used, it refers to releasing and does not involve causing literal physical motion of the direct object in a specific direction."}
+{"id": 603, "label": "false", "reason": "The instruction 'sew it onto your shirt' attaches an object rather than moving it, so it does not fulfill the criteria for a caused-motion construction."}
+{"id": 459, "label": "false", "reason": "The verb 'suffice' is about being adequate or meeting needs, not about causing physical movement of an object."}
+{"id": 225, "label": "false", "reason": "The verb 'partake' means to participate and does not involve physically causing the object to move."}
+{"id": 429, "label": "false", "reason": "While the dog 'honks' the horn, this is about producing a sound with the horn rather than moving the horn in a literal, directional sense."}
+{"id": 986, "label": "false", "reason": "The verb 'tinker' is used in the sense of modifying, not to cause literal physical movement of the object to a specific destination."}
+{"id": 718, "label": "false", "reason": "The phrase 'squinted his way' is figurative and does not involve causing an object to move in the direction indicated by the prepositional phrase."}
+{"id": 665, "label": "false", "reason": "The verb 'throb' here means to pulsate or emit a sensation rather than to cause an object to move from one place to another."}
+{"id": 733, "label": "false", "reason": "The construction 'haggle you to death' is metaphorical and does not imply literal physical movement in a particular direction."}
+{"id": 203, "label": "false", "reason": "The verb 'err' is used in a metaphorical sense regarding causing frustration, not to physically move an object."}
+{"id": 574, "label": "false", "reason": "The verb 'petition' is about making a formal request and does not involve causing physical motion of the object."}
+{"id": 27, "label": "false", "reason": "Although 'boot' can indicate forceful ejection, in 'Boot it into safe mode' it refers to starting a computer function rather than causing the object to physically move."}
+{"id": 616, "label": "false", "reason": "The verb 'snore' is used in a non-standard way (snoring amphetamine), but even so it does not indicate causing a literal motion."}
+{"id": 517, "label": "false", "reason": "The verb 'toil' describes working hard rather than causing someone or something to move in a literal, directional manner."}
+{"id": 238, "label": "false", "reason": "The verb 'reelect' pertains to electing again and does not involve causing physical motion of the direct object."}
+{"id": 223, "label": "false", "reason": "The verb 'monopolize' here is used in the sense of dominating a market or service, not in causing literal movement."}
+{"id": 95, "label": "false", "reason": "The verb 'weight' (likely meaning 'weigh') does not indicate causing the object to move, but rather measuring it."}
+{"id": 30, "label": "false", "reason": "The verb 'remodel' involves changing design or structure, not causing a literal physical movement of the object in a particular direction."}
+{"id": 32, "label": "false", "reason": "Similar to the previous instance, 'remodeled' does not cause physical movement and is not a caused-motion construction."}
+{"id": 432, "label": "false", "reason": "The verb 'honk' is used to produce sound, not to cause the direct object (in this case, 'shit') to physically move in a direction."}
+{"id": 604, "label": "false", "reason": "The phrase 'sew it in place' indicates fixing an item spatially rather than moving it from one location to another."}
+{"id": 89, "label": "false", "reason": "The verb 'recode' refers to writing or modifying code, not to physically causing an object to move."}
+{"id": 558, "label": "false", "reason": "The verb 'straw' is unusual here but appears to be used metaphorically, not in the sense of causing literal physical displacement."}
+{"id": 913, "label": "false", "reason": "The verb 'annul' means to declare invalid; it does not involve any physical movement of the direct object."}
+{"id": 758, "label": "false", "reason": "While 'jostle' implies a push or bump, the prepositional phrase 'on the bus' provides location rather than a directional movement of the object in a typical caused-motion construction."}
+{"id": 692, "label": "false", "reason": "The verb 'reckon' is used in a figurative sense to attribute or calculate, not in causing a literal physical movement."}
+{"id": 104, "label": "false", "reason": "The verb 'premiere' means to show or debut something; it does not cause the object to move, only to be presented."}
+{"id": 754, "label": "false", "reason": "The verb 'jangle' here refers to a sound (as in 'jangling keychains') and does not denote literal physical movement of the direct object."}
+{"id": 142, "label": "false", "reason": "Although 'arc' can describe a trajectory, in this sentence it is used in a figurative or game-context sense and does not clearly specify that the agent is causing the ATGM to move directionally in a literal manner."}
+{"id": 228, "label": "false", "reason": "The verb 'partake' in this context does not involve causing the meal to physically move; it means to share or consume."}
+{"id": 250, "label": "false", "reason": "The verb 'burgeon' means to grow or expand, and while it involves change, it is not used to express the literal movement of an object in a particular direction."}
+{"id": 281, "label": "false", "reason": "The verb 'autofilter' in this sentence is about processing references, not about physically moving an object from one place to another."}
+{"id": 759, "label": "true", "reason": "In this sentence, 'jostle it into a position' clearly indicates that the subject (through running) is causing the object to move into a specific position, meeting the criteria for a caused-motion construction."}
+{"id": 25, "label": "true", "reason": "The sentence 'Booted me out of my game' demonstrates the caused-motion construction where the subject causes the direct object ('me') to be moved out of a specific location ('my game')."}
+{"id": 114, "label": "false", "reason": "The expression 'snaps me out of it' is idiomatic and metaphorical, referring to a change in state rather than the literal physical movement of the object."}
+{"id": 654, "label": "false", "reason": "While the verb 'shie' (likely a slang variant) is used, the phrase 'in their mouths' is metaphorical and does not denote causing literal physical motion of the object."}
+```

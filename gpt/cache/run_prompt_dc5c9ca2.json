@@ -1,0 +1,4 @@
+0.00033375
+```jsonl
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'pitching it from that angle' refers to presenting an idea or argument rather than causing a physical movement of the direct object 'it'. There is no literal motion occurring as a result of the verb.", "label": "false"}
+```

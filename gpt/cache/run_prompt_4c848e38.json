@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 427, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself, the use of 'in front of' indicates a relative position rather than a direction of movement. There is no literal motion occurring.", "label": "false"}
+```

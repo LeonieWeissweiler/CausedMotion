@@ -1,0 +1,5 @@
+0.00033652499999999995
+0.0006730499999999999
+```jsonl
+{"id": 115, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a negative example because even though the baseball is intended to move towards the leg, 'wail' does not describe a motion that results in the baseball moving in the direction specified. It suggests an action without literal movement of the baseball towards a destination.", "label": "false"}
+```

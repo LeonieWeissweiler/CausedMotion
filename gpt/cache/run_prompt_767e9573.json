@@ -1,0 +1,8 @@
+0.00039509999999999995
+```jsonl
+{"id": 305, "sentence": "A mad scientist known as Key Man has created a virus that mutates humans into monstrous creatures called Engineers that sprout bizarre weapons from any injury .", "reason": "This is a negative example because 'mutate' describes a transformation of humans into creatures, but it does not involve the physical movement of the humans to a new location.", "label": "false"}
+{"id": 458, "sentence": "My dream for a long time has been to close the carbon cycle by using renewable energy to react CO2 out of the air to make hydrocarbon fuels .", "reason": "This is a negative example because 'react' in this context describes a chemical process, not a physical movement of CO2 out of the air to a location.", "label": "false"}
+{"id": 460, "sentence": "Chewing tobacco will literally rot your entire mouth out of your head .", "reason": "This is a negative example because 'rot' describes a process of decay rather than physical movement; the mouth does not physically move out of the head.", "label": "false"}
+{"id": 431, "sentence": "I snooze it in my sleep .", "reason": "This is a negative example because 'snooze' does not involve a motion caused by the subject. The direct object is not moving to a new location.", "label": "false"}
+{"id": 78, "sentence": "Do not squat the bar off the ground .", "reason": "This is a positive example because 'squat' implies that the subject is causing the bar to move from the ground, which indicates a physical motion.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon .", "reason": "This is a negative example because while the verb 'segment' suggests dividing something, it does not imply that the direct object 'it' is moving to 'individual parts'. Instead, it is about creating parts without literal motion towards them.", "label": "false"}
+```

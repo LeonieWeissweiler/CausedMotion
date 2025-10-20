@@ -1,0 +1,4 @@
+0.00029617500000000003
+```jsonl
+{"id": 393, "sentence": "He dribbles piss on the bathroom floor .", "reason": "This is a negative example because the act of dribbling piss does not involve moving the piss to a different location; instead, it implies that the piss is being deposited onto the floor. The floor is simply the surface where the action occurs, not a destination of motion.", "label": "false"}
+```

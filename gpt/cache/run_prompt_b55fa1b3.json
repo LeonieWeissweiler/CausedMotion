@@ -1,0 +1,4 @@
+0.0003339
+```jsonl
+{"id": 467, "sentence": "and I was curious , so I go , \" oh what 's that \" , looked up a video and made it about 10 seconds in before I about shuddered myself out of my seat", "reason": "This is a positive example because the action of shuddering is causing the subject to move out of their seat.", "label": "true"}
+```

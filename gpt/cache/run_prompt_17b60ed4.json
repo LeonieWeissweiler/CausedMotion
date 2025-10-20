@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 313, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room .", "reason": "This is a negative example because while 'everyone' is shocked, there is no indication of physical movement of the direct object in the context or direction specified. The focus is on the reaction of the people in the room, not on a caused motion.", "label": "false"}
+```

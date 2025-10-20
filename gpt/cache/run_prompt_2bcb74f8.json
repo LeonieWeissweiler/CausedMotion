@@ -1,0 +1,5 @@
+0.0030123500000000004
+0.006024700000000001
+```
+{"id": 424, "sentence": "Federal law does not supersede state law in most cases.", "reason": "This sentence is not a caused-motion construction because 'supersede' in this context does not cause a literal physical movement of the 'law'. It describes a legal or hierarchical relationship, not an action of moving an object from one place to another.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00298925
+0.0059785
+```
+{"id": 1, "sentence": "Some one should caption this in English.", "reason": "The verb 'caption' in this sentence does not imply any literal movement of an object into a different location. Instead, it refers to the act of adding a caption in the English language, which is not a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033285
+0.0006657
+```jsonl
+{"id": 365, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This is a negative example because while the sentence describes a hole being created, it does not involve a physical motion of an object being moved in a specific direction as indicated by the prepositional phrase. The hole is an abstract concept resulting from the blast, not something that moves through the wall.", "label": "false"}
+```

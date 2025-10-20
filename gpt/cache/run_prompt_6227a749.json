@@ -1,0 +1,4 @@
+0.0003255
+```jsonl
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'in reality' describes a context or manner rather than a physical location, so the object is not moving but rather being described as grounded in a conceptual sense.", "label": "false"}
+```

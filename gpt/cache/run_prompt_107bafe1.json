@@ -1,0 +1,4 @@
+0.0003219
+```jsonl
+{"id": 464, "sentence": "All that wonderful clean water and he flushes it out to sea .", "reason": "This is a positive example because the water is caused to move out to sea.", "label": "true"}
+```

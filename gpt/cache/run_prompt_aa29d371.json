@@ -1,0 +1,54 @@
+0.0185174
+0.0370348
+```
+{"id": 64, "label": "false", "reason": "The verb 'fend' expresses defending oneself rather than causing a literal physical movement of the object."}
+{"id": 411, "label": "false", "reason": "The verb 'buttress' is used metaphorically to support control, not to cause any literal motion of 'control' away from Democrats."}
+{"id": 301, "label": "false", "reason": "The verb 'ensconce' means to settle in securely; it does not indicate causing the object to move along a spatial path."}
+{"id": 333, "label": "false", "reason": "Although 'seep' suggests movement, here it describes an expression of emotion (anger) emanating from pores rather than a literal caused-motion."}
+{"id": 192, "label": "false", "reason": "The verb 'revel' does not denote causing physical movement; it means to enjoy oneself."}
+{"id": 664, "label": "true", "reason": "The phrase 'stuck it back inside her' clearly describes an action where the agent causes the object ('it') to move into a specific location ('inside her')."}
+{"id": 262, "label": "false", "reason": "The verb 'smother' here is used metaphorically to indicate causing unions to disappear, not to physically move them."}
+{"id": 647, "label": "false", "reason": "The verb 'glimmer' involves emitting light rather than causing the object 'light' to move toward the arms."}
+{"id": 810, "label": "false", "reason": "The verb 'power' in this context means to supply power, not to physically move an object to a location."}
+{"id": 232, "label": "false", "reason": "Even if intended as a slang for 'lifting,' the sentence does not clearly demonstrate causing an object to move along a specific spatial trajectory."}
+{"id": 795, "label": "false", "reason": "The structure 'polite you to death' is metaphorical and does not express literal physical motion of the object."}
+{"id": 681, "label": "false", "reason": "The verb 'edge' here is used figuratively ('in terms of form') rather than causing the direct object to experience literal spatial movement."}
+{"id": 804, "label": "false", "reason": "The term 'starched' refers to stiffening or treating with starch, and does not involve causing motion."}
+{"id": 482, "label": "false", "reason": "The verb 'fate' in this usage is unconventional and does not clearly denote causing physical movement of herself into a location."}
+{"id": 360, "label": "false", "reason": "The sentence uses 'rumble' in reference to an ear and time, which does not reflect a literal caused-motion of the object."}
+{"id": 838, "label": "false", "reason": "Chiseling involves carving material rather than moving the direct object along a spatial path."}
+{"id": 236, "label": "false", "reason": "The verb 'reelect' is used in a political context and does not imply causing any physical movement of the object."}
+{"id": 627, "label": "false", "reason": "Yawning 'my way through' something is an idiomatic expression and does not involve physically moving an object through space."}
+{"id": 957, "label": "false", "reason": "The verb 'jingle' pertains to making a sound with the keys, not causing them to move from one location to another."}
+{"id": 582, "label": "false", "reason": "The verb 'tender' means to submit or offer an answer; it does not denote causing motion."}
+{"id": 272, "label": "false", "reason": "The verb 'overlap' describes a static spatial arrangement rather than causing a movement of the object along a path."}
+{"id": 201, "label": "false", "reason": "The verb 'err' is used in the sense of misidentifying people and does not imply any literal motion."}
+{"id": 13, "label": "false", "reason": "The verb 'misinform' denotes providing false information, not causing a physical movement of the object."}
+{"id": 427, "label": "false", "reason": "The act of 'denouncing' does not involve moving the object to a new location; it is not a caused-motion construction."}
+{"id": 239, "label": "false", "reason": "The verb 'entrench' refers to establishing something firmly, without any literal movement involved."}
+{"id": 84, "label": "false", "reason": "Although 'shred' implies a destructive act, it does not constitute causing the direct object to move from one place to another."}
+{"id": 532, "label": "false", "reason": "The verb 'acquaint' is used to mean familiarizing someone with facts, not to cause literal movement."}
+{"id": 172, "label": "false", "reason": "The verb 'coloured' simply refers to applying color; it does not indicate any movement of the object."}
+{"id": 289, "label": "false", "reason": "While 'shave' might seem to suggest a process, here it does not clearly denote causing the object to move into his hair."}
+{"id": 485, "label": "false", "reason": "The slang 'loafed' in this context appears to mean hit or hit around, but it does not clearly indicate a controlled caused-motion of the direct object."}
+{"id": 329, "label": "false", "reason": "The verb 'backtrack' involves retracing steps with respect to information, not causing a physical object to move."}
+{"id": 683, "label": "true", "reason": "The verb 'edge' in 'Edge it to the slips' is used to describe deliberately moving the object ('it') toward a destination ('the slips')."}
+{"id": 318, "label": "false", "reason": "The verb 'shear' refers to the act of cutting wool off, rather than causing the wool to be moved along a path."}
+{"id": 454, "label": "false", "reason": "The verb 'veil' means to cover and does not involve causing the direct object to move; it modifies appearance."}
+{"id": 249, "label": "false", "reason": "The term 'burgeoning' describes growth, not a movement of the object from one location to another."}
+{"id": 846, "label": "false", "reason": "While 'crackled' is used unusually here, it does not clearly suggest that the agent caused a literal spatial movement of 'myself' into the face."}
+{"id": 279, "label": "false", "reason": "The verb 'autofilter' is used in a metaphorical sense related to scoring and does not denote a literal physical movement."}
+{"id": 455, "label": "false", "reason": "The verb 'veil' once again is used to indicate covering oneself, not to cause a spatially directed movement."}
+{"id": 901, "label": "false", "reason": "Even though 'tramp' involves movement, the construction here refers to the beagles moving themselves, not causing an object to move toward a destination."}
+{"id": 761, "label": "false", "reason": "The verb 'greyed' means to color something grey; it does not involve causing the patch to move spatially."}
+{"id": 547, "label": "false", "reason": "The verb 'screech' refers to emitting a sound and does not serve to cause the object to move toward the face."}
+{"id": 180, "label": "false", "reason": "The verb 'splutter' describes a way of speaking or reacting and does not involve causing literal motion of 'denials'."}
+{"id": 557, "label": "false", "reason": "Although unusual, the verb 'straw' here does not clearly indicate causing the object 'gold' to physically move in a directed way."}
+{"id": 628, "label": "false", "reason": "The phrase 'yawned myself to death' is a hyperbolic expression and does not describe a literal movement of the direct object."}
+{"id": 423, "label": "false", "reason": "The verb 'flinch' implies a recoil response rather than an agent causing the object to move along a set trajectory."}
+{"id": 843, "label": "false", "reason": "The verb 'staple' involves affixing an object rather than causing it to move along a spatial path."}
+{"id": 10, "label": "false", "reason": "The verb 'misinform' relates to transmitting incorrect information and does not cause a physical motion of 'people'."}
+{"id": 199, "label": "false", "reason": "The verb 'err' is used in a non-spatial sense (to make a mistake) and does not involve causing physical movement."}
+{"id": 425, "label": "false", "reason": "The verb 'denounce' does not connote causing the object to move, but rather expresses criticism."}
+{"id": 534, "label": "false", "reason": "The verb 'acquaint' in this sentence means to make someone familiar, not to cause any literal physical motion toward 'YOUTUBE'."}
+```

@@ -1,0 +1,4 @@
+0.000337425
+```jsonl
+{"id": 250, "sentence": "If you time yourself in the shower and force yourself to develop order you do everything in , it 's hard to break the habit once it 's formed .", "reason": "This is a negative example because the action of timing oneself does not involve any physical movement of the direct object 'yourself' into the prepositional object 'shower'; it's more about tracking time rather than causing motion.", "label": "false"}
+```

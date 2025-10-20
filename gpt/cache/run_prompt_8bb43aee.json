@@ -1,0 +1,4 @@
+0.00033127499999999996
+```jsonl
+{"id": 472, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because 'gossip you out of town' does not refer to a literal movement of the direct object 'you' in a physical or spatial sense; rather, it implies a social action without actual physical relocation.", "label": "false"}
+```

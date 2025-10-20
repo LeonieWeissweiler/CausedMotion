@@ -1,0 +1,4 @@
+0.000329325
+```jsonl
+{"id": 69, "sentence": "water finds its way into tiny cracks and will soak into the wood and rot it over time .", "reason": "This is a negative example because rot is a state of deterioration rather than a physical movement to a specific location. Therefore, it does not fit the caused-motion construction.", "label": "false"}
+```

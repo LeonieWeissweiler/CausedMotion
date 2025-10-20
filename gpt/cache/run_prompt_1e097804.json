@@ -1,0 +1,9 @@
+0.00042855000000000004
+0.0008571000000000001
+```jsonl
+{"id": 190, "sentence": "He picked up the tree and jettisoned it into space .", "reason": "This is a positive example because he is causing 'it' (the tree) to move into space.", "label": "true"}
+{"id": 201, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "This is a negative example because 'standardizing' refers to making something uniform and does not involve a physical movement of the direct object 'it'.", "label": "false"}
+{"id": 418, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "This is a positive example because 'squaring it across the field' indicates a motion of the ball to a specified location across the field.", "label": "true"}
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "This is a positive example because 'pitching it onto the cake' indicates a movement of the direct object onto the destination specified as 'cake'.", "label": "true"}
+{"id": 55, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because 'revolving it in thy mind' does not involve physical movement to a location, rather it indicates a mental action.", "label": "false"}
+```

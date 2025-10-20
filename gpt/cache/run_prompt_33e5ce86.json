@@ -1,0 +1,4 @@
+0.00033209999999999994
+```jsonl
+{"id": 339, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for .", "reason": "This is a negative example because to debut something refers to the act of presenting or introducing it, but it does not involve a literal movement of the direct object 'it' to the location of 'crowd'.", "label": "false"}
+```

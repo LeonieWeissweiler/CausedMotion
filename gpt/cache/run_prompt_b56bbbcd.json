@@ -1,0 +1,4 @@
+0.00033089999999999997
+```jsonl
+{"id": 419, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because chipping refers to a change in the state of the tooth's material rather than a physical movement of the object 'it' to a location described by 'into tiny pieces'.", "label": "false"}
+```

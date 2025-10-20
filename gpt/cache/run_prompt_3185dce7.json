@@ -1,0 +1,8 @@
+0.00040462499999999993
+```jsonl
+{"id": 425, "sentence": "Some have , most are just cataloging it in their minds .", "reason": "This is a negative example because 'cataloging' describes an act of mental organization rather than a physical movement of the object.", "label": false}
+{"id": 248, "sentence": "Nothing more frustrating than having the ball bounce to The New Guy out along the boards and having him club it down the wall as soon as someone pressures him , when a simple drop pass to one of his teammates would have given us a perfectly reasonable offensive set .", "reason": "This is a positive example because 'club it down the wall' indicates that the ball is being made to move in a specific direction by the action of clubbing.", "label": true}
+{"id": 43, "sentence": "I 'll chat you through it .", "reason": "This is a negative example because 'chatting through' does not imply any physical movement of the direct object, it relates to conversation rather than a caused motion.", "label": false}
+{"id": 419, "sentence": "Basically , diamonds let you cut the tooth without chipping it into tiny pieces .", "reason": "This is a negative example because 'chip it into tiny pieces' refers to breaking something down rather than causing motion to a specific destination.", "label": false}
+{"id": 493, "sentence": "The prices are propped up by huge cartels ( DeBeers is the largest company ) that buy up every rock that sees the light of day and they trickle them out to the public to keep supply down .", "reason": "This is a positive example because 'trickle them out to the public' indicates that the rocks are being made to move towards the public.", "label": true}
+```

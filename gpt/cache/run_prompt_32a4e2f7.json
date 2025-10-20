@@ -1,0 +1,5 @@
+0.000331725
+0.00066345
+```jsonl
+{"id": 23, "sentence": "You know the facts on how often the government will disappear people to Guantanamo ?", "reason": "This is a negative example because 'disappear' in this context implies removing someone's presence or making them untraceable rather than causing them to move to Guantanamo. It does not describe a physical motion to a location.", "label": false}
+```

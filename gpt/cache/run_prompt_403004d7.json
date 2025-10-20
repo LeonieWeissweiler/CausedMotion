@@ -1,0 +1,5 @@
+0.0035194500000000004
+0.007038900000000001
+```json
+{"id": 52, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This sentence does not describe a situation where an agent causes the direct object (food) to literally move in the direction specified by the prepositional phrase. Instead, 'foraging food' refers to searching for or collecting food, and 'in Alabama' merely specifies the location where foraging occurs. Therefore, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

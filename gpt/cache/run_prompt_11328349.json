@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 100, "sentence": "He has prioritised it over other things .", "reason": "This is a negative example because 'over other things' does not represent a physical destination or motion. The verb 'prioritise' refers to the act of giving importance or preference rather than causing a physical movement to a location.", "label": false}
+```

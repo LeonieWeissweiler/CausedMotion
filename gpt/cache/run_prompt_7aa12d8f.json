@@ -1,0 +1,54 @@
+0.02112385
+0.0422477
+```
+{"id": 1434, "label": "false", "reason": "The verb 'worsen' indicates making something worse rather than causing a literal physical motion of the object."}
+{"id": 3134, "label": "false", "reason": "The verb 'misstate' does not cause any physical movement; it refers to providing incorrect information."}
+{"id": 3201, "label": "false", "reason": "The verb 'reword' involves changing wording, not causing the direct object to move in space."}
+{"id": 1975, "label": "false", "reason": "The verb 'object' here is used in the sense of dissenting rather than causing any movement."}
+{"id": 3460, "label": "false", "reason": "Although 'scroll' involves movement on a screen, it does not have the structure where an agent causes the direct object to move along a spatial path."}
+{"id": 871, "label": "false", "reason": "The verb 'stash' means to store money; it does not involve causing a literal physical movement of the money into a spatial location."}
+{"id": 2078, "label": "false", "reason": "Buttoning a button is fastening it, not causing it to move from one place to another as required by a caused-motion construction."}
+{"id": 3534, "label": "false", "reason": "Decomposing acids is a chemical process and does not involve an agent causing a physical movement in the direction specified."}
+{"id": 3196, "label": "false", "reason": "The phrase 'stinking their way through life' is an idiomatic expression and is not a literal caused-motion construction."}
+{"id": 1279, "label": "false", "reason": "The verb 'clog' here describes blocking flow rather than causing an object to move along a directional path."}
+{"id": 2616, "label": "false", "reason": "The verb 'overhear' describes perceiving sound and does not involve any physical movement of the object."}
+{"id": 2935, "label": "false", "reason": "Compartmentalizing feelings is a metaphorical action, not a literal movement of the direct object."}
+{"id": 3635, "label": "false", "reason": "'Sponser out of' in this context is a hyperbolic expression and does not involve causing physical motion."}
+{"id": 3466, "label": "false", "reason": "The verb 'exterminate' here means to kill rather than to cause the object to move from one location to another."}
+{"id": 2701, "label": "false", "reason": "Funneling money in this sentence refers to transferring funds, which is metaphorical and not a literal physical motion."}
+{"id": 2479, "label": "false", "reason": "Beautifying a gun involves decorating it and does not involve causing the gun to move in space."}
+{"id": 2801, "label": "false", "reason": "The verb 'aggravate' means to worsen a condition, not to cause physical motion of the direct object."}
+{"id": 2368, "label": "false", "reason": "While 'trapped' implies confinement, it does not indicate an agent causing the object to relocate along a specified spatial direction."}
+{"id": 2300, "label": "false", "reason": "The verb 'irradiate' refers to exposing to radiation and is not about causing physical movement of the object."}
+{"id": 245, "label": "false", "reason": "Concentrating light onto cells involves focusing or directing light, not causing the direct object to physically move."}
+{"id": 2278, "label": "false", "reason": "Debilitating the conversation into the 'oppression Olympics' is a metaphorical transformation rather than a literal movement."}
+{"id": 2733, "label": "false", "reason": "The verb 'predetermine' involves setting up events and does not cause the direct object to move along a spatial path."}
+{"id": 1526, "label": "false", "reason": "Inquiring a rate is about seeking information and does not involve causing the direct object to move."}
+{"id": 395, "label": "false", "reason": "To 'bias' something to a side refers to influencing rather than physically moving the object toward a location."}
+{"id": 1768, "label": "false", "reason": "Although 'strutting' involves walking, the construction does not involve the agent causing the direct object to move; it is the subject’s movement itself."}
+{"id": 3756, "label": "false", "reason": "The verb 'liquefy' indicates a change of state and not a physical movement from one place to another."}
+{"id": 349, "label": "false", "reason": "Parting ways is an idiomatic expression for separating and does not fit the caused-motion construction where an agent causes a direct object to move."}
+{"id": 2810, "label": "true", "reason": "The verb 'flop' causes the direct object ('dicks') to move 'out of' a location (pants), matching the caused-motion construction where the agent causes an object to move."}
+{"id": 274, "label": "false", "reason": "Out-grappling someone is about defeating them in a fight rather than causing a physical movement along a specified direction."}
+{"id": 1942, "label": "true", "reason": "The verb 'rose' in this context indicates that the agent caused the direct object ('me') to move 'out of' the seat, fitting the caused-motion construction."}
+{"id": 3219, "label": "false", "reason": "Lobbying involves influencing decisions rather than causing the direct object (government) to move spatially."}
+{"id": 1533, "label": "false", "reason": "Refurbishing something is about repairing or renovating it, not moving it from one location to another."}
+{"id": 1044, "label": "false", "reason": "Waffling one's way out of something is a metaphorical expression and does not involve literal caused-motion."}
+{"id": 3482, "label": "false", "reason": "Grazing sheep refers to animals roaming an area, and even though it describes movement, it is not the agent causing the direct object to move in a directed, controlled manner."}
+{"id": 1748, "label": "false", "reason": "Cropping an image is about cutting or removing parts of a picture, not physically moving the direct object."}
+{"id": 1280, "label": "false", "reason": "Although 'clog' appears again, it denotes blocking rather than causing the object (toilet or its contents) to move along a specified path."}
+{"id": 389, "label": "false", "reason": "Lagging someone through a wall is a metaphorical or technical glitch description and does not represent an agent causing controlled physical movement along a direction."}
+{"id": 3210, "label": "false", "reason": "Prepaying a fixed amount is a financial transaction and not a caused-motion event."}
+{"id": 1633, "label": "false", "reason": "Amounting suspicion refers to accumulating suspicion, not to a physical displacement of the direct object."}
+{"id": 3940, "label": "false", "reason": "Reclining a seat describes an adjustment of angle rather than the seat being moved from one location to another as required by the caused-motion construction."}
+{"id": 1388, "label": "false", "reason": "Poising something in a certain way refers to arranging or positioning it and does not involve causing the direct object to move across space."}
+{"id": 1694, "label": "false", "reason": "Festooning powerlines involves decorating them and does not fit the pattern of causing an object to move along a spatial direction."}
+{"id": 935, "label": "false", "reason": "De-hydrating oneself is a bodily process unrelated to causing a direct object to move in a literal spatial sense."}
+{"id": 3884, "label": "false", "reason": "Using 'can' in this slang context does not indicate causing the object to move; it is used idiomatically."}
+{"id": 1761, "label": "false", "reason": "Dismounting a dino refers to getting off a mount, which does not involve the agent causing the direct object (the dino) to move in the manner specified by a caused-motion construction."}
+{"id": 880, "label": "false", "reason": "Malfunctioning refers to not working properly and does not entail any physical movement of the direct object."}
+{"id": 2258, "label": "false", "reason": "Although 'fixating' involves a directed action, it does not represent an agent causing an external object to move; instead, it describes an entity anchoring itself onto something."}
+{"id": 3119, "label": "false", "reason": "Deregulating an industry impacts rules and is metaphorical; it does not cause physical motion of the direct object."}
+{"id": 3110, "label": "false", "reason": "Regrouping in this context means reassembling or reorganizing, not causing an object to move along a spatial path as required by the construction."}
+{"id": 1762, "label": "false", "reason": "Dismounting one's speeder bike in this sentence is about getting off a vehicle, and although it involves movement, it does not match the pattern of an agent causing the direct object to move in a specified direction."}
+```

@@ -1,0 +1,54 @@
+0.02256155
+0.0451231
+```
+{"id": "145", "label": "false", "reason": "The verb 'bitch' in 'bitch a fit' is an idiomatic expression for complaining and does not involve causing any literal physical movement of the direct object."}
+{"id": "227", "label": "false", "reason": "Although the cat 'sprawls itself in front of your monitor', this is describing a posture or position rather than causing the direct object to move in a literal way."}
+{"id": "241", "label": "false", "reason": "The use of 'costume the shit out of him' is idiomatic, meaning to dress him up extravagantly, and does not denote the caused-motion construction."}
+{"id": "501", "label": "false", "reason": "The verb 'cherish' expresses an attitude or feeling towards an object rather than causing it to physically move."}
+{"id": "526", "label": "false", "reason": "Although 'stray people on the wrong path' might sound like causing movement, it is used metaphorically about misleading rather than causing literal physical motion."}
+{"id": "120", "label": "false", "reason": "The verb 'economize' here indicates using something more efficiently, not causing any literal physical movement of the direct object."}
+{"id": "340", "label": "true", "reason": "The sentence 'swamp monster / Rambo people off of jetskis' implies that an agent would cause people to be displaced (to be forced off) from jetskis, matching the caused-motion construction."}
+{"id": "539", "label": "false", "reason": "The verb 'marginalize' in 'marginalize them out of existence' is metaphorical and does not involve physically moving the direct object."}
+{"id": "566", "label": "false", "reason": "Persisting state in a programming context is not a literal motion; it involves maintaining or storing information rather than moving an object."}
+{"id": "41", "label": "false", "reason": "The use of 'stagger them through the fiscal year' is metaphorical, referring to scheduling or spreading events over time rather than literal physical movement."}
+{"id": "457", "label": "false", "reason": "The verb 'preside' indicates overseeing an event (the trophy distribution) and does not cause any literal movement of the direct object."}
+{"id": "266", "label": "false", "reason": "Although 'surge attendance' invokes a sense of movement, it is used metaphorically in a context of increasing numbers rather than causing literal physical displacement."}
+{"id": "421", "label": "false", "reason": "The verb 'gamble' with money does not involve causing the money to physically move; it is a figurative or transactional use."}
+{"id": "257", "label": "false", "reason": "The construction 'theorize it into existence' is metaphorical, meaning to conceptualize or bring an idea about, rather than causing literal motion."}
+{"id": "244", "label": "false", "reason": "The verb 'engrave' here means to impress or etch a memory into one's mind, which is metaphorical and not a literal case of moving an object."}
+{"id": "294", "label": "false", "reason": "The phrase 'retaliate abuse on Cloud' is part of a figurative expression, lacking any indication of literal physical movement of the object."}
+{"id": "269", "label": "false", "reason": "In this gaming context, 'surging it off a 2 or 3 drop' is used as a tactical or metaphorical action, not as a literal displacement of the object."}
+{"id": "160", "label": "false", "reason": "The verb 'clamor' here involves vocally protesting or demanding rather than causing any object to move along a spatial path."}
+{"id": "313", "label": "false", "reason": "The use of 'flocking' in this sentence describes tourists gathering; it is not used to denote that an agent causes the physical movement of an object."}
+{"id": "511", "label": "false", "reason": "Although 'materialized himself through the force' implies sudden appearance, it does not show an external agent causing the direct object to move along a spatial path."}
+{"id": "111", "label": "false", "reason": "The sentence 'interfered the shit out of him' does not indicate any literal physical displacement of the direct object."}
+{"id": "151", "label": "false", "reason": "The verb 'room' in this context means to provide someone with accommodation rather than causing motion."}
+{"id": "307", "label": "true", "reason": "The phrase 'crowd another car off the track' involves an agent causing the car to be forced off its location, which fits the literal caused-motion construction."}
+{"id": "79", "label": "false", "reason": "Using 'dwell the wind through your hair' is an unusual and nonstandard use of 'dwell' that does not describe an agent causing movement of the direct object."}
+{"id": "249", "label": "false", "reason": "The verb 'engrave' here pertains to marking or etching and does not imply that any object is being physically moved."}
+{"id": "303", "label": "true", "reason": "The phrase 'crowded them out of the PEI labour market' indicates that the agent (minimum wage) forced them to leave, which is a literal displacement within a location."}
+{"id": "146", "label": "false", "reason": "The expression 'bitched my way through it' is idiomatic and refers to persevering through a difficult situation, not to physically moving the direct object."}
+{"id": "496", "label": "false", "reason": "The sentence 'I cherish it to this day' is an expression of sentiment and does not involve causing any literal physical movement."}
+{"id": "522", "label": "false", "reason": "Even though the sentence 'Let no one stray you from your path' might suggest deviation, it is used metaphorically rather than describing literal physical movement."}
+{"id": "199", "label": "true", "reason": "Here, 'rout the enemy cavalry on his right flank' clearly describes an agent causing the enemy to be physically forced to retreat, which fits the caused-motion construction."}
+{"id": "419", "label": "false", "reason": "Using 'socialize losses across assets' is a financial term and does not involve a literal physical movement of the object."}
+{"id": "194", "label": "false", "reason": "Although 'rout it in inefficient ways' might seem kinetic, in this networking context 'rout' refers to directing data and is not a literal movement of a physical object."}
+{"id": "383", "label": "false", "reason": "The verb 'trample' describes stepping on something rather than pushing or moving it along a direction; it does not fit the caused-motion construction."}
+{"id": "342", "label": "false", "reason": "The verb 'commute' here relates to traveling a distance and does not involve causing the direct object (mile) to move in a literal sense."}
+{"id": "492", "label": "false", "reason": "The phrase 'labour technology out of thin air' is a figurative expression for creating something, not for physically moving an object."}
+{"id": "361", "label": "false", "reason": "Equalising pressure in your ears does not illustrate an agent causing the direct object (pressure) to move along a spatial path."}
+{"id": "246", "label": "false", "reason": "Engraving memorials to someone is about commemoration and involves no literal physical movement of the direct object."}
+{"id": "333", "label": "false", "reason": "In this instance, 'swamped everything on the actual day' is used metaphorically to indicate being overwhelmed rather than describing a literal displacement."}
+{"id": "324", "label": "true", "reason": "The expression 'Milling it out of a block' indicates an agent removing material (the direct object) from within the block, which is a literal example of causing motion from inside to outside."}
+{"id": "85", "label": "false", "reason": "The verb 'doom' here is used metaphorically to mean 'condemn' or 'destine' someone to a state, not to cause their physical movement into a location."}
+{"id": "481", "label": "false", "reason": "Although the roommate 'awoke me' by slamming the door, the structure centers on awakening rather than causing the direct object to move along the specified prepositional phrase."}
+{"id": "47", "label": "false", "reason": "The construction 'brainstorm the drek out of it' is a figurative expression for extracting ideas and does not entail literal physical displacement."}
+{"id": "7", "label": "false", "reason": "In 'overshadow any diving and simulation complaints into oblivion', the verb 'overshadow' does not cause the direct object to physically move; it is used metaphorically."}
+{"id": "331", "label": "false", "reason": "The phrase 'swamped myself in debt' is a figurative way to describe becoming overwhelmed, not a literal instance of causing physical motion."}
+{"id": "577", "label": "false", "reason": "The verb 'heighten' in this sentence describes an increase in tension and does not involve physically moving the direct object within a spatial direction."}
+{"id": "314", "label": "false", "reason": "Though 'flocking' usually describes movement, in this sentence it refers to guys gathering around women in a social context rather than an agent causing literal physical motion."}
+{"id": "375", "label": "false", "reason": "The expression 'padded the hell out of it' is idiomatic for adding unnecessary material and does not signify any literal displacement."}
+{"id": "226", "label": "false", "reason": "The use of 'sprawls its slimy legs over our cities' is a metaphorical description of influence and does not imply that the direct object is being physically moved by an agent."}
+{"id": "38", "label": "false", "reason": "In 'The blind obama hate staggers me at times', 'stagger' is used figuratively to mean overwhelming or shocking, not to describe a literal displacement."}
+{"id": "309", "label": "false", "reason": "While 'crowd you from all directions' involves coming together, it describes being surrounded rather than an agent causing the direct object to move along a defined spatial path."}
+```

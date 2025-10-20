@@ -1,0 +1,5 @@
+0.00427735
+0.0085547
+```
+{"id": 399, "sentence": "Plus I just drooled blood on my shirt while typing this .", "reason": "This sentence is classified as a caused-motion instance because the act of drooling causes the blood (the direct object) to move onto the shirt (the location specified by the prepositional phrase), which fits the literal, physical movement criteria.", "label": "true"}
+```

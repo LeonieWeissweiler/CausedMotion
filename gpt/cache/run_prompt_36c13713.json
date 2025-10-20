@@ -1,0 +1,4 @@
+0.000297075
+```jsonl
+{"id": 71, "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .", "reason": "This is a negative example because 'rotting' is a process that causes a change in state rather than a literal movement from one location to another. The brain is not moving through the eyeballs, but rather is being metaphorically harmed.", "label": "false"}
+```

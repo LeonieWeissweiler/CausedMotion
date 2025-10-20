@@ -1,0 +1,9 @@
+0.00044924999999999994
+0.0008984999999999999
+```jsonl
+{"id": 399, "sentence": "Yeah just Google mellow mushroom , they spiral their sauce on top too .", "reason": "This is a negative example because the sauce does not move to the top; it is being applied on top, which is not a literal motion.", "label": "false"}
+{"id": 319, "sentence": "It 'd also be nice to have another player apart from Ramsey and Özil ( Elneny when he plays ) actually show for the ball to progress it up the pitch .", "reason": "This is a negative example because 'progress the ball up the pitch' describes the intent of moving the ball but does not indicate a physical movement caused by an agent in the context provided.", "label": "false"}
+{"id": 152, "sentence": "Within moments she lounged herself across his unwilling lap taking control of his hands and running them over her flabby boobs and other further unspeakable folds of fat despite being in a crowded room of a casual party .", "reason": "This is a positive example because she is moving herself across his lap, indicating a literal motion.", "label": "true"}
+{"id": 54, "sentence": "Bailing hey is a wast of time as well since all you need is to forage it off the ground and dump it in the troffs and it will spread out fine same thing for grass feeding cows .", "reason": "This is a positive example because foraging it off the ground indicates the action of moving the item away from the ground, thus constituting physical motion.", "label": "true"}
+{"id": 259, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example as 'poop my pants' does not describe a motion of the pants themselves; this is instead a figurative expression and involves a change of state rather than physical movement.", "label": "false"}
+```

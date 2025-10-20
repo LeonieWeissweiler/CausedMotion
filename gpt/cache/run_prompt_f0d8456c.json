@@ -1,0 +1,4 @@
+0.00032775
+```jsonl
+{"id": 236, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because profiling does not involve the physical movement of Muslims; it refers to the act of scrutinizing or analyzing them, which does not cause literal movement to or within the airport.", "label": "false"}
+```

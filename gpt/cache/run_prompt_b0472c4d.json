@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 312, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example because the string is not moving in a specified direction; rather, it is vibrating in place on the guitar, which does not constitute motion in the sense required for a caused-motion construction.", "label": "false"}
+```

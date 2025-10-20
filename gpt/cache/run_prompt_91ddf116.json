@@ -1,0 +1,5 @@
+0.000333825
+0.00066765
+```jsonl
+{"id": 336, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a negative example because while the contact lens is aimed at being in a centered position, the verb 'center' does not imply that it is moving to a different physical location; it suggests a reorientation rather than physical motion.", "label": "false"}
+```

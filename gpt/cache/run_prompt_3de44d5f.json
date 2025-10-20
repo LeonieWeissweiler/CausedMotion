@@ -1,0 +1,9 @@
+0.0004131
+0.0008262
+```jsonl
+{"id": 220, "sentence": "I had a dream that it was raining goldfish inside a shopping centre.", "reason": "This is a negative example because 'raining goldfish' is metaphorical, and does not involve actual physical movement of goldfish inside a shopping center.", "label": "false"}
+{"id": 469, "sentence": "My old school nokia once vibrated itself off of a table (and was undamaged from the fall.)", "reason": "This is a positive example because the phone vibrating causes it to physically move off the table.", "label": "true"}
+{"id": 86, "sentence": "Koalas can sleep up to 22 hours in a day.", "reason": "This is a negative example because sleeping is a state and does not involve physical movement of the koalas.", "label": "false"}
+{"id": 361, "sentence": "he blasted his horn at me!", "reason": "This is a negative example because 'blasting' the horn does not involve physical motion of the horn itself, but rather an action directed toward another person.", "label": "false"}
+{"id": 103, "sentence": "did people really crane grand pianos to upper floors?", "reason": "This is a positive example because 'crane' implies the physical motion of moving the piano to an upper floor, which fits the caused-motion construction.", "label": "true"}
+```

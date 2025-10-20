@@ -1,0 +1,10 @@
+0.0034881000000000005
+0.006976200000000001
+```json
+{
+  "id": 404,
+  "sentence": "The gearhead friend who was installing my engine damn near drooled himself to death when he found it.",
+  "reason": "This is a negative example because 'to death' indicates a change of state (dying) rather than a literal movement to a physical destination. The act of drooling does not involve moving an object into a location, so it does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

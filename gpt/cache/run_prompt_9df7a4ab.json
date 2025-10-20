@@ -1,0 +1,5 @@
+0.0059521
+0.0119042
+```json
+{"id": 59, "sentence": "My tools sputter the metal onto the wafer whereas there are other metal tools that use organometallic precursors to react metal onto the wafer.", "reason": "While the sentence describes a process where metal is deposited onto a wafer, the clause using the verb 'react' describes a chemical reaction rather than a literal physical movement of the metal. In a caused-motion construction, the verb should indicate that an agent physically moves an object along a path, but here 'react' signifies a chemical process where the metal bonds or forms on the wafer, not a physical shift in location.", "label": "false"}
+```

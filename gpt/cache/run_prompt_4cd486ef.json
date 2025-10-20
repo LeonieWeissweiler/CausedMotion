@@ -1,0 +1,9 @@
+0.0004209
+0.0008418
+```jsonl
+{"id": 200, "sentence": "It captivated me from the start.", "reason": "This is a negative example because 'captivating' does not imply any physical movement; it describes an emotional or psychological effect.", "label": "false"}
+{"id": 62, "sentence": "That kid tormented me in middle school.", "reason": "This is a negative example because 'torment' does not indicate physical movement to a location; it denotes a state of distress rather than a literal action causing someone to move.", "label": "false"}
+{"id": 477, "sentence": "I used to chip ice out of a grocery store freezer and change broken fan blades.", "reason": "This is a positive example because 'chip' indicates the action of removing pieces of ice, implying that the ice is moving out of the freezer.", "label": "true"}
+{"id": 147, "sentence": "Plus, Dark Souls physics are silly so the hero might end up leaping himself off a cliff.", "reason": "This is a positive example as 'leaping off a cliff' clearly describes the action of moving the hero away from the cliff, thus indicating a literal motion.", "label": "true"}
+{"id": 146, "sentence": "Jordan can leap 4 feet into the air.", "reason": "This is a negative example because while 'leap' indicates movement, '4 feet into the air' does not represent an object moving to a destination but rather a description of height, lacking a physical destination.", "label": "false"}
+```

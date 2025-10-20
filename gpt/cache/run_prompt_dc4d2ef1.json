@@ -1,0 +1,5 @@
+0.00032752500000000006
+0.0006550500000000001
+```jsonl
+{"id": 374, "sentence": "Does she burp him at night after nursing ?", "reason": "This is a negative example because the sentence does not indicate that the direct object (he) is moving to a location; instead, 'at night' refers to a time, not a direction of movement.", "label": "false"}
+```

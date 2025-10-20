@@ -1,0 +1,5 @@
+0.00032835
+0.0006567
+```jsonl
+{"id": 446, "sentence": "I forage bagels out of the dumpster at Einstein 's on 1500 East .", "reason": "This is a positive example because foraging implies the action of pulling or gathering the bagels out of the dumpster, thus causing them to move out.", "label": "true"}
+```

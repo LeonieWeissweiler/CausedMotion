@@ -1,0 +1,5 @@
+0.00317075
+0.0063415
+```json
+{"id": 62, "sentence": "That kid tormented me in middle school .", "reason": "The verb 'tormented' does not indicate a physical movement of the direct object; it describes causing emotional or physical distress rather than causing the object to move toward a destination. The prepositional phrase 'in middle school' merely indicates the location where the event occurred, not a destination of movement.", "label": "false"}
+```

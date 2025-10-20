@@ -1,0 +1,54 @@
+0.02082135
+0.0416427
+```
+{"id": 851, "label": "false", "reason": "The verb 'malign' refers to speaking ill of someone rather than physically moving an object."}
+{"id": 345, "label": "false", "reason": "Cluttering something does not involve causing a literal physical motion of the object along a spatial path."}
+{"id": 403, "label": "false", "reason": "The verb 'affront' means to insult; it does not describe physically causing an object to move."}
+{"id": 226, "label": "false", "reason": "The verb 'partake' here is used figuratively and does not cause any object to be moved literally."}
+{"id": 987, "label": "false", "reason": "Tinkering something into oblivion is a metaphorical transformation rather than causing literal movement."}
+{"id": 164, "label": "false", "reason": "Bunching into groups is about categorization, not about physically moving an object along a path."}
+{"id": 335, "label": "false", "reason": "The verb 'seep' describes a natural movement, not an agent causing an object to move deliberately."}
+{"id": 600, "label": "true", "reason": "Sewing cups into the dress involves physically relocating the cups and attaching them, a literal caused-motion scenario."}
+{"id": 916, "label": "false", "reason": "Receding waters naturally move away; there is no agent-caused movement along a specified directional path."}
+{"id": 472, "label": "false", "reason": "Grunting one’s way through something is an idiomatic expression and does not involve causing the object to move literally."}
+{"id": 447, "label": "true", "reason": "Welding a nut onto something involves physically moving and affixing the nut in a specific location."}
+{"id": 107, "label": "false", "reason": "Premiering a song from an album does not involve causing an object to move in space."}
+{"id": 856, "label": "false", "reason": "Wining (likely intended as 'whining') games does not involve any literal physical motion of an object."}
+{"id": 155, "label": "false", "reason": "Defriending someone on Facebook is a social media action, not a literal movement of an object."}
+{"id": 458, "label": "false", "reason": "Veiling efforts on Reddit is metaphorical and does not involve causing the direct object to physically move."}
+{"id": 280, "label": "false", "reason": "Email autofiltering moves messages digitally, not a literal physical movement of an object."}
+{"id": 207, "label": "false", "reason": "Boycotting products is an abstract social action rather than causing physical motion."}
+{"id": 154, "label": "false", "reason": "Defriending on Facebook refers to a social media action, lacking any literal movement of an object."}
+{"id": 587, "label": "false", "reason": "Depopulating the Earth describes reducing numbers and does not involve physical movement of a tangible object."}
+{"id": 757, "label": "false", "reason": "Jostling something 'in any way' does not specify a clear directional movement of an object as required for a caused-motion construction."}
+{"id": 985, "label": "false", "reason": "The expression 'slouched its way' is a figurative idiom and does not depict a clear instance of literal object movement."}
+{"id": 383, "label": "false", "reason": "The verb 'goggle' in this context does not indicate causing literal motion of an object along a spatial path."}
+{"id": 801, "label": "false", "reason": "Slimming the sleeves refers to altering their fit, not physically moving the sleeves from one location to another."}
+{"id": 648, "label": "false", "reason": "Using magic to 'glimmer himself into Rhaegar' is a transformational or magical change, not a literal spatial movement of an object."}
+{"id": 806, "label": "false", "reason": "Starching someone on the feet involves applying a substance rather than causing a physical movement along a path."}
+{"id": 536, "label": "false", "reason": "Rioting in this context is a metaphorical exhortation to rebel, not a literal induced movement of an object across space."}
+{"id": 503, "label": "false", "reason": "Wallowing one's 'way' to the bank is an idiomatic expression and does not clearly present an agent causing a distinct physical object to move."}
+{"id": 737, "label": "false", "reason": "Smirking the aliens to death is a figurative and hyperbolic expression, not a literal caused-motion construction."}
+{"id": 559, "label": "false", "reason": "Backbiting someone is a verbal/social action and does not involve physically moving an object along a spatial path."}
+{"id": 544, "label": "false", "reason": "Fidgeting does not involve causing a separate object to move along a directional path; it is an action performed by oneself."}
+{"id": 356, "label": "false", "reason": "Amusing someone 'the hell out of me' is an idiomatic expression and does not involve literal physical movement."}
+{"id": 206, "label": "false", "reason": "Boycotting on principle is an abstract, non-physical action and does not involve causing motion."}
+{"id": 888, "label": "false", "reason": "Loitering 'their way to their destination' is a description of their own movement, not an instance where an agent causes an object to move."}
+{"id": 611, "label": "false", "reason": "The phrase 'doze us into the ground' is metaphorical and does not clearly indicate an agent physically moving the direct object."}
+{"id": 711, "label": "false", "reason": "Deafening someone in one ear is a sensory effect and does not describe a physical movement of the object."}
+{"id": 531, "label": "false", "reason": "Acquainting someone's head 'to the pavement' is a nonstandard expression and does not clearly indicate a literal induced movement."}
+{"id": 259, "label": "false", "reason": "Smothering someone to death refers to causing suffocation rather than physically moving an object along a spatial path."}
+{"id": 153, "label": "false", "reason": "Coalescing decisions is an abstract process without a literal physical movement of a tangible object."}
+{"id": 852, "label": "false", "reason": "Maligning someone on a basis is a figurative use of the verb and does not involve literal physical motion."}
+{"id": 63, "label": "false", "reason": "Baiting people on the internet is a metaphorical action lacking any literal induced physical movement."}
+{"id": 434, "label": "false", "reason": "Grudging oneself to anger is a metaphorical expression and does not involve a literal, agent-caused motion of an object."}
+{"id": 339, "label": "true", "reason": "Gesturing someone into a room clearly involves causing the person (direct object) to move into a specified place."}
+{"id": 513, "label": "false", "reason": "Clinking glasses during a toast involves physical contact but not the act of causing an object to move along a spatial path."}
+{"id": 748, "label": "false", "reason": "Striding to the door is an intransitive action where the subject moves themselves, not a separate object being caused to move."}
+{"id": 487, "label": "true", "reason": "Loafing the ball into the box describes a clear instance of an agent causing an object (the ball) to move into a specific location."}
+{"id": 524, "label": "false", "reason": "Quivering the mustache at penalties is an unusual expression that does not involve inducing a literal spatial movement of the mustache."}
+{"id": 893, "label": "false", "reason": "Oiling something at the end of the day is an act of maintenance rather than causing an object to transit along a directional path."}
+{"id": 952, "label": "false", "reason": "Romping 'ass on Jedi' is a slangy, metaphorical expression that does not entail the literal caused-motion of an object in space."}
+{"id": 186, "label": "false", "reason": "Percolating keywords to the top of Google suggest is a metaphorical digital process without literal physical motion."}
+{"id": 673, "label": "false", "reason": "Lolling someone into a false sense of security is an idiomatic, metaphorical expression rather than a description of a literal physical movement."}
+```

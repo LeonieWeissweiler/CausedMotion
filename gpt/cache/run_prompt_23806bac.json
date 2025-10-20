@@ -1,0 +1,5 @@
+0.0003432
+0.0006864
+```jsonl
+{"id": 191, "sentence": "Considering its a hanger , Vader might decide to jettison everything in the hangar , thus getting rid of the queen and only having to deal with a few stragglers .", "reason": "This is a negative example because 'jettison' refers to discarding or throwing something away, and the direct object 'everything' does not specify any physical movement into a distinct destination; instead, it relates to the action of removal, which does not fit the caused-motion construction.", "label": false}
+```

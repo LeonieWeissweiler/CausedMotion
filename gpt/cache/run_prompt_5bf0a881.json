@@ -1,0 +1,5 @@
+0.0034721500000000007
+0.006944300000000001
+```
+{"id": 436, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This sentence uses the verb 'trickle' with the direct object 'information' in a context of communication, where 'information' is an abstract concept rather than a physical object moving in a literal sense. Therefore, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

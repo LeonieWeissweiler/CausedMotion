@@ -1,0 +1,9 @@
+0.000421575
+0.00084315
+```jsonl
+{"id": 91, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This is a negative example because while there is an action of marching, the streets are not a destination to which the subject is causing movement; they are simply the location of the action.", "label": "false"}
+{"id": 256, "sentence": "Sometimes we poop our pants on purpose .", "reason": "This is a negative example because pooping is not causing the pants to move; it describes a state rather than a physical motion.", "label": "false"}
+{"id": 430, "sentence": "I intend to wire it into my car .", "reason": "This is a positive example because the action of wiring is causing the object to move into the car, indicating a literal motion of the object into a new location.", "label": "true"}
+{"id": 1, "sentence": "Some one should caption this in English .", "reason": "This is a negative example because captioning does not involve a physical movement of the direct object 'this' to a new location; rather, it describes the action of adding text in a specific language.", "label": "false"}
+{"id": 459, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because while 'gossip you out' suggests a movement, gossiping does not cause a physical movement of the direct object 'you' in a literal sense; it's more abstract.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000324
+0.000648
+```jsonl
+{"id": 53, "sentence": "I believe they foraged it into extinction .", "reason": "This is a negative example because extinction is a state or condition, not a physical location, meaning that 'it' did not move to extinction.", "label": "false"}
+```

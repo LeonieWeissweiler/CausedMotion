@@ -1,0 +1,5 @@
+0.0033022000000000004
+0.006604400000000001
+```
+{"id": 351, "sentence": "They also ordain women to the priesthood .", "reason": "This is a negative example because 'ordain' is not causing literal physical movement; 'women' are being conferred a status rather than physically moving to a location. The prepositional phrase 'to the priesthood' indicates a transition in status, not a spatial movement.", "label": "false"}
+```

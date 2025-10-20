@@ -1,0 +1,5 @@
+0.0037152500000000007
+0.007430500000000001
+```json
+{"id": "175", "sentence": "Just take aluminum foil and crumble it into a ball .", "reason": "This is a positive example because the verb 'crumble' is causing the aluminum foil (the direct object) to be physically manipulated into a ball shape (as indicated by the prepositional phrase 'into a ball'), signifying literal movement.", "label": "true"}
+```

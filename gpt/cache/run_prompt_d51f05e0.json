@@ -1,0 +1,4 @@
+0.00033089999999999997
+```jsonl
+{"id": 360, "sentence": "I just wept a single tear into my beard .", "reason": "This is a negative example because while a tear may physically move, weeping is an expression of emotion and does not indicate the act of causing the tear to move into the beard; rather, it is simply a state of shedding a tear.", "label": "false"}
+```

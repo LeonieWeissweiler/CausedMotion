@@ -1,0 +1,56 @@
+0.02276
+0.04552
+Here's the classification of the given sentences, based on the caused-motion construction definition:
+
+```jsonl
+{"id": 482, "sentence": "My old school nokia once vibrated itself off of a table ( and was undamaged from the fall . )", "reason": "The act of vibrating caused the phone to physically move off the table.", "label": true}
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "The wiring action causes the money to move out of the account.", "label": true}
+{"id": 172, "sentence": "He had to chug it on the spot .", "reason": "The prepositional phrase 'on the spot' indicates manner rather than motion, and does not signify moving an object to a location.", "label": false}
+{"id": 390, "sentence": "She could witch us off the island .", "reason": "The action described causes literal movement of the object (us) off the island.", "label": true}
+{"id": 110, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "The verb 'flout' refers to figurative behavior, not causing physical movement.", "label": false}
+{"id": 79, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "The verb 'squat' in this context is metaphorical, and 'into oblivion' is not a physical location.", "label": false}
+{"id": 466, "sentence": "The NFL has legislated them out of existence .", "reason": "The sentence describes figurative removal from existence, not literal physical motion.", "label": false}
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "The preposition 'at the party' describes a location where the action occurs, not movement of the beers.", "label": false}
+{"id": 485, "sentence": "Our navy would blast them out of the sky .", "reason": "The action of blasting causes literal motion out of the sky.", "label": true}
+{"id": 357, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "The verb 'partner' does not indicate causing motion; it describes a state or relationship.", "label": false}
+{"id": 81, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "The sentence is describing the positioning of the bar, not causing a motion.", "label": false}
+{"id": 412, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front .", "reason": "The verb 'spiral' describes an act of arranging or positioning, not causing motion to a location.", "label": false}
+{"id": 388, "sentence": "The other week I burped coke through my nose ...", "reason": "The action of burping causes the coke to move through the nose, which is a physical motion.", "label": true}
+{"id": 3, "sentence": "People were giving dirty looks , even staring me down a street , and mumbling as I walked past them .", "reason": "The verb 'stare' describes an action but does not imply causing physical motion of another object.", "label": false}
+{"id": 445, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "The act of trickling causes water to move into his mouth.", "label": true}
+{"id": 414, "sentence": "Perfect , I want to spiral my tongue over your nipples until they 're nice and hard ....", "reason": "The verb 'spiral' here refers to the tongue's action but does not describe causing physical movement.", "label": false}
+{"id": 142, "sentence": "We stomped them into the ground .", "reason": "The act of stomping causes 'them' to move into the ground.", "label": true}
+{"id": 301, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "The verb 'constrain' refers to limitation, not physical movement into a location.", "label": false}
+{"id": 229, "sentence": "I had a dream that it was raining goldfish inside a shopping centre .", "reason": "The verb 'raining' involves goldfish falling into a location, indicating motion.", "label": true}
+{"id": 112, "sentence": "did people really crane grand pianos to upper floors ?", "reason": "The verb 'crane' indicates physically lifting grand pianos to a location.", "label": true}
+{"id": 214, "sentence": "This is the kind of shit that you would wear to abduct children in a van .", "reason": "The verb 'abduct' here does not indicate physical motion into a van in this specific context.", "label": false}
+{"id": 488, "sentence": "Probably something like \"You should drool the beer out of your mouth onto your shirt bro\"", "reason": "The action of drooling causes beer to move out of the mouth onto another surface.", "label": true}
+{"id": 359, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "The verb 'wept' describes emotional action, not literal motion of the tears to a location.", "label": false}
+{"id": 332, "sentence": "Why do we still need to station troops in those countries ?", "reason": "The verb 'station' does not indicate causing motion; it describes placement or state.", "label": false}
+{"id": 366, "sentence": "I taught myself to meditate myself into a trance , and go strait into a lucid dream .", "reason": "The verb 'meditate' does not indicate physical motion into a location; 'trance' is a mental state.", "label": false}
+{"id": 101, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "The action of 'march' causes physical motion of 'them' through the desert.", "label": true}
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "The verb 'embroider' does not describe causing physical motion; it refers to decoration.", "label": false}
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "The verb 'pitch' causes 'it' to move off the cliff.", "label": true}
+{"id": 308, "sentence": "They coded them into the game .", "reason": "The verb 'code' describes adding something digitally, not causing physical motion.", "label": false}
+{"id": 258, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "The verb 'certify' does not describe causing physical motion.", "label": false}
+{"id": 119, "sentence": "Try dangling it on a string inside the PC case .", "reason": "The verb 'dangle' describes suspension, not causing motion to a location.", "label": false}
+{"id": 111, "sentence": "I assume they just crane it into place .", "reason": "The verb 'crane' indicates causing physical motion of 'it' into place.", "label": true}
+{"id": 47, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "The verb 'bubble' in this sentence uses 'at the right time', indicating timing rather than physical motion.", "label": false}
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard .", "reason": "The verb 'wander' describes movement but the direct object 'streets' is not physically relocated.", "label": false}
+{"id": 16, "sentence": "As an engineer , just wait until you wander your butt into a land evidence vault to look up deeds and have to convert from chains and links to decimal feet .", "reason": "The verb 'wander' in this case causes motion of the butt into the vault.", "label": true}
+{"id": 216, "sentence": "These two characters then abducted me into their van , as I was screaming for my parents - my parents finally heard me and came to save me just as the van was pulling out of our driveway , and that 's when I always woke up .", "reason": "The verb 'abducted' causes motion of 'me' into the van.", "label": true}
+{"id": 302, "sentence": "I derive pleasure from it .", "reason": "The verb 'derive' describes obtaining but does not cause physical motion.", "label": false}
+{"id": 44, "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "The verb 'bubbles' causes the air to move through the solution.", "label": true}
+{"id": 279, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "The verb 'cheerlead' in this context involves a figurative action, not physical motion into a location.", "label": false}
+{"id": 456, "sentence": "After all , your beer is vigorously fermenting and bubbling co2 out of the airlock throughout fermentation .", "reason": "The verb 'bubbling' indicates co2 is being caused to move out of the airlock.", "label": true}
+{"id": 498, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "The verb 'nip' involves biting and action but does not describe physical motion of faces through bars.", "label": false}
+{"id": 346, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "The verb 'center' describes alignment or balance, not physical motion into a location.", "label": false}
+{"id": 52, "sentence": "Accepting that the races have genetic differences that incline them to different behavior .", "reason": "The verb 'incline' here does not describe physical movement, but rather a tendency.", "label": false}
+{"id": 377, "sentence": "I will be the Lucio who camps certain spots just to blast people off ledges .", "reason": "The verb 'blast' causes people to move off the ledges.", "label": true}
+{"id": 71, "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .", "reason": "The verb 'rot' refers to decay, not literal movement of the brain through the eyeballs.", "label": false}
+{"id": 114, "sentence": "I started by priming it in black .", "reason": "The verb 'priming' describes a process of coating, not physical motion.", "label": false}
+{"id": 125, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...", "reason": "The verb 'wail' describes creating sound and does not describe physical movement.", "label": false}
+{"id": 140, "sentence": "Dope , I was nodding my head within the first 10 seconds .", "reason": "The verb 'nod' involves rotating or tilting and does not describe literal motion of the head to a new location.", "label": false}
+{"id": 379, "sentence": "Worst was getting tricked into hospitalizing myself into a mental hospital , and not being told it was literally the worst one in the area .", "reason": "The verb 'hospitalizing' involves figurative motion to a state, not causing literal physical motion.", "label": false}
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "The verb 'pitch' in this context is figurative and does not indicate caused motion.", "label": false}
+```

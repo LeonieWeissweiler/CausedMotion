@@ -1,0 +1,5 @@
+0.0003348
+0.0006696
+```jsonl
+{"id": 460, "sentence": "and he just sat down and chugged it within a minute or two and then left .", "reason": "This is a negative example because the use of 'within a minute or two' indicates a time frame rather than a physical location where the direct object 'it' could move; thus, no literal motion caused by the verb 'chug' is happening here.", "label": false}
+```

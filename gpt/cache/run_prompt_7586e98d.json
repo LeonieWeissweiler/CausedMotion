@@ -1,0 +1,5 @@
+0.00033315
+0.0006663
+```jsonl
+{"id": 118, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because the act of wailing is not causing any physical movement of 'it' to 'everyone' but rather expressing a sentiment; 'to everyone' indicates the audience rather than a destination.", "label": "false"}
+```

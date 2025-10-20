@@ -1,0 +1,5 @@
+0.00032264999999999996
+0.0006452999999999999
+```jsonl
+{"id": 359, "sentence": "We blast it into space .", "reason": "This is a positive example because the sentence describes causing 'it' to move into space, which meets the criteria of a caused-motion construction.", "label": true}
+```

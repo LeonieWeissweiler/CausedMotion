@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 108, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This is a positive example because the verb 'fragment' suggests that the object 'it' (the DNA) is being caused to move into smaller pieces, which is a literal motion.", "label": "true"}
+```

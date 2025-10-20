@@ -1,0 +1,4 @@
+0.000296325
+```jsonl
+{"id": 64, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because 'torment' here describes a state rather than a physical motion. The sentence does not indicate any movement of the direct object, which is 'I', but rather speaks of the experience of being tormented in a specific location, 'middle school'.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000331425
+```jsonl
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "This is a negative example because while the act of embroidering is mentioned, it does not involve the pillows moving to a location; rather, it is an action performed at a location without implying physical motion.", "label": "false"}
+```

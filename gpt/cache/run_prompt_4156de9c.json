@@ -1,0 +1,54 @@
+0.016995
+0.03399
+```jsonl
+{"id": 88, "reason": "The troops are physically moved into the country due to the act of marching.", "label": true}
+{"id": 96, "reason": "The subject physically moves himself into the bed, fulfilling the caused-motion construction.", "label": true}
+{"id": 439, "reason": "Water is physically moving from the tank into the flask due to the trickling action.", "label": true}
+{"id": 303, "reason": "The shock caused him to physically move onto the ground.", "label": true}
+{"id": 50, "reason": "The sentence describes inclining toward a behavior, which is metaphorical and not physical movement.", "label": false}
+{"id": 199, "reason": "Invigorating interest is metaphorical and does not involve any physical movement.", "label": false}
+{"id": 297, "reason": "Coding something into the game is metaphorical and does not involve actual physical movement.", "label": false}
+{"id": 131, "reason": "Nodding the head involves rotation, but no physical movement from one place to another.", "label": false}
+{"id": 120, "reason": "The phrase 'wail across the face' describes an action but does not involve literal movement of the direct object (you).", "label": false}
+{"id": 358, "reason": "Blasting music into someone's ear is metaphorical; music does not physically move.", "label": false}
+{"id": 180, "reason": "Crumbling 'it' to dust describes a state change, not physical motion.", "label": false}
+{"id": 370, "reason": "Overheating 'it' in the microwave describes a state instead of causing physical movement.", "label": false}
+{"id": 37, "reason": "Bewitching the audience in an era is metaphorical and does not cause motion.", "label": false}
+{"id": 160, "reason": "Although the hems are adjusted, there is no movement of the physical object to a location.", "label": false}
+{"id": 4, "reason": "Staring someone into the eye is metaphorical and does not involve physical movement.", "label": false}
+{"id": 93, "reason": "An army is physically moved to Rome during the march, making this a caused-motion instance.", "label": true}
+{"id": 304, "reason": "Shocking someone towards the end is metaphorical here and lacks literal movement.", "label": false}
+{"id": 188, "reason": "Dotting the countryside within a march is a metaphorical description rather than physical movement.", "label": false}
+{"id": 374, "reason": "Burping a person at night describes a state and does not involve a caused-motion construction.", "label": false}
+{"id": 453, "reason": "Legislating something out of existence is metaphorical and does not involve literal movement.", "label": false}
+{"id": 94, "reason": "The act of marching causes the people to physically move to boats, fulfilling the caused-motion construction.", "label": true}
+{"id": 468, "reason": "Vibrating itself out of place implies movement, making this a caused-motion construction.", "label": true}
+{"id": 292, "reason": "Hypothesizing an increase is entirely metaphorical and does not involve movement.", "label": false}
+{"id": 340, "reason": "Ordaining women to the priesthood is metaphorical and does not involve literal physical movement.", "label": false}
+{"id": 407, "reason": "The ball is moved into the hole by the action of chipping, making this a caused-motion construction.", "label": true}
+{"id": 408, "reason": "The tooth does not move; it is only being altered into tiny pieces, so this is not caused-motion.", "label": false}
+{"id": 187, "reason": "Dotting 'it' under the eyes refers to placement, not caused motion.", "label": false}
+{"id": 334, "reason": "Centering 'it' to the middle involves placement but no motion caused by the action.", "label": false}
+{"id": 213, "reason": "Abducting people near the border describes a condition and does not involve literal movement into the border.", "label": false}
+{"id": 127, "reason": "Nodding the head at someone involves rotation and not movement, so it does not fulfill caused-motion construction.", "label": false}
+{"id": 11, "reason": "This describes a metaphorical state of being pitched into depression rather than physical movement.", "label": false}
+{"id": 6, "reason": "The objects are physically moved into the trash due to the action of pitching.", "label": true}
+{"id": 442, "reason": "While the subject's ass is moving out of the trench, it is not being caused to move, as it is wandering on its own.", "label": false}
+{"id": 246, "reason": "Escalating something to extreme levels is metaphorical, not involving physical movement.", "label": false}
+{"id": 396, "reason": "Drooling hate at a conference is metaphorical and does not involve caused motion.", "label": false}
+{"id": 425, "reason": "Tethering something to the ground involves causing it to stay, not move, so this is not caused motion.", "label": false}
+{"id": 345, "reason": "Struggling through middle school describes a metaphorical process, not literal movement.", "label": false}
+{"id": 89, "reason": "The act of marching causes people to physically move into a war, fulfilling the caused-motion construction.", "label": true}
+{"id": 426, "reason": "The object (it) physically moves into her pocket due to the sliding action, fulfilling the caused-motion construction.", "label": true}
+{"id": 26, "reason": "Disappearing people at will describes a state or process, not caused movement.", "label": false}
+{"id": 77, "reason": "Glancing at oneself in a mirror does not involve movement of the person, only observation.", "label": false}
+{"id": 184, "reason": "Crumbling 'it' through fingers describes breaking into smaller parts, not caused motion.", "label": false}
+{"id": 262, "reason": "Mating an engine to a transmission describes connection, not causing physical movement of the engine.", "label": false}
+{"id": 207, "reason": "Abducting someone into the van involves causing physical motion into the van, fulfilling the caused-motion construction.", "label": true}
+{"id": 182, "reason": "Crumbling 'them' under the tap describes breaking into smaller parts, not caused motion.", "label": false}
+{"id": 95, "reason": "Marching the men towards the enemy causes physical movement, fulfilling the caused-motion construction.", "label": true}
+{"id": 100, "reason": "Prioritizing something over other things is metaphorical and does not involve physical motion.", "label": false}
+{"id": 419, "reason": "Squaring something inside brackets is a mathematical action, not physical motion.", "label": false}
+{"id": 394, "reason": "Drooling buckets in sleep is metaphorical and does not involve physical movement.", "label": false}
+{"id": 155, "reason": "Huddling everyone into the living room involves causing a group to physically move to the room, fulfilling the caused-motion construction.", "label": true}
+```

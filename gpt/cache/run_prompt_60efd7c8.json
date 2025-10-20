@@ -1,0 +1,4 @@
+0.00029595
+```jsonl
+{"id": 128, "sentence": "Mad , I picked up this high tech hunk of junk and wailed it across the room , putting a hole in my wall .", "reason": "This is a positive example because the action of wailed indicates that the subject caused the object (the high tech hunk of junk) to move across the room.", "label": "true"}
+```

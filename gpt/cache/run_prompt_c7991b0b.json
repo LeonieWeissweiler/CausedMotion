@@ -1,0 +1,54 @@
+0.02320285
+0.0464057
+```
+{"id": 2098, "label": "false", "reason": "The verb 'determined' here means formulating an opinion rather than causing a physical object to move along a spatial path."}
+{"id": 882, "label": "false", "reason": "The sentence uses 'malfunctioned' with 'way' in a non-literal sense; it does not depict an agent causing an object to move along a trajectory."}
+{"id": 1118, "label": "false", "reason": "Although it involves the verb 'left', here it refers to transferring or bequeathing property, not causing literal physical movement."}
+{"id": 1696, "label": "false", "reason": "The verb 'festoon' means to decorate, and the phrase 'to the point' expresses an extent rather than a literal motion of the object."}
+{"id": 2773, "label": "false", "reason": "The verb 'disenfranchise' applies to depriving voters of rights, not physically moving them along a spatial path."}
+{"id": 3181, "label": "false", "reason": "The use of 'subside' does not indicate causing literal physical motion; it implies a change in state rather than spatial displacement."}
+{"id": 1736, "label": "false", "reason": "Here 'plods his way' describes the subject's own movement rather than an agent causing its direct object to move along a specified direction."}
+{"id": 1814, "label": "false", "reason": "The verb 'ravaged' indicates damage or emotional turmoil, not a physical movement of the direct object from one place to another."}
+{"id": 1114, "label": "false", "reason": "Although 'wring me out' involves a physical term, it is used figuratively here and does not depict literal spatial movement."}
+{"id": 334, "label": "false", "reason": "The verb 'glaze' in this context describes applying a layer of colour, not causing the direct object to move in a spatial sense."}
+{"id": 203, "label": "false", "reason": "Woven influences is a metaphorical use implying incorporation of ideas, not a literal movement of an object."}
+{"id": 2589, "label": "false", "reason": "The verb 'bate' (likely a misspelling of 'bait') here is used metaphorically to provoke an argument rather than to cause physical motion."}
+{"id": 637, "label": "false", "reason": "To 'enrage you into action' is a metaphor for prompting behavior rather than physically moving the direct object."}
+{"id": 215, "label": "true", "reason": "The sentence describes 'flourishing his fingers across his keyboard', which is a literal physical movement of his fingers along a specified path."}
+{"id": 3318, "label": "false", "reason": "Here 'hollering insults' involves vocalizing words; the insult is not being physically moved along a spatial trajectory."}
+{"id": 3689, "label": "false", "reason": "The verb 'toy' in this context is used figuratively and does not denote causing a literal physical motion of the direct object."}
+{"id": 3753, "label": "false", "reason": "To 'liquefy' means to turn a substance into liquid, a process of transformation rather than causing spatial movement."}
+{"id": 1515, "label": "false", "reason": "The verb 'appall' involves causing shock or dismay, not the physical movement of the direct object."}
+{"id": 3609, "label": "false", "reason": "While 'quarter' can imply a physical action in some contexts, 'quartering them to death' here refers to a violent act rather than a spatial displacement along a trajectory."}
+{"id": 1396, "label": "false", "reason": "The verb 'poise' in 'poise myself near the bathroom door' is about positioning oneself, not causing a separate object to move along a spatial path."}
+{"id": 2464, "label": "false", "reason": "Hailing over comms means calling out, and does not involve causing a physical movement of the direct object."}
+{"id": 1719, "label": "false", "reason": "The verb 'weave' here is used in a figurative sense to mean 'create stories', not involving literal movement of the direct object."}
+{"id": 1540, "label": "false", "reason": "Although the sentence contains a spatial phrase, 'refurbished' refers to renovating the character, not causing it to move."}
+{"id": 3986, "label": "false", "reason": "The verb 'bond' is used metaphorically to indicate being bound in a state (slavery) rather than causing literal spatial movement."}
+{"id": 3798, "label": "true", "reason": "In 'lobbing them across the map', the agent is causing the direct object to be thrown, which is a literal physical motion along a specific direction."}
+{"id": 3524, "label": "false", "reason": "Localizing here means adapting content for a specific market, not moving the object physically."}
+{"id": 125, "label": "false", "reason": "Although 'situate' implies placing something in context, it is used metaphorically here, not as a literal movement along a spatial path."}
+{"id": 581, "label": "true", "reason": "The sentence describes workers physically moving (restocking) items into storage bays, which fits the caused-motion construction."}
+{"id": 2730, "label": "false", "reason": "The verb 'predetermine' implies deciding in advance, not causing the direct object to move."}
+{"id": 2930, "label": "false", "reason": "To 'compartmentalize' work is a metaphor for organizing ideas, not a literal movement along a spatial trajectory."}
+{"id": 2319, "label": "false", "reason": "The verb 'pale' is used metaphorically to indicate that one thing is less impressive than another, not involving literal movement."}
+{"id": 3831, "label": "true", "reason": "The verb 'expulse' clearly indicates the act of forcefully ejecting something, causing it to move to a specified location (France), which is a literal spatial action."}
+{"id": 3025, "label": "false", "reason": "The phrase 'brag his way into the White House' is an idiom and does not refer to a literal movement of the direct object."}
+{"id": 25, "label": "false", "reason": "The use of 'heed' relates to paying attention, not causing a physical movement."}
+{"id": 1437, "label": "false", "reason": "The verb 'worsen' here indicates a deterioration in condition, not a literal movement along a spatial trajectory."}
+{"id": 1391, "label": "false", "reason": "The use of 'poise' in this gaming context does not denote causing a physical motion of the direct object."}
+{"id": 2572, "label": "true", "reason": "The verb 'spring' in this context means to cause someone to be released or move out of confinement (Canadian dog jail), which is a literal movement."}
+{"id": 3446, "label": "false", "reason": "Although the sentence contains physical-sounding actions, 'meows her disapproval' involves a vocal expression rather than moving the direct object along a trajectory."}
+{"id": 738, "label": "false", "reason": "The verb 'curdle' describes a chemical process (curdling milk) rather than causing it to move spatially."}
+{"id": 2648, "label": "false", "reason": "While 'hogtie' typically means to physically restrain, here the phrase 'into bullshit contracts' is metaphorical and not about literal spatial movement."}
+{"id": 1095, "label": "true", "reason": "In the expression 'gun it in reverse', the agent causes the vehicle (or object) to accelerate in a specified direction, which is a literal physical displacement."}
+{"id": 107, "label": "false", "reason": "The verb 'terrify' pertains to causing fear and does not involve causing a direct object to move along a spatial path."}
+{"id": 2280, "label": "false", "reason": "Though the sentence contains vivid language, 'debilitate' means to weaken and does not describe a physical movement of the object."}
+{"id": 3611, "label": "false", "reason": "Here 'quartered' refers to an act of dismemberment rather than inducing literal spatial motion along a path."}
+{"id": 1757, "label": "false", "reason": "In this context, 'dismount' does not depict an agent causing a physical spatial movement of its direct object; it appears as a game mechanic or state change."}
+{"id": 926, "label": "false", "reason": "The verb 'blindfold' means to cover someone's eyes, which is an act of imposing a state rather than causing movement along a spatial trajectory."}
+{"id": 3419, "label": "false", "reason": "To 'glean information' involves extracting details, not physically moving the direct object in a spatial direction."}
+{"id": 2864, "label": "false", "reason": "The verb 'invert' in this context means to reverse an order or structure rather than causing a literal movement of the object."}
+{"id": 1505, "label": "false", "reason": "The verb 'disintegrate' describes breaking apart into pieces, which is a process of decomposition rather than causing movement along a trajectory."}
+{"id": 3103, "label": "false", "reason": "Although the term 'plane' can involve shaping wood, here it describes a process of smoothing rather than causing the direct object to move along a spatial path."}
+```

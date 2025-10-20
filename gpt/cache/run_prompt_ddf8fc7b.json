@@ -1,0 +1,4 @@
+0.000327
+```jsonl
+{"id": 121, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "This is a negative example because being 'to death' describes a state rather than a physical destination, indicating a change in state or condition rather than literal movement.", "label": "false"}
+```

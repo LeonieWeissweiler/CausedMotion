@@ -1,0 +1,5 @@
+0.00385605
+0.0077121
+```
+{"id": "332", "sentence": "Why do we still need to station troops in those countries ?", "reason": "Although 'station' involves placing troops in a location, it does not describe a literal physical movement intentionally caused by an agent in the sense of the caused-motion construction. The sentence focuses on the assignment of troops rather than causing them to move along a path.", "label": "false"}
+```

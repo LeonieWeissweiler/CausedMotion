@@ -1,0 +1,4 @@
+0.0003324
+```jsonl
+{"id": 221, "sentence": "I 'd secretly abduct humans through their bedroom windows and perform sexual acts on them when they are half conscious while showing them a picture of an owl .", "reason": "This is a positive example because 'abducting humans' implies causing them to move through their bedroom windows, fitting the definition of the caused-motion construction.", "label": "true"}
+```

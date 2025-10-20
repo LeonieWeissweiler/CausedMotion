@@ -1,0 +1,5 @@
+0.0003261
+0.0006522
+```jsonl
+{"id": 269, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because 'cater to needs' does not imply that 'it' is moving towards any physical location, but rather adapting or providing for a requirement.", "label": "false"}
+```

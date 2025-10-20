@@ -1,0 +1,5 @@
+0.0003225
+0.000645
+```jsonl
+{"id": 257, "sentence": "You poop yourself to death .", "reason": "This is a negative example because death is a state, not a physical location, so the subject isn't moving but rather changing state.", "label": "false"}
+```

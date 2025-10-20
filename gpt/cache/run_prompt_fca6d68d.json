@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 213, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a negative example because while the subject abducted her, the phrase 'from her home' indicates the origin of the abduction rather than a direction in which she's moved; the focus is on the starting point and not the motion towards a new location.", "label": "false"}
+```

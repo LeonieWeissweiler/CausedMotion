@@ -1,0 +1,5 @@
+0.0033115500000000003
+0.006623100000000001
+```
+{"id": "210", "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "The sentence uses 'standardized' to indicate making uniform, and 'across the board' is an idiom referring to overall application rather than a literal directional movement of the UI. There is no literal physical movement of the direct object.", "label": "false"}
+```

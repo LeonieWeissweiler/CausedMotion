@@ -1,0 +1,5 @@
+0.00535535
+0.0107107
+```json
+{"id": 361, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "Although the sentence contains a subject, verb, direct object, and prepositional phrase, the construction does not describe an agent-caused motion of the blood. 'Wept' in this context describes an exudation of blood that occurs at a location (Gethsemane) rather than moving the blood to a destination. Therefore, it does not meet the criteria for a literal caused-motion construction.", "label": "false"}
+```

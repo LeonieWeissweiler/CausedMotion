@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 59, "sentence": "Reacting the same way in the game as most would react in real life .", "reason": "This is a negative example because the sentence describes a reaction, which does not involve a literal movement of the direct object 'way' in the context or direction of the preposition 'in the game'.", "label": false}
+```

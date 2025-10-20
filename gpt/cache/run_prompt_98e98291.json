@@ -1,0 +1,4 @@
+0.00032872500000000003
+```jsonl
+{"id": 426, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This is a positive example because the action of squaring the ball causes it to move into the box, representing a literal motion.", "label": "true"}
+```

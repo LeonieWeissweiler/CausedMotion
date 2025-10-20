@@ -1,0 +1,4 @@
+0.00033217500000000004
+```jsonl
+{"id": 326, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a negative example because 'disband' does not refer to a physical movement into a location; rather, it indicates the cessation of an organized group, without implying motion of the direct object into the designated area.", "label": "false"}
+```

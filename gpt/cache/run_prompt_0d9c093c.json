@@ -1,0 +1,10 @@
+0.0031306
+0.0062612
+```json
+{
+  "id": 400,
+  "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again.",
+  "reason": "Although the sentence contains the structure with a subject, verb, direct object, and prepositional phrase, the use of 'spirals the team towards dysfunction' is metaphorical. 'Dysfunction' is not a literal physical location, so the sentence does not describe a literal caused-motion instance.",
+  "label": "false"
+}
+```

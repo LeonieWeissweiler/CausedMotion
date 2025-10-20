@@ -1,0 +1,5 @@
+0.004734950000000001
+0.009469900000000002
+```json
+{"id": 350, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "This sentence does not exhibit a caused-motion construction. Although 'weep' involves an exudation of blood, the prepositional phrase 'in Gethsemane' merely locates the event rather than specifying a destination toward which the blood is moved by the agent.", "label": "false"}
+```

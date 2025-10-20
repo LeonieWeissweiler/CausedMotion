@@ -1,0 +1,5 @@
+0.0003306
+0.0006612
+```jsonl
+{"id": 347, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because while oil is coming out, it is not a case of an agent causing an object to move to a location; it is more about the process of oil seeping or leaking rather than moving to a specified destination.", "label": "false"}
+```

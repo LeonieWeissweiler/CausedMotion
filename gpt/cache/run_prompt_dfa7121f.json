@@ -1,0 +1,4 @@
+0.00034635
+```jsonl
+{"id": 498, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a negative example because while the boys are nipping at each other's faces, the action of nipping does not cause the faces to move through the bars. The preposition 'through' indicates an action happening at the location but does not involve a literal movement of the faces into or through something.", "label": "false"}
+```

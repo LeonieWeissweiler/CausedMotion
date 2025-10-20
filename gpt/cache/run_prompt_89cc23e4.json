@@ -1,0 +1,5 @@
+0.00032895
+0.0006579
+```jsonl
+{"id": 197, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a positive example because the action of jettisoning implies causing 'it' to move away or be thrown out near the bad guys, fulfilling the caused-motion construction criteria.", "label": true}
+```

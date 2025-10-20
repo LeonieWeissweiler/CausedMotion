@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 302, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room .", "reason": "This is a negative example because while 'everyone' is shocked, there is no physical movement of the direct object into a specific location; instead, the action is occurring within a figurative context.", "label": false}
+```

@@ -1,0 +1,4 @@
+0.000329325
+```jsonl
+{"id": 36, "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This is a negative example because being 'into bed' refers to a state or condition and not a physical movement; the subject did not move into the bed.", "label": "false"}
+```

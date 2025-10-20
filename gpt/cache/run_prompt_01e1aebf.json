@@ -1,0 +1,5 @@
+0.0029865
+0.005973
+```json
+{"id": 60, "sentence": "Now you're politicizing it in much the same way.", "reason": "This sentence does not describe a literal movement of the direct object. Instead, 'politicizing' is a metaphorical transformation rather than an action causing physical movement in a specific spatial direction.", "label": "false"}
+```

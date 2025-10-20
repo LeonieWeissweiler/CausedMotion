@@ -1,0 +1,5 @@
+0.000334725
+0.00066945
+```jsonl
+{"id": 188, "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "This is a negative example because while the monoliths are described as 'dotting' the countryside, this does not represent a movement of the direct object 'countryside' within the specified time frame; instead, it implies a static presence without literal motion.", "label": "false"}
+```

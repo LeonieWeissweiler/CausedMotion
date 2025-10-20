@@ -1,0 +1,54 @@
+0.02059475
+0.0411895
+```
+{"id": "1798", "label": "false", "justification": "The verb 'condense' refers to a chemical process of turning vapor into liquid rather than causing water to move from one place to another."}
+{"id": "1182", "label": "false", "justification": "Handcrafting on a per‐game basis describes a method of making things, not moving an object along a directional path."}
+{"id": "3432", "label": "false", "justification": "Meshing a perspective onto the character is a metaphorical or compositional action rather than causing a literal motion of the direct object."}
+{"id": "3602", "label": "false", "justification": "The expression 'brimming it under a hoodie' does not indicate that the agent is causing the object to move in a specified direction."}
+{"id": "3786", "label": "false", "justification": "Encasing something with stone on all four sides describes surrounding an object rather than moving it from one location to another."}
+{"id": "679", "label": "false", "justification": "Spacing items at certain distances involves positioning rather than causing an object to travel in a directed manner."}
+{"id": "244", "label": "false", "justification": "Concentrating light from a wider area into a smaller area does not involve an agent causing a physical, directional movement of an object."}
+{"id": "3926", "label": "false", "justification": "Shining a laser pointer at airplanes does not cause the pointer (or its light) to move in the specified direction in the sense required by the construction."}
+{"id": "582", "label": "false", "justification": "Restocking shelves involves filling them but not causing the direct object to move from one location to another in a directional way."}
+{"id": "1088", "label": "false", "justification": "Foiling something over a base is an application process without any indication of causing physical movement of the object."}
+{"id": "3605", "label": "false", "justification": "Quartering soldiers refers to housing or dividing them, not moving them along a specified directional path."}
+{"id": "3074", "label": "false", "justification": "Invoicing someone over PayPal is a financial transaction and does not involve causing literal physical motion."}
+{"id": "3306", "label": "false", "justification": "Gentrifying neighborhoods or money 'expanding outward' is metaphorical and does not involve physically moving a direct object in a specified direction."}
+{"id": "2230", "label": "false", "justification": "Shackling someone on a tree is an act of restraint, not of causing the object to move along a directional path."}
+{"id": "470", "label": "false", "justification": "Clustering items in one area refers to grouping rather than causing an object to move from one place to a target location."}
+{"id": "3457", "label": "false", "justification": "Scrolling down the page is an action that changes the view, but it does not involve an agent causing a physical object to move in a literal spatial sense."}
+{"id": "810", "label": "false", "justification": "Wooing voters is a metaphorical action and does not entail causing a physical movement of an object."}
+{"id": "3951", "label": "false", "justification": "Conning someone through life is a figurative way of describing deceit, not a literal caused motion construction."}
+{"id": "2415", "label": "false", "justification": "Weding someone in a ceremony describes a marital event rather than causing an object to move directionally."}
+{"id": "2560", "label": "false", "justification": "The verb 'conflict' in this context is used metaphorically (conflicting a case out) rather than to cause an object to physically move in a direction."}
+{"id": "2894", "label": "false", "justification": "Befuddling people relates to confusing them and does not involve causing a physical, directional movement."}
+{"id": "956", "label": "true", "justification": "The construction 'bowl them over sideways and skittle them across the road' shows an agent (the courier van) causing the direct objects to be physically moved in a specified direction."}
+{"id": "3519", "label": "false", "justification": "Localizing something to one area means assigning a location or scope, not causing it to physically move from one place to another."}
+{"id": "291", "label": "false", "justification": "Reconvening trials is about restarting or holding meetings and does not cause a literal physical movement of an object."}
+{"id": "1859", "label": "false", "justification": "Pissing oneself is a bodily function and does not satisfy the requirement of an agent causing the movement of an object in a specific direction."}
+{"id": "1158", "label": "false", "justification": "Orphaning someone refers to leaving them without parents rather than causing a physical motion of the direct object."}
+{"id": "1180", "label": "false", "justification": "Handcrafting from scratch describes making something from the beginning, not moving an object directionally."}
+{"id": "948", "label": "false", "justification": "Fluffing something out does not describe an event where an agent causes an object to move in a particular direction."}
+{"id": "133", "label": "false", "justification": "Coping (copying) data between drives is a digital transfer and doesn’t involve causing a physical object to move in space."}
+{"id": "1192", "label": "false", "justification": "Lecturing people over the Internet is a communicative act and lacks an element of physically moving the direct object."}
+{"id": "1924", "label": "false", "justification": "Embellishing something, even if metaphorically called 'diving,' does not involve causing an object to physically move in a given direction."}
+{"id": "2432", "label": "true", "justification": "The phrase 'side it to the side' explicitly indicates that the agent intends to move the direct object to a specified location (to the side), fitting the caused-motion construction."}
+{"id": "2823", "label": "false", "justification": "Slacking the pressure off an armbar implies reducing tension rather than moving the object in a directional manner."}
+{"id": "2908", "label": "false", "justification": "Co-authoring a book is about jointly creating written work and does not involve causing any physical movement."}
+{"id": "1673", "label": "false", "justification": "Munching someone to death is an act of consumption and does not describe causing an object to move in a specified direction."}
+{"id": "10", "label": "false", "justification": "Tempering in water is a process of heat treatment and does not involve causing the direct object to move directionally."}
+{"id": "641", "label": "false", "justification": "Enraging people across the country is a metaphorical spread of emotion and not a literal caused-motion event."}
+{"id": "307", "label": "false", "justification": "Roasting someone to death is a metaphorical or hyperbolic expression of harm, not describing the physical movement of an object."}
+{"id": "2260", "label": "false", "justification": "Fixating on someone does not cause the direct object to move; it refers to a state of intense focus."}
+{"id": "711", "label": "false", "justification": "Pruning something refers to cutting parts off and does not involve causing the object to move in a directional sense."}
+{"id": "982", "label": "false", "justification": "Backfiring something on someone is a figurative expression and does not meet the criteria for causing a physical movement in a specified direction."}
+{"id": "643", "label": "false", "justification": "Contending something in court is about arguing or disputing and does not involve any literal governing of motion."}
+{"id": "332", "label": "true", "justification": "Circulating air over 'them' involves an agent causing the air (the direct object) to move in a specific direction, meeting the criteria for a caused-motion construction."}
+{"id": "2705", "label": "false", "justification": "Funneling in the context of a map is used metaphorically to describe guidance rather than the agent physically moving the object along a path."}
+{"id": "3532", "label": "false", "justification": "Decomposing trees is a process of decay, not an action where an agent causes an object to move in a literal spatial direction."}
+{"id": "3896", "label": "false", "justification": "Teething refers to the process of teeth emerging and does not imply that the agent is causing the object to move toward a destination."}
+{"id": "2562", "label": "false", "justification": "Stylizing something to one’s liking is about altering appearance, not about causing the object to move along a specified direction."}
+{"id": "851", "label": "false", "justification": "Emboldening racists is a rhetorical influence and does not involve a physical movement of the direct object."}
+{"id": "406", "label": "false", "justification": "The phrase 'jog them out of it' is used figuratively to suggest dislodging an idea, not to describe a literal physical movement of an object."}
+{"id": "2497", "label": "false", "justification": "Patent an invention into Mordor uses 'into' to denote categorization or allocation rather than describing a physical movement by an agent."}
+```

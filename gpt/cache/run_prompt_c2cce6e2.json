@@ -1,0 +1,58 @@
+0.028993800000000004
+0.05798760000000001
+```
+{"id": 123, "label": "false", "reason": "The verb 'wail' does not physically cause 'him' to move; the action is more expressive than a literal movement in space."}
+{"id": 29, "label": "false", "reason": "Using 'pretend' with 'interest' does not imply that the interest is being physically moved to a location."}
+{"id": 122, "label": "false", "reason": "Reposting in a thread is a figurative placement of content online, not a literal physical motion of an object."}
+{"id": 157, "label": "false", "reason": "Frowning one's eyebrows 'in concern' expresses a change in facial expression rather than causing the eyebrows to move along a spatial path."}
+{"id": 459, "label": "false", "reason": "Politicizing oneself out of a home is metaphorical and does not involve causing a literal, physical motion."}
+{"id": 330, "label": "true", "reason": "Progressing the ball 'up the pitch' describes an agent causing the ball to move in a specific spatial direction."}
+{"id": 9, "label": "false", "reason": "Pitching an idea is a figurative expression and does not involve the physical movement of the idea."}
+{"id": 250, "label": "false", "reason": "Timing oneself in the shower does not cause the direct object to physically move; it's about measurement rather than motion."}
+{"id": 165, "label": "true", "reason": "Huddling everyone 'into one giant room' indicates that the zombies (as agents) are causing people to move into a specified location."}
+{"id": 306, "label": "false", "reason": "Interweaving concepts into the plot is a metaphorical construction; the plot is abstract and the motion is not literal."}
+{"id": 0, "label": "false", "reason": "The verb 'depend' does not indicate any physical movement of the 'deal' onto the 'type' of building."}
+{"id": 271, "label": "false", "reason": "Mating an engine to a transmission refers to connecting parts rather than causing the engine to move from one location to another."}
+{"id": 276, "label": "false", "reason": "Hopping a fence in this context does not imply that the fence is being moved; it refers to trespassing rather than physically relocating the object 'fence'."}
+{"id": 82, "label": "false", "reason": "Although 'squat your bike up the hill' suggests a spatial component, 'squat' here is used in an unconventional way and does not clearly indicate that the bike is being physically moved by the agent."}
+{"id": 191, "label": "false", "reason": "Crumbling 'them' under the tap breaks the objects but does not cause them to move along the given spatial direction."
+
+}
+{"id": 404, "label": "false", "reason": "Drooling oneself 'to death' uses 'death' as a state rather than a physical destination, so no literal spatial motion is induced."}
+{"id": 475, "label": "false", "reason": "Causing something to 'rain themselves out of existence' is a figurative expression; 'existence' is a state, not a literal location into which objects are moved."}
+{"id": 401, "label": "false", "reason": "Drooling 'into dehydration' describes a transformation into a state, not the literal movement of the object into a physical place."}
+{"id": 348, "label": "false", "reason": "Centering yourself 'through meditation' is about achieving inner balance rather than physically moving your body to a different spatial location."}
+{"id": 152, "label": "false", "reason": "While 'peered his head under the cart' might suggest a slight adjustment, the verb 'peer' is primarily about looking and does not clearly indicate causing the head to move as a separate object in a directed manner."}
+{"id": 54, "label": "false", "reason": "Foraging food 'in Alabama' expresses finding or gathering, not causing the food to move from one spatial location to another."}
+{"id": 259, "label": "false", "reason": "Boxing people into categories is a metaphor for classification and does not involve the physical movement of the people into a new location."}
+{"id": 91, "label": "true", "reason": "Flushing 'it' into the sewers describes a literal physical action where the object is moved from one place into another via the force of flushing."}
+{"id": 256, "label": "false", "reason": "Authorising airstrikes on Libya is about granting permission for military action and does not describe a literal physical movement of the 'airstrike' object."}
+{"id": 362, "label": "false", "reason": "Although blood is weeping 'onto the floor', the process of bleeding from wounds is not portrayed as an agent causally moving an object along a spatial path in the intended construction."}
+{"id": 1, "label": "false", "reason": "Captioning 'this' in English refers to adding a textual label and does not describe a physical motion of the object."}
+{"id": 465, "label": "true", "reason": "Strolling a baby in a baby carriage involves the parents causing the baby to be moved (via the carriage) through space."}
+{"id": 80, "label": "false", "reason": "The use of 'squat' with the bar onto the hooks is a nonstandard or imagined usage; it does not clearly indicate the physical transference of the bar from one location to another."}
+{"id": 222, "label": "false", "reason": "Although abducting people involves their movement, the provided prepositional phrase 'near the border' merely indicates location of the act rather than a directed movement from one place to another in a caused-motion construction."}
+{"id": 446, "label": "false", "reason": "Trickling money 'into the economy' is metaphorical because the economy is an abstract concept and not a literal spatial destination."}
+{"id": 500, "label": "false", "reason": "Nipping 'her' near the neck describes a biting action at a location rather than causing her to physically move along a spatial path."}
+{"id": 457, "label": "true", "reason": "Foraging bagels 'out of the dumpster' describes an agent causing the bagels to be removed and moved from inside the dumpster to another location."}
+{"id": 328, "label": "true", "reason": "Progressing the ball 'down the field' is a clear example of an agent causing the ball to move in a specified direction."}
+{"id": 406, "label": "true", "reason": "Drooling blood 'down my chin' conveys that the blood is being moved along a spatial path as a result of the agent’s action."}
+{"id": 438, "label": "false", "reason": "Deadbolting the door 'from the inside' secures it but does not involve causing a physical motion of the door in the sense required by the construction."}
+{"id": 58, "label": "true", "reason": "Reacting one's face 'into the path of the ball' implies that the subject intentionally moved their face into a specific spatial location, satisfying the caused-motion criteria."}
+{"id": 5, "label": "false", "reason": "Pitching an idea to someone is a figurative expression and does not result in the physical movement of the idea."}
+{"id": 283, "label": "false", "reason": "Rusting 'onto the disc' is a chemical process causing adhesion rather than an agent intentionally causing the object to move from one place to another."}
+{"id": 128, "label": "true", "reason": "Wailing 'it across the room' is used here in a hyperbolic, transitive sense where the speaker causes the object to move through space."
+
+}
+{"id": 270, "label": "false", "reason": "Venturing an opinion 'on a matter' expresses sharing an opinion rather than causing the opinion to physically move."}
+{"id": 239, "label": "false", "reason": "Stalling 'you in mid air' implies an interruption or halt rather than moving the object to a new location; it does not satisfy the caused-motion criteria."}
+{"id": 345, "label": "true", "reason": "Centering 'it to the middle' implies repositioning the object so that it moves into a centered location, meeting the criteria for a caused-motion construction."}
+{"id": 195, "label": "false", "reason": "Dotting everything 'in sight' is a figurative placement, not one where an agent causes the direct object to physically move along a spatial path."}
+{"id": 197, "label": "false", "reason": "Monoliths that 'dot the countryside' are statically located; the verb 'dot' here does not imply that the countryside is being moved into by the monoliths."}
+{"id": 32, "label": "false", "reason": "Budge in this context is used figuratively ('budge me on that') to mean change one's stance, not to physically move an object."}
+{"id": 305, "label": "false", "reason": "Mutating humans 'into monstrous creatures' is a transformation process rather than a spatial movement of the object from one location to another."}
+{"id": 458, "label": "false", "reason": "Reacting CO2 'out of the air' describes a chemical reaction rather than a literal, physical movement of CO2."}
+{"id": 460, "label": "false", "reason": "Rotting your mouth 'out of your head' is a figurative, hyperbolic expression referring to decay, not a literal movement of the mouth."}
+{"id": 431, "label": "false", "reason": "Snoozing 'it in my sleep' does not involve causing the object to move from one spatial location to another."}
+{"id": 78, "label": "false", "reason": "In 'do not squat the bar off the ground', the bar is not being deliberately moved; instead, the action would normally involve the person moving, not the bar."}
+```

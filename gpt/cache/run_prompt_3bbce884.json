@@ -1,0 +1,4 @@
+0.0003324
+```jsonl
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge .", "reason": "This is a negative example because while 'jettisoning' implies movement, the context here is hypothetical and based on a malfunctioning weapon rather than an actual action causing a literal movement towards a physical location.", "label": "false"}
+```

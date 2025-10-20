@@ -1,0 +1,4 @@
+0.0003234
+```jsonl
+{"id": 333, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because generalizing something does not involve the direct object moving to a physical location, it refers to a conceptual or abstract categorization.", "label": "false"}
+```

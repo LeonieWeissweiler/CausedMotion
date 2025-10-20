@@ -1,0 +1,5 @@
+0.006029649999999999
+0.012059299999999998
+```
+{"id": "315", "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities.", "reason": "The verb 'disband' here means to dissolve or break up the group rather than to physically move the peasants into the low populated cities. The construction does not involve an agent causing the object to traverse a literal physical path; rather, it signifies an organizational change. Thus, it does not meet the criteria for a literal caused-motion construction.", "label": "false"}
+```

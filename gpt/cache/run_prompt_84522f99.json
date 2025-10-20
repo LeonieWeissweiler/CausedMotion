@@ -1,0 +1,5 @@
+0.0003429
+0.0006858
+```jsonl
+{"id": 56, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because although the sentence suggests a movement towards the ball, the act of 'reacting' in this context is not about physically moving the face; instead, it implies a change in position or response to the ball, which does not constitute a literal caused motion. The face itself is not being moved by the subject as an agent; it's part of a reflex response.", "label": false}
+```

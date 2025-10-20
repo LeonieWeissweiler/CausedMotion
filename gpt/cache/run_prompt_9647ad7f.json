@@ -1,0 +1,5 @@
+0.00032497499999999997
+0.0006499499999999999
+```jsonl
+{"id": 361, "sentence": "  he blasted his horn at me !", "reason": "This is a negative example because the horn does not physically move; it is the act of blasting the horn that occurs without causing any movement towards the subject 'I'.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.00039914999999999997
+```jsonl
+{"id": 333, "sentence": "You generalized it to everyone .", "reason": "This is a negative example because 'generalizing' does not involve a physical motion of 'it' towards 'everyone', it is a conceptual action rather than a movement.", "label": "false"}
+{"id": 96, "sentence": "He marched me to the principals office and left .", "reason": "This is a positive example because 'marching' clearly indicates that 'he' is causing 'me' to move to the 'principals office', which is a literal motion.", "label": "true"}
+{"id": 147, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because 'stomping teams' refers to defeating them in games, which is metaphorical and does not indicate a physical motion of teams within a location.", "label": "false"}
+{"id": 217, "sentence": "The DPR wants to kidnap children and abduct them to another country .", "reason": "This is a positive example as 'abducting' children clearly indicates that the action involves causing the children to move to a different location, in this case, 'another country'.", "label": "true"}
+{"id": 230, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a negative example because while 'raining bullets' implies a direction, it does not involve the physical motion of bullets moving towards the enemy in a literal sense; it is more of a descriptive action rather than a caused motion.", "label": "false"}
+```

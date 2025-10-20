@@ -1,0 +1,4 @@
+0.000333075
+```jsonl
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'from that angle' refers to a perspective rather than a direction in which the object 'it' is moving. There is no literal motion of the object occurring towards a physical location.", "label": "false"}
+```

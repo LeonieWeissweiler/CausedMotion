@@ -1,0 +1,5 @@
+0.004140400000000001
+0.008280800000000001
+```json
+{"id": 189, "sentence": "I just dot it across my face and rub it in .", "reason": "This is a positive instance because the agent causes 'it' (likely a substance such as makeup) to move across their face, fulfilling the caused-motion construction where the direct object is physically relocated in the direction specified by the prepositional phrase.", "label": "true"}
+```

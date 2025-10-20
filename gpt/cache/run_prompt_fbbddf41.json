@@ -1,0 +1,5 @@
+0.00341275
+0.0068255
+```
+{"id": 102, "sentence": "I assume they just crane it into place.", "reason": "This is a positive example because 'crane' here is used to indicate that the agent is causing the object 'it' to move into the specified location 'place'. The construction aligns with a literal caused-motion action.", "label": "true"}
+```

@@ -1,0 +1,13 @@
+0.000311775
+```jsonl
+{"id": 408, "sentence": "They did market it to people .", "reason": "This is a negative example because marketing is an action involving promoting something rather than causing the direct object to move to a location.", "label": "false"}
+{"id": 164, "sentence": "After they huddled everyone into the living room and had us lay face down on the carpet they took everyone 's ID 's and threatened their families .", "reason": "This is a positive example because huddling everyone involves moving them into a specified location (the living room).", "label": "true"}
+{"id": 317, "sentence": "Zionists even partnered with National Socialist Germany to emigrate Jews to Palestine .", "reason": "This is a positive example because emigration implies that Jews are being moved to a new location (Palestine).", "label": "true"}
+{"id": 375, "sentence": "You have a massive heatsink that gets cooled with fans blasting air through it .", "reason": "This is a negative example because blasting air does not imply that air is being moved to a specific location but rather describes a cooling mechanism.", "label": "false"}
+{"id": 177, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because the phrase 'under 3 seconds' refers to a timeframe, not a location to which the beer is being moved.", "label": "false"}
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "This is a negative example because embroidering pillows does not involve moving the pillows to a destination; it describes an action done to them at a place.", "label": "false"}
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because stomping does not involve moving the direct object (us) to a specific location; it refers to an action performed in a general context.", "label": "false"}
+{"id": 266, "sentence": "You poop yourself to death .", "reason": "This is a negative example because 'to death' describes a state or outcome rather than a movement to a physical location.", "label": "false"}
+{"id": 326, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a positive example because to 'disband them in low populated cities' implies moving the peasants to a new location.", "label": "true"}
+{"id": 468, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because nodding is an action that does not imply movement to a physical location, but rather a gesture of respect.", "label": "false"}
+```

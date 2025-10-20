@@ -1,0 +1,5 @@
+0.00033795
+0.0006759
+```jsonl
+{"id": 70, "sentence": "But now you 're the healthy one , you 're the one getting in shape , you 're the one who will squat them into oblivion during the squatocalypse .", "reason": "This is a positive example because the act of squatting is implied to cause the movement of 'them' (the subject) into a hypothetical state of oblivion, indicating a literal motion towards a destination.", "label": "true"}
+```

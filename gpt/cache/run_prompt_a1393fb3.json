@@ -1,0 +1,4 @@
+0.00032602499999999997
+```jsonl
+{"id": 369, "sentence": "And they blast music in your ear the entire time .", "reason": "This is a negative example because the music is not moving into the ear; it describes the presence of music in the ear rather than a physical movement towards it.", "label": "false"}
+```

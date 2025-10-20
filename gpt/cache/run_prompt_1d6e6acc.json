@@ -1,0 +1,5 @@
+0.00359755
+0.0071951
+```json
+{"id": 194, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "Although 'jettison' often implies physically throwing something away, in this sentence 'from my life' is used metaphorically rather than indicating a literal spatial destination. Hence, the sentence does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

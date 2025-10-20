@@ -1,0 +1,5 @@
+0.000334875
+0.00066975
+```jsonl
+{"id": 259, "sentence": "I would poop my pants over this ..", "reason": "This is a negative example because while the act of pooping suggests a change in state (soiling the pants), it does not involve the pants moving to a location specified by 'over this'. The action does not represent a literal movement of the direct object, thus it fails to meet the criteria for the caused-motion construction.", "label": "false"}
+```

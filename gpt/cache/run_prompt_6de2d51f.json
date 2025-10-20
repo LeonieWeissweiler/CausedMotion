@@ -1,0 +1,5 @@
+0.00033210000000000005
+0.0006642000000000001
+```jsonl
+{"id": 287, "sentence": "Just try and recollect memories from your past .", "reason": "This is a negative example because recollecting is about recalling or bringing back memories, which does not involve the physical moving of the direct object (memories) from one location to another. The preposition 'from' indicates a source but does not denote motion in space.", "label": "false"}
+```

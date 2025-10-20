@@ -1,0 +1,4 @@
+0.000289575
+```jsonl
+{"id": 97, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "This is a positive example because the action of marching troops indicates that the troops are being moved into the country, which fulfills the criteria for the caused-motion construction.", "label": "true"}
+```

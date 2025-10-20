@@ -1,0 +1,4 @@
+0.00033045
+```jsonl
+{"id": 164, "sentence": "After they huddled everyone into the living room and had us lay face down on the carpet they took everyone 's ID 's and threatened their families .", "reason": "This is a positive example because the act of huddling is causing everyone to move into the living room.", "label": "true"}
+```

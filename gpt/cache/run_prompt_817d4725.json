@@ -1,0 +1,4 @@
+0.00029145
+```jsonl
+{"id": 354, "sentence": "It will struggle itself to death .", "reason": "This is a negative example because 'to death' describes a state rather than a physical location. The subject is not causing 'itself' to move to a physical destination, but rather suggesting a state of being.", "label": "false"}
+```

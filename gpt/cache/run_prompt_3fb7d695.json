@@ -1,0 +1,55 @@
+0.01908555
+0.0381711
+```
+{"id": 856, "label": "false", "reason": "The verb 'embolden' does not cause literal physical motion of its direct object; it is used metaphorically."}
+{"id": 1260, "label": "false", "reason": "The verb 'scent' here refers to detecting a smell rather than causing the cake to move in a literal direction."}
+{"id": 2130, "label": "false", "reason": "Depositing money by 'banking it in an account' is a figurative placement, not a physical move caused by an agent."}
+{"id": 2374, "label": "false", "reason": "The verb 'connive' refers to scheming rather than causing any literal physical motion of the direct object."}
+{"id": 103, "label": "false", "reason": "The verb 'terrify' affects emotion and does not cause literal movement of the object."}
+{"id": 198, "label": "false", "reason": "Even though 'domesticate' is used forcefully, it does not make the direct object physically move in a specified direction."}
+{"id": 288, "label": "false", "reason": "The use of 'hunker' here does not denote causing a physical movement; it describes taking cover rather than moving an object."}
+{"id": 507, "label": "false", "reason": "The verb 'campaign' in this context is used metaphorically and does not cause Water to move under the Bridge."}
+{"id": 2752, "label": "false", "reason": "The verb 'misname' is about mislabeling rather than causing the server to physically move into something else."}
+{"id": 547, "label": "false", "reason": "Barbequing steaks under cover is a method of cooking, not causing the steaks to move physically."}
+{"id": 250, "label": "false", "reason": "Although the sentence instructs to 'tower your arms over your head', 'tower' here describes attaining a position rather than actively causing the arms to move along a trajectory."}
+{"id": 955, "label": "true", "reason": "The phrase 'skittle her down the aisle' indicates that the agent nearly caused her to move (fall) down the aisle, fulfilling the caused-motion construction."}
+{"id": 2925, "label": "false", "reason": "The verb 'program' pertains to setting up software through a port, not causing a physical motion of the object."}
+{"id": 2071, "label": "false", "reason": "The verb 'affiliate' is about joining or associating, not causing literal movement of the object."}
+{"id": 217, "label": "false", "reason": "While there is a physical action of yanking the sword, the classification focuses on the provided verb 'flourish', which in this context does not cause a literal, directed movement."}
+{"id": 1800, "label": "false", "reason": "To 'condense water out of thin air' is a process of transformation rather than moving water along a specified path."}
+{"id": 1054, "label": "false", "reason": "The verb 'fume' here does not denote physically moving something into the speaker; it refers to emitting fumes."}
+{"id": 2974, "label": "true", "reason": "In the phrase 'skied one to me', the action implies that the ball (one) was caused to move toward the speaker."}
+{"id": 2273, "label": "false", "reason": "The verb 'debilitate' affects a state (weakening) rather than causing literal physical motion in the object."}
+{"id": 2931, "label": "false", "reason": "Compartmentalizing is a mental or organizational process and does not involve physically moving the object in space."}
+{"id": 3984, "label": "false", "reason": "The verb 'bond' here describes forming a connection, not causing the direct object to move physically toward someone."}
+{"id": 707, "label": "false", "reason": "To 'prune people from a friends list' is a digital removal process, not a literal, physical movement of people."}
+{"id": 1503, "label": "false", "reason": "The verb 'disintegrate' breaks matter down rather than causing it to move along a trajectory."}
+{"id": 3992, "label": "false", "reason": "Bonding people is a metaphorical connection and does not involve literal physical motion."
+}
+{"id": 2013, "label": "false", "reason": "The verb 'oblige' implies a duty or willingness to help, not causing the object to physically move."}
+{"id": 640, "label": "false", "reason": "Enraging someone involves affecting emotions, not causing any physical movement as required by a caused-motion construction."}
+{"id": 2012, "label": "false", "reason": "Obliging does not involve the agent moving the object; it is about enforcing a rule or duty."}
+{"id": 1242, "label": "false", "reason": "To 'revere' someone is to admire them, which is not a physical motion of the direct object."}
+{"id": 2634, "label": "false", "reason": "The verb 'defile' here is used in a metaphorical or abusive sense, not to cause literal physical motion from a distance."}
+{"id": 3130, "label": "false", "reason": "Misstating a case does not entail causing the 'case' to move toward a direction; it's an error in presentation."}
+{"id": 1995, "label": "false", "reason": "Although water is moving, 'transpire' is a natural process and not an agent causing controlled, directed movement in a motivated construction."}
+{"id": 991, "label": "false", "reason": "The verb 'sympathise' relates to sharing feelings and does not indicate causing any physical movement."}
+{"id": 3347, "label": "false", "reason": "Plummeting you into debt is a metaphor for rapid decline and does not involve literal physical movement."}
+{"id": 3042, "label": "false", "reason": "Exhausting someone is about depleting energy, not causing the physical movement of the direct object."}
+{"id": 3161, "label": "false", "reason": "Apprising someone is about informing them and does not involve causing any literal motion."}
+{"id": 4015, "label": "false", "reason": "The verb 'nag' here means to bother mentally; it does not cause the object to physically move."}
+{"id": 1410, "label": "false", "reason": "Intermarrying whites out of existence is a figurative phrase concerning social change, not literal physical motion."}
+{"id": 149, "label": "false", "reason": "Acquiescing to a request out of respect describes yielding or compliance, not causing a physical movement of the request."}
+{"id": 928, "label": "false", "reason": "Although 'blindfold' is an action performed on another, it involves covering eyes rather than moving the object in a direction."}
+{"id": 609, "label": "false", "reason": "The verb 'plat' in this context does not imply moving the game; the usage is unclear and does not meet the literal movement criteria."}
+{"id": 1850, "label": "true", "reason": "The phrase 'wrestle it off him' indicates that the agent is actively causing the object to move away from him."}
+{"id": 3198, "label": "false", "reason": "Rewording involves altering language and does not cause the object to physically move in space."}
+{"id": 501, "label": "false", "reason": "Campaigning oneself to death is a hyperbolic and metaphorical use of 'campaign' rather than indicating literal motion."}
+{"id": 989, "label": "false", "reason": "The verb 'backfire' relates to an engine sound and does not denote causing the direct object to move along the specified prepositional phrase."}
+{"id": 2454, "label": "false", "reason": "Prefacing something under an 'air' is metaphorical and does not result in literal movement of the object."}
+{"id": 1314, "label": "false", "reason": "To 'buck authority' means to resist or oppose, not to cause a physical movement of the direct object."}
+{"id": 593, "label": "false", "reason": "Reciprocating in this context means returning an action or gesture, not causing the object to move into a different location."}
+{"id": 3970, "label": "false", "reason": "Skilling oneself out of possession is an idiomatic expression and does not involve causing literal movement."}
+{"id": 3395, "label": "false", "reason": "Officiating a sport is about managing a game; it does not involve causing the sport to move physically."}
+{"id": 1019, "label": "false", "reason": "Dissenting regarding a presentation is an act of disagreement, not a literal action causing the direct object to move."}
+```

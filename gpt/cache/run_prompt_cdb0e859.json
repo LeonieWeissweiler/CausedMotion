@@ -1,0 +1,5 @@
+0.0033357500000000006
+0.006671500000000001
+```
+{"id": 201, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "This sentence is not describing the physical movement of an object. The verb 'standardize' in this context refers to making something uniform and is idiomatically 'across the board', meaning affecting all parts, not causing the UI to move, hence it is not a caused-motion construction.", "label": "false"}
+```

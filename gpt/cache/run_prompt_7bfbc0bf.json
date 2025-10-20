@@ -1,0 +1,5 @@
+0.004270200000000001
+0.008540400000000002
+```
+{"id": 262, "sentence": "They will box it inside another box usually.", "reason": "This sentence is a positive example because the verb 'box' is used to indicate that the agent is causing the object 'it' to be enclosed inside another box, which involves moving it to a different location, fulfilling the requirements of a caused-motion construction.", "label": "true"}
+```

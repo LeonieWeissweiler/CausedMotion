@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because 'budged' describes a lack of movement, and 'in 30 years' refers to a time period rather than a physical location where the inch could move.", "label": "false"}
+```

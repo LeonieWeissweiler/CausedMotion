@@ -1,0 +1,4 @@
+0.00034604999999999993
+```jsonl
+{"id": 167, "sentence": "I was planning whether to confront them , or just escape when I realized I had huddled myself into a ball , was breathing shallow and had my eyes closed , getting very agitated and upset .", "reason": "This is a negative example because while 'huddling' suggests a physical movement, in this context it describes a state of being tight or compacted into a ball rather than causing oneself to move to that position. As such, it does not involve an agent causing an object to move to a specific location.", "label": "false"}
+```

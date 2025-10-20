@@ -1,0 +1,5 @@
+0.000327975
+0.00065595
+```jsonl
+{"id": 251, "sentence": "Then I box them in cardboard boxes .", "reason": "This is a negative example because the objects are being put into boxes, but the sentence does not imply that they are moving. 'In' refers to the state of being inside the boxes, not a direction of movement.", "label": "false"}
+```

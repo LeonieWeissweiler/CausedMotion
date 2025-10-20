@@ -1,0 +1,4 @@
+0.00029175
+```jsonl
+{"id": 82, "sentence": "Obviously , the solution is to squat your bike up the hill", "reason": "This is a negative example because 'squatting' does not imply the bike is being moved; rather, it suggests a position relative to a hill without indicating any actual motion towards it.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033652499999999995
+0.0006730499999999999
+```jsonl
+{"id": 97, "sentence": "My advice is just to find somewhere you can go and feel comfortable and you may stumble yourself into interaction with many different strangers .", "reason": "This is a negative example because while 'stumble' implies a motion, 'interaction' is a situation and not a physical location to which the subject 'yourself' is moving. Therefore, this does not qualify as a caused-motion construction.", "label": "false"}
+```

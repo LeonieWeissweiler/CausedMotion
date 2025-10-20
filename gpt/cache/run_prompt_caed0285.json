@@ -1,0 +1,4 @@
+0.000294375
+```jsonl
+{"id": 395, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because while the robot is dribbling the ball, the phrase 'at stupid speed' does not describe a physical location where the ball is moving, thus it's not a caused-motion construction.", "label": "false"}
+```

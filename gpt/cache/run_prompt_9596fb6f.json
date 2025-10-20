@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 100, "sentence": "And yet nobody is rioting or marching the streets in protest .", "reason": "This is a negative example because while 'marching the streets' implies a movement, it is not causing the streets to move; the streets are a location and are not being moved to a different place.", "label": "false"}
+```

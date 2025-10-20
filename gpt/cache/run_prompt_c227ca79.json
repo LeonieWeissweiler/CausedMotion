@@ -1,0 +1,4 @@
+0.000294
+```jsonl
+{"id": 104, "sentence": "In WWI , the French for example , had brightly colored uniforms and organized men in tight squares and marched them towards the enemy .", "reason": "This is a positive example because the act of marching caused the men to move towards the enemy, which is a literal motion in a specific direction.", "label": true}
+```

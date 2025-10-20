@@ -1,0 +1,5 @@
+0.00033104999999999994
+0.0006620999999999999
+```jsonl
+{"id": 431, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a positive example because the verb 'wire' indicates that the object 'it' is being moved through the holes, thus causing a literal motion in the direction specified.", "label": "true"}
+```

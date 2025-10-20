@@ -1,0 +1,4 @@
+0.0003246
+```jsonl
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' implies a change of state rather than a physical movement, and 'at will' does not indicate a physical direction of movement.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 425, "sentence": "Some have , most are just cataloging it in their minds .", "reason": "This is a negative example because cataloging it in their minds does not involve physical movement; it describes a cognitive process rather than an action that causes the direct object to move to or from a specific physical location.", "label": "false"}
+```

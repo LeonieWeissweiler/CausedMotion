@@ -1,0 +1,8 @@
+0.00040342499999999995
+```jsonl
+{"id": 263, "sentence": "Because JDS would try to box him to death .", "reason": "This is a negative example because 'to death' is not a physical destination, but a state or condition. There is no actual movement involved here.", "label": "false"}
+{"id": 196, "sentence": "I dot it under my eyes and on my cheekbones / browbone to add some light without shimmer .", "reason": "This is a negative example because 'under my eyes' and 'on my cheekbones' are locations, but they do not imply movement of the direct object 'it'. The action describes a placement, not a caused motion.", "label": "false"}
+{"id": 393, "sentence": "He dribbles piss on the bathroom floor .", "reason": "This is a negative example because while something is being dribbled, the location 'on the bathroom floor' does not indicate any movement of the direct object 'piss' to that location; it implies it is already ending up there without a directional movement.", "label": "false"}
+{"id": 336, "sentence": "Maybe I exaggerate it in my head .", "reason": "This is a negative example because 'in my head' does not indicate a physical location or movement. Exaggerating here does not involve a caused motion, it refers to a conceptual or mental state.", "label": "false"}
+{"id": 240, "sentence": "American also does this annoying thing where they train their pilots to hold the flare a bit too long and stall the plane onto the ground .", "reason": "This is a positive example because 'onto the ground' indicates that the action of stalling causes the plane to move downwards to the ground, which is a definite physical motion.", "label": "true"}
+```

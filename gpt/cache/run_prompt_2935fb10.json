@@ -1,0 +1,4 @@
+0.00030704999999999996
+```jsonl
+{"id": 147, "sentence": "and they still have been stomping teams within 15 minutes each game , and 2 - 0'd coL to get here .", "reason": "This is a negative example because while 'stomping' suggests a physical action, 'within 15 minutes' indicates a time frame rather than a physical direction or location where the teams are moved. Stomping teams refers to defeating them, but it does not involve the literal motion of the teams, thus it is not a caused-motion construction.", "label": false}
+```

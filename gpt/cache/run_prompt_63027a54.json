@@ -1,0 +1,5 @@
+0.000325275
+0.00065055
+```jsonl
+{"id": 251, "sentence": "Then I box them in cardboard boxes .", "reason": "This is a negative example because the objects are being put into boxes, but they are not moving to a new location; rather, they are changing state to being contained within boxes.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.000324675
+0.00064935
+```jsonl
+{"id": 266, "sentence": "I hopped my bike across some rocks to cross a stream .", "reason": "This is a positive example because the act of hopping implies that the bike is being caused to move across the rocks towards the stream.", "label": "true"}
+```

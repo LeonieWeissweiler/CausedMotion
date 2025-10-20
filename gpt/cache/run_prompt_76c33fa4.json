@@ -1,0 +1,5 @@
+0.0064674500000000005
+0.012934900000000001
+```
+{"id": 314, "sentence": "You do know that in MGS1 the Codec is described as just vibrating small bones inside your ear , right ... ?", "reason": "The sentence describes the Codec causing the small bones to vibrate, but it does not indicate that the bones are moving from one location to another in a directed manner. The prepositional phrase 'inside your ear' specifies where the bones are located rather than indicating a directional movement. Thus, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

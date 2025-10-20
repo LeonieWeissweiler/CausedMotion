@@ -1,0 +1,5 @@
+0.00032422500000000003
+0.0006484500000000001
+```jsonl
+{"id": 296, "sentence": "Sounds like he just replicated it from scratch .", "reason": "This is a negative example because 'from scratch' refers to the starting point of the process, not a physical location where 'it' is moving.", "label": "false"}
+```

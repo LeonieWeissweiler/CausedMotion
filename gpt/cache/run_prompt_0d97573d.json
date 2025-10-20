@@ -1,0 +1,4 @@
+0.000326325
+```jsonl
+{"id": 149, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a positive example because the act of stomping with the cleat is causing the cleat to move onto someone's face.", "label": true}
+```

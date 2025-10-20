@@ -1,0 +1,13 @@
+0.0004946999999999999
+```jsonl
+{"id": 442, "sentence": "I wire it through the holes , and make sure most of the wire is on the outside of the mesh .", "reason": "This is a positive example because wiring it through the holes indicates that the wire is being moved through a physical space.", "label": "true"}
+{"id": 311, "sentence": "You polarize people into one camp or the other .", "reason": "This is a positive example because polarizing people involves moving them to a specific camp or group, indicating a literal movement into a category.", "label": "true"}
+{"id": 36, "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This is a positive example as being bewitched into bed suggests a literal movement or action causing the subject to end up in bed.", "label": "true"}
+{"id": 331, "sentence": "If lack of meditation prevents progress , then meditation must be the only thing progressing you on the path .", "reason": "This is a negative example because 'progressing you on the path' describes a metaphorical advancement rather than a physical movement.", "label": "false"}
+{"id": 349, "sentence": "While I do n't pass to specific players I absolutely attempt to center the ball towards the net and away from the corners .", "reason": "This is a positive example because centering the ball towards the net indicates a physical motion of the ball being directed towards a location.", "label": "true"}
+{"id": 472, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because 'gossip you out of town' does not indicate any physical movement, it uses 'gossip' metaphorically.", "label": "false"}
+{"id": 136, "sentence": "I would nod my head at you", "reason": "This is a negative example as nodding the head does not involve any physical movement towards a specified location; it's an action without displacement.", "label": "false"}
+{"id": 343, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'divorcing from reality' is metaphorical and not a literal movement to a separate location.", "label": "false"}
+{"id": 107, "sentence": "By some great mercy I was able to hobble myself to the bathroom .", "reason": "This is a positive example because hobbling myself to the bathroom indicates a physical movement towards the bathroom.", "label": "true"}
+{"id": 181, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example as 'externalize costs' does not represent a physical motion involving the direct object moving to a location.", "label": "false"}
+```

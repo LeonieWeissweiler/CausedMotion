@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 194, "sentence": "And then I dot foundation on my face and blend it out .", "reason": "This is a negative example because the foundation is not physically moving in the direction of the face; rather, it is being applied to the face and does not indicate literal movement to or on the face.", "label": "false"}
+```

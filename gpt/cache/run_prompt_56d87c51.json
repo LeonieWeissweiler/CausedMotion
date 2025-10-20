@@ -1,0 +1,4 @@
+0.00033404999999999996
+```jsonl
+{"id": 284, "sentence": "Lysol bowl cleaner will rust it within 30 minutes .", "reason": "This is a negative example because 'rust' refers to a chemical change or deterioration of the object, not a physical movement to a different location. The prepositional phrase 'within 30 minutes' describes a time frame rather than a spatial direction, thus indicating that no caused motion is happening.", "label": false}
+```

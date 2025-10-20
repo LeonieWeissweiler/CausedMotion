@@ -1,0 +1,5 @@
+0.00032197499999999995
+0.0006439499999999999
+```jsonl
+{"id": 228, "sentence": "they reverted it to the original state", "reason": "This is a negative example because reverting to the original state implies a change of condition rather than a physical movement to a location.", "label": "false"}
+```

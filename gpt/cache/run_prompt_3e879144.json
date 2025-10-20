@@ -1,0 +1,4 @@
+0.00029160000000000004
+```jsonl
+{"id": 249, "sentence": "Two face does n't discriminate good from evil .", "reason": "This is a negative example because 'discriminate good from evil' refers to making a distinction or judgment between two concepts, which does not involve any physical movement of a direct object in a literal sense.", "label": "false"}
+```

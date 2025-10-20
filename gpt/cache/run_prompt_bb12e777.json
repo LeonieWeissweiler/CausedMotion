@@ -1,0 +1,54 @@
+0.01764
+0.03528
+```jsonl
+{"id": 56, "label": false, "reason": "The foraging action does not cause the object to move off the ground; it indicates the act of gathering something that is already there."}
+{"id": 24, "label": true, "reason": "The sentence specifies that people are disappearing into camps, implying a caused motion into the location."}
+{"id": 46, "label": true, "reason": "The bubbling action causes the gas to physically move into the acid."}
+{"id": 252, "label": false, "reason": "Contaminating is a state change, not a physical motion of the object in sight."}
+{"id": 260, "label": false, "reason": "The action of boxing does not involve moving the direct object in a literal direction but rather enclosing it within a box."}
+{"id": 70, "label": false, "reason": "The hole is formed through the bottom as a result of rotting, but no motion is indicated in the sentence."}
+{"id": 462, "label": false, "reason": "Being startled is a state change, and 'out of sleep' reflects a figurative transition, not literal motion."}
+{"id": 429, "label": false, "reason": "Squaring the ball across the field implies a manner of movement but does not indicate caused literal motion of the ball."}
+{"id": 204, "label": true, "reason": "The jettison action causes the object to physically move at a specific time, suggesting caused motion."}
+{"id": 298, "label": false, "reason": "Recollecting memories refers to an abstract action, not a caused physical motion of the memories."}
+{"id": 219, "label": true, "reason": "Abducting people off the street involves a caused motion of the people from a location (the street)."}
+{"id": 299, "label": false, "reason": "The presumption of guilt is an abstract concept and does not involve literal motion."}
+{"id": 134, "label": false, "reason": "Nodding one's head is a rotational motion, not a literal movement of the head in a specific direction."}
+{"id": 275, "label": true, "reason": "The action of hopping the bike across the rocks implies caused motion of the bike."}
+{"id": 476, "label": false, "reason": "Praying the demon out of someone is metaphoric, not literal motion."}
+{"id": 126, "label": true, "reason": "Wailing the baton into a shin indicates a caused physical motion of the baton into the shin."}
+{"id": 494, "label": false, "reason": "Nipping it in the bud is a figurative phrase referring to stopping something early, not literal caused motion."}
+{"id": 443, "label": true, "reason": "Wiring money through a bank implies the motion of money through a network, which is a virtual but acceptable instance of motion being discussed."}
+{"id": 73, "label": false, "reason": "Sprouting seeds in the towel describes a state or location of the seeds rather than a caused movement into it."}
+{"id": 234, "label": false, "reason": "Designating a spot in a house indicates assigning it a purpose, not a caused literal motion of the spot."}
+{"id": 329, "label": false, "reason": "Progressing towards goals refers to figurative progress, not caused physical motion."}
+{"id": 202, "label": true, "reason": "Jettisoning it from the ship implies a caused motion of the object out of the ship."}
+{"id": 255, "label": false, "reason": "Escalating to levels is a figurative phrase indicating intensification, not literal motion."}
+{"id": 335, "label": false, "reason": "Hinting something to someone denotes a transfer of information, not caused physical motion."}
+{"id": 378, "label": false, "reason": "Hospitalizing someone in the past refers to placing them in a hospital, which is a state, not caused directional motion."}
+{"id": 382, "label": true, "reason": "Burping smoke into someone's face indicates caused motion of smoke into the direction of the face."}
+{"id": 367, "label": false, "reason": "Disputing items on a credit report is an abstract action involving no physical caused motion."}
+{"id": 290, "label": false, "reason": "Hassling people in the street refers to bothering them, not causing their physical motion."}
+{"id": 108, "label": true, "reason": "Fragmenting DNA into pieces implies caused motion of the fragments into smaller units or states."}
+{"id": 33, "label": false, "reason": "The phrase refers to no motion occurring over 30 years, so no literal motion is caused."}
+{"id": 137, "label": true, "reason": "Nodding the ball into the net implies a caused motion of the ball into the net."}
+{"id": 205, "label": false, "reason": "Jettisoning them on command implies a figurative mechanism, not a literal caused motion."}
+{"id": 161, "label": true, "reason": "Lounging herself across the lap implies a caused motion of her body onto the lap."}
+{"id": 484, "label": false, "reason": "Opting out of state tests refers to a decision or abstract action, not literal physical motion."}
+{"id": 117, "label": false, "reason": "Dangling something in front describes positioning it, not causing it to move literally."}
+{"id": 28, "label": true, "reason": "Disappearing someone over borders implies a caused motion across borders."}
+{"id": 166, "label": true, "reason": "Huddling oneself into a ball implies a caused motion of oneself into a specific position."}
+{"id": 350, "label": false, "reason": "Centering something inside a barrel refers to positioning, not causing motion to happen in a specific direction."}
+{"id": 469, "label": false, "reason": "Nodding agreement over the spirit of the quote is abstract and does not indicate literal motion."}
+{"id": 285, "label": true, "reason": "Embroidering logos onto a shirt implies that the logos are being moved onto the shirt in a tangible, caused way."}
+{"id": 352, "label": false, "reason": "Elaborating on something refers to explaining more about it, not any caused physical movement."}
+{"id": 501, "label": false, "reason": "Serrating involves altering the edges of an object, not moving it in a literal direction."}
+{"id": 138, "label": true, "reason": "Nodding the face onto the keyboard implies a caused physical motion of the face toward the keyboard."}
+{"id": 416, "label": true, "reason": "Chipping ice off a windshield implies a caused motion of the ice moving off the windshield."}
+{"id": 236, "label": false, "reason": "Profiling Muslims in airports refers to identifying or categorizing them, not causing physical motion."}
+{"id": 411, "label": false, "reason": "Spiraling the team towards dysfunction is a metaphorical expression, not literal motion."}
+{"id": 496, "label": false, "reason": "Nipping them to death is a figurative expression indicating an outcome, not a literal movement to a destination."}
+{"id": 440, "label": false, "reason": "Wiring them in parallel refers to arranging objects, not causing them to physically move into a position."}
+{"id": 273, "label": true, "reason": "Hopping the bike tire over a curb implies a caused motion of the tire over the curb."}
+{"id": 87, "label": true, "reason": "Flushing it down the toilet indicates a caused motion of the object down the plumbing system."}
+```

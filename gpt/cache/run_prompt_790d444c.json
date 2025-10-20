@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 127, "sentence": "And some mainline Christians find that annoying , especially when they go about wailing it to everyone else .", "reason": "This is a negative example because while wailing describes an action, the direct object 'it' is not moving to anyone; rather, 'to everyone else' indicates direction but not physical motion of 'it'.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003339
+```jsonl
+{"id": 3, "sentence": "People were giving dirty looks, even staring me down a street, and mumbling as I walked past them.", "reason": "This is a negative example because while it describes people staring at the speaker, it does not involve the speaker (the direct object) being moved to the street; rather, it conveys a staring action without any physical motion towards a location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029092500000000004
+```jsonl
+{"id": 352, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because 'more' does not represent a physical object that can move, nor does the sentence describe a movement taking place; rather, it is about explaining something in more detail.", "label": "false"}
+```

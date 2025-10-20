@@ -1,0 +1,8 @@
+0.00039854999999999996
+```jsonl
+{"id": 454, "sentence": "You stay the hell out of it .", "reason": "This is a negative example because 'stay out of' indicates remaining in a state rather than actual motion to a location.", "label": "false"}
+{"id": 168, "sentence": "I thought maybe if I sat down for a few minutes I 'd feel better , but I eventually ended up huddling myself into a ball on the ground until my friend told me I should go home .", "reason": "This is a positive example because the act of huddling oneself into a ball indicates a literal motion of the self toward a specific state or location, which is the ball.", "label": "true"}
+{"id": 479, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night .", "reason": "This is a negative example because while there is a physical confrontation, 'hassling' does not cause people to physically move in a directed manner to a location.", "label": "false"}
+{"id": 351, "sentence": "They also ordain women to the priesthood .", "reason": "This is a negative example because 'ordain' does not involve moving the women to a location; it is a state of receiving a role or position.", "label": "false"}
+{"id": 48, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of things .", "reason": "This is a negative example because 'bubble' indicates a protective action, not a physical motion that moves her to a location.", "label": "false"}
+```

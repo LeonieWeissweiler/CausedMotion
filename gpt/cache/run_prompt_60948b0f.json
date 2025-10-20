@@ -1,0 +1,54 @@
+0.018623000000000004
+0.03724600000000001
+```
+{"id": 54, "label": "false", "reason": "Rapping to a beat does not involve an agent causing the object to move in a literal, physical way; it is a musical performance rather than a caused-motion construction."}
+{"id": 335, "label": "false", "reason": "Acting one’s way into better thinking is metaphorical; the direct object 'way' isn’t literally moved by the agent."}
+{"id": 245, "label": "false", "reason": "Suspecting 'it to some degree' does not involve an agent causing a physical movement of the object."}
+{"id": 237, "label": "false", "reason": "Becoming champion and the chance of it is a change of state, not a literal spatial movement of the direct object."}
+{"id": 67, "label": "false", "reason": "The use of 'croaked it in 4th Ed' is idiomatic and not about causing a literal physical movement."}
+{"id": 42, "label": "false", "reason": "Surmising 'that from my post' is an epistemic or inference process, not causing the object to physically move."}
+{"id": 394, "label": "false", "reason": "Working a shift on weekends is about performing a duty, not causing any physical motion of a direct object."}
+{"id": 121, "label": "false", "reason": "Intoxication here is metaphorical, not a literal act of moving an object in a spatial direction."}
+{"id": 168, "label": "false", "reason": "Although it resembles the resurrection command, 'Rise him from the dead' is not a literal caused-motion construction because it entails a change of state rather than spatial movement."}
+{"id": 210, "label": "false", "reason": "‘Sit him out of game’ is an idiomatic expression that does not involve physically moving the object in the indicated direction."}
+{"id": 271, "label": "false", "reason": "Responding 'that to me' does not cause any literal movement of the direct object in space."}
+{"id": 196, "label": "true", "reason": "‘Lay it on its side’ is a clear instance where an agent causes an object to change its physical position (move laterally) as specified by the prepositional phrase."}
+{"id": 264, "label": "false", "reason": "‘Laugh him off the stage’ is a figurative expression and not a literal motion of the direct object along a spatial path."}
+{"id": 310, "label": "true", "reason": "‘Lean your head to the side’ directs a literal repositioning of the head, making it a caused-motion construction even though it involves one's own body part."}
+{"id": 17, "label": "false", "reason": "Rhyming words at the end refers to a placement in music, not a literal physical movement of the object."}
+{"id": 208, "label": "true", "reason": "‘Sit them at table’ is a clear example of causing an object (or persons) to be placed in a specific location."}
+{"id": 124, "label": "false", "reason": "The verb 'appear' here is about displaying information, not about moving an object from one place to another."}
+{"id": 187, "label": "false", "reason": "‘Caring on his back’ is figurative and does not denote causing a literal physical movement."}
+{"id": 21, "label": "false", "reason": "Bandaging, while a physical act, does not involve causing the direct object to move along a spatial direction; it involves applying a covering."}
+{"id": 20, "label": "false", "reason": "Similarly, bandaging ‘it on your own’ does not create a literal movement of the object; it is an application process."}
+{"id": 145, "label": "false", "reason": "Accord protection under the laws is about bestowing a status rather than moving an object in a physical space."}
+{"id": 223, "label": "false", "reason": "Participating ‘the shit out of this’ does not involve any literal movement of a direct object."}
+{"id": 14, "label": "false", "reason": "Rhyming the same words in the song refers to a linguistic or musical pattern, not a physical, literal movement."}
+{"id": 61, "label": "false", "reason": "Sculpturing us from clay involves forming or shaping rather than displacing an object along a physical path."}
+{"id": 344, "label": "false", "reason": "Intending harm is a mental state and does not cause the direct object to physically move in space."}
+{"id": 206, "label": "true", "reason": "‘Sit him on the bench’ is a classic example of a caused-motion construction where the agent makes the object assume a particular physical position."}
+{"id": 212, "label": "false", "reason": "‘Look it on youtube’ refers to viewing content, not causing an object to move directionally."}
+{"id": 224, "label": "false", "reason": "Participating nothing in the conversation is abstract and does not involve any literal physical movement."}
+{"id": 92, "label": "false", "reason": "Assigning values to a diverging sum is a mathematical or abstract process, not a literal movement of an object."}
+{"id": 305, "label": "false", "reason": "Breathing air from the surface is an act of inhalation rather than causing the object (air) to move along a specified path."}
+{"id": 4, "label": "false", "reason": "Trudging the commute describes self-motion through a journey, but the construction here does not represent a causative action imposed on a separate direct object."}
+{"id": 313, "label": "false", "reason": "‘Live life on the edge’ is a figurative expression about lifestyle rather than a literal movement of the direct object in space."}
+{"id": 82, "label": "false", "reason": "Upstarting a Pirate Party is about initiating a political movement, not about physically moving an object from one place to another."}
+{"id": 153, "label": "false", "reason": "Hoping for something does not involve any physical motion of the direct object; it is solely a mental state."}
+{"id": 0, "label": "true", "reason": "‘Jet the water at an angle’ clearly involves causing the water (the direct object) to move in a specified direction, fulfilling the criteria of a literal caused-motion construction."}
+{"id": 345, "label": "false", "reason": "Intending something at a time is an abstract mental action and does not involve physically moving the object."}
+{"id": 297, "label": "false", "reason": "Matters nothing to me is a state and has no element of causing a physical displacement of an object."}
+{"id": 337, "label": "false", "reason": "Relating something in a different way involves recounting or describing rather than making an object move directionally."}
+{"id": 199, "label": "true", "reason": "‘Lay her in a bed’ is a literal act of causing the direct object to be moved into a specific physical position (i.e., placed in a bed)."}
+{"id": 348, "label": "false", "reason": "‘Can't stand it’ is used idiomatically to mean intolerable; it does not describe physically moving the object ‘it’."}
+{"id": 41, "label": "false", "reason": "Though the sentence involves movement ('wents themselves to a college'), the verb 'went' here is a form of self-motion rather than the agent causing an independent object to move along a specified direction."}
+{"id": 269, "label": "false", "reason": "Dealing damage does not involve causing a physical displacement of the damage as a direct object in a spatial sense."}
+{"id": 95, "label": "false", "reason": "Bisecting something is about dividing it into parts, not about causing the object to move in a literal, directed manner."}
+{"id": 39, "label": "false", "reason": "Impedence refers to hindering rather than causing a physical movement of the object; it does not meet the criteria for a caused-motion construction."}
+{"id": 50, "label": "false", "reason": "‘Napped my way to success’ is a metaphorical usage and does not involve literal physical movement of the direct object."}
+{"id": 155, "label": "false", "reason": "Hoping in this context is an abstract mental process, not involving any literal motion."}
+{"id": 254, "label": "false", "reason": "Proceeding one step at a time is about sequential progress, but it does not involve an agent causing the direct object to move along a spatial trajectory."}
+{"id": 163, "label": "false", "reason": "Arriving at places uses 'arrive' in an intransitive sense without the causation of a separate direct object, so it does not qualify as a caused-motion construction."}
+{"id": 215, "label": "false", "reason": "‘Looked me into my eyes’ is an idiomatic expression describing an intense gaze, not the physical movement of the direct object along a spatial path."}
+{"id": 76, "label": "false", "reason": "Tinkling her belly button from the inside describes a sound or sensation rather than causing the direct object (button) to move in a literal direction."}
+```

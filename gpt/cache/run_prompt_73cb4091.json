@@ -1,0 +1,4 @@
+0.00032985
+```jsonl
+{"id": 181, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example because externalizing costs implies a transfer of responsibility or accounting rather than a physical movement of the costs to the taxpayer. It does not describe literal motion, but rather a conceptual or financial shift.", "label": "false"}
+```

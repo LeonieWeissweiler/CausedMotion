@@ -1,0 +1,9 @@
+0.00042367499999999993
+0.0008473499999999999
+```jsonl
+{"id": 122, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because death is a state, not a physical location; hence the subject is not moving but rather changing state.", "label": "false"}
+{"id": 157, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This is a positive example because the action of huddling implies that the subject is moving into a specific shape or position (the ball).", "label": "true"}
+{"id": 355, "sentence": "I taught myself to meditate myself into a trance , and go strait into a lucid dream .", "reason": "This is a negative example because the phrase 'into a trance' describes a state of being rather than a physical movement to a location.", "label": "false"}
+{"id": 330, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because the verb indulge does not involve causing physical movement; it is more about an experience rather than directed motion.", "label": "false"}
+{"id": 9, "sentence": "Someone pitched that idea on Shark Tank and was laughed off the stage .", "reason": "This is a negative example because the verb pitched refers to proposing an idea rather than causing physical movement of the idea itself, and being laughed off the stage does not indicate movement of the subject either.", "label": "false"}
+```

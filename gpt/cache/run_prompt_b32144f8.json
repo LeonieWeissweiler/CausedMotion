@@ -1,0 +1,9 @@
+0.00044707499999999996
+0.0008941499999999999
+```jsonl
+{"id": 172, "sentence": "So they are able to externalize costs to the taxpayer .", "reason": "This is a negative example because externalizing costs does not involve the physical movement of the direct object 'costs' to the 'taxpayer'; it is more about transferring a financial burden without literal motion.", "label": "false"}
+{"id": 390, "sentence": "Admittedly it is an old cat , but I think the fact the oldie is capable of drooling himself into dehydration like that is enough of a sign it is having a really good time .", "reason": "This is a negative example because dehydration is a state rather than a physical location, so the direct object 'himself' does not move anywhere.", "label": "false"}
+{"id": 110, "sentence": "Try dangling it on a string inside the PC case .", "reason": "This is a negative example because the direct object 'it' is not being caused to move in the direction of the 'string'; it is being held or suspended on the string, rather than literally moving towards it.", "label": "false"}
+{"id": 79, "sentence": "I flush the toilet in public restrooms .", "reason": "This is a negative example because while flushing is an action, it does not create a literal motion of the direct object 'toilet' towards the 'restroom' since the toilet itself does not move.", "label": "false"}
+{"id": 464, "sentence": "I by no means support random bird   that being said , the first time a youtube clip comes out with one of these vibrating towers clubbing a bird out of the sky , I may just laugh until I cry ...", "reason": "This is a positive example because the action of 'club' is causing the bird to move out of the sky, indicating a literal movement.", "label": "true"}
+```

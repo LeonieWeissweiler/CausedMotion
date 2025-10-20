@@ -1,0 +1,5 @@
+0.0003369
+0.0006738
+```jsonl
+{"id": 315, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a negative example because 'disband' refers to the cessation of an organized group rather than moving them to a location. The prepositional phrase 'in low populated cities' does not imply physical motion; rather, it indicates where the group will no longer exist as a unit.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032865
+0.0006573
+```jsonl
+{"id": 376, "sentence": "i m going to need someone watching with me at all times or christine 's going to corner me and start burping me to death .", "reason": "This is a negative example because death is a state, not a destination of a physical movement.", "label": false}
+```

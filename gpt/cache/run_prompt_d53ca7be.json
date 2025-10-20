@@ -1,0 +1,4 @@
+0.000333225
+```jsonl
+{"id": 195, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because 'everything in sight' refers to a visual perception and not a physical location where the direct object is moving. The action of 'dotting' does not cause 'everything' to move into or within a physical space.", "label": "false"}
+```

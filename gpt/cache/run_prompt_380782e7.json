@@ -1,0 +1,5 @@
+0.0003306
+0.0006612
+```jsonl
+{"id": 144, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because blushing is a change of state (color) and does not involve a literal movement of the direct object (red) in the direction specified by the prepositional phrase (at the compliment).", "label": "false"}
+```

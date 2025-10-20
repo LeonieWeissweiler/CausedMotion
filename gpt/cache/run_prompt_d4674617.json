@@ -1,0 +1,4 @@
+0.00033172499999999995
+```jsonl
+{"id": 279, "sentence": "The media was cheerleading us into war right alongside the administration .", "reason": "This is a negative example because 'war' is a state or situation, not a physical location to which the direct object 'us' is moving. The cheerleading does not cause a literal motion of 'us' into 'war'.", "label": "false"}
+```

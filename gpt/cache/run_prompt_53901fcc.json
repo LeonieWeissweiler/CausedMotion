@@ -1,0 +1,5 @@
+0.0032961500000000007
+0.0065923000000000015
+```
+{"id": 349, "sentence": "While I do n't pass to specific players I absolutly attempt to center the ball towards the net and away from the corners .", "reason": "This sentence describes an agent causing the ball to move in a specific direction (towards the net) through the action of centering it, which fits the caused-motion construction.", "label": "true"}
+```

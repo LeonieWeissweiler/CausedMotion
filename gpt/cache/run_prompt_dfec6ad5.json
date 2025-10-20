@@ -1,0 +1,8 @@
+0.0003942
+```jsonl
+{"id": 0, "sentence": "It would depend a great deal on the type of building.", "reason": "This is a negative example because 'depend' indicates a condition or relationship rather than an action causing physical movement, so nothing is moving.", "label": "false"}
+{"id": 271, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up.", "reason": "This is a negative example because 'mate' describes a connection being made between two objects but does not involve the movement of either object in the direction specified.", "label": "false"}
+{"id": 276, "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day.", "reason": "This is a positive example because 'hopped' describes a physical movement that causes the individuals to move from one location to another over the fence onto the property.", "label": "true"}
+{"id": 82, "sentence": "Obviously, the solution is to squat your bike up the hill.", "reason": "This is a negative example as 'squat' implies a position rather than an action causing the bike to move up the hill; nothing is actually moving here.", "label": "false"}
+{"id": 191, "sentence": "I crumble them under the tap, agitate the water, and I barely ever get any bubbles.", "reason": "This is a negative example because 'crumble' suggests breaking something down but does not imply any physical movement of the crumbled items in a prescribed direction; therefore, there's no caused motion.", "label": "false"}
+```

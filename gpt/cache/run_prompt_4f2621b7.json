@@ -1,0 +1,4 @@
+0.00034125
+```jsonl
+{"id": 411, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "This is a negative example because 'spiral' here does not refer to a physical movement of the team towards a specific location; rather, it describes the team's descent into dysfunction, which is metaphorical and not a literal motion.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029805
+```jsonl
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because 'weep blood' refers to the act of blood oozing from wounds, but it does not indicate a physical movement of blood. Instead, it describes a state where blood is present, not where it is moving to a location.", "label": "false"}
+```

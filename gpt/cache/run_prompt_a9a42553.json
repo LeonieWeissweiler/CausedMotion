@@ -1,0 +1,8 @@
+0.0003914999999999999
+```jsonl
+{"id": 374, "sentence": "Use the laser rifle to blast them from a distance.", "reason": "This is a negative example because while 'blast' implies causing movement, the prepositional phrase 'from a distance' does not denote a location to which 'them' is being moved, it instead suggests the source of the action.", "label": "false"}
+{"id": 491, "sentence": "I always felt like my depression was a giant rock, and every time I do something to help myself I chip a piece off of the rock.", "reason": "This is a negative example because 'chip off' implies a change to the state of a 'piece' of the rock, rather than causing a physical movement away from a location.", "label": "false"}
+{"id": 339, "sentence": "We worked on it only to debut it to the biggest crowd I had ever played for.", "reason": "This is a negative example because 'debut' does not infer a physical movement towards the crowd; it refers to presenting or showcasing rather than an actual locomotion.", "label": "false"}
+{"id": 376, "sentence": "Iron Man blasted a hole through my wall.", "reason": "This is a positive example because the action of 'blasting' physically moves material (a hole) from the wall, indicating motion through it.", "label": "true"}
+{"id": 84, "sentence": "Nearly startled me off my bike, cunt.", "reason": "This is a positive example because the action of 'startling' caused the subject to move off the bike, indicating physical motion.", "label": "true"}
+```

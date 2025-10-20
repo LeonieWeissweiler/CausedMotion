@@ -1,0 +1,4 @@
+0.000322875
+```jsonl
+{"id": 185, "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a positive example because the act of crumbling implies that the pieces are moving into the bowl.", "label": "true"}
+```

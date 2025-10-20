@@ -1,0 +1,4 @@
+0.00028582499999999997
+```jsonl
+{"id": 96, "sentence": "He marched me to the principals office and left .", "reason": "This is a positive example because the action of marching caused the speaker to move to the principal's office.", "label": "true"}
+```

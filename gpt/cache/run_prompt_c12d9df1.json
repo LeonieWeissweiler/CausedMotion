@@ -1,0 +1,4 @@
+0.00032624999999999993
+```jsonl
+{"id": 45, "sentence": "Why would you bubble it in the first place ?", "reason": "This is a negative example because the bubbling refers to a process or action and does not imply that 'it' is moving to a specific place, but rather being encapsulated in bubbles.", "label": "false"}
+```

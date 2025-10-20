@@ -1,0 +1,5 @@
+0.00402215
+0.0080443
+```json
+{"id": 51, "sentence": "I forage apples from an abandoned orchard ( you might consider that gleaning ) and make Apple Jack.", "reason": "Foraging apples from an orchard implies that the apples are being taken or moved from their original location, which matches the caused-motion construction where the direct object (apples) is moved from the source (orchard) as a result of the action.", "label": "true"}
+```

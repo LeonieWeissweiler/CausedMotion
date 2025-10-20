@@ -1,0 +1,54 @@
+0.01766765
+0.0353353
+```
+{"id": 431, "label": "false", "reason": "The verb 'brainstorm' refers to thinking rather than causing any literal physical motion."}
+{"id": 166, "label": "true", "reason": "The verb 'slide' causes the panties (direct object) to move to the side, fulfilling the caused-motion criteria."}
+{"id": 350, "label": "false", "reason": "The verb 'glisten' describes a quality (shimmering) rather than causing any physical movement of the object."}
+{"id": 112, "label": "false", "reason": "The verb 'dispute' is about arguing or challenging, not about causing an object to move physically."}
+{"id": 285, "label": "true", "reason": "The subject is driving and 'hurtling' himself, meaning he is causing his own body (direct object) to move at high speed."}
+{"id": 514, "label": "false", "reason": "Gambling money does not involve causing a physical motion in a literal, directional sense."}
+{"id": 327, "label": "false", "reason": "The verb 'impend' is used in a metaphorical sense regarding surveillance, not literal physical motion."}
+{"id": 138, "label": "false", "reason": "Although 'spiral' can indicate motion, here 'spiral it out of control' is metaphorical and does not describe an agent literally moving an object."}
+{"id": 482, "label": "false", "reason": "The phrase 'gearing it towards his audience' is used metaphorically and does not describe a literal physical motion of the object."}
+{"id": 236, "label": "false", "reason": "The actions 'flat iron', 'pull it to the right' and 'fray it on the ends' modify appearance rather than causing a physical object to move in a literal directional sense."}
+{"id": 476, "label": "false", "reason": "Laser engraving causes a mark to appear, not a movement of the object in a physical direction."}
+{"id": 125, "label": "false", "reason": "While 'burped smoke' involves expelling gas, it is not used as a constructed literal caused-motion action where an agent moves an object along a specified direction."}
+{"id": 373, "label": "false", "reason": "The verb 'halt' stops motion rather than causing a movement along a specified direction."}
+{"id": 273, "label": "false", "reason": "Charring to a crisp refers to a transformation due to heat, not causing a literal physical motion of the object."}
+{"id": 87, "label": "false", "reason": "The verb 'ordain' is used in a ceremonial or administrative context, not for causing physical motion."}
+{"id": 479, "label": "false", "reason": "The verb 'theorize' is abstract and does not involve any literal movement of the object."}
+{"id": 311, "label": "false", "reason": "The phrase 'gnaws you to death' is metaphorical and does not describe causing a literal physical movement."}
+{"id": 36, "label": "false", "reason": "The verb 'reside' indicates a state of being rather than causing a physical movement of the object."}
+{"id": 331, "label": "true", "reason": "The subject 'I' is intentionally curling (moving) himself into a ball, which is a literal physical repositioning."}
+{"id": 349, "label": "false", "reason": "Although the wind 'brought up the raven', the given construction focuses on 'glistening' which only describes a quality of the feathers, not causing motion."}
+{"id": 359, "label": "false", "reason": "Streaming on Twitch refers to broadcasting and is metaphorical, not a literal physical movement of an object."}
+{"id": 136, "label": "false", "reason": "Marketing does not involve causing a physical object to move in a specified direction."}
+{"id": 343, "label": "false", "reason": "The verb 'pant' here is unusual and does not clearly indicate causing a physical movement; it appears to be used in an idiomatic or non-literal way."}
+{"id": 107, "label": "false", "reason": "Loaning money is a financial transaction and does not involve a literal physical movement."}
+{"id": 181, "label": "false", "reason": "Deteriorating is about decay or change in quality, not about causing physical movement."}
+{"id": 189, "label": "false", "reason": "Serrating the bowl on the edges concerns altering texture, not moving the bowl in a space."}
+{"id": 83, "label": "true", "reason": "The verb 'center' implies physically repositioning the direct object so that it is placed in the middle, fulfilling the caused-motion criteria."}
+{"id": 186, "label": "false", "reason": "'Erupts your brain' is metaphorical (referring to intense sensations) rather than causing a literal movement."}
+{"id": 427, "label": "false", "reason": "Reprinting is a replication process and does not involve physically moving an object."}
+{"id": 325, "label": "false", "reason": "The usage of 'winced my way through' describes enduring an experience rather than literally causing an object to move in a direction."}
+{"id": 232, "label": "false", "reason": "Although 'lapped everyone' is a racing term, it describes overtaking rather than causing someone else to move in a specific direction."}
+{"id": 543, "label": "false", "reason": "Yearning is an emotional or abstract act and does not involve imparting literal physical motion."}
+{"id": 194, "label": "false", "reason": "Fading someone in cash is a figurative expression and does not involve causing a literal movement."}
+{"id": 51, "label": "false", "reason": "Letting someone 'out of his deal' is metaphorical, referring to releasing from obligations rather than physically moving an object."}
+{"id": 443, "label": "false", "reason": "Cheating people out of money is a metaphorical usage and not an instance of causing physical motion."}
+{"id": 119, "label": "false", "reason": "The unusual verb 'teeth' in this context is not used to indicate causing literal movement toward death."}
+{"id": 437, "label": "false", "reason": "Scripting it in different ways refers to creating variations, not to causing a physical motion of the direct object."}
+{"id": 505, "label": "false", "reason": "Although 'trample' implies running over, the construction does not involve the agent causing another object to move along a direction—instead it implies destruction by running over."}
+{"id": 148, "label": "false", "reason": "Squaring numbers in one's head is a mental calculation process and does not involve physical movement of the numbers."}
+{"id": 395, "label": "false", "reason": "Fizzling a spell is a metaphorical action within a game context and does not involve a literal physical movement."}
+{"id": 116, "label": "false", "reason": "Predestining purpose in this context is abstract and does not involve causing a literal physical motion."}
+{"id": 338, "label": "false", "reason": "Yelping out of someone does not involve causing a physical motion; it is an expression or vocalization."}
+{"id": 23, "label": "false", "reason": "The verb 'roughen' here describes a change in texture over time rather than causing an object to move in a literal, directional manner."}
+{"id": 35, "label": "false", "reason": "The use of 'collaborates' to transform games is metaphorical and does not describe a literal caused-motion scenario."}
+{"id": 360, "label": "false", "reason": "Streaming games from the PC is about data transmission or broadcasting, not physically moving an object."}
+{"id": 98, "label": "false", "reason": "Opting someone out is a decision-making process and does not involve causing a physical motion."}
+{"id": 295, "label": "false", "reason": "Slanting something in someone's favor is an abstract bias; it does not involve causing literal physical movement."}
+{"id": 185, "label": "false", "reason": "Erupting someone in flames is a metaphor for burning; even if it involved movement (flames), it does not meet the construction’s criteria of causing an object to move along a specified direction."}
+{"id": 441, "label": "false", "reason": "Dooming someone to a life of misery is a metaphorical assignment of fate and does not involve literal physical motion."}
+{"id": 453, "label": "false", "reason": "Tempting someone in a particular way is abstract and does not involve causing a literal physical movement of the direct object."}
+```

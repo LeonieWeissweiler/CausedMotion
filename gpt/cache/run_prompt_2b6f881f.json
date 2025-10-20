@@ -1,0 +1,5 @@
+0.000332475
+0.00066495
+```jsonl
+{"id": 346, "sentence": "He 's got a physical beast partnering him in defense in Bailly who thrives in that role .", "reason": "This is a negative example because while 'partnering' implies a connection, it does not indicate physical movement towards a location; the phrase 'in defense' refers to a role or function rather than a physical destination.", "label": false}
+```

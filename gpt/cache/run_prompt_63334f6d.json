@@ -1,0 +1,4 @@
+0.00033
+```jsonl
+{"id": 410, "sentence": "Yeah just Google mellow mushroom , they spiral their sauce on top too .", "reason": "This is a negative example because while the sauce may appear to be spiraled on top, it does not indicate movement to or from a specific physical location, but rather describes a manner of application without motion.", "label": "false"}
+```

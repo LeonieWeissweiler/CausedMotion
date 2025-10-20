@@ -1,0 +1,5 @@
+0.00404085
+0.0080817
+```jsonl
+{"id": 123, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "Although the verb 'shudder' involves a physical trembling, 'into a frenzy' refers to an emotional state rather than a literal spatial destination. Therefore, the movement into a frenzy is metaphorical and not a literal caused-motion.", "label": "false"}
+```

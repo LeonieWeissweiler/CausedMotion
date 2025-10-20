@@ -1,0 +1,10 @@
+0.00361955
+0.0072391
+```json
+{
+  "id": 195,
+  "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .",
+  "reason": "The action 'dot' does not involve causing the direct object to move toward a spatial destination. 'In sight' here describes location as a general area rather than a directional destination that the object is being moved into. Thus, it does not satisfy the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

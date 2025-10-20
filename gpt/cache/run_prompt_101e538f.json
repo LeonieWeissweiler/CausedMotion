@@ -1,0 +1,54 @@
+0.01668625
+0.0333725
+```jsonl
+{"id": 442, "reason": "The sentence describes wiring something through holes, causing it to physically move through the holes.", "label": true}
+{"id": 311, "reason": "The phrase 'polarize people into one camp or the other' is metaphorical; there's no physical movement of people.", "label": false}
+{"id": 36, "reason": "Being 'bewitched into bed' is metaphorical, as there is no direct physical movement.", "label": false}
+{"id": 331, "reason": "The sentence talks about progress as a metaphorical change, not a physical motion.", "label": false}
+{"id": 349, "reason": "The ball is physically being moved toward the net, which indicates caused motion.", "label": true}
+{"id": 472, "reason": "Being 'gossiped out of town' is metaphorical rather than literal movement.", "label": false}
+{"id": 136, "reason": "The sentence involves a nodding motion but the head is not being moved in a directional manner.", "label": false}
+{"id": 343, "reason": "Divorcing oneself from reality is metaphorical, not involving actual physical movement.", "label": false}
+{"id": 107, "reason": "Hobbling oneself to the bathroom involves physically moving in a direction.", "label": true}
+{"id": 181, "reason": "Externalizing costs to taxpayers is metaphorical, not physical movement.", "label": false}
+{"id": 189, "reason": "Crumbling something to dust describes a change in state, not a physical movement.", "label": false}
+{"id": 83, "reason": "Squatting something outside the gym refers to lifting weights or similar; it does not involve causing physical motion.", "label": false}
+{"id": 186, "reason": "Crumbling something in one's hand describes a change in state rather than caused motion.", "label": false}
+{"id": 325, "reason": "The bones are vibrating inside the ear but are not being caused to move directionally.", "label": false}
+{"id": 232, "reason": "Partying oneself to death is metaphorical; 'to death' is a state, not a location.", "label": false}
+{"id": 489, "reason": "Spiraling something out of control is a metaphorical expression, not literal motion.", "label": false}
+{"id": 449, "reason": "Trickling water over the cats describes the water being physically moved, but 'over them' is not a directional destination.", "label": false}
+{"id": 51, "reason": "Soda bubbling onto a counter indicates physical motion caused by the bubbling process.", "label": true}
+{"id": 480, "reason": "Thinning something out to a consistency describes a change in state, not physical movement.", "label": false}
+{"id": 435, "reason": "Superseding laws is a metaphorical concept, not physical motion.", "label": false}
+{"id": 148, "reason": "Stomping snow off boots indicates physical motion of the snow being caused to move off.", "label": true}
+{"id": 395, "reason": "Dribbling a ball at a certain speed does not describe a directional caused movement.", "label": false}
+{"id": 116, "reason": "Priming people towards a thought is metaphorical, with no physical motion involved.", "label": false}
+{"id": 338, "reason": "Persecuting Christians in America involves no directional or caused movement.", "label": false}
+{"id": 23, "reason": "Disappearing people to Guantanamo implies a metaphorical movement, not literal caused motion.", "label": false}
+{"id": 35, "reason": "Trembling CDs onto the floor describes a physical motion caused by the earthquake.", "label": true}
+{"id": 360, "reason": "Weeping a tear into a beard involves physical motion of the tear caused by the weeping.", "label": true}
+{"id": 98, "reason": "Marching people into war involves causing literal movement into a destination.", "label": true}
+{"id": 295, "reason": "Tanning them into leather describes a change in state, not a caused physical motion.", "label": false}
+{"id": 185, "reason": "Crumbling into a bowl indicates a physical motion where the object moves into the bowl.", "label": true}
+{"id": 316, "reason": "Pioneering advances in medicine is metaphorical and does not involve caused motion.", "label": false}
+{"id": 321, "reason": "Vibrating something into place describes a physical motion where the object is moved into a destination.", "label": true}
+{"id": 424, "reason": "Inventoring everything in a car involves no caused physical movement.", "label": false}
+{"id": 150, "reason": "Peering a head down the stairs involves no caused physical motion of the head in a direction.", "label": false}
+{"id": 282, "reason": "Rusting a car to the bone describes a change in state, not physical movement.", "label": false}
+{"id": 40, "reason": "Coupling something to a fact is metaphorical, with no physical motion involved.", "label": false}
+{"id": 193, "reason": "Crumbling through one's fingers describes particles falling and therefore includes caused motion.", "label": true}
+{"id": 63, "reason": "Politicizing something at an opportunity is metaphorical with no physical movement.", "label": false}
+{"id": 274, "reason": "Hopping over a wall into an alley describes movement into a destination.", "label": true}
+{"id": 235, "reason": "Redlining something in a gear is metaphorical and does not involve motion.", "label": false}
+{"id": 373, "reason": "Blasting something from orbit describes an object being physically propelled from a location.", "label": true}
+{"id": 22, "reason": "Disappearing people in the middle of the night is metaphorical, not involving physical motion.", "label": false}
+{"id": 413, "reason": "Spiraling something in the wrong direction is metaphorical and does not convey physical motion.", "label": false}
+{"id": 135, "reason": "Nodding someone towards the door implies no actual directional movement of the direct object.", "label": false}
+{"id": 309, "reason": "Thinning a deck to 56 cards describes a change in state, not causing motion.", "label": false}
+{"id": 176, "reason": "Chugging itself up a hill involves caused physical movement in a directional manner.", "label": true}
+{"id": 433, "reason": "Adjudicating cases in courts is metaphorical and does not involve physical movement.", "label": false}
+{"id": 183, "reason": "Conforming people to an image is metaphorical, not involving physical motion.", "label": false}
+{"id": 49, "reason": "Bubbling something under the liquid involves caused motion of the object.", "label": true}
+{"id": 194, "reason": "Dotting foundation on a face involves physical caused motion of the foundation.", "label": true}
+```

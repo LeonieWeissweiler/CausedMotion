@@ -1,0 +1,4 @@
+0.000328875
+```jsonl
+{"id": 407, "sentence": "The worst thing is Cruz is drooling hate at this conference and people are commenting on Carson .", "reason": "This is a negative example because 'hate' is an abstract concept that cannot literally move to a location, and the sentence does not imply any physical motion towards the conference.", "label": false}
+```

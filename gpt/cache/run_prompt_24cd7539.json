@@ -1,0 +1,5 @@
+0.006267800000000001
+0.012535600000000003
+```
+{"id": "150", "sentence": "I peer my head down the stairs and see the man.", "reason": "Although 'peer' usually means to look intently, in this construction the subject is intentionally moving his head downward (as specified by 'down the stairs') in order to see the man. This aligns with the definition of a caused-motion construction where the subject causes the movement of the direct object.", "label": "true"}
+```

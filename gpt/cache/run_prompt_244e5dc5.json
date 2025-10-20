@@ -1,0 +1,4 @@
+0.000334575
+```jsonl
+{"id": 105, "sentence": "suddenly have to puke , and projectile vomit half way down our hallway , then stumble myself into bed .", "reason": "This is a negative example because while the subject is stumbling, 'myself' does not imply that the action causes a literal motion towards the bed; instead, it suggests a state of falling or collapsing rather than directed motion.", "label": "false"}
+```

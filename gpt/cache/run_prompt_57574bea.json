@@ -1,0 +1,4 @@
+0.0003336
+```jsonl
+{"id": 24, "sentence": "Why not just name the organization that is already disappearing people into secret torture camps : The CIA .", "reason": "This is a negative example because 'disappearing people' refers to the act of making them vanish or go missing, which does not imply physical movement into a specific location; instead, it suggests a state of being lost or unseen.", "label": "false"}
+```

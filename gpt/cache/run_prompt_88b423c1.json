@@ -1,0 +1,5 @@
+0.00034582499999999996
+0.0006916499999999999
+```jsonl
+{"id": 74, "sentence": "As I said in my first post if you want to get your numbers in the weight room up that is perfectly fine just do n't expect to be able to squat as much when you take the belt off or try and squat something outside the gym .", "reason": "This is a negative example because the act of squatting is not causing the direct object 'something' to move; instead, it relates to an action that might occur in a different context without indicating literal motion or a specific location for the object to move towards.", "label": "false"}
+```

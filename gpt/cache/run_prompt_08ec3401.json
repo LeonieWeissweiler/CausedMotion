@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 356, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'struggling my whole way' refers to enduring a process rather than causing movement to or through a specific physical location, thus not fulfilling the caused-motion construction criteria.", "label": "false"}
+```

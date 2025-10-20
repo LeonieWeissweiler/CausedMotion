@@ -1,0 +1,4 @@
+0.00028934999999999996
+```jsonl
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "This is a positive example because the action of pitching caused 'it' to move onto the cake, indicating a literal movement in the direction specified.", "label": "true"}
+```

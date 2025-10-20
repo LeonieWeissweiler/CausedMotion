@@ -1,0 +1,5 @@
+0.00358655
+0.0071731
+```json
+{"id": 55, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "Although the sentence contains the verb 'revolving' with the prepositional phrase 'in thy mind', the movement described is metaphorical and occurs within the realm of thought rather than a literal physical motion.", "label": "false"}
+```

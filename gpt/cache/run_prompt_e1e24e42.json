@@ -1,0 +1,5 @@
+0.000330675
+0.00066135
+```jsonl
+{"id": 491, "sentence": "You will be able to continue to expire air from your lungs long after you took your last breath .", "reason": "This is a negative example because 'expire air' describes an action of releasing air rather than causing it to move to a specific physical location, as 'from lungs' is not a destination.", "label": "false"}
+```

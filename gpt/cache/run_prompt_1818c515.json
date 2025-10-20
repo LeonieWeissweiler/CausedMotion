@@ -1,0 +1,4 @@
+0.00032654999999999994
+```jsonl
+{"id": 376, "sentence": "Iron Man blasted a hole through my wall .", "reason": "This is a negative example because while the sentence describes a hole being created, it does not involve a physical motion of an object being moved in a specific direction as per the caused-motion construction.", "label": "false"}
+```

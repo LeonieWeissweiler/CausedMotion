@@ -1,0 +1,5 @@
+0.000333075
+0.00066615
+```jsonl
+{"id": 466, "sentence": "I faced down three drunken assholes who were hassling people outside of a shop last night.", "reason": "This is a negative example because the verb 'hassle' does not indicate physical movement of the direct object 'people' in the direction described by the prepositional phrase; instead, it describes a state of disturbance or annoyance.", "label": "false"}
+```

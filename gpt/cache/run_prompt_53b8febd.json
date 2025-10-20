@@ -1,0 +1,4 @@
+0.0002928
+```jsonl
+{"id": 304, "sentence": "What you should do is segment it into individual parts and a base weapon.", "reason": "This is a negative example because segmenting refers to dividing something into parts, which implies a change in state or organization rather than causing physical movement of the direct object 'it' into individual parts.", "label": "false"}
+```

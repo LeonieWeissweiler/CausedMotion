@@ -1,0 +1,4 @@
+0.00032752499999999995
+```jsonl
+{"id": 134, "sentence": "Nod your head in agreement", "reason": "This is a negative example because while the head is moving, it is not moving to a location specified by 'in agreement'. Instead, 'in agreement' describes the manner or context of the nod, not a physical destination.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.016985
+0.03397
+```jsonl
+{"id": 88, "label": true, "reason": "The troops are literally being moved into the country through marching."}
+{"id": 96, "label": true, "reason": "The person is physically stumbling into bed, indicating a literal movement into a location."}
+{"id": 439, "label": true, "reason": "Water is being caused to move from the tank into the flask, which is literal motion."}
+{"id": 303, "label": true, "reason": "The person is shocked onto the ground, indicating literal movement of the person to the ground."}
+{"id": 50, "label": false, "reason": "Inclining to behavior refers to a tendency or state, not a physical movement."}
+{"id": 199, "label": false, "reason": "Invigorating interest does not involve any literal movement of objects or people."}
+{"id": 297, "label": false, "reason": "Coding something into the game conceptually integrates it; no physical movement occurs."}
+{"id": 131, "label": false, "reason": "Nodding the head within seconds describes manner, not movement towards a location."}
+{"id": 120, "label": false, "reason": "Wailing someone across the face refers to striking, not causing someone or something to move."}
+{"id": 358, "label": false, "reason": "Blasting music in an ear is metaphorical and no physical motion takes place."}
+{"id": 180, "label": false, "reason": "Crumbling it to dust describes changing the state of the object, not moving it to dust as a location."}
+{"id": 370, "label": false, "reason": "Overheating something in the microwave doesn't involve causing it to move."}
+{"id": 37, "label": false, "reason": "Bewitching audiences in an era is metaphorical and involves no literal motion."}
+{"id": 160, "label": false, "reason": "Hemming something to a length is describing altering its state, not causing it to move."}
+{"id": 4, "label": false, "reason": "Staring into someone's eye is metaphorical and does not involve physical motion of the subject or object."}
+{"id": 93, "label": true, "reason": "The army is being physically marched toward and onto a location, Rome."}
+{"id": 304, "label": false, "reason": "Shocking someone towards the end is metaphorical and does not involve physical motion towards a location."}
+{"id": 188, "label": false, "reason": "Dotting the countryside within a march describes static locations, not physical motion."}
+{"id": 374, "label": false, "reason": "Burping someone at night is a caregiving action and does not cause motion towards a direction or location."}
+{"id": 453, "label": false, "reason": "Legislating something out of existence is metaphorical and involves no physical motion."}
+{"id": 94, "label": true, "reason": "Marching someone at gunpoint to boats involves literal physical motion of people towards boats."}
+{"id": 468, "label": true, "reason": "Vibrating itself out of place involves literal physical movement out of a location."}
+{"id": 292, "label": false, "reason": "Hypothesizing an increase in bicycles is a conceptual action and involves no literal motion."}
+{"id": 340, "label": false, "reason": "Ordaining women to the priesthood refers to assigning a role, not causing physical movement."}
+{"id": 407, "label": true, "reason": "The ball is being chipped into the hole, which involves literal motion of the ball towards a location."}
+{"id": 408, "label": true, "reason": "Chipping something into pieces involves causing literal motion of the object into fragments."}
+{"id": 187, "label": false, "reason": "Dotting under the eyes describes the placement of something but no physical motion is involved."}
+{"id": 334, "label": false, "reason": "Centering something to a middle is a positioning action, not physical motion."}
+{"id": 213, "label": false, "reason": "Abducting people near the border involves capturing them, but the specific sentence does not describe caused motion into a location."}
+{"id": 127, "label": false, "reason": "Nodding the head at someone does not describe moving it toward a physical destination."}
+{"id": 11, "label": false, "reason": "Pitching someone into depression is metaphorical and does not involve literal motion."}
+{"id": 6, "label": true, "reason": "Pitching them into the trash describes causing motion of objects into a specific location."}
+{"id": 442, "label": false, "reason": "Wandering a happy ass out of a trench is metaphorical and no direct caused motion of the described object occurs."}
+{"id": 246, "label": false, "reason": "Escalating something to levels describes a degree or intensity, not physical motion."}
+{"id": 396, "label": false, "reason": "Drooling hate at a conference is metaphorical and does not involve physical motion of an object to a location."}
+{"id": 425, "label": false, "reason": "Tethering an object to the ground fixes it in place and does not cause motion."}
+{"id": 345, "label": false, "reason": "Struggling through middle school describes an experience and not the motion of the way."}
+{"id": 89, "label": true, "reason": "Marching people into war describes the literal motion of people into a situation or location."}
+{"id": 426, "label": true, "reason": "Sliding something into a pocket involves literal motion into the specified location."}
+{"id": 26, "label": false, "reason": "Disappearing people at will is metaphorical and doesn't physically move anyone."}
+{"id": 77, "label": false, "reason": "Glancing into a mirror describes an action, not caused physical motion into it."}
+{"id": 184, "label": false, "reason": "Crumbling it through fingers describes a process, not the motion of objects through spaces."}
+{"id": 262, "label": false, "reason": "Mating an engine to a transmission involves connecting parts but no movement towards a location."}
+{"id": 207, "label": true, "reason": "Abducting someone into a van involves causing literal physical movement into a specific location."}
+{"id": 182, "label": false, "reason": "Crumbling them under the tap describes deformation, not motion under the tap."}
+{"id": 95, "label": true, "reason": "Marching them towards the enemy describes literal caused motion towards a location."}
+{"id": 100, "label": false, "reason": "Prioritizing something over other things describes preference, not physical motion."}
+{"id": 419, "label": false, "reason": "Squaring a thing inside brackets is a mathematical process, not caused physical motion."}
+{"id": 394, "label": false, "reason": "Drooling buckets in sleep indicates figurative usage without literal motion of buckets."}
+{"id": 155, "label": true, "reason": "Huddling everyone into the living room involves literal caused motion into a specific location."}
+```

@@ -1,0 +1,4 @@
+0.00033592499999999994
+```jsonl
+{"id": 389, "sentence": "I always burped him over the shoulder in the beginning .", "reason": "This is a negative example because while 'burping' suggests an action involving 'he', it does not indicate a literal movement of the direct object (he) in the direction specified by the prepositional phrase (over the shoulder). The action is more about a position and does not imply that he moved towards the shoulder.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0045534500000000006
+0.009106900000000001
+```
+{"id": 19, "sentence": "Supposedly \" Fixed units getting stuck if you embark them on ships . \"", "reason": "This sentence describes an agent causing the fixed units to board or get on the ships, which implies a literal movement of the units onto the ships. The motion (being embarked) fits the definition of caused motion.", "label": "true"}
+```

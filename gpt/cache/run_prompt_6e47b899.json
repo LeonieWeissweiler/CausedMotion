@@ -1,0 +1,5 @@
+0.00033217500000000004
+0.0006643500000000001
+```jsonl
+{"id": 462, "sentence": "you can seed them with chemicals and cause them to rain themselves out of existence .", "reason": "This is a negative example because 'out of existence' refers to a state of being rather than a physical location; while the direct object 'themselves' implies movement, it does not describe a literal motion to a tangible destination.", "label": "false"}
+```

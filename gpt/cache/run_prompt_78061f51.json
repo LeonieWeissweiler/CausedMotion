@@ -1,0 +1,4 @@
+0.0003294
+```jsonl
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "This is a negative example because the pillows are not moving to a location; they are being embroidered at the hobby stores, which describes the activity rather than a physical motion towards a destination.", "label": "false"}
+```

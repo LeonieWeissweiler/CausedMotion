@@ -1,0 +1,4 @@
+0.000329175
+```jsonl
+{"id": 183, "sentence": "God uses the tough times to conform us to His image .", "reason": "This is a negative example because 'His image' is a state of being or a condition, not a physical location, so the verb 'conform' does not imply any literal motion towards a destination.", "label": "false"}
+```

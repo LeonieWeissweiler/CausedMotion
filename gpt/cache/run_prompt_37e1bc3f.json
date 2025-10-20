@@ -1,0 +1,4 @@
+0.00029047499999999995
+```jsonl
+{"id": 169, "sentence": "I hemmed them to the right length", "reason": "This is a negative example because 'to the right length' describes a measurement of size rather than a physical destination for the direct object, meaning the subject didn't cause them to move to a location.", "label": "false"}
+```

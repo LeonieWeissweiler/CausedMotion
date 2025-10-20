@@ -1,0 +1,54 @@
+0.017661600000000003
+0.035323200000000006
+```
+{"id": 399, "label": "false", "reason": "The verb 'jangle' here does not cause the key to move along a directional path; it only produces a sound in a location."}
+{"id": 305, "label": "true", "reason": "The construction 'acquaint his head to the pavement' implies causing the head to move (hit) toward the pavement."}
+{"id": 360, "label": "false", "reason": "The sentence uses a nonstandard verb ('shie') reflexively, and it is not clear that the agent causes a literal movement of the object."}
+{"id": 1174, "label": "false", "reason": "Wanting someone in one’s life does not involve causing any physical movement; it is metaphorical."}
+{"id": 1172, "label": "false", "reason": "The sentence expresses a state of meaning and does not involve causing any literal motion."}
+{"id": 1085, "label": "false", "reason": "Tracing in Illustrator is a drawing action with no literal movement of a physical object in space."}
+{"id": 732, "label": "false", "reason": "Growing something in a garden refers to cultivation, not causing an object to move along a path."}
+{"id": 20, "label": "false", "reason": "Hibernate here refers to a computer state, not a physical movement of the laptop in space."}
+{"id": 598, "label": "false", "reason": "Wondering about thoughts does not involve causing the object ('thought') to move in a physical direction."}
+{"id": 398, "label": "false", "reason": "Although the sentence uses a spatial preposition, 'striding this over Amanda' is idiomatic and does not clearly denote causing an object to move along a literal trajectory."}
+{"id": 785, "label": "false", "reason": "Bursting them to death does not imply causing a directional, literal physical movement of an object."}
+{"id": 211, "label": "false", "reason": "Poring oneself into something is metaphorical rather than describing a literal physical displacement."}
+{"id": 63, "label": "false", "reason": "Sourcing from other places does not involve causing an object to move from one location to another."}
+{"id": 425, "label": "false", "reason": "Hypnotising someone 'into that state' refers to a change in mental state rather than a literal spatial movement."}
+{"id": 477, "label": "false", "reason": "Glowering someone into submission is metaphorical; it describes influencing a state rather than causing physical motion."}
+{"id": 555, "label": "false", "reason": "Pissing one's pants is an involuntary bodily function and not the result of causing the pants to move along a path."}
+{"id": 803, "label": "false", "reason": "Embedding something into a page is about inserting content, not causing a physical object to move in space."}
+{"id": 417, "label": "false", "reason": "Politing someone to death is an idiomatic, metaphorical expression that does not involve literal directional movement."}
+{"id": 975, "label": "true", "reason": "Vomiting blood 'on you' indicates that the speaker causes the blood (the object) to move in the direction of 'you'."}
+{"id": 1225, "label": "false", "reason": "Telling someone 'in your way' does not involve causing an object to move along a literal path."}
+{"id": 219, "label": "false", "reason": "Seeping chemicals into water describes a natural process rather than an agent deliberately causing movement."}
+{"id": 156, "label": "true", "reason": "Shrugging 'it off his shoulders' involves the agent causing the object (it) to move from one location (on his shoulders) away."}
+{"id": 1219, "label": "false", "reason": "Being promised something does not indicate any physical movement, just a change or transfer of state."}
+{"id": 236, "label": "false", "reason": "Gesticulating obscenities in sign language refers to making gestures, but the direct object is not being moved along a spatial trajectory."}
+{"id": 1077, "label": "false", "reason": "To 'obscure it' involves altering visibility and does not describe literal movement of the object."}
+{"id": 1147, "label": "false", "reason": "Draining a battery describes consumption, not moving the battery in space along a directional path."}
+{"id": 82, "label": "false", "reason": "Thrashing 'it' on dirt roads is descriptive of rough usage rather than explicitly causing the object to move in a defined direction."}
+{"id": 553, "label": "false", "reason": "Burning someone 'to the ground' is an idiom for destruction and does not describe causing literal motion."}
+{"id": 1193, "label": "false", "reason": "Stacking the deck refers to arranging items, not causing one object to move directionally."}
+{"id": 749, "label": "false", "reason": "Volunteering part time in exchange for housing does not involve causing an object to physically move along a path."}
+{"id": 965, "label": "false", "reason": "Obeying someone is about following instructions and does not involve literal movement of an object."}
+{"id": 1244, "label": "false", "reason": "Allowing something 'in the first place' does not involve any literal movement of an object."}
+{"id": 1213, "label": "false", "reason": "Reminding someone is an abstract action that does not result in the direct movement of an object."}
+{"id": 79, "label": "false", "reason": "Toning something to a different color is about changing appearance, not moving an object in space."}
+{"id": 450, "label": "false", "reason": "Reposing news on Reddit deals with posting content online rather than causing a physical object to move."}
+{"id": 281, "label": "false", "reason": "Using 'skulk' does not clearly indicate that the direct object is being moved; it suggests lurking or hiding rather than causing a directional motion."}
+{"id": 244, "label": "false", "reason": "Dodging a bullet describes the agent avoiding an object, not causing the bullet itself to move along a designated path."}
+{"id": 641, "label": "false", "reason": "Waiting tables is a service job description, and 'table' here is not being physically moved from one location to another."}
+{"id": 496, "label": "false", "reason": "Slouching one's way through games is metaphorical and does not indicate causing a direct object to move in a spatial direction."}
+{"id": 533, "label": "false", "reason": "Wrapping tongue around the brain to cushion it does not involve the agent causing the object to move along a literal directional path."}
+{"id": 943, "label": "false", "reason": "Freezing something 'in place' signifies stopping movement rather than causing movement in a specific direction."}
+{"id": 937, "label": "true", "reason": "Dispatching someone 'to your location' is a clear instance where the agent causes the object (a person) to move in a specified direction."}
+{"id": 253, "label": "false", "reason": "Buttressing deficiencies is metaphorical support and does not involve causing any physical, directional movement."}
+{"id": 265, "label": "false", "reason": "Being 'grudged to anger' is an abstract, metaphorical state and does not pertain to literal motion."}
+{"id": 1126, "label": "false", "reason": "Conferring resistance is a transfer of attribute, not causing an object to move in space."}
+{"id": 738, "label": "false", "reason": "Advising someone is an abstract communicative act rather than a physical movement of an object."}
+{"id": 162, "label": "false", "reason": "Reveling someone does not involve causing a direct, literal physical movement; it is a non-standard usage lacking clear spatial motion."}
+{"id": 456, "label": "false", "reason": "Although the sentence includes 'throw a nuke out a window', the classified construction is 'loiter a bird over Moscow,' which does not involve causing an object to move along a path."}
+{"id": 1261, "label": "false", "reason": "Escaping reality is figurative and does not involve literal physical movement of an object in space."}
+{"id": 436, "label": "false", "reason": "Chiseling something 'out of stone' describes a sculpting action rather than causing the object to move along a directional path."}
+```

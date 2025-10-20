@@ -1,0 +1,5 @@
+0.000328425
+0.00065685
+```jsonl
+{"id": 214, "sentence": "Obama would rain hell on them .", "reason": "This is a negative example because 'rain hell' is a metaphorical expression meaning to unleash or impose something severe, not a literal movement of 'hell' towards 'them'. There is no physical motion or direction involved here.", "label": "false"}
+```

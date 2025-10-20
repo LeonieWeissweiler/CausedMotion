@@ -1,0 +1,10 @@
+0.00511885
+0.0102377
+```json
+{
+  "id": 178,
+  "sentence": "I chop up the bacon and crumble it on top .",
+  "reason": "This is a positive example because the verb 'crumble' causes the bacon (the direct object) to be moved to a new location ('on top'), thereby fulfilling the criteria of a caused-motion construction.",
+  "label": "true"
+}
+```

@@ -1,0 +1,5 @@
+0.000329625
+0.00065925
+```jsonl
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard .", "reason": "This is a negative example because while the old people are wandering, they are not causing the streets to move; rather, they are moving through the streets, which is not a caused-motion construction.", "label": "false"}
+```

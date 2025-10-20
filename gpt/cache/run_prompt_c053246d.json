@@ -1,0 +1,5 @@
+0.000347775
+0.00069555
+```jsonl
+{"id": 128, "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "This is a negative example because 'nod it into the net' does not describe a literal motion of the object itself but rather a metaphorical action where the ball is being directed or positioned through nodding, without its own literal movement.", "label": "false"}
+```

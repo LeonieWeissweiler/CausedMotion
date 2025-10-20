@@ -1,0 +1,54 @@
+0.020001849999999998
+0.040003699999999996
+```
+{"id": 144, "label": "false", "reason": "The verb 'reciprocate' does not cause the direct object to move in a literal, physical way."}
+{"id": 829, "label": "false", "reason": "Even though 'jumble' implies mixing up, it is used here for mental disorganization rather than causing physical motion."}
+{"id": 685, "label": "false", "reason": "The verb 'sanction' here does not denote a literal movement of the object; it is about approval or punishment."}
+{"id": 882, "label": "false", "reason": "The verb 'linger' describes a state of remaining rather than causing an object to move."}
+{"id": 450, "label": "false", "reason": "Here 'rose' (a form of 'raise') is used metaphorically and does not imply a literal, physical motion of the object."}
+{"id": 533, "label": "false", "reason": "The sentence uses 'borns' in a non-standard way and does not depict an agent causing physical movement."}
+{"id": 435, "label": "false", "reason": "While 'pedestrianize' suggests a change in use, it does not describe the agent causing the direct object to move in space."}
+{"id": 119, "label": "true", "reason": "The verb 'bustle' in 'bustles Bernie out of the door' directly indicates that an agent causes Bernie to move from one place to another."}
+{"id": 42, "label": "false", "reason": "The verb 'foist' refers to imposing or shifting responsibility and does not involve physically moving the object."}
+{"id": 185, "label": "false", "reason": "Although 'dally' is paired with 'cars,' it does not clearly indicate that the cars are being caused to move in a literal spatial direction."}
+{"id": 837, "label": "false", "reason": "The verb 'overtop' indicates a placement relation rather than causing the battle to physically move."}
+{"id": 772, "label": "false", "reason": "The verb 'apologise' is about expressing regret, not about physically moving its direct object."}
+{"id": 173, "label": "false", "reason": "While 'sift' involves separation, it does not clearly entail causing the wheat to move from one location to another in a literal, directional sense."}
+{"id": 804, "label": "false", "reason": "'Cage' means to confine or imprison rather than causing the animal to be moved from one location to another."}
+{"id": 334, "label": "false", "reason": "The verb 'foretell' is about predicting events and does not involve any literal caused motion."}
+{"id": 396, "label": "false", "reason": "Here, 'array' means to arrange or deploy, and does not describe causing the country to move in a spatial, literal manner."}
+{"id": 670, "label": "false", "reason": "The verb 'appropriate' in this usage is about assigning use or benefit rather than causing physical motion."}
+{"id": 221, "label": "false", "reason": "Even though 'fluff' might involve some movement, in this context it refers to altering texture in a dryer rather than moving the object along a spatial path."}
+{"id": 635, "label": "false", "reason": "The verb 'contrast' is used to compare rather than to cause a literal movement of the object."}
+{"id": 578, "label": "false", "reason": "The verb 'attest' means to affirm or confirm and does not involve causing physical motion."}
+{"id": 406, "label": "true", "reason": "The verb 'dismount' implies that the agent causes 'you' to be removed from a mount, which is a literal movement through space."}
+{"id": 308, "label": "false", "reason": "The verb 'grieve' denotes an emotional response, not a literal, physical movement."}
+{"id": 56, "label": "false", "reason": "The verb 'warp' indicates distortion and does not involve causing the object to move spatially toward a destination."}
+{"id": 865, "label": "false", "reason": "To 'encase' means to enclose something rather than to cause it to move from one location to another."}
+{"id": 910, "label": "false", "reason": "The verb 'bond' refers to forming a connection and does not involve literal, directional motion of the object."}
+{"id": 527, "label": "false", "reason": "Although 'debilitate' affects strength, it does not cause the object to physically move from one place to another."}
+{"id": 188, "label": "false", "reason": "The verb 'panic' triggers an emotional state rather than causing the object to physically move."}
+{"id": 191, "label": "true", "reason": "The verb 'pry' clearly indicates forcing an object away from someone's grasp, resulting in a literal physical movement."}
+{"id": 537, "label": "false", "reason": "The verb 'furnish' means to provide or equip and does not cause the object to move in a physical or directional sense."}
+{"id": 251, "label": "false", "reason": "The verb 'foil' in this context is about thwarting or preventing, not about moving the direct object."}
+{"id": 872, "label": "false", "reason": "The verb 'budget' involves allocating rather than moving money in a spatial direction."}
+{"id": 499, "label": "false", "reason": "The verb 'overrate' deals with evaluation, not with causing physical motion."}
+{"id": 287, "label": "false", "reason": "While 'steam' is a cooking action, it does not cause the veggies to physically move from one place to another."}
+{"id": 818, "label": "true", "reason": "The verb 'shunt' means to forcefully move something—in this case, moving Gallifrey into a pocket dimension."}
+{"id": 192, "label": "true", "reason": "Similar to id 191, 'pry it out of my hands' clearly indicates causing an object to be moved away from someone's grasp."}
+{"id": 504, "label": "false", "reason": "The verb 'outmaneuver' is used metaphorically for strategic advantage and does not imply literal physical movement."}
+{"id": 302, "label": "false", "reason": "The phrase 'knuck it off veisc' is unclear and does not clearly denote causing literal motion."}
+{"id": 1, "label": "false", "reason": "The verb 'channel' in this context suggests directing energy or focus, not causing a direct physical movement."}
+{"id": 812, "label": "false", "reason": "The verb 'decompose' deals with breaking down and does not involve a literal movement of the problem."}
+{"id": 424, "label": "false", "reason": "While 'breastfeed' involves a biological process, it does not represent causing the baby to move along a specified spatial direction."}
+{"id": 147, "label": "false", "reason": "The verb 'plat' (likely a variant of 'play') does not imply causing the object to move onto the PS3 in a literal, directional sense."}
+{"id": 740, "label": "false", "reason": "The verb 'reword' changes the wording but does not cause the object to physically move."}
+{"id": 417, "label": "false", "reason": "The verb 'ravage' implies destruction rather than causing someone to move physically."}
+{"id": 657, "label": "true", "reason": "Siphoning gas involves drawing gas from the car, which is a literal movement of the gas from one location to another."}
+{"id": 5, "label": "false", "reason": "The verb 'heed' means to pay attention or follow advice and does not cause any literal physical motion."}
+{"id": 178, "label": "false", "reason": "The verb 'brown' here refers to a cooking process and does not cause the object to move spatially."}
+{"id": 455, "label": "false", "reason": "The verb 'adhere' means to stick in place, which is the opposite of causing motion."}
+{"id": 149, "label": "false", "reason": "The verb 'vie' means to compete and does not involve causing literal movement of the 'trade'."}
+{"id": 397, "label": "false", "reason": "The verb 'weave' in 'weave it into a story' is used metaphorically and does not describe causing physical movement."}
+{"id": 231, "label": "false", "reason": "The verb 'sympathise' expresses an emotional connection and does not cause the direct object to move."}
+```

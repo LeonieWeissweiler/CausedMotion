@@ -1,0 +1,5 @@
+0.00032984999999999997
+0.0006596999999999999
+```jsonl
+{"id": 318, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "This is a negative example because the sentence uses 'progresses' in a metaphorical sense, indicating a state or change rather than a physical movement of the direct object 'you' towards a physical destination 'goals'.", "label": "false"}
+```

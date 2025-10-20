@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 177, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because while the action of chugging involves drinking, the prepositional phrase 'under 3 seconds' does not indicate a movement to or from a specific physical location, but rather describes the duration of the action.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000329025
+```jsonl
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'in reality' is a state, not a destination of physical movement. The verb 'ground' here does not imply any literal motion of the direct object 'it' to or from a specific physical location.", "label": "false"}
+```

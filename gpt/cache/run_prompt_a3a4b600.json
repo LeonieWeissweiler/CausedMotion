@@ -1,0 +1,5 @@
+0.00032865
+0.0006573
+```jsonl
+{"id": 125, "sentence": "Nod your head in agreement", "reason": "This is a negative example because while the head is moving, the direction 'in agreement' does not indicate a physical movement towards a specific location or object; it's more about a state of concurrence rather than movement to or from a destination.", "label": "false"}
+```

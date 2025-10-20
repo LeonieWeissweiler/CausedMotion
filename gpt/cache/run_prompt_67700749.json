@@ -1,0 +1,4 @@
+0.0003312
+```jsonl
+{"id": 60, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This is a negative example because while the sentence mentions reacting a molecule, it does not specify any literal movement of the molecule towards a destination; rather, it refers to a state of the molecule under certain conditions.", "label": "false"}
+```

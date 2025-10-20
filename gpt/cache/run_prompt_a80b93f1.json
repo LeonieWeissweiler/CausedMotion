@@ -1,0 +1,5 @@
+0.0003291
+0.0006582
+```jsonl
+{"id": 85, "sentence": "They are flushing the fire hydrants near your house .", "reason": "This is a negative example because while they are flushing the fire hydrants, the hydrants themselves are not moving in a specified direction; 'near your house' does not indicate motion occurring, but rather location.", "label": "false"}
+```

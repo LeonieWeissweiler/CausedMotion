@@ -1,0 +1,9 @@
+0.000447675
+0.00089535
+```jsonl
+{"id": 72, "sentence": "Wichita falls athletic club .... squatting low bar under Rippetoe guidance / coaching-", "reason": "This is a negative example because 'squatting' here refers to the action of the subject but does not indicate movement of the direct object 'bar' under the prepositional phrase 'under guidance'.", "label": false}
+{"id": 315, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a positive example because the verb 'disband' indicates causing the peasants to move from one state of being organized to being disbanded in a new location.", "label": true}
+{"id": 209, "sentence": "You started abducting little kids into your army to defeat the reapers ?", "reason": "This is a positive example because the act of 'abducting' involves causing the kids to move into the direct object 'army', indicating physical movement.", "label": true}
+{"id": 74, "sentence": "As I said in my first post if you want to get your numbers in the weight room up that is perfectly fine just do n't expect to be able to squat as much when you take the belt off or try and squat something outside the gym .", "reason": "This is a negative example because the verb 'squat' refers to the action of lowering oneself with the weights but does not denote any movement of the direct object 'something' outside the gym.", "label": false}
+{"id": 333, "sentence": "Make the author name larger and center it on the page .", "reason": "This is a negative example because the verb 'center' refers to the position of the author name on the page, but does not indicate any movement of the direct object 'it' in the direction specified by 'on the page'.", "label": false}
+```

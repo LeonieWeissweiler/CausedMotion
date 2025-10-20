@@ -1,0 +1,8 @@
+0.000410625
+```jsonl
+{"id": 54, "sentence": "This one seems to just be about plants , which for foraging food in Alabama is admittedly a lot safer .", "reason": "This is a negative example because foraging refers to searching for food rather than causing it to move to a location; there is no literal movement implied.", "label": "false"}
+{"id": 259, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "This is a negative example because the verb 'box' is metaphorical in this context, meaning to categorize or label someone, rather than causing physical movement.", "label": "false"}
+{"id": 91, "sentence": "You ca n't just flush it into the sewers .", "reason": "This is a positive example because the verb 'flush' indicates causing water (or waste) to move from one location into another, specifically into the sewers.", "label": "true"}
+{"id": 256, "sentence": "No one authorised airstrikes on Libya , there was no chance for gaddafi to defend himself , and I think Putin does n't like that America can seemingly set up a few pieces , take advantage of a foreign situation and make the country tear itself apart from the inside out .", "reason": "This is a negative example because 'authorise' does not indicate a literal movement of airstrikes to Libya, but rather a permission to conduct them. There is no caused motion here.", "label": "false"}
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a negative example because while 'weep' suggests blood coming from wounds, it doesn't indicate that the blood is being caused to move to a destination. It's describing a process rather than a literal caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033052499999999997
+0.0006610499999999999
+```jsonl
+{"id": 477, "sentence": "I used to chip ice out of a grocery store freezer and change broken fan blades .", "reason": "This is a negative example because while the ice is being chipped, it is not necessarily moving towards a destination; it is being separated from the freezer but not directed to move into a new location.", "label": "false"}
+```

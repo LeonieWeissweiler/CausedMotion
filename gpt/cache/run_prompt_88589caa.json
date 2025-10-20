@@ -1,0 +1,5 @@
+0.0030525000000000005
+0.006105000000000001
+```
+{"id": 139, "sentence": "Saige walked into the dining hall , stomping the snow off her boots as she took her jacket off and spotted him and smiled", "reason": "This is a positive instance because the action 'stomping' causes the snow (direct object) to move from its position on her boots (specified by the prepositional phrase). The movement is literal, as the snow is being physically removed.", "label": "true"}
+```

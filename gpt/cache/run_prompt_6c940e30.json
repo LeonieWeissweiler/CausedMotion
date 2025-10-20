@@ -1,0 +1,54 @@
+0.02422915
+0.0484583
+```jsonl
+{"id": 175, "reason": "The professor’s act of chugging causes the liquid (it) to move down the throats in a literal, physical manner.", "label": "true"}
+{"id": 473, "reason": "The prepositional phrase 'within a minute or two' indicates a time span rather than a physical location, so no literal movement is described.", "label": "false"}
+{"id": 427, "reason": "He 'squares himself in front of me' which implies he positions his own body (himself) into a new location, thus causing his own movement.", "label": "true"}
+{"id": 441, "reason": "Wiring something 'into my car' involves physically routing or connecting it into the car, which qualifies as causing the object (it) to move into a new location.", "label": "true"}
+{"id": 434, "reason": "Premising a question on an assumption is a figurative, abstract relation rather than a literal movement of the direct object.", "label": "false"}
+{"id": 179, "reason": "Using 'prejudice' here relates to biasing a legal case rather than physically moving jurors; it does not denote literal, spatial motion.", "label": "false"}
+{"id": 50, "reason": "‘Bubble this up the corp ladders’ is a metaphorical use referring to promotion, not a literal physical movement of the object.", "label": "false"}
+{"id": 341, "reason": "Indulging someone in a fantasy is an abstract, non-physical action; nothing is being physically moved.", "label": "false"}
+{"id": 213, "reason": "Abducting her from her home describes the act of forcefully moving her away from her home, which fits the caused-motion construction.", "label": "true"}
+{"id": 156, "reason": "Leaping oneself off a cliff indicates that the hero is causing his body to move off the cliff; this is a literal movement.", "label": "true"}
+{"id": 324, "reason": "A phone vibrating 'itself off the stand' implies that the vibration might actually cause it to dislodge from the stand, a literal physical movement.", "label": "true"}
+{"id": 253, "reason": "Although the structure 'contaminate ... into water supplies' uses a spatial preposition, 'contaminate' denotes mixing or altering purity rather than a clear, physical transfer of the object.", "label": "false"}
+{"id": 227, "reason": "The explosion causes radioactive debris to move 'over' a wide area, which clearly involves a literal, physical movement.", "label": "true"}
+{"id": 131, "reason": "Shuddering 'to death' uses 'death' as a state rather than a spatial endpoint, thus it does not describe a literal movement.", "label": "false"}
+{"id": 120, "reason": "Glowing orange in the dark describes an appearance or state rather than causing the object (the color) to move into a location.", "label": "false"}
+{"id": 4, "reason": "Staring someone 'into the eye' does not involve causing the object to physically move; it is an idiomatic expression.", "label": "false"}
+{"id": 342, "reason": "Immortalizing someone in song is metaphorical, not involving any literal physical movement into a location.", "label": "false"}
+{"id": 444, "reason": "Wiring a plug 'onto it' describes physically connecting the plug to something, thereby moving it to a new position.", "label": "true"}
+{"id": 436, "reason": "Tethering something 'to the ground' involves physically attaching it so that it is fixed in place, which is a literal movement of the object.", "label": "true"}
+{"id": 410, "reason": "Spiraling sauce 'on top' implies that the sauce is being moved into a particular pattern or arrangement on the food, a literal physical movement.", "label": "true"}
+{"id": 333, "reason": "Generalizing something 'to everyone' is an abstract, non-physical action and does not involve any literal movement.", "label": "false"}
+{"id": 96, "reason": "Marching someone 'to the principal's office' explicitly indicates a physical movement of that person to a specific location.", "label": "true"}
+{"id": 147, "reason": "The phrase 'within 15 minutes' denotes a time frame rather than a physical destination, so the movement is not described literally.", "label": "false"}
+{"id": 217, "reason": "Abducting children 'to another country' involves physically moving them from one location to another, fitting the caused-motion construction.", "label": "true"}
+{"id": 230, "reason": "Raining bullets 'towards the enemy' describes a literal physical projection of bullets in a specified direction.", "label": "true"}
+{"id": 263, "reason": "Boxing someone 'to death' uses 'to death' as a state rather than a concrete physical location; thus, it does not count as literal movement.", "label": "false"}
+{"id": 196, "reason": "Dotting 'it' under the eyes applies a substance onto a specific area of the face, indicating a literal movement of the object (makeup) to that location.", "label": "true"}
+{"id": 393, "reason": "Dribbling piss 'on the bathroom floor' describes a liquid moving onto the floor in a literal, physical way.", "label": "true"}
+{"id": 336, "reason": "Exaggerating 'it in my head' is a mental, abstract process and does not involve any literal physical movement.", "label": "false"}
+{"id": 240, "reason": "Stalling the plane 'onto the ground' implies causing the plane to move toward and settle on the ground, which is a literal physical movement.", "label": "true"}
+{"id": 439, "reason": "Wiring something 'to you' involves physically connecting it so that it reaches the other person, indicating a movement of the object.", "label": "true"}
+{"id": 11, "reason": "Pitching someone 'into this depression' is metaphorical, where depression is an abstract state rather than a literal spatial location.", "label": "false"}
+{"id": 6, "reason": "Pitching 'them' in the trash clearly describes a physical act of throwing objects into a designated location.", "label": "true"}
+{"id": 398, "reason": "Dribbling the ball 'towards the basket' involves a literal movement of the ball in a specified direction.", "label": "true"}
+{"id": 254, "reason": "Contaminating the food 'at the Halloween party' describes making food impure rather than causing the food to move from one location to another.", "label": "false"}
+{"id": 293, "reason": "Hassling someone 'down the boardwalk' here does not denote a clear, literal movement of the direct object but a figurative or abstract action.", "label": "false"}
+{"id": 100, "reason": "Marching 'the streets' in protest describes people moving within the streets, not causing the streets (the direct object) to move; the construction is misaligned with caused-motion.", "label": "false"}
+{"id": 347, "reason": "Centering itself 'into position' implies that the object (itself) is being moved into a specific spatial position, fulfilling the literal movement requirement.", "label": "true"}
+{"id": 399, "reason": "Drooling blood 'on my shirt' indicates a literal physical movement of blood onto the shirt.", "label": "true"}
+{"id": 322, "reason": "Vibrating 'into submission' uses 'submission' as a metaphorical state rather than a physical destination, so no literal movement is involved.", "label": "false"}
+{"id": 297, "reason": "Tending crops 'in their fields' describes the act of caring for crops rather than causing the crops to move into the field.", "label": "false"}
+{"id": 26, "reason": "Disappearing people 'at will' is an abstract or fantastical statement and does not specify a literal physical movement to a spatial destination.", "label": "false"}
+{"id": 77, "reason": "Squatting 210 pounds at the gym refers to a weightlifting exercise; the weight (pounds) is not being moved from one location to another by the action.", "label": "false"}
+{"id": 363, "reason": "Pleading the fifth 'to both questions' is an idiomatic expression that does not involve the physical movement of the direct object.", "label": "false"}
+{"id": 278, "reason": "Catering something 'to my needs' indicates a figurative matching or adjustment rather than causing the object to physically move into a location.", "label": "false"}
+{"id": 215, "reason": "Although the verb 'abduct' implies movement, 'at gunpoint' specifies the manner of coercion rather than a spatial destination; the direct object is not being moved into a particular location.", "label": "false"}
+{"id": 372, "reason": "Blasting a horn 'at me' involves directing sound rather than moving the horn itself to a new location, so it does not fit the caused-motion criteria.", "label": "false"}
+{"id": 95, "reason": "Sleeping 'in a day' refers to a time period and does not indicate any literal physical movement of the direct object.", "label": "false"}
+{"id": 198, "reason": "Dotting 'it across my face' describes the physical application of a substance across a part of the face, fulfilling the literal movement requirement.", "label": "true"}
+{"id": 209, "reason": "Captivating someone 'from the start' is a figurative use describing emotional or attentional impact rather than any literal spatial movement.", "label": "false"}
+```

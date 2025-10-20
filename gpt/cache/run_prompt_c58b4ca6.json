@@ -1,0 +1,4 @@
+0.000323775
+```jsonl
+{"id": 360, "sentence": "I just wept a single tear into my beard .", "reason": "This is a positive example because the tear is moving into the beard, which can be interpreted as a physical motion of the tear.", "label": "true"}
+```

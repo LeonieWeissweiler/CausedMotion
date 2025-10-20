@@ -1,0 +1,54 @@
+0.014127850000000003
+0.028255700000000005
+```
+{"id": 3515, "label": "false"}
+{"id": 3544, "label": "false"}
+{"id": 1207, "label": "false"}
+{"id": 2173, "label": "false"}
+{"id": 2531, "label": "false"}
+{"id": 3034, "label": "false"}
+{"id": 2246, "label": "false"}
+{"id": 2814, "label": "false"}
+{"id": 4029, "label": "false"}
+{"id": 516, "label": "false"}
+{"id": 269, "label": "false"}
+{"id": 607, "label": "false"}
+{"id": 3331, "label": "true"}  // "submerge it into water" has an agent causing the object to enter water (literal motion).
+{"id": 3440, "label": "false"}
+{"id": 301, "label": "false"}
+{"id": 2491, "label": "false"}
+{"id": 2008, "label": "false"}
+{"id": 3104, "label": "false"}
+{"id": 1746, "label": "false"}
+{"id": 1645, "label": "false"}
+{"id": 1961, "label": "false"}
+{"id": 3619, "label": "false"}
+{"id": 3129, "label": "false"}
+{"id": 1876, "label": "false"}
+{"id": 3087, "label": "false"}
+{"id": 3239, "label": "false"}
+{"id": 3972, "label": "false"}
+{"id": 3003, "label": "false"}
+{"id": 2063, "label": "false"}
+{"id": 1851, "label": "false"}
+{"id": 446, "label": "false"}
+{"id": 2102, "label": "false"}
+{"id": 3867, "label": "false"}
+{"id": 1836, "label": "false"}
+{"id": 3011, "label": "false"}
+{"id": 3850, "label": "false"}
+{"id": 465, "label": "true"}  // "Park it under a tree" clearly directs the object (the car) to be moved into a location.
+{"id": 3888, "label": "true"}  // "Cantered him in one large circle" is a literal caused-motion where the agent moves him in a circle.
+{"id": 1724, "label": "false"}
+{"id": 519, "label": "false"}
+{"id": 214, "label": "false"}
+{"id": 3557, "label": "true"}  // "Shunting it into a pocket dimension" involves the agent causing the object to move into a specific destination.
+{"id": 713, "label": "false"}
+{"id": 64, "label": "false"}
+{"id": 1326, "label": "false"}
+{"id": 2411, "label": "false"}
+{"id": 3720, "label": "false"}
+{"id": 1467, "label": "false"}
+{"id": 3657, "label": "false"}
+{"id": 539, "label": "false"}
+```

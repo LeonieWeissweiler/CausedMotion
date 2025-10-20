@@ -1,0 +1,4 @@
+0.00033502499999999997
+```jsonl
+{"id": 476, "sentence": "When I told my mom she called me weak and disgusting and said she was going to pray the demon out of me .", "reason": "This is a negative example because praying a demon out of someone does not involve physical movement of the demon in a literal sense; it describes a figurative action aimed at expelling the demon rather than causing it to move to a different location.", "label": false}
+```

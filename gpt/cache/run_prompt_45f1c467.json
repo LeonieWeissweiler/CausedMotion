@@ -1,0 +1,6 @@
+0.003949
+0.007898
+```
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This sentence refers to a mental action (revolving in one's mind), which is metaphorical rather than a literal physical movement; thus, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "The sentence uses 'progress' in a metaphorical sense where 'things' are meant to advance in a non-physical direction (dating), and 'direction of dating' is not a physical destination. Therefore, it is not a literal caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003291
+0.0006582
+```jsonl
+{"id": 122, "sentence": "And you hug the goat as it shudders itself to death .", "reason": "This is a negative example because death is a state, not a destination of physical movement. The sentence describes the goat shuddering but does not indicate it is moving towards a physical location.", "label": "false"}
+```

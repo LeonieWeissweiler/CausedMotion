@@ -1,0 +1,4 @@
+0.000296325
+```jsonl
+{"id": 195, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because 'dotting' implies marking or decorating items in sight, but it does not involve any motion of the direct object 'everything' in a physical or directional sense. Thus, no caused motion is present.", "label": "false"}
+```

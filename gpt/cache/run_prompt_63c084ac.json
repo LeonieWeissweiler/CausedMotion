@@ -1,0 +1,5 @@
+0.000333825
+0.00066765
+```jsonl
+{"id": 144, "sentence": "Daiyu blushed an even deeper red at the compliment .", "reason": "This is a negative example because 'blushed' describes a change in color or state rather than a physical movement of the direct object towards a location. The direct object 'red' indicates the color she changed to, while 'at the compliment' is not a physical destination.", "label": "false"}
+```

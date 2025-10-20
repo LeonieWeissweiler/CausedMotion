@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 329, "sentence": "They baptize people into their church in the temples posthumously .", "reason": "This is a negative example because while 'baptizing' implies a moving of people into a belief or community, it does not represent a literal movement to or into a physical location. The church is not a physical destination in this context.", "label": "false"}
+```

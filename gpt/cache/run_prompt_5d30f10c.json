@@ -1,0 +1,5 @@
+0.000334275
+0.00066855
+```jsonl
+{"id": 224, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "This is a negative example because while the speaker is directing their remark to the friend, there is no movement of the direct object 'this' towards the 'friend'; the remark is simply being communicated and does not involve a literal motion.", "label": "false"}
+```

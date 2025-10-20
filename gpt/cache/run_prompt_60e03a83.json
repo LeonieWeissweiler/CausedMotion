@@ -1,0 +1,5 @@
+0.003597
+0.007194
+```
+{"id": 438, "sentence": "The cats were suffering so much from the heat , they willingly stood under the hose as I trickled water over them.", "reason": "This is a positive example because the action of trickling causes the water (the direct object) to move literally over the cats, matching the caused-motion construction where the agent's action causes a physical movement in the direction specified.", "label": "true"}
+```

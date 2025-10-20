@@ -1,0 +1,5 @@
+0.000328725
+0.00065745
+```jsonl
+{"id": 421, "sentence": "They factor that into their decision .", "reason": "This is a negative example because 'factor into' refers to considering something in decision-making rather than causing physical movement towards a destination. The direct object 'that' is not literally moving into the decision; it's being included conceptually.", "label": "false"}
+```

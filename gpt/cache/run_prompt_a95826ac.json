@@ -1,0 +1,54 @@
+0.02025485
+0.0405097
+```
+{"id": 56, "reason": "The verb 'forage' with the phrase 'off the ground' indicates that the agent causes the object to be removed (moved) from its previous location.", "label": "true"}
+{"id": 24, "reason": "Although it uses a spatial preposition, 'disappear' does not denote physically moving an object into a location but rather causing it to vanish, so it is not a literal caused-motion construction.", "label": "false"}
+{"id": 46, "reason": "Bubbling H2S gas 'into' sulfuric acid causes the gas to move from one medium into another, which fits the caused-motion pattern.", "label": "true"}
+{"id": 252, "reason": "The verb 'contaminate' here means to pollute rather than physically moving the object; the prepositional phrase 'in sight' describes location but not motion.", "label": "false"}
+{"id": 260, "reason": "The sentence indicates that the agent puts or moves the items 'in' cardboard boxes, causing a physical relocation.", "label": "true"}
+{"id": 70, "reason": "Here, 'rot' creates a hole 'through the bottom' but it does not involve moving the direct object; it is a process of decay rather than caused motion.", "label": "false"}
+{"id": 462, "reason": "While 'startle me out of sleep' seems to cause a change, 'sleep' is a state rather than a physical location where the object is moved.", "label": "false"}
+{"id": 429, "reason": "Squaring the ball 'across the field' implies passing it so that it travels spatially across the field, a clear example of causing motion.", "label": "true"}
+{"id": 204, "reason": "Jettisoning 'it at time' uses a temporal rather than a spatial destination, so no actual physical movement into a location occurs.", "label": "false"}
+{"id": 298, "reason": "Recollecting memories involves recalling information rather than causing any physical movement of a memory into a location.", "label": "false"}
+{"id": 219, "reason": "Both 'abduct' from the street and 'bundle into a van' involve forcing people to be moved from one place to another, fitting the caused-motion construction.", "label": "true"}
+{"id": 299, "reason": "Presuming guilt is an abstract judgment and does not involve physically moving the direct object into a location.", "label": "false"}
+{"id": 134, "reason": "Although 'nod' is a physical movement, the phrase 'in agreement' describes a figurative state rather than a literal spatial destination.", "label": "false"}
+{"id": 275, "reason": "Hopping the bike 'across some rocks' clearly causes the bike to move over a physical barrier, fulfilling the criteria.", "label": "true"}
+{"id": 476, "reason": "To 'pray the demon out of me' is used figuratively as an exorcism rather than indicating a literal spatial movement of the demon.", "label": "false"}
+{"id": 126, "reason": "Wailing the baton 'into' the large dude's shin implies physically forcing the baton into contact with the shin, a literal caused-motion construction.", "label": "true"}
+{"id": 494, "reason": "The idiomatic expression 'nip it in the bud' means to stop something early rather than describing a physical motion of the object into a location.", "label": "false"}
+{"id": 443, "reason": "Wiring money 'through' your bank refers to a financial transfer rather than a literal physical movement of money through a physical space.", "label": "false"}
+{"id": 73, "reason": "To 'sprout them in paper towels' refers to initiating growth rather than causing a physical object to move into another location.", "label": "false"}
+{"id": 234, "reason": "Designating a spot in your house is about assignment of space rather than moving an object there; no physical movement is described.", "label": "false"}
+{"id": 329, "reason": "The use of 'progresses you towards your goals' is metaphorical, indicating advancement rather than literal spatial movement.", "label": "false"}
+{"id": 202, "reason": "Jettisoning something 'from his ship' clearly involves physically expelling an object away from the ship.", "label": "true"}
+{"id": 255, "reason": "Escalating 'that to extreme levels' changes intensity, not spatial location; there is no physical movement of the object.", "label": "false"}
+{"id": 335, "reason": "Hinting 'it to me' is a communicative action and does not involve moving the object in a literal, physical way.", "label": "false"}
+{"id": 378, "reason": "Although 'hospitalized her' normally suggests moving someone to a hospital, here the prepositional phrase 'in the past' refers to time, not a spatial movement.", "label": "false"}
+{"id": 382, "reason": "Burping smoke 'in my face' involves ejecting and directing smoke into a specific physical area, fitting the caused-motion template.", "label": "true"}
+{"id": 367, "reason": "Disputing an item on a credit report is an abstract administrative action without any literal physical movement.", "label": "false"}
+{"id": 290, "reason": "Hassling people in the street describes bothering or harassing someone rather than physically moving them into a location.", "label": "false"}
+{"id": 108, "reason": "Fragmenting 'it into bite sized pieces' involves breaking an object apart but does not describe a movement from one location to another; it is a change of state.", "label": "false"}
+{"id": 33, "reason": "The sentence uses 'budge' to indicate that no movement has taken place over time, meaning there is no caused motion.", "label": "false"}
+{"id": 137, "reason": "Here 'nod it into the net' describes causing the ball to move into the net, which is a clear instance of literal caused motion.", "label": "true"}
+{"id": 205, "reason": "Jettisoning something 'on command' indicates the trigger for the action rather than specifying a spatial destination; the prepositional phrase does not denote physical movement.", "label": "false"}
+{"id": 161, "reason": "Lounging herself 'across his unwilling lap' describes intentionally moving her body into that spatial area, fulfilling the conditions.", "label": "true"}
+{"id": 484, "reason": "Opting children 'out of state tests' is an administrative or decision‐making process, not a physical movement of the children.", "label": "false"}
+{"id": 117, "reason": "Dangling 'it in front of me' implies moving the object to a position directly in front of the observer, a literal caused-motion action.", "label": "true"}
+{"id": 28, "reason": "Using 'disappear' in this context is figurative for covert removal and does not describe a literal physical movement into a spatial location.", "label": "false"}
+{"id": 166, "reason": "Huddling oneself 'into the tiniest ball' describes deliberately moving one’s body into a compact position, fitting the caused-motion construction.", "label": "true"}
+{"id": 350, "reason": "To 'center it inside the outer barrel' involves repositioning an object so that it moves spatially into the center of the barrel.", "label": "true"}
+{"id": 469, "reason": "Nodding 'over the spirit' metaphorically refers to signaling agreement and does not involve moving the direct object into a physical location.", "label": "false"}
+{"id": 285, "reason": "Embroidering 'logos onto a shirt' involves affixing designs onto the shirt, thereby causing the logo design to become attached in a specific location.", "label": "true"}
+{"id": 352, "reason": "Elaborating 'more on this' is a request for additional explanation and involves no physical movement; the preposition is used abstractly.", "label": "false"}
+{"id": 501, "reason": "To 'serrate the bowl on the edges' refers to altering the edge of the bowl rather than causing any part of the bowl to move spatially.", "label": "false"}
+{"id": 138, "reason": "Nodding one's face 'onto my keyboard' clearly describes moving the face into contact with the keyboard, a literal physical action.", "label": "true"}
+{"id": 416, "reason": "Chipping ice 'off my windshield' describes causing the ice to be removed from the windshield, which is a physical movement.", "label": "true"}
+{"id": 236, "reason": "Profiling Muslims in airports is an act of categorization and does not involve physically moving the direct object into a destination.", "label": "false"}
+{"id": 411, "reason": "Spiraling the team 'towards dysfunction' is used figuratively to denote a decline, not a literal physical movement of the team from one location to another.", "label": "false"}
+{"id": 496, "reason": "Nipping 'them to death' is an idiomatic expression where 'to death' indicates a state rather than a spatial destination, so it is not a literal movement.", "label": "false"}
+{"id": 440, "reason": "Wiring them 'in parallel' describes an electrical configuration rather than causing a physical change in location.", "label": "false"}
+{"id": 273, "reason": "Hopping the bike tire 'over a curb' indicates that the tire is forced to move over a physical barrier, fitting the caused-motion construction.", "label": "true"}
+{"id": 87, "reason": "Flushing 'it down' implies causing the object to move along a downward path (typically into a toilet), which is a clear case of literal caused motion.", "label": "true"}
+```

@@ -1,0 +1,9 @@
+0.000444375
+0.00088875
+```jsonl
+{"id": 195, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "This is a negative example because 'at the most inopportune time' refers to a point in time, not a physical location to which the object 'it' is being moved.", "label": "false"}
+{"id": 197, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a negative example because 'near the bad guys' refers to proximity rather than a specific physical destination where 'it' is being moved.", "label": "false"}
+{"id": 32, "sentence": "That title belongs to Data Squad , and it 'll be hard to budge me on that .", "reason": "This is a negative example because 'budge' in this context does not imply physical movement; rather, it describes reluctance to change an opinion or position.", "label": "false"}
+{"id": 305, "sentence": "When Ibn Sina pioneered many advances in medicine in the 11th century , they were not from the Qur'an and Sunnah .", "reason": "This is a negative example; while 'pioneered' suggests progress, it does not denote literal physical movement of the advances in medicine to a different location.", "label": "false"}
+{"id": 487, "sentence": "My father and I were pitch forking hay onto a back of a truck and at the right moment , I looked up at the exact thing you described .", "reason": "This is a positive example because 'pitch forking hay onto a back of a truck' indicates that the hay is being moved onto the truck, implying successful physical motion.", "label": "true"}
+```

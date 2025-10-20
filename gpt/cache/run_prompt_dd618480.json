@@ -1,0 +1,5 @@
+0.0036036
+0.0072072
+```
+{"id": 402, "sentence": "Then , while staring into the man 's eyes , I tilt back his head and drool it into his mouth .", "reason": "This sentence is a caused-motion instance because the subject causes the direct object ('it') to move into a destination ('mouth') via the action of drooling, which is analogous to other positive examples where a liquid is moved into a container.", "label": "true"}
+```

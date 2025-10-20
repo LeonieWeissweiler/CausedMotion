@@ -1,0 +1,5 @@
+0.00402435
+0.0080487
+```
+{"id": "215", "sentence": "When they abduct her at gunpoint , they inform her that they do n't kill women and children .", "reason": "Although 'abduct' implies forcibly moving someone, the prepositional phrase 'at gunpoint' describes the manner of the abduction rather than indicating a literal destination or direction of movement. Therefore, it does not meet the criteria for the caused-motion construction.", "label": "false"}
+```

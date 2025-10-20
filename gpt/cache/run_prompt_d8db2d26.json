@@ -1,0 +1,56 @@
+0.020318100000000002
+0.040636200000000004
+```
+{"id": 633, "label": "false", "reason": "The verb 'misname' does not cause any literal physical motion of the direct object."}
+{"id": 643, "label": "false", "reason": "The verb 'aggravate' expresses an emotional effect, not the physical movement of the object."}
+{"id": 849, "label": "false", "reason": "Although 'shoving them away' appears physical, the annotated verb is 'repress' and the construction isn’t clearly causing literal motion."}
+{"id": 300, "label": "false", "reason": "The sentence describes a football play; the verb 'sack' here does not clearly constitute a literal caused-motion construction with the given direct object and prepositional phrase."}
+{"id": 565, "label": "false", "reason": "Baptising is a ritual and does not involve causing the object to physically move along a spatial path."}
+{"id": 80, "label": "false", "reason": "Circulating money in the economy is figurative and does not represent a literal caused motion of a physical object."}
+{"id": 387, "label": "true", "reason": "The verb 'pound' causes the object ('them') to be driven into the ground, which is a literal movement in a specified direction."}
+{"id": 127, "label": "false", "reason": "Although 'drift' implies movement, the construction 'Drift it in the snow' is unusual and does not clearly indicate an agent causing controlled, literal motion."}
+{"id": 549, "label": "false", "reason": "Trapping someone 'into marriage' is a figurative usage and does not involve causing literal physical movement."}
+{"id": 470, "label": "false", "reason": "Widening something to 4 lanes changes its dimensions rather than causing its physical motion from one place to another."}
+{"id": 747, "label": "false", "reason": "The use of 'skyrocket' here is metaphorical, elevating someone's status rather than physically moving an object."}
+{"id": 44, "label": "false", "reason": "The phrase with 'wit' does not involve any literal motion of the direct object."}
+{"id": 826, "label": "false", "reason": "The verb 'brim' here describes a state or filling rather than causing literal movement along a direction."}
+{"id": 270, "label": "false", "reason": "The verb 'twinkle' does not cause the ear to move; it more so describes a quick light gesture."}
+{"id": 618, "label": "false", "reason": "The verb 'weary' involves causing exhaustion, not literal movement."
+
+}
+{"id": 352, "label": "false", "reason": "The verb 'inquire' does not cause the direct object to move; it relates to asking questions."}
+{"id": 367, "label": "false", "reason": "The verb 'disgruntle' affects mood and does not involve literal motion of the object."}
+{"id": 99, "label": "false", "reason": "Steeping is about soaking rather than causing the object to move along a spatial path."}
+{"id": 389, "label": "false", "reason": "Although 'genuflect' indicates a movement, it is used metaphorically with 'emotional rage' and does not involve an agent causing the physical movement of the object."}
+{"id": 94, "label": "false", "reason": "Biasing something 'towards' a group is a metaphorical orientation rather than a literal physical movement."}
+{"id": 909, "label": "false", "reason": "Bonding in this context creates an association rather than causing a literal physical movement."}
+{"id": 344, "label": "false", "reason": "Charting data in Excel does not involve the physical movement of an object in space."}
+{"id": 781, "label": "false", "reason": "Mandating prayer is an abstract directive and does not involve causing physical movement."}
+{"id": 220, "label": "false", "reason": "Hydrating someone 'at the same time' does not indicate a literal movement of the object."}
+{"id": 159, "label": "false", "reason": "The unusual use of 'en pointe' does not clearly constitute a literal caused-motion construction."}
+{"id": 884, "label": "false", "reason": "Flattening an object changes its shape but does not cause it to move along a spatial direction."}
+{"id": 348, "label": "false", "reason": "The verb 'appall' conveys an emotional impact, not a literal movement of the object."}
+{"id": 903, "label": "false", "reason": "While the sentence mentions 'walking' down the line, the annotated verb is 'spay,' which does not involve causing literal motion."}
+{"id": 714, "label": "false", "reason": "Deregulating an industry does not imply the physical movement of an object along a path."}
+{"id": 163, "label": "false", "reason": "Spacing something in a particular 'way' refers to arrangement rather than causing literal physical motion."}
+{"id": 825, "label": "false", "reason": "Brimming cups to a level is about filling rather than moving an object from one location to another."}
+{"id": 777, "label": "false", "reason": "Ideating solutions in an environment is an abstract process, not a literal caused-motion scenario."}
+{"id": 6, "label": "false", "reason": "The verb 'persevere' does not involve moving the object physically along a spatial path."}
+{"id": 828, "label": "false", "reason": "Quartering troops refers to stationing or housing them rather than causing them to move along a directional path."}
+{"id": 284, "label": "true", "reason": "The verb 'transition' causes the object ('him') to move to a specific location ('crib'), matching the cause-motion construction."}
+{"id": 603, "label": "false", "reason": "Looting involves taking something but does not clearly imply causing it to move along a specified spatial direction."}
+{"id": 459, "label": "false", "reason": "Objecting to something is an abstract action and does not involve physical movement of the object."}
+{"id": 225, "label": "false", "reason": "Refrigerating an item cools it but does not cause it to move along a spatial path."}
+{"id": 429, "label": "false", "reason": "Appertaining membership is a stative relation rather than a causative physical motion."}
+{"id": 906, "label": "false", "reason": "Skilling someone refers to teaching or developing ability, not causing them to move in a physical manner."}
+{"id": 718, "label": "false", "reason": "Reprioritising threats is an abstract, non-physical action."}
+{"id": 665, "label": "false", "reason": "Hissing is the emission of sound and does not involve causing physical movement of the direct object."}
+{"id": 733, "label": "true", "reason": "Using 'FedEx' as a verb indicates shipping an item from one location, which is a literal cause-motion action of moving the object."}
+{"id": 203, "label": "false", "reason": "Smudging is about applying something (makeup) on a surface rather than causing it to move along a spatial path."}
+{"id": 574, "label": "false", "reason": "Beautifying an object changes its appearance, not its location through physical motion."}
+{"id": 27, "label": "false", "reason": "Terrifying someone evokes an emotional state and does not involve the physical movement of the direct object."}
+{"id": 616, "label": "false", "reason": "While 'rampaged my way through' implies movement, the construction describes self-directed movement rather than causing another object to move."}
+{"id": 517, "label": "false", "reason": "The verb 'underdevelop' relates to a lack of development and does not cause any literal physical motion."}
+{"id": 238, "label": "false", "reason": "Despite the apparent placement construction, the annotated verb 'dissent' does not indicate causing a literal movement of the object."}
+{"id": 223, "label": "false", "reason": "Skittling someone 'to death' is a figurative idiom and does not describe a literal physical movement along a spatial path."}
+```

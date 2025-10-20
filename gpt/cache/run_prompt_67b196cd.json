@@ -1,0 +1,5 @@
+0.0033115500000000003
+0.006623100000000001
+```
+{"id": 193, "sentence": "Worst case scenario , he absolutely needs to get rid of it , he can always jettison it from his ship while in Slipspace .", "reason": "This sentence is a positive example because jettisoning implies expelling or discarding an object, causing it to move away from the ship, which fits the caused-motion construction requirement.", "label": "true"}
+```

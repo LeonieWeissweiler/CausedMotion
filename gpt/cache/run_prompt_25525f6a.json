@@ -1,0 +1,5 @@
+0.0003291
+0.0006582
+```jsonl
+{"id": 276, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering refers to applying a design onto a surface rather than causing the flower to move over it. The flower does not actually move; it is simply being added to the surface.", "label": false}
+```

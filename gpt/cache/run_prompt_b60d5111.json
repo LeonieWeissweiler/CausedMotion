@@ -1,0 +1,5 @@
+0.00032902500000000004
+0.0006580500000000001
+```jsonl
+{"id": 393, "sentence": "The gearhead friend who was installing my engine damn near drooled himself to death when he found it .", "reason": "This is a negative example because death is a state, not a destination of a physical movement, so the subject did not cause himself to move.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032767500000000004
+```jsonl
+{"id": 445, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "This is a positive example because the water is moving into his mouth.", "label": "true"}
+```

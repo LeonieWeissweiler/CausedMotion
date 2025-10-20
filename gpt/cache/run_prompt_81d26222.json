@@ -1,0 +1,5 @@
+0.0003363749999999999
+0.0006727499999999998
+```jsonl
+{"id": 402, "sentence": "The developers may argue that interjecting would only spiral this in the wrong direction , but receiving nothing from Blizzard 's end has been exhausting as a player who enjoys competitive PvP.", "reason": "This is a negative example because 'spiral' here refers to a change in direction but does not indicate a physical movement of the direct object 'this' into the stated direction.", "label": false}
+```

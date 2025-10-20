@@ -1,0 +1,5 @@
+0.000338025
+0.00067605
+```jsonl
+{"id": 272, "sentence": "If left unchecked , your brake can permanently rust itself into place and the only way to fix it if it gets too far gone is by replacing the entire FSB and getting another brake .", "reason": "This is a negative example because while the brake is described as rusting 'into place,' it is not physically moving to a different location; rather, it is changing state and becoming fixed in its current location.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.000328875
+0.00065775
+```jsonl
+{"id": 452, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a negative example because although the parents are moving, the baby is not moving in the direction of the carriage; it is already in the carriage.", "label": "false"}
+```

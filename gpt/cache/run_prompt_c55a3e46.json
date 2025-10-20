@@ -1,0 +1,5 @@
+0.00032505
+0.0006501
+```jsonl
+{"id": 246, "sentence": "He escalates that to extreme levels .", "reason": "This is a negative example because the act of escalating refers to increasing in intensity or importance rather than moving to a specific physical location, so nothing is actually moving.", "label": "false"}
+```

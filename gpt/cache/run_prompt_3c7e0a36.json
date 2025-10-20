@@ -1,0 +1,5 @@
+0.004457200000000001
+0.008914400000000001
+```
+{"id": 484, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "The sentence describes the tiger barbs causing the fins to move (be removed) from the betta by nipping them. This fits the caused-motion construction, where the action causes the direct object (the fins) to move off the prepositional object (the betta).", "label": "true"}
+```

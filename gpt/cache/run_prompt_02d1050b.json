@@ -1,0 +1,5 @@
+0.0039825500000000005
+0.007965100000000001
+```
+{"id": 108, "sentence": "You dangled it in front of me .", "reason": "The sentence describes an agent intentionally moving an object along a specific directional path (in front of me). The verb 'dangled' implies the object was suspended or swung into position, which fits the definition of a caused-motion construction.", "label": "true"}
+```

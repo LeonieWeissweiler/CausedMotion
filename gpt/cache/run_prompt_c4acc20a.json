@@ -1,0 +1,4 @@
+0.000329175
+```jsonl
+{"id": 251, "sentence": "In the master year you specialize yourself in a certain area of law .", "reason": "This is a negative example because the action of specializing does not involve any physical motion of the direct object 'yourself' into the 'area', it refers to a focus of study rather than movement.", "label": "false"}
+```

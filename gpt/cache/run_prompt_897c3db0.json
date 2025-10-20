@@ -1,0 +1,5 @@
+0.00032152499999999997
+0.0006430499999999999
+```jsonl
+{"id": 6, "sentence": "I pitch them in the trash .", "reason": "This is a positive example because the action of pitching causes the objects (they) to move into the trash.", "label": "true"}
+```

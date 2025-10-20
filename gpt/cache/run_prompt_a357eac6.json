@@ -1,0 +1,4 @@
+0.00033022499999999996
+```jsonl
+{"id": 302, "sentence": "I derive pleasure from it .", "reason": "This is a negative example because deriving pleasure does not involve the literal movement of the direct object (pleasure) towards any destination specified by the prepositional phrase (it). Instead, it refers to the experience or feeling of pleasure rather than a physical action.", "label": "false"}
+```

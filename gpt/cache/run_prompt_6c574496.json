@@ -1,0 +1,5 @@
+0.000323325
+0.00064665
+```jsonl
+{"id": 472, "sentence": "Our navy would blast them out of the sky .", "reason": "This is a positive example because the action of blasting causes them (the direct object) to move out of the sky.", "label": "true"}
+```

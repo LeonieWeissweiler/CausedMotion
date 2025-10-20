@@ -1,0 +1,8 @@
+0.00038707499999999996
+```jsonl
+{"id": 499, "sentence": "Yeah the amount of times one of those players has just nipped the ball over me and basically passed to the enemy team is ridiculous lol", "reason": "This is a positive example because the act of nipping causes the ball to move over the speaker, indicating literal motion.", "label": "true"}
+{"id": 369, "sentence": "And they blast music in your ear the entire time .", "reason": "This is a negative example because blasting music does not imply that the music is literally moving into the ear; it describes an auditory sensation rather than physical motion.", "label": "false"}
+{"id": 497, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a positive example because nipping the fins off implies that the fins are literally being detached or made to move away from the betta, indicating motion.", "label": "true"}
+{"id": 251, "sentence": "In the master year you specialize yourself in a certain area of law .", "reason": "This is a negative example because specializing is not about physical movement; it describes an academic focus rather than a literal motion.", "label": "false"}
+{"id": 113, "sentence": "He just has to crane his neck at the right angle .", "reason": "This is a negative example because craning the neck does not involve movement to or from a specific physical location, but is rather a positioning of the neck.", "label": "false"}
+```

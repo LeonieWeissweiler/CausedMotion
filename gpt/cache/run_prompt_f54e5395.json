@@ -1,0 +1,4 @@
+0.000330375
+```jsonl
+{"id": 169, "sentence": "I hemmed them to the right length", "reason": "This is a negative example because the direct object 'they' (the hems) are not moving to the length; instead, 'hem' refers to the process of making or altering the fabric to a desired length, not to an actual movement towards that length.", "label": "false"}
+```

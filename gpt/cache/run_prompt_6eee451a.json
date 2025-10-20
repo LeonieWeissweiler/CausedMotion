@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 481, "sentence": "Neither is it ever going to vibrate itself out of place and fall apart .", "reason": "This is a negative example because while the sentence describes the potential action of vibrating, it does not imply any actual movement of the direct object 'itself' out of 'place'. The phrase 'out of place' suggests a state rather than a physical destination or motion.", "label": "false"}
+```

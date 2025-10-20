@@ -1,0 +1,4 @@
+0.00032842500000000003
+```jsonl
+{"id": 484, "sentence": "NYC Schools : You can opt your children out of state tests .", "reason": "This is a negative example because 'out of state tests' describes a choice or action rather than a physical movement; the children or tests are not moving to or from a location.", "label": "false"}
+```

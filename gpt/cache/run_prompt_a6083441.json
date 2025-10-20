@@ -1,0 +1,5 @@
+0.00033607499999999997
+0.0006721499999999999
+```jsonl
+{"id": 416, "sentence": "He squares himself in front of me and starts talking at me over my smoke .", "reason": "This is a negative example because while he is positioning himself, the use of 'square himself in front of me' indicates he is moving to a position rather than causing motion towards a destination. The phrase 'in front of me' does not represent a direction of movement, but rather a spatial relationship.", "label": false}
+```

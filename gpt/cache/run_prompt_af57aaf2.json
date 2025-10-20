@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```jsonl
+{"id": 440, "sentence": "They trickle them onto the market to their keep value high .", "reason": "This is a negative example because while the action suggests movement, it does not indicate that the direct object (them) is actually moving onto the market; rather, it implies a change of state related to value.", "label": "false"}
+```

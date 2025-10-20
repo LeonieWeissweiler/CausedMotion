@@ -1,0 +1,5 @@
+0.0034518
+0.0069036
+```
+{"id": 415, "sentence": "I chipped my front tooth in half.", "reason": "Although the sentence includes a subject, verb, direct object, and a prepositional phrase, 'in half' describes the manner in which the tooth was broken, not a spatial movement from one place to another. The agent is not causing the tooth to move to a different location, but rather to fracture into pieces.", "label": "false"}
+```

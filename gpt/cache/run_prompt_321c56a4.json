@@ -1,0 +1,4 @@
+0.00034649999999999997
+```jsonl
+{"id": 293, "sentence": "Multiple stories of bunk product from people , a couple shitty coke and meth heads , some dude hassling me down the boardwalk for ' donations ' for the party on the boardwalk , and I know the fucker was n't even the one throwing it , was just a sketchball .", "reason": "This is a negative example because 'hassle' does not involve a physical movement of the direct object 'I' down the boardwalk; it refers to a form of interaction or annoyance rather than causing a literal motion.", "label": "false"}
+```

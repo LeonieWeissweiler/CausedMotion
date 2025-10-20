@@ -1,0 +1,54 @@
+0.01675125
+0.0335025
+```jsonl
+{"id": 127, "label": false, "reason": "'Wail' is not causing literal physical movement. It is metaphorical and about conveying a message emotionally."}
+{"id": 160, "label": false, "reason": "'Lounge' indicates resting rather than causing motion; the subject is not moving an object onto the bed."}
+{"id": 238, "label": false, "reason": "'Defer' is abstract and does not involve physical motion."}
+{"id": 289, "label": false, "reason": "'Hassle' signifies bothering someone rather than causing physical movement."}
+{"id": 470, "label": false, "reason": "'Stomp' here is used for aggression, but it does not involve the motion of the direct object (the dude) in a literal physical direction."}
+{"id": 355, "label": true, "reason": "'Struggle' causes him to move to the ground, making this a caused-motion construction."}
+{"id": 371, "label": true, "reason": "'Blast' here causes 'them' to move into oblivion, indicating caused motion."}
+{"id": 85, "label": false, "reason": "'Startled' refers to emotional or mental reaction and does not involve literal physical movement."}
+{"id": 400, "label": false, "reason": "'Drool' here is metaphorical and does not refer to causing literal motion."}
+{"id": 304, "label": false, "reason": "'Segment' means breaking into parts, not causing literal motion into parts."}
+{"id": 421, "label": true, "reason": "'Chip' moves the ball down the middle, signifying literal caused motion."}
+{"id": 158, "label": false, "reason": "'Gossip' is metaphorical information-sharing and does not involve literal motion."}
+{"id": 315, "label": false, "reason": "'Shock' is about creating emotion rather than literal physical motion towards the end."}
+{"id": 38, "label": false, "reason": "'Bewitch' is about influencing emotion or thought, not physical movement."}
+{"id": 244, "label": false, "reason": "'Club' refers to a hit and does not involve causing movement over the head."}
+{"id": 69, "label": false, "reason": "'Rot' is a process of decay and does not involve motion over time."}
+{"id": 106, "label": true, "reason": "'Stumble' causes literal motion of the person into interaction, making it a caused-motion construction."}
+{"id": 387, "label": false, "reason": "'Burp to death' refers to a state, not physical motion."}
+{"id": 151, "label": true, "reason": "'Peer' involves literal motion of the head from the bush, qualifying as caused motion."}
+{"id": 261, "label": false, "reason": "'Box' involves hitting the face, which is not caused motion of the direct object."}
+{"id": 163, "label": true, "reason": "'Huddle' moves 'everyone' into the room, making it caused motion."}
+{"id": 31, "label": true, "reason": "'Budge' moves 'you' off the bike, indicating caused motion."}
+{"id": 184, "label": false, "reason": "'Crumble' transforms it into a ball but does not involve literal motion."}
+{"id": 8, "label": false, "reason": "'Pitch' in this context refers to playing or attempting, not literal motion within the game."}
+{"id": 269, "label": false, "reason": "'Recycle' here transforms the item rather than moving it into something."}
+{"id": 487, "label": true, "reason": "'Dribble' moves air out of the ball, making it caused motion."}
+{"id": 241, "label": false, "reason": "'Stall' refers to delaying proceedings metaphorically, not physical motion."}
+{"id": 139, "label": false, "reason": "'Nod' is a head motion, but it is not causing another entity to move down the stairs."}
+{"id": 141, "label": false, "reason": "'Stomp' does not involve movement of 'everything,' it is the action of stomping."}
+{"id": 129, "label": false, "reason": "'Wail across the face' is metaphorical and not literal movement of the direct object."}
+{"id": 199, "label": true, "reason": "'Jettison' moves the object (tree) into space, demonstrating caused motion."}
+{"id": 246, "label": true, "reason": "'Club' moves the head off the goblin, causing literal motion."}
+{"id": 211, "label": false, "reason": "'Clash heads' is metaphorical for disagreement, not physical motion."}
+{"id": 223, "label": false, "reason": "'Rain' used metaphorically does not involve literal motion of 'hell' in this context."}
+{"id": 2, "label": false, "reason": "'Stare in the face' is metaphorical, meaning direct attention, not literal motion."}
+{"id": 18, "label": false, "reason": "'Wander over the weekend' refers to time rather than literal caused motion."}
+{"id": 143, "label": false, "reason": "'Stomp to death' describes a change of state, not physical movement to a location."}
+{"id": 265, "label": false, "reason": "'Poop' in this context describes an action or state, not movement of pants."}
+{"id": 76, "label": false, "reason": "'Squat over the head' is describing a position, not literal motion over something."}
+{"id": 490, "label": true, "reason": "'Chip' moves the ice out of the freezer, indicating caused motion."}
+{"id": 430, "label": false, "reason": "'Square inside brackets' is not literal physical motion but rather an operation."}
+{"id": 381, "label": false, "reason": "'Overheat in the microwave' describes a state or condition, not physical movement."}
+{"id": 284, "label": false, "reason": "'Rust within 30 minutes' describes a state of change, not movement within time."}
+{"id": 146, "label": true, "reason": "'Stomp' moves the foot through the face, making it a caused motion."}
+{"id": 451, "label": true, "reason": "'Trickle' moves the object onto the market, signifying caused motion."}
+{"id": 66, "label": false, "reason": "'Rot from the inside' describes a process, not physical motion."}
+{"id": 403, "label": true, "reason": "'Drool' moves the liquid onto the keyboard, indicating caused motion."}
+{"id": 133, "label": true, "reason": "'Shudder' moves the self off the toilet, making it caused motion."}
+{"id": 144, "label": true, "reason": "'Stomp' moves an object down the drain, indicating caused motion."}
+{"id": 171, "label": true, "reason": "'Chug' moves beer from the bottle, qualifying as caused motion."}
+```

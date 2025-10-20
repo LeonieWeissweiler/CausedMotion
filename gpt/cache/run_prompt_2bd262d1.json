@@ -1,0 +1,4 @@
+0.000292575
+```jsonl
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because the action of crumbling refers to the wall deteriorating and does not indicate a movement of the brick to a different location; rather, it describes the state of the wall's decay.", "label": false}
+```

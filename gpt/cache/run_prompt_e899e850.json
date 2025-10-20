@@ -1,0 +1,4 @@
+0.00033225
+```jsonl
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because while the basketball can be dribbled, the prepositional phrase 'near a location' does not indicate movement towards a specific destination. Rather, it indicates a position relative to the location.", "label": false}
+```

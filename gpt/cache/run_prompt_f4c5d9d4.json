@@ -1,0 +1,54 @@
+0.0160215
+0.032043
+```
+{"id": 532, "sentence": "Translate it to English .", "reason": "The verb 'translate' refers to language conversion rather than moving an object physically.", "label": "false"}
+{"id": 213, "sentence": "it diverts attention from real issues .", "reason": "Although 'diverts' implies a change, 'attention' is abstract and there is no literal physical movement.", "label": "false"}
+{"id": 399, "sentence": "Sue them in court ?", "reason": "The action of suing is legal and abstract, not causing an object to move physically.", "label": "false"}
+{"id": 293, "sentence": "Process it in your own way .", "reason": "Processing an object refers to transforming or handling it abstractly rather than causing it to move.", "label": "false"}
+{"id": 445, "sentence": "These people do , in fact , want to enact violence on other people .", "reason": "Enacting violence is an abstract act and does not involve causing a direct object to move in a literal, physical way.", "label": "false"}
+{"id": 478, "sentence": "I recalled it from memory .", "reason": "Recalling is a mental action and does not involve any literal physical movement of an object.", "label": "false"}
+{"id": 571, "sentence": "Charging interest on loans", "reason": "Charging interest is a financial operation and does not involve any literal movement of a physical entity.", "label": "false"}
+{"id": 339, "sentence": "Do n't we all fear death in a way ?", "reason": "Fearing is an emotional or psychological state, not a literal motion of an object.", "label": "false"}
+{"id": 149, "sentence": "Discharging a student loan in bankruptcy ?", "reason": "Discharging a loan refers to canceling a debt, which is an abstract financial process, not a literal movement.", "label": "false"}
+{"id": 54, "sentence": "once you 're primed to look for people holding a gun , it 's easy to mistake anything in somebody 's hands as one .", "reason": "Mistaking something as a gun is a perceptual error rather than causing an object to move physically.", "label": "false"}
+{"id": 210, "sentence": "Did you bleed the air from the system ?", "reason": "Bleeding the air from a system involves releasing air so that it physically moves out of the system, fitting the literal motion criteria.", "label": "true"}
+{"id": 181, "sentence": "A vehicle not neighboring a black or white vehicle in the traffic jam .", "reason": "The verb 'neighbor' here describes a static spatial relation rather than any intentional movement of the vehicle.", "label": "false"}
+{"id": 260, "sentence": "I implore you on behalf of Christ , be reconciled to God .", "reason": "Imploring is a verbal appeal and does not involve a physical motion of any object.", "label": "false"}
+{"id": 553, "sentence": "Are there other ways of administering it to patients ?", "reason": "Administering in this context refers to the delivery of treatment, which is not about causing physical movement of an object.", "label": "false"}
+{"id": 497, "sentence": "Kirk employed it in more obvious ways .", "reason": "Employing something here refers to using it, an abstract act without a literal physical motion of the object.", "label": "false"}
+{"id": 494, "sentence": "We can only really predict things on a macro scale .", "reason": "Predicting does not involve causing any object to move physically; it is a mental or analytical activity.", "label": "false"}
+{"id": 418, "sentence": "slams it on the ground", "reason": "The verb 'slams' clearly denotes a forceful physical action causing the object to move onto the ground.", "label": "true"}
+{"id": 215, "sentence": "You can always offset gains in the same year .", "reason": "Offsetting here is a financial term referring to balancing amounts and does not involve literal physical movement.", "label": "false"}
+{"id": 160, "sentence": "So they redistribute wealth from the rich to the poor ?", "reason": "Redistributing wealth is a metaphorical movement of value rather than a literal physical movement of an object.", "label": "false"}
+{"id": 72, "sentence": "Shelter them from the real world .", "reason": "Sheltering does not cause any physical movement; it means providing protection or refuge.", "label": "false"}
+{"id": 457, "sentence": "Sacrifice them to the gods .", "reason": "While 'sacrifice' involves offering something, it does not entail causing a physical object to move in a literal manner.", "label": "false"}
+{"id": 104, "sentence": "\" If you ca n't take an enemy head - on , seek to thwart him in other ways . \"", "reason": "The verb 'thwart' means to prevent or obstruct and does not involve the physical movement of an object.", "label": "false"}
+{"id": 471, "sentence": "He literally risked his life in order to save hers .", "reason": "Risking a life is figurative and does not indicate a physical motion being caused by an agent.", "label": "false"}
+{"id": 61, "sentence": "It motivates people to action .", "reason": "Motivating is an abstract influence rather than causing literal physical movement.", "label": "false"}
+{"id": 211, "sentence": "Ca n't top it in terms of first dates .", "reason": "The verb 'top' is used here in the sense of 'exceed' and does not involve causing any physical movement.", "label": "false"}
+{"id": 456, "sentence": "He 's not gon na forgo it on no account .", "reason": "Forgoing means to abstain from something and does not include causing physical motion.", "label": "false"}
+{"id": 82, "sentence": "Scratching itches on my back", "reason": "Although 'scratching' involves physical contact, it does not cause the object of the scratch (the itch) to move; rather, it is an action performed to alleviate a sensation.", "label": "false"}
+{"id": 324, "sentence": "Soak XP from the lane 3 )", "reason": "Soaking in this context is metaphorical (often relating to experience points in gaming) and does not involve literal movement.", "label": "false"}
+{"id": 112, "sentence": "This might be something your boyfriend accidentally does ( possbily flead himself in some form or other ) , or it might be someone else and you 're taking it out on your boyfriend .", "reason": "The unclear verb 'flead' and the overall context do not indicate a clear physical movement of an object caused by an agent.", "label": "false"}
+{"id": 501, "sentence": "Forcing them into this situation .", "reason": "Although 'forcing into' implies a change of state, the 'situation' is abstract rather than a physical location, so no literal motion is involved.", "label": "false"}
+{"id": 86, "sentence": "Did the US deliberately infect them in that way ?", "reason": "Infecting refers to causing disease and does not imply a literal physical movement of an object.", "label": "false"}
+{"id": 601, "sentence": "i expect more from you", "reason": "Expecting involves a mental anticipation and does not involve the literal physical movement of any object.", "label": "false"}
+{"id": 45, "sentence": "torture them to death ?", "reason": "Torture describes causing suffering and does not involve causing literal physical movement per the specified construction.", "label": "false"}
+{"id": 308, "sentence": "They accompany me on every trip i take", "reason": "Accompanying means traveling together and does not involve one agent causing another to move in a literal triggered way.", "label": "false"}
+{"id": 151, "sentence": "He betrayed you in many ways .", "reason": "Betrayal is an abstract interpersonal action rather than a physical action that moves an object.", "label": "false"}
+{"id": 173, "sentence": "Frustrates me to no end", "reason": "Frustrating someone is an emotional reaction and does not involve any literal caused movement.", "label": "false"}
+{"id": 307, "sentence": "Or even accompany her to the appointment .", "reason": "Similar to the other 'accompany' instance, this describes joint travel rather than one agent causing the other's physical movement.", "label": "false"}
+{"id": 207, "sentence": "Lightly dust them in flour .", "reason": "Dusting in this context means applying a coating (flour) and does not involve moving the object from one location to another.", "label": "false"}
+{"id": 328, "sentence": "Is n't it amazing how 5 of the magnificent 7 have now departed the club in 3 years .", "reason": "Departing simply describes leaving a place on one’s own, without an agent actively causing the movement of another object.", "label": "false"}
+{"id": 102, "sentence": "It unites us in a way .", "reason": "Uniting is an abstract process of bringing together and does not involve literal physical movement.", "label": "false"}
+{"id": 274, "sentence": "Heh I was anticipating this response from you .", "reason": "Anticipation is a mental state and does not involve the literal physical movement of an object.", "label": "false"}
+{"id": 305, "sentence": "Prepare it in the right way .", "reason": "Preparing something refers to getting it ready and does not necessarily describe causing it to move physically.", "label": "false"}
+{"id": 642, "sentence": "Implement it into your game .", "reason": "Implementing in this context is metaphorical (integrating into a system) rather than physically moving an object from one location to another.", "label": "false"}
+{"id": 604, "sentence": "That equals fun to me .", "reason": "Equaling in this sentence is used in a comparative sense and involves no literal physical movement.", "label": "false"}
+{"id": 337, "sentence": "Learn something from it", "reason": "Learning is a cognitive process and does not involve causing a physical movement of an object.", "label": "false"}
+{"id": 447, "sentence": "Lock myself in my room .", "reason": "Locking oneself in a room is about confinement rather than causing someone to move from one location to another.", "label": "false"}
+{"id": 480, "sentence": "Another student group protesting racism on campus .", "reason": "Protesting is an action expressing dissent and does not involve causing a physical motion of an object.", "label": "false"}
+{"id": 168, "sentence": "I have countless international colleagues from : China , Japan , Lebanon , Israel and India who continue to challenge and aspire me to greater professional and academic development .", "reason": "The verbs 'challenge' and 'aspire' here are used in abstract contexts rather than in any literal causation of physical motion.", "label": "false"}
+{"id": 477, "sentence": "I recall one Beta canon instance in which this question came up .", "reason": "Recalling is a mental process and does not involve any physical movement of an object.", "label": "false"}
+{"id": 345, "sentence": "Limit it to 50 people .", "reason": "Limiting refers to restricting quantity and does not involve the literal physical movement of an object from one location to another.", "label": "false"}
+```

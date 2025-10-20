@@ -1,0 +1,54 @@
+0.019283
+0.038566
+```
+{"id": 4005, "label": "false", "explanation": "‘Slice it into pieces’ does not involve causing the object 'it' to physically move; slicing transforms it rather than moving it along a trajectory."}
+{"id": 2751, "label": "false", "explanation": "The sentence uses 'misname' in an idiomatic way (‘misnaming the shit out of …’), not causing literal motion of its direct object."}
+{"id": 1634, "label": "false", "explanation": "The verb 'amount' here is used in a quantitative sense, not to cause the direct object to move."}
+{"id": 1276, "label": "false", "explanation": "Using something to clog toilets does not literally cause the object (toilet) to move in any direction."}
+{"id": 2920, "label": "false", "explanation": "Programming an object on computers doesn’t involve causing the object to physically move."}
+{"id": 823, "label": "false", "explanation": "‘Gush praises’ is an idiomatic, non-literal construction and does not involve physical motion of the direct object."}
+{"id": 2825, "label": "false", "explanation": "The verb 'meld' implies combining materials rather than causing one object to move toward another."}
+{"id": 2989, "label": "false", "explanation": "Confiscating guns is about seizing possession, not about causing physical movement along a spatial path."}
+{"id": 3093, "label": "false", "explanation": "‘Detract’ here relates to reducing quality or effect, with no literal movement of an object in space."}
+{"id": 2208, "label": "false", "explanation": "Corrupting someone changes their character, not causing them to physically move in a direction."}
+{"id": 867, "label": "true", "explanation": "To 'stash it in a ziploc bag' implies that the agent causes the object to be moved and placed into the bag."}
+{"id": 1733, "label": "false", "explanation": "Plaiting refers to weaving or braiding material, not moving an object in a spatial direction."}
+{"id": 2484, "label": "false", "explanation": "Beautifying in this expression is idiomatic and not a literal movement of the object."}
+{"id": 3573, "label": "false", "explanation": "‘Stump eachother’ is used in a metaphorical sense about puzzling one another, not physically moving the object."}
+{"id": 2161, "label": "false", "explanation": "‘Boomed it on a pot scroll’ does not describe a literal caused motion of the direct object."}
+{"id": 1085, "label": "false", "explanation": "‘Foiling shadow into liner’ does not involve causing the direct object to move; it indicates a transformation or application."}
+{"id": 676, "label": "false", "explanation": "The usage of 'space it' refers to arranging or distributing, not causing physical movement along a path."}
+{"id": 2251, "label": "false", "explanation": "‘Languish’ here is used in a non-spatial sense and does not cause the direct object to move in space."}
+{"id": 1946, "label": "false", "explanation": "Sentencing people in a court is a legal act and does not involve causing them to physically move in the direction of the prepositional phrase."}
+{"id": 2702, "label": "false", "explanation": "Funneling ad money is metaphorical for channeling funds; it does not describe a literal physical movement of money."}
+{"id": 525, "label": "false", "explanation": "Reusing an object over time does not involve causing the object to move in a specified spatial direction."}
+{"id": 515, "label": "false", "explanation": "Renovating does not imply moving the object; it involves altering or modifying it instead."}
+{"id": 3136, "label": "false", "explanation": "‘Reprioritise’ is used in a figurative sense regarding threats, not in a literal, caused-motion sense."}
+{"id": 2181, "label": "false", "explanation": "Needle felting and wrapping wool ‘into place’ refers to securing or positioning, not moving the object along a spatial trajectory caused by an agent."}
+{"id": 3115, "label": "false", "explanation": "‘Regroups’ here relates to categorizing or assembling abstract groups rather than causing literal motion."}
+{"id": 283, "label": "false", "explanation": "The command 'hunker anything in half cover' is about adopting a crouched position rather than moving an object in a spatial direction."}
+{"id": 3342, "label": "false", "explanation": "Apologising oneself does not involve causing oneself to move; the prepositional phrase is temporal/location of action, not a movement."}
+{"id": 1990, "label": "false", "explanation": "‘Moor’ relates to anchoring a vessel in place rather than producing a caused-motion of the object."}
+{"id": 2997, "label": "false", "explanation": "Confiscating wealth is about seizing control, not causing the object (wealth) to physically move along a spatial path."}
+{"id": 350, "label": "false", "explanation": "‘Part it into smaller sections’ involves dividing or separating, rather than moving the object from one spatial location to another."}
+{"id": 3965, "label": "false", "explanation": "‘Skill them in different ways’ does not imply causing the objects to move; it indicates teaching or refining abilities."}
+{"id": 3893, "label": "true", "explanation": "In this sentence, 'cantered her over it' describes an agent causing her (the direct object) to move over a specific object, thus fulfilling the caused-motion construction."}
+{"id": 3596, "label": "false", "explanation": "‘Brimming the everyone’s cups to the same level’ refers to filling state (of fullness) rather than causing physical movement of the cups."}
+{"id": 986, "label": "false", "explanation": "‘Backfired it onto THEIR own system’ is a nonliteral, figurative use of 'backfire' and does not describe a literal movement of the object."}
+{"id": 237, "label": "false", "explanation": "‘Warp it over time’ describes a gradual change in shape rather than causing literal spatial motion."}
+{"id": 980, "label": "false", "explanation": "‘Morph his face onto this mans body’ is a transformation rather than a literal movement of the object from one place to another."}
+{"id": 1259, "label": "false", "explanation": "Sharks ‘scenting blood’ is about detecting rather than causing the blood to move."}
+{"id": 3304, "label": "false", "explanation": "‘Gentrify it on a global scale’ refers to altering demographic or economic status, not physically moving the object."}
+{"id": 3406, "label": "false", "explanation": "Repenting membership is an abstract, non-physical action and does not involve causing any literal motion."}
+{"id": 3599, "label": "false", "explanation": "‘Brim my tank’ in this context means filling it with fuel, not causing the tank itself to move."}
+{"id": 1486, "label": "false", "explanation": "Animating something refers to giving life or movement in a figurative sense, not causing the direct object to move along a spatial trajectory."}
+{"id": 458, "label": "false", "explanation": "‘Border an existing province under your control’ denotes adjacency or placement, not a caused-motion where an agent forces the object to move."}
+{"id": 79, "label": "false", "explanation": "‘Abiding that comparison’ is used in the sense of enduring or following, without any literal movement of the comparison."}
+{"id": 2001, "label": "false", "explanation": "‘Transpire the whole spectator sport thing onto all Israelis’ is a figurative expression, not a literal physical movement of the object."}
+{"id": 1327, "label": "false", "explanation": "Grieving loss is an emotional process and does not involve causing any physical movement of the loss."}
+{"id": 2453, "label": "false", "explanation": "Prefacing a conversation is about introducing content, not causing any literal object to move."}
+{"id": 2, "label": "false", "explanation": "Although 'channel it through your entire body' suggests directing energy, the energy is abstract and this is not a literal caused-motion of a concrete object."}
+{"id": 3762, "label": "false", "explanation": "Undervaluing bets does not involve causing the bets to physically move; the prepositional phrase refers to a condition on which the bets are placed."}
+{"id": 2172, "label": "false", "explanation": "Outmaneuvering someone is a metaphor for strategic superiority rather than causing the direct object to move physically."}
+{"id": 3778, "label": "false", "explanation": "Minting ducats off the back of the franchise uses 'off' to indicate a source, not to suggest that the ducats are being moved in a literal, caused-motion sense."}
+```

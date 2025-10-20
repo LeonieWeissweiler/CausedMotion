@@ -1,0 +1,8 @@
+0.00039914999999999997
+```jsonl
+{"id": 373, "sentence": "Do they blast it from orbit - or is there just a tie fighter attack that takes out the place ?", "reason": "This is a negative example because 'blast' does not indicate that the object is being moved to a location specified by 'from orbit'; rather, it implies a destruction or damage without a specified direction of movement.", "label": "false"}
+{"id": 22, "sentence": "And the Chinese government disappears people in the middle of the night .", "reason": "This is a negative example because 'disappear' indicates that people are no longer present rather than moving to a specific location.", "label": "false"}
+{"id": 413, "sentence": "The developers may argue that interjecting would only spiral this in the wrong direction , but receiving nothing from Blizzard 's end has been exhausting as a player who enjoys competitive PvP.", "reason": "This is a negative example because 'spiral' suggests a change in state or manner rather than expressing movement of the direct object 'this' to a specific location.", "label": "false"}
+{"id": 135, "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .", "reason": "This is a positive example because 'nodded' indicates the agent is directing or causing 'me' to move towards the 'door', which is a clear indication of caused motion.", "label": "true"}
+{"id": 309, "sentence": "Only because it thins your deck to 56 cards", "reason": "This is a negative example because 'thin' refers to a change in quantity rather than a literal movement of the object 'deck' to '56 cards'.", "label": "false"}
+```

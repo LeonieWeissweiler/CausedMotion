@@ -1,0 +1,4 @@
+0.000333375
+```jsonl
+{"id": 121, "sentence": "House Martin : The People Who Grinned Themselves to Death", "reason": "This is a negative example because 'to death' refers to a state, not a physical location where movement occurs. The use of 'grinned' does not indicate that the subject (themselves) is moving to a place; rather, it conveys a change in state.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.003498
+0.006996
+```
+{"id": "70", "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it.", "reason": "This sentence describes a process of decay where the pipe has deteriorated such that a hole appears through the bottom. The construction does not involve an agent causing the hole (direct object) to move toward the bottom (prepositional object), rather it is a structural degradation, so it is not a case of caused motion.", "label": "false"}
+```

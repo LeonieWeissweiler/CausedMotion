@@ -1,0 +1,4 @@
+0.00033127499999999996
+```jsonl
+{"id": 38, "sentence": "I dunno , I 'd certainly like to bewitch that cute girl from the office downstairs .", "reason": "This is a negative example because 'bewitch' does not involve causing the girl to physically move from the office; it refers to casting a spell or enchantment and does not imply literal motion.", "label": false}
+```

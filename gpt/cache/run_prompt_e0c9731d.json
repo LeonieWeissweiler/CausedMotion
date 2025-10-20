@@ -1,0 +1,54 @@
+0.01659625
+0.0331925
+```
+{"id": 137, "label": "false", "reason": "The verb 'agree' does not denote causing an object to move; it expresses assent to a deal, with 'in principle' modifying a concept rather than indicating physical motion."}
+{"id": 205, "label": "false", "reason": "The verb 'suppose' is used in a hypothetical sense and does not entail causing physical movement of the direct object 'WW3' in a literal spatial direction."}
+{"id": 161, "label": "false", "reason": "The verb 'arrived' describes the groups’ own movement, but there is no agent causing someone or something else to move; it is simply descriptive of their arrival."}
+{"id": 382, "label": "false", "reason": "The sentence uses 'reply' which is not associated with causing literal movement, and the prepositional phrase 'in another thread' does not indicate movement of the object."}
+{"id": 117, "label": "false", "reason": "Although 'action' might sound active, it does not imply causing the direct object (the request) to move; it instead means to process or implement the request."}
+{"id": 28, "label": "false", "reason": "The verb 'trend' here refers to a statistical or figurative change over time rather than causing an object to physically move in space."}
+{"id": 166, "label": "false", "reason": "The verb 'rise' in this context denotes an increase in level or intensity rather than initiating physical motion of an object."}
+{"id": 367, "label": "false", "reason": "The verb 'think' with the phrase 'from her perspective' involves cognitive perspective-taking, not a physical movement caused by the agent."}
+{"id": 285, "label": "false", "reason": "The verb 'retire' in this baseball context means to record an out; it does not indicate that the pitcher causes the batter to physically move along a directional path."}
+{"id": 138, "label": "false", "reason": "The use of 'agree' along with the prepositional phrase does not denote causing any physical motion; it's a matter of concurrence or assent."}
+{"id": 326, "label": "false", "reason": "The verb 'rest' indicates a state of being positioned rather than initiating a movement, so it does not fit the caused-motion construction."}
+{"id": 236, "label": "false", "reason": "The verb 'become' is used in the sense of a change of state and does not describe an agent causing the person (or object) to move in a literal spatial direction."}
+{"id": 322, "label": "false", "reason": "The verb 'wait' in the phrase 'wait tables' refers to serving in a restaurant rather than causing a table to move."}
+{"id": 393, "label": "false", "reason": "The verb 'work' here is about employment (working a shift) rather than causing the object 'shift' to move from one place to another."}
+{"id": 273, "label": "false", "reason": "The verb 'respond' involves replying rather than causing the direct object to physically move; the prepositional phrase 'on the other thread' is not directional in a motion sense."}
+{"id": 87, "label": "true", "reason": "In this sentence, 'flit yourself over the bars' has the agent causing their own movement (flitting) over a spatial obstacle ('the bars'), fitting the caused-motion construction."}
+{"id": 311, "label": "false", "reason": "The verb 'live' relates to experiencing life in a particular manner, not to moving an object in space."}
+{"id": 36, "label": "false", "reason": "The verb 'foreclose' refers to an abstract process (e.g., seizing property or barring), not to moving the direct object physically."}
+{"id": 136, "label": "false", "reason": "Here, 'agree' is used in the sense of concurrence on an idea and does not involve causing the object to move."}
+{"id": 107, "label": "false", "reason": "The verb 'underrepresent' describes a statistical misrepresentation rather than causing physical motion of 'people' from one location to another."}
+{"id": 181, "label": "false", "reason": "Though the verb 'fall' can denote physical movement, the idiomatic expression 'fall victim' is metaphorical and does not describe an agent making the object move."}
+{"id": 189, "label": "false", "reason": "The verb 'care' expresses concern or attention rather than causing the 'thing' to move physically."}
+{"id": 83, "label": "false", "reason": "The verb 'upstart' means to start up or found, which is metaphorical in this context (founding a company) rather than causing an object to move physically."}
+{"id": 186, "label": "false", "reason": "The context of 'caring it in the same pocket' is metaphorical for carrying or storing, not about initiating physical motion."}
+{"id": 232, "label": "false", "reason": "The verb 'engage' here means to interact or capture attention, and the phrase 'on their level' does not denote causing an object's physical movement."}
+{"id": 358, "label": "false", "reason": "The verb 'graduate' refers to an educational milestone, so 'college' is not being physically moved by an agent."}
+{"id": 352, "label": "false", "reason": "The verb 'compete' involves rivalry or comparison (here on 'price') rather than causing the object to move along a spatial path."}
+{"id": 51, "label": "true", "reason": "The construction 'dog-napped Matilda from the British Bulldogs' implies that the agents caused Matilda to be taken away (i.e., moved) from her original location, fulfilling the caused-motion concept."}
+{"id": 378, "label": "false", "reason": "The verb 'notify' is about informing, and the time constraint 'within 48 hours' does not reflect physical motion of Congress."}
+{"id": 341, "label": "false", "reason": "The verb 'intend' denotes purpose or plan, not initiating any physical movement of the direct object."}
+{"id": 148, "label": "false", "reason": "Although 'coming face to face' describes an approach, it focuses on the subject encountering something rather than causing the object to move along a specified direction."}
+{"id": 116, "label": "false", "reason": "The verb 'actioned' means processed or executed, and the phrase 'within the hour' refers to time, not causing an object to move."}
+{"id": 23, "label": "false", "reason": "The verb 'bandage' is about applying a dressing, not moving the object (oneself) along any spatial path."}
+{"id": 35, "label": "false", "reason": "The use of 'foreclose' here relates to legal or financial action regarding a notice, not to causing the notice to physically move."}
+{"id": 98, "label": "false", "reason": "The verb 'bisect' means to divide into parts and does not involve causing the object 'it' to move in a literal spatial sense."}
+{"id": 295, "label": "false", "reason": "The verb 'dress' here means to put on clothes, and while it involves oneself, it does not indicate causing a movement from one spatial location to another."}
+{"id": 185, "label": "false", "reason": "The phrase 'falling a sleep' is an idiom for becoming sleepy and does not indicate an agent causing the direct object (sleep) to move physically."}
+{"id": 316, "label": "false", "reason": "The verb 'base' in this sentence concerns establishing a foundation on factual information, not moving the direct object 'this' along a spatial trajectory."}
+{"id": 321, "label": "false", "reason": "Although 'wait' is used with 'in line', it describes the act of queuing rather than causing the 'hour' (time) to be moved; 'hour' is not a physical object moved directionally."}
+{"id": 150, "label": "false", "reason": "The verb 'came' describes the arrival of stock from the factory, but there is no agent causing the stock to move – it is an inert description of arrival."}
+{"id": 282, "label": "false", "reason": "The verb 'retire' in this context denotes taking an item out of service rather than an agent causing the object to move through space."}
+{"id": 40, "label": "false", "reason": "The phrase 'went nuts' is an idiom for losing composure; it does not indicate that the object (nut) is being moved by the agent."}
+{"id": 193, "label": "false", "reason": "The verb 'remain' describes a state of being left in place, not a movement caused by an agent in a directed manner."}
+{"id": 63, "label": "false", "reason": "The verb 'cushion' is used in the sense of providing protection, and the prepositional phrase 'in case you fell' is hypothetical rather than any literal caused motion."}
+{"id": 274, "label": "false", "reason": "Here, 'respond' means reply or answer, and the source 'from other account' does not indicate causing physical movement of the messages."}
+{"id": 235, "label": "false", "reason": "The verb 'engage' in this construction is used in a conversational sense, and 'into the conversation' does not involve causing the object to move along a spatial path."}
+{"id": 22, "label": "false", "reason": "The verb 'bandage' refers to wrapping or dressing a wound, which is not an instance of causing the direct object to move in a direction."}
+{"id": 135, "label": "false", "reason": "The verb 'be' here is used as a linking verb in an insult rather than as an action causing the object to move."}
+{"id": 309, "label": "true", "reason": "The verb 'lean' in 'lean it over a certain shoulder' describes the agent causing the object to tilt or shift position over a specified location, fitting the caused-motion construction."}
+{"id": 176, "label": "false", "reason": "The verb 'argue' pertains to debating or discussing and does not involve causing the direct object 'it' to move along a literal, directed path."}
+```

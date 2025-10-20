@@ -1,0 +1,4 @@
+0.00029985
+```jsonl
+{"id": 271, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is a negative example because the action of mating the engine to the transmission does not refer to a physical movement of one object towards another in a literal sense; it's more about the process of connecting them rather than moving an object to a specific location.", "label": "false"}
+```

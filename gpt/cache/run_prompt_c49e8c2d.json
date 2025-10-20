@@ -1,0 +1,5 @@
+0.0029958500000000004
+0.005991700000000001
+```
+{"id": 88, "sentence": "Germany annexed Austria and marched troops into the country.", "reason": "This is a caused-motion construction because the verb 'march' directly causes the troops (the direct object) to move into the country (as specified by the prepositional phrase), fulfilling the criteria of a literal movement.", "label": "true"}
+```

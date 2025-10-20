@@ -1,0 +1,4 @@
+0.000335625
+```jsonl
+{"id": 297, "sentence": "My favorite was his ongoing story that his mother and father were killed by humans while tending crops in their fields .", "reason": "This is a negative example because tending crops refers to the action of looking after or working on the crops, but it does not indicate that the crops are moving in any physical direction. Hence, there is no literal caused-motion construction present in the sentence.", "label": "false"}
+```

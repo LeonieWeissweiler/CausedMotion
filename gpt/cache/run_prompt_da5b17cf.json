@@ -1,0 +1,5 @@
+0.0044605
+0.008921
+```json
+{"id": 3, "sentence": "People were giving dirty looks , even staring me down a street , and mumbling as I walked past them .", "reason": "Although the sentence contains a subject performing an action on a direct object with a prepositional phrase, the verb 'stare' does not cause the object to move. It describes an act of looking rather than initiating physical movement, so it is not a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 62, "sentence": "That kid tormented me in middle school .", "reason": "This is a negative example because 'in middle school' refers to a time period rather than a physical location where the direct object can move. The act of tormenting does not involve physical movement of the direct object 'I'.", "label": "false"}
+```

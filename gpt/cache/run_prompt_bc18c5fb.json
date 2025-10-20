@@ -1,0 +1,9 @@
+0.00044189999999999995
+0.0008837999999999999
+```jsonl
+{"id": 339, "sentence": "Easiest is layers of electrical tape around each barrels to adjust spacing , then either tape or thin foam around everything to center it inside the outer barrel .", "reason": "This is a negative example because 'center it inside the outer barrel' implies adjusting or positioning rather than causing motion; it does not indicate that the direct object is moving to a new location.", "label": "false"}
+{"id": 288, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because 'presume guilt' does not involve any physical movement of the direct object 'guilt'; it refers to an assumption rather than a literal motion.", "label": "false"}
+{"id": 318, "sentence": "Playing the old maps no longer progresses you towards your goals .", "reason": "This is a negative example because 'progresses you towards your goals' describes a metaphorical movement in terms of achieving objectives rather than a literal physical motion.", "label": "false"}
+{"id": 457, "sentence": "Freshman year 2004 , first school newspaper I get is about the football team curb stomping a dude outside of a bar for dissing the team .", "reason": "This is a positive example because 'curb stomping a dude outside of a bar' involves a literal action causing the direct object 'dude' to be physically moved or harmed.", "label": "true"}
+{"id": 124, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a positive example because 'shuddered my self off the toilet' suggests a physical action causing the speaker to move from the toilet, indicating literal motion.", "label": "true"}
+```

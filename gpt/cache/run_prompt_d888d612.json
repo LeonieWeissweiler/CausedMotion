@@ -1,0 +1,5 @@
+0.0035766500000000007
+0.007153300000000001
+```
+{"id": 364, "sentence": "You have a massive heatsink that gets cooled with fans blasting air through it.", "reason": "This is a positive example because the fans are actively causing the air to move through the heatsink, with the air serving as the direct object that is moved in the direction specified by the prepositional phrase 'through it'.", "label": "true"}
+```

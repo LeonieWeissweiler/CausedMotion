@@ -1,0 +1,4 @@
+0.000331875
+```jsonl
+{"id": 123, "sentence": "This time I just march at him and wail him in the face .", "reason": "This is a negative example because 'wail' does not cause the direct object (him) to move in a literal sense; rather, it refers to hitting or striking him in the face, which does not imply movement towards the face.", "label": "false"}
+```

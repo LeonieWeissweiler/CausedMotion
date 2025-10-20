@@ -1,0 +1,4 @@
+0.00033442499999999996
+```jsonl
+{"id": 278, "sentence": "I find stuff and cater it to my needs .", "reason": "This is a negative example because the act of catering does not involve physical movement towards the needs, but rather adapting or adjusting the item to suit the needs. The direct object 'it' is not being caused to move in the literal sense, thus it fails to meet the criteria for the caused-motion construction.", "label": "false"}
+```

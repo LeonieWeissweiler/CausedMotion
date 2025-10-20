@@ -1,0 +1,4 @@
+0.00032602499999999997
+```jsonl
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'to death' refers to a state rather than a physical location, indicating a change in condition rather than a movement to a specific destination.", "label": "false"}
+```

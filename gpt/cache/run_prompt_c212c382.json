@@ -1,0 +1,5 @@
+0.00310915
+0.0062183
+```
+{"id": 156, "sentence": "I also forgot to mention that when the zombies did start attacking their main strategy was to huddle everyone into one giant room that is easy to get into but impossible to get out of.", "reason": "This sentence is a positive example because the zombies actively cause everyone to move into a giant room, fulfilling the criteria of a caused-motion construction where the agent (zombies) instigates the motion of the direct object (everyone) in the direction specified by the prepositional phrase (into one giant room).", "label": "true"}
+```

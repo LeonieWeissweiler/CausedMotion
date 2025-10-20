@@ -1,0 +1,10 @@
+0.0051645
+0.010329
+```json
+{
+  "id": 126,
+  "sentence": "Her eyes gave me sympathy , and she nodded me towards the door .",
+  "reason": "This sentence does not describe a physical motion being caused by the action of the verb. The act of nodding is a gestural signal rather than an action that physically moves the direct object (I) toward the door. Thus, it does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

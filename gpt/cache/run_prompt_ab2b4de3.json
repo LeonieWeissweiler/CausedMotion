@@ -1,0 +1,4 @@
+0.00033075
+```jsonl
+{"id": 430, "sentence": "From squaring the thing inside the brackets .", "reason": "This is a negative example because 'squaring' refers to a mathematical operation that does not involve the literal motion of the direct object 'thing' into a physical location defined by 'inside the brackets'. Therefore, there is no actual movement occurring.", "label": "false"}
+```

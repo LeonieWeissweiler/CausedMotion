@@ -1,0 +1,5 @@
+0.00033465
+0.0006693
+```jsonl
+{"id": 285, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "This is a negative example because interspersing English into conversation does not imply that English is moving into the conversation; rather, it reflects a mixing of languages which does not constitute a literal physical motion.", "label": "false"}
+```

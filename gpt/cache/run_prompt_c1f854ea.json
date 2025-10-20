@@ -1,0 +1,5 @@
+0.00032445
+0.0006489
+```jsonl
+{"id": 264, "sentence": "I broke my wrist by trying to hop my bike tire over a curb .", "reason": "This is a positive example because the action of hopping implies that the tire is being caused to move over the curb.", "label": "true"}
+```

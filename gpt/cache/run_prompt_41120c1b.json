@@ -1,0 +1,5 @@
+0.00575795
+0.0115159
+```jsonl
+{"id": "36", "sentence": "I dreamed that you bewitched me into bed And sung me moon - struck , kissed me quite insane .", "reason": "This sentence fits the caused-motion construction because the verb 'bewitched' is used to indicate that the subject causes the direct object ('me') to move into a physical location ('bed'). Even though the sentence is part of a dream and uses a somewhat figurative verb, the structure specifies a literal destination, so it qualifies as a positive instance.", "label": "true"}
+```

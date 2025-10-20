@@ -1,0 +1,54 @@
+0.01705625
+0.0341125
+```jsonl
+{"id": 127, "reason": "Wailing does not involve any physical movement of the direct object it. The action wail is a metaphorical movement.", "label": false}
+{"id": 160, "reason": "Lounging is a static action where the person makes themselves comfortable on the bed, but no motion is being caused.", "label": false}
+{"id": 238, "reason": "Deferring that to someone means passing responsibility metaphorically; there is no physical movement happening.", "label": false}
+{"id": 289, "reason": "Hassling describes bothering or berating and does not involve moving the direct object 'me'.", "label": false}
+{"id": 470, "reason": "Stomping the dude outside the bar suggests physical harm but does not clarify the dude being moved outside due to the action.", "label": false}
+{"id": 355, "reason": "Struggling someone to the ground implies causing them to move to the ground in a physical manner.", "label": true}
+{"id": 371, "reason": "Blasting them into oblivion refers to causing a literal motion to a destination (oblivion).", "label": true}
+{"id": 85, "reason": "Startling oneself is a change in emotion or state and does not involve motion.", "label": false}
+{"id": 400, "reason": "Drooling praise is metaphorical and does not involve a physical movement of the praise.", "label": false}
+{"id": 304, "reason": "Segmenting something into parts refers to dividing it conceptually, not moving it physically.", "label": false}
+{"id": 421, "reason": "Chipping it (likely a soccer ball) down the middle involves physically moving the object to a specified direction.", "label": true}
+{"id": 158, "reason": "Gossiping involves speaking information and has no physical movement of the direct object (it).", "label": false}
+{"id": 315, "reason": "Shocking someone towards the end is emotional, and no movement is caused.", "label": false}
+{"id": 38, "reason": "Bewitching someone is a metaphorical or emotional act and does not involve literal motion.", "label": false}
+{"id": 244, "reason": "Clubbing someone over the head involves a physical action, but the action does not cause motion to a destination.", "label": false}
+{"id": 69, "reason": "Rotting something over time describes decay, which is a state change and does not involve motion.", "label": false}
+{"id": 106, "reason": "Stumbling oneself into interaction implies a figurative meeting, not physical movement into a location.", "label": false}
+{"id": 387, "reason": "Burping someone to death is a figurative description of a situation, not literal motion.", "label": false}
+{"id": 151, "reason": "Peering a head from the bush suggests a physical act of extended motion, but it is not a willful caused motion specified in the task.", "label": false}
+{"id": 261, "reason": "Boxing someone in the face is hitting them, not causing a physical movement to a location.", "label": false}
+{"id": 163, "reason": "Huddling everyone into the top left room physically moves a group of people to a location.", "label": true}
+{"id": 31, "reason": "Budge you off the bike implies the physical movement of someone away from their bike.", "label": true}
+{"id": 184, "reason": "Crumbling aluminum foil into a ball implies causing it to move into a new shape physically.", "label": true}
+{"id": 8, "reason": "Pitching an inning refers to participating in a game and does not involve physically moving the inning.", "label": false}
+{"id": 269, "reason": "Recycling something into a new object refers to a transformation and not physical motion.", "label": false}
+{"id": 487, "reason": "Dribbling the air out of the ball describes air physically leaving the ball.", "label": true}
+{"id": 241, "reason": "Stalling Parliament over demonetization refers to figurative speech rather than physical motion.", "label": false}
+{"id": 139, "reason": "Nodding someone down the stairs refers literally to directing someone, not physically moving them.", "label": false}
+{"id": 141, "reason": "Stomping everything in the path suggests the destruction of objects but not their movement.", "label": false}
+{"id": 129, "reason": "Wailing someone across the face with an object refers to hitting them, not causing their motion.", "label": false}
+{"id": 199, "reason": "Jettisoning the tree into space involves physically moving the tree away into a specific destination.", "label": true}
+{"id": 246, "reason": "Clubbing the head off a goblin physically moves the head, causing it to end up in a rabbit hole.", "label": true}
+{"id": 211, "reason": "Clashing heads on issues metaphorically describes conflict and involves no motion.", "label": false}
+{"id": 223, "reason": "Raining hell on someone is metaphorical and involves no physical movement.", "label": false}
+{"id": 2, "reason": "Staring at someone is a fixed gaze and involves no physical movement.", "label": false}
+{"id": 18, "reason": "Wandering is a movement, but the object, Chicago, does not move.", "label": false}
+{"id": 143, "reason": "Stomping something to death describes a result of an action, not a physical motion of the direct object.", "label": false}
+{"id": 265, "reason": "Pooping in one's pants does not involve moving the pants but rather a state change.", "label": false}
+{"id": 76, "reason": "Squatting someone over the head describes lifting, but the focus is not the causation of motion in a directional sense.", "label": false}
+{"id": 490, "reason": "Chipping ice out of a freezer involves physical movement of the ice.", "label": true}
+{"id": 430, "reason": "Squaring the thing inside brackets does not involve physical movement; it is about mathematical modification.", "label": false}
+{"id": 381, "reason": "Overheating something in a microwave does not involve physical movement, just heat generation.", "label": false}
+{"id": 284, "reason": "Rusting something within 30 minutes is a state change, not a physical movement.", "label": false}
+{"id": 146, "reason": "Stomping one's foot through someone's face involves physical motion of the foot into the face.", "label": true}
+{"id": 451, "reason": "Trickling something onto the market suggests a metaphorical action, not physical movement.", "label": false}
+{"id": 66, "reason": "Rotting a country from the inside describes a metaphysical corruption rather than movement.", "label": false}
+{"id": 403, "reason": "Drooling something onto a keyboard implies physically moving the object via drooling.", "label": true}
+{"id": 133, "reason": "Shuddering oneself off the toilet describes a physical motion off a location.", "label": true}
+{"id": 144, "reason": "Stomping something down the drain involves physically causing it to move.", "label": true}
+{"id": 171, "reason": "Chugging beer from a bottle involves internal consumption and not physical movement of the beer externally.", "label": false}
+```

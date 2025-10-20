@@ -1,0 +1,4 @@
+0.0003363
+```jsonl
+{"id": 65, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because 'wronging' someone does not involve a literal motion or physical movement of the direct object, 'someone', in the direction specified by the prepositional phrase.", "label": "false"}
+```

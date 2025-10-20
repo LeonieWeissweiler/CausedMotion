@@ -1,0 +1,5 @@
+0.0043983500000000005
+0.008796700000000001
+```
+{"id": 46, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "The verb 'bubble' here does not indicate that the direct object ('she') is being moved in a specific direction; instead, it appears to refer to applying a bubble effect from afar. The phrase 'from a distance' describes the location from which the effect is applied rather than a destination for movement, and the subsequent diving action is her own. Thus, it does not constitute a caused-motion construction.", "label": "false"}
+```

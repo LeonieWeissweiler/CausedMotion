@@ -1,0 +1,4 @@
+0.00032925
+```jsonl
+{"id": 301, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is a negative example because 'to a particular genre' indicates a state of limitation or restriction rather than a physical destination or movement, thus not fulfilling the criteria for caused-motion.", "label": "false"}
+```

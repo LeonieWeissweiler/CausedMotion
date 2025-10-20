@@ -1,0 +1,5 @@
+0.0003367499999999999
+0.0006734999999999998
+```jsonl
+{"id": 49, "sentence": "He sees that his wife has two fountain drinks ready to overflow with their ids bubbling soda onto my counter .", "reason": "This is a negative example because the action of bubbling refers to the soda becoming carbonated, but it does not indicate that the soda itself is moving onto the counter. Instead, the soda is just described as being ready to overflow, which does not involve movement towards the counter.", "label": "false"}
+```

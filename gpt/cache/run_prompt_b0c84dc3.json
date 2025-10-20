@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 32, "sentence": "That title belongs to Data Squad , and it 'll be hard to budge me on that .", "reason": "This is a negative example because 'budge' in this context refers to changing someone's opinion or position on a matter, not a physical movement towards a location.", "label": false}
+```

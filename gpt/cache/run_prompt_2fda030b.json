@@ -1,0 +1,9 @@
+0.0004311
+0.0008622
+```jsonl
+{"id": 65, "sentence": "The IRS can garnish your wages from your current job or keep your tax refunds .", "reason": "This is a negative example because 'from your current job' is a source, not a location indicating motion. The wages are not moving anywhere, rather they are being taken from a source.", "label": "false"}
+{"id": 64, "sentence": "I should have tried to sprout them in paper towels ...", "reason": "This is a negative example because 'in paper towels' indicates a location where the sprouting is happening, but the direct object is not actually moving anywhere.", "label": "false"}
+{"id": 272, "sentence": "If left unchecked , your brake can permanently rust itself into place and the only way to fix it if it gets too far gone is by replacing the entire FSB and getting another brake .", "reason": "This is a negative example because 'into place' describes a state change (rusting into place), rather than an actual physical movement.", "label": "false"}
+{"id": 423, "sentence": "He premises the question on the assumption that it is ecologically feasible .", "reason": "This is a negative example because 'on the assumption' does not involve any physical motion; rather, it describes a condition under which something is considered.", "label": "false"}
+{"id": 248, "sentence": "I unleashed hell on them .", "reason": "This is a positive example because 'on them' indicates a movement of hell (figuratively), suggesting that the subject caused hell to come upon the direct object in a literal sense of causing chaos.", "label": "true"}
+```

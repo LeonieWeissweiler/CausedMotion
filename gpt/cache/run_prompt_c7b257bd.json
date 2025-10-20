@@ -1,0 +1,5 @@
+0.00033434999999999997
+0.0006686999999999999
+```jsonl
+{"id": 45, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "This is a negative example because the verb 'bubble' does not imply motion in the direction specified by 'at the right time', rather it seems to indicate a state or condition, not a movement.", "label": false}
+```

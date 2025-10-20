@@ -1,0 +1,4 @@
+0.000328275
+```jsonl
+{"id": 454, "sentence": "You stay the hell out of it .", "reason": "This is a negative example because 'stay' does not imply any physical movement of the direct object 'hell', and 'out of it' suggests avoiding a state rather than moving towards or away from a physical location.", "label": "false"}
+```

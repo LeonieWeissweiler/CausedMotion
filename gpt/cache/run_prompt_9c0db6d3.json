@@ -1,0 +1,5 @@
+0.00033697500000000005
+0.0006739500000000001
+```jsonl
+{"id": 44, "sentence": "The strongest acid is 110 % concentration of Sulfuric acid ; which is created by bubbling H2S gas into Sulfuric acid .", "reason": "This is a negative example because while the gas is bubbling into the acid, it does not indicate a physical motion of the gas as a solid object moving to a specific location; rather, it describes a process of mixing or reacting.", "label": "false"}
+```

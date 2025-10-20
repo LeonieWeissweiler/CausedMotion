@@ -1,0 +1,5 @@
+0.00033315
+0.0006663
+```jsonl
+{"id": 452, "sentence": "or by parents strolling their baby in a baby carriage while both are catching pokemons on their phones", "reason": "This is a negative example because while the parents are moving, the baby is not being caused to move to or from a specific location; it is simply being moved within the carriage, which is a contained space, not a directional motion.", "label": "false"}
+```

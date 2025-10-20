@@ -1,0 +1,4 @@
+0.00029939999999999996
+```
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "This is a negative example because 'embroidering pillows' describes the action of creating or decorating pillows, but it does not indicate that the pillows are moving to a specified location. The prepositional phrase 'at hobby stores' indicates the location of the action rather than a destination of motion.", "label": "false"}
+```

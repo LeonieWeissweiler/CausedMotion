@@ -1,0 +1,5 @@
+0.000323325
+0.00064665
+```jsonl
+{"id": 341, "sentence": "Do you mind elaborating more on this ?", "reason": "This is a negative example because 'elaborating' refers to the act of providing more detail, not moving something to a physical location.", "label": "false"}
+```

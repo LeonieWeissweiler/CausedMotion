@@ -1,0 +1,9 @@
+0.00040717499999999996
+0.0008143499999999999
+```jsonl
+{"id": 257, "sentence": "You poop yourself to death .", "reason": "This is a negative example because death is a state, not a destination of a physical movement.", "label": "false"}
+{"id": 178, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because the act of crumbling does not cause the bacon to move to a new location; it remains on top.", "label": "false"}
+{"id": 212, "sentence": "I 'd secretly abduct humans through their bedroom windows and perform sexual acts on them when they are half conscious while showing them a picture of an owl .", "reason": "This is a positive example because the act of abducting indicates that the humans are being moved through their bedroom windows.", "label": "true"}
+{"id": 472, "sentence": "Our navy would blast them out of the sky .", "reason": "This is a positive example because 'blast' implies causing them to move out of the sky.", "label": "true"}
+{"id": 420, "sentence": "I snooze it in my sleep .", "reason": "This is a negative example because the direct object 'it' is not moving; it remains in my sleep.", "label": "false"}
+```

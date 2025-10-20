@@ -1,0 +1,4 @@
+0.00033
+```jsonl
+{"id": 375, "sentence": "You have a massive heatsink that gets cooled with fans blasting air through it .", "reason": "This is a negative example because the air is being blasted through it, but it does not indicate a movement to or from a specific physical destination, as 'it' does not describe a location.", "label": "false"}
+```

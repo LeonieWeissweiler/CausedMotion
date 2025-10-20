@@ -1,0 +1,4 @@
+0.00032707499999999997
+```jsonl
+{"id": 391, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a negative example because trouble is a state or situation, not a physical location to which he is moving. The phrase does not indicate literal movement to or from a destination.", "label": "false"}
+```

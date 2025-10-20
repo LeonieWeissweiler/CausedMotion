@@ -1,0 +1,5 @@
+0.00387255
+0.0077451
+```json
+{"id": "236", "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "This sentence does not describe a literal physical movement of the direct object into a spatial destination. 'Into submission' refers to achieving a metaphorical state rather than moving the object physically into a location, so it is not a caused-motion construction.", "label": "false"}
+```

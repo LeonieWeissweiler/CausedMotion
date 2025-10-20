@@ -1,0 +1,6 @@
+0.0035838000000000003
+0.0071676000000000005
+```
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "The sentence uses 'revolving it in thy mind' to indicate a mental or metaphorical rotation, not a literal physical movement of the object in space.", "label": "false"}
+{"id": 327, "sentence": "However , when I tried to progress things in the direction of dating , he rapidly lost interest .", "reason": "The sentence implies a metaphorical advancement of a relationship rather than causing a literal physical movement of an object.", "label": "false"}
+```

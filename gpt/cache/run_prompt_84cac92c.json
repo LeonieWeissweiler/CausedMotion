@@ -1,0 +1,5 @@
+0.0041184
+0.0082368
+```
+{"id": "137", "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "The sentence describes using a nod to cause a fast-moving object (the ball) to move into the net. Despite the additional context, the nod operation causes the ball to change location into the net, fulfilling the criteria of a caused-motion construction.", "label": "true"}
+```

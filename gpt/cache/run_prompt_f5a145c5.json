@@ -1,0 +1,53 @@
+0.000837375
+```jsonl
+{"id": 442, "sentence": "wire it through the holes", "reason": "The verb 'wire' indicates causing motion of 'it' (presumably a wire) through the holes, satisfying the caused-motion construction.", "label": "true"}
+{"id": 311, "sentence": "polarize people into one camp", "reason": "'Polarize' does not imply literal movement of 'people', but rather a metaphorical division, which does not qualify as caused-motion.", "label": "false"}
+{"id": 36, "sentence": "bewitched me into bed", "reason": "'Befwitch' here conveys a metaphorical action rather than a literal motion; being 'into bed' suggests a change in state, not a physical movement.", "label": "false"}
+{"id": 331, "sentence": "progressing you on the path", "reason": "'Progressing' does not indicate literal motion as it suggests advancement in a metaphorical sense.", "label": "false"}
+{"id": 349, "sentence": "center the ball towards the net", "reason": "Here, 'center' means to direct the ball, indicating the motion of 'the ball' towards 'the net', fitting the caused-motion construction.", "label": "true"}
+{"id": 472, "sentence": "gossip you out of town", "reason": "'Gossip' implies a metaphorical action regarding one's reputation rather than a physical movement of 'you', thus not caused-motion.", "label": "false"}
+{"id": 136, "sentence": "nod my head at you", "reason": "'Nod' does not describe a motion causing an object to move in a literal sense, but rather a movement to communicate.", "label": "false"}
+{"id": 343, "sentence": "divorced yourself from reality", "reason": "This expression denotes a metaphorical state rather than a literal action involving motion.", "label": "false"}
+{"id": 107, "sentence": "hobble myself to the bathroom", "reason": "'Hobble' implies a self-directed action but does not indicate causing an object to move in a specific direction, hence not qualified as caused-motion.", "label": "false"}
+{"id": 181, "sentence": "externalize costs to the taxpayer", "reason": "Externalizing costs refers to a metaphorical transfer rather than a physical action, thus not fitting caused-motion.", "label": "false"}
+{"id": 189, "sentence": "crumble it to dust", "reason": "'Crumble' indicates an action causing 'it' to reduce to 'dust', showing literal motion of particles, qualifying as caused-motion.", "label": "true"}
+{"id": 83, "sentence": "squat something outside the gym", "reason": "'Squat' refers to a physical position rather than an action causing 'something' to move, thereby not satisfying the conditions.", "label": "false"}
+{"id": 186, "sentence": "crumble it in your hands", "reason": "'Crumble' again indicates causing 'it' to physically break apart, thus meeting the criteria of caused-motion.", "label": "true"}
+{"id": 325, "sentence": "vibrating small bones inside your ear", "reason": "The action involves natural occurrence rather than agency causing intentional movement, so it doesn't classify as caused-motion.", "label": "false"}
+{"id": 232, "sentence": "party yourself to death", "reason": "'Party' describes a metaphorical action rather than causing literal movement of an object, thus failing to meet the criteria.", "label": "false"}
+{"id": 489, "sentence": "spiral it out of control", "reason": "'Spiral' implies causing 'it' to move in a specific manner, thus fitting the caused-motion construction.", "label": "true"}
+{"id": 449, "sentence": "trickled water over them", "reason": "'Trickled' suggests a movement of 'water' which implies a literal flow over 'them', satisfying caused-motion.", "label": "true"}
+{"id": 51, "sentence": "bubbling soda onto my counter", "reason": "'Bubbling' describes a literal movement of 'soda' onto 'my counter', which fits the criteria.", "label": "true"}
+{"id": 480, "sentence": "thinned it out to the same consistency", "reason": "'Thinned' refers to a change in state rather than a literal motion of 'it', thus not qualifying as caused-motion.", "label": "false"}
+{"id": 435, "sentence": "supersede state law in most cases", "reason": "'Supersede' refers to a metaphorical action rather than a physical transfer or movement, so it does not count.", "label": "false"}
+{"id": 148, "sentence": "stomping the snow off her boots", "reason": "'Stomping' implies causing 'snow' to move off, indicating a literal motion, fitting caused-motion.", "label": "true"}
+{"id": 395, "sentence": "dribbling a real ball at stupid speed", "reason": "'Dribbling' describes the action causing a 'real ball' to move, which meets the caused-motion criteria.", "label": "true"}
+{"id": 116, "sentence": "primes people towards that thought", "reason": "'Primes' suggests a psychological rather than physical movement, hence it is not caused-motion.", "label": "false"}
+{"id": 338, "sentence": "persecute Christians in America", "reason": "'Persecute' refers to causing suffering, which is metaphorical and not a literal movement, therefore not caused-motion.", "label": "false"}
+{"id": 23, "sentence": "disappear people to Guantanamo", "reason": "The verb 'disappear' evokes a sense of metaphorical removal, not literal movement of 'people', thus not true caused-motion.", "label": "false"}
+{"id": 35, "sentence": "trembled all those CDs on the floor", "reason": "'Trembled' does not indicate an agency causing an object to move; it suggests a state of things rather than action.", "label": "false"}
+{"id": 360, "sentence": "wept a single tear into my beard", "reason": "'Wept' indicates an emotional state rather than a physical motion causing an object to move, so it's not caused-motion.", "label": "false"}
+{"id": 98, "sentence": "march us into every war", "reason": "'March' implies causing a group ('us') to move into a location ('every war'), which fits the caused-motion construction.", "label": "true"}
+{"id": 295, "sentence": "tanned them into leather", "reason": "'Tanned' implies causing 'them' to change state into 'leather', which involves a form of caused-motion.", "label": "true"}
+{"id": 185, "sentence": "crumble them into the bowl", "reason": "'Crumble' indicates physically leading 'them' to become part of 'the bowl', qualifying as caused-motion.", "label": "true"}
+{"id": 316, "sentence": "pioneered many advances in medicine", "reason": "'Pioneered' speaks to a metaphorical achievement rather than a physical action or movement, hence not caused-motion.", "label": "false"}
+{"id": 321, "sentence": "vibrating it into place", "reason": "'Vibrating' implies causing 'it' to move to a certain position, thus satisfying the caused-motion criteria.", "label": "true"}
+{"id": 424, "sentence": "inventory everything in my car", "reason": "'Inventory' suggests categorization rather than a physical movement of 'everything', thus it does not qualify.", "label": "false"}
+{"id": 150, "sentence": "peer my head down the stairs", "reason": "'Peer' indicates looking rather than causing, and thus does not represent a caused-motion construction.", "label": "false"}
+{"id": 282, "sentence": "rust a car to the bone", "reason": "'Rust' denotes a change of state but not a literal movement, therefore it does not fit caused-motion.", "label": "false"}
+{"id": 40, "sentence": "Coupling this to the fact", "reason": "'Coupling' describes a relationship rather than motion, so it does not fit the caused-motion criteria.", "label": "false"}
+{"id": 193, "sentence": "crumble it through my fingers", "reason": "'Crumble' indicates an action leading to the state of 'it'; physically leading to a motion, thus is caused-motion.", "label": "true"}
+{"id": 63, "sentence": "politicize it at every opportunity", "reason": "'Politicize' pertains to a metaphorical action and doesn't showcase literal movement, hence not caused-motion.", "label": "false"}
+{"id": 274, "sentence": "hopped the back wall into an alley", "reason": "'Hopped' indicates a physical action that causes movement from one place to another, which qualifies as caused-motion.", "label": "true"}
+{"id": 235, "sentence": "redline it in every gear", "reason": "'Redline' pertains to setting limits but does not imply a physical movement causing change, so it is not caused-motion.", "label": "false"}
+{"id": 373, "sentence": "blast it from orbit", "reason": "'Blast' suggests causing 'it' (an object) to move from one place to another, hence it fits the caused-motion criteria.", "label": "true"}
+{"id": 22, "sentence": "disappears people in the middle", "reason": "'Disappears' describes a change in state rather than a physical action causing an object to move, so not caused-motion.", "label": "false"}
+{"id": 413, "sentence": "spiral this in the wrong direction", "reason": "'Spiral' implies movement of 'this' in a specific manner, which qualifies as caused-motion.", "label": "true"}
+{"id": 135, "sentence": "nodded me towards the door", "reason": "'Nodded' does not indicate active agency causing movement towards a location; it's more of a communicative gesture.", "label": "false"}
+{"id": 309, "sentence": "thins your deck to 56 cards", "reason": "'Thins' tells about reducing number but does not convey a literal movement of 'your deck', so it does not count.", "label": "false"}
+{"id": 176, "sentence": "chug itself up a hill", "reason": "'Chug' implies a self-action where no agent is causing an object to move, thus not a caused-motion.", "label": "false"}
+{"id": 433, "sentence": "adjudicate cases in independent courts", "reason": "'Adjudicate' pertains to decision-making rather than a physical action causing objects to move, so not caused-motion.", "label": "false"}
+{"id": 183, "sentence": "conform us to His image", "reason": "'Conform' suggests a change of state rather than a physical movement, not fitting the cause-motion construction.", "label": "false"}
+{"id": 49, "sentence": "bubble it under the liquid", "reason": "'Bubble' refers to causing 'it' to move under the liquid, showing literal motion, thus it fits caused-motion.", "label": "true"}
+{"id": 194, "sentence": "dot foundation on my face", "reason": "'Dot' indicates a placement of 'foundation' rather than causing movement; it does not meet the caused-motion criteria.", "label": "false"}
+```

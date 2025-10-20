@@ -1,0 +1,4 @@
+0.00032744999999999996
+```jsonl
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because 'appeal' here refers to a legal process rather than moving something to a physical location, so there is no actual motion of the direct object towards the court.", "label": "false"}
+```

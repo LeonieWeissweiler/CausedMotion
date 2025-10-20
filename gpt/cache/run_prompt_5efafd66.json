@@ -1,0 +1,4 @@
+0.0003282
+```jsonl
+{"id": 299, "sentence": "We could just presume guilt in all cases and save a huge amount of time and money .", "reason": "This is a negative example because guilt is not a physical object that can move to or from a location; rather, it is a state of mind.", "label": "false"}
+```

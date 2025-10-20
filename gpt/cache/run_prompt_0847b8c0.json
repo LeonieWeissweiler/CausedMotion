@@ -1,0 +1,5 @@
+0.000341625
+0.00068325
+```jsonl
+{"id": 46, "sentence": "As a tank , you may find that zarya could help since you can bubble her from a distance when she dives into the thick of thigns .", "reason": "This is a negative example because 'from a distance' does not indicate a physical motion towards a destination; instead, it describes the manner in which the action is performed. The verb 'bubble' suggests applying a protective bubble, but it does not involve moving the direct object (she) in a literal way.", "label": "false"}
+```

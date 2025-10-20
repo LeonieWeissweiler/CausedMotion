@@ -1,0 +1,10 @@
+0.0041525
+0.008305
+```json
+{
+  "id": 360,
+  "sentence": "I want to blast them into oblivion .",
+  "reason": "Although the sentence follows the structure of a caused-motion construction, 'oblivion' is a conceptual state rather than a literal physical location. Thus, the movement implied by 'blast into oblivion' is metaphorical, not a literal movement of an object.",
+  "label": "false"
+}
+```

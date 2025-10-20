@@ -1,0 +1,5 @@
+0.0031757000000000005
+0.006351400000000001
+```json
+{"id": 60, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "The verb 'react' in this context refers to a chemical reaction rather than causing literal physical motion of the molecule. The prepositional phrase 'under basic conditions' describes the environment, not a physical destination, so it does not fit the caused-motion construction.", "label": "false"}
+```

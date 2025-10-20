@@ -1,0 +1,8 @@
+0.00039929999999999995
+```jsonl
+{"id": 114, "sentence": "I started by priming it in black .", "reason": "This is a negative example because 'priming it in black' does not describe a motion towards a destination; it describes a state or condition of the object.", "label": false}
+{"id": 125, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : 'That 's ...", "reason": "This is a negative example because 'wailing it on the guitar' does not imply that 'it' is moving towards a location; rather, it describes a manner of playing music.", "label": false}
+{"id": 140, "sentence": "Dope , I was nodding my head within the first 10 seconds .", "reason": "This is a negative example because 'nodding my head' does not involve moving it to a specific location; it describes a motion but lacks a movement towards a destination.", "label": false}
+{"id": 379, "sentence": "Worst was getting tricked into hospitalizing myself into a mental hospital , and not being told it was literally the worst one in the area .", "reason": "This is a negative example because 'hospitalizing myself into a mental hospital' describes a state of being rather than a literal movement towards a physical destination.", "label": false}
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'pitch it from that angle' describes a manner or perspective of suggesting rather than a physical motion towards a destination.", "label": false}
+```

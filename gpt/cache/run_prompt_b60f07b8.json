@@ -1,0 +1,54 @@
+0.01901515
+0.0380303
+```
+{"id": "779", "sentence": "Note it on your page .", "reason": "The verb 'note' does not cause the object 'it' to move; the prepositional phrase 'on your page' only indicates location.", "label": "false"}
+{"id": "662", "sentence": "As long as you notify them in advance", "reason": "The verb 'notify' involves giving information, not causing a physical movement.", "label": "false"}
+{"id": "63", "sentence": "Sourcing it from other places .", "reason": "The verb 'source' means to obtain or procure, not to cause the object to move across space.", "label": "false"}
+{"id": "617", "sentence": "laugh myself to death", "reason": "Although the construction has a prepositional phrase, 'laugh' does not cause literal motion; it is used metaphorically.", "label": "false"}
+{"id": "1092", "sentence": "If only someone could forge it into something else .", "reason": "The verb 'forge' here refers to transforming or shaping, not moving an object along a spatial path.", "label": "false"}
+{"id": "1", "sentence": "Your family might pet her in different ways .", "reason": "The action of 'pet' does not involve moving the object; it is an act of caressing or stroking.", "label": "false"}
+{"id": "284", "sentence": "So € 120 for the fire emblem fates limited edition in gamestop .", "reason": "This sentence describes a price and location without any motion induced by the verb.", "label": "false"}
+{"id": "799", "sentence": "Shrink it in the wash", "reason": "The verb 'shrink' refers to reducing size rather than causing a spatial movement.", "label": "false"}
+{"id": "376", "sentence": "He believed in Yahweh ; and he reckoned it to him for righteousness .", "reason": "The verbs 'believed' and 'reckoned' relate to mental or attribution processes, not physical movement.", "label": "false"}
+{"id": "1027", "sentence": "and I just close myself in my room .", "reason": "Although 'close' appears with a locative prepositional phrase, it indicates confinement rather than causing a literal motion.", "label": "false"}
+{"id": "440", "sentence": "No fun without crackling 3 on it .", "reason": "The use of 'crackle' here is related to producing a sound or effect, not moving an object.", "label": "false"}
+{"id": "862", "sentence": "Would I convict him in court ?", "reason": "The verb 'convict' is a legal action and does not involve causing the object to move spatially.", "label": "false"}
+{"id": "1189", "sentence": "Blow money on stupid shit .", "reason": "Although 'blow' can denote physical movement (as with blowing air), here it is used idiomatically to mean wasting money.", "label": "false"}
+{"id": "789", "sentence": "Pause it on frame 313 .", "reason": "The verb 'pause' does not cause the object to physically relocate; it denotes stopping an action.", "label": "false"}
+{"id": "386", "sentence": "i squinted my eye in a suspicious manner when i read \"knew too much\"", "reason": "The verb 'squint' is about narrowing the eyes and does not cause the eye to move in space.", "label": "false"}
+{"id": "492", "sentence": "Can not stomach them on their own .", "reason": "The verb 'stomach' means to tolerate, not to cause a physical displacement.", "label": "false"}
+{"id": "716", "sentence": "i do n't dance it in front of anyone .", "reason": "While 'dance' involves movement, the construction here does not indicate that the object is being moved by the agent.", "label": "false"}
+{"id": "1287", "sentence": "Breaks it in half", "reason": "The action 'break' entails dividing or shattering, not moving an object from one location to another.", "label": "false"}
+{"id": "332", "sentence": "Earlier today market gardened a cloaked spy on Hightower , completely on accident .", "reason": "The verb 'gardened' is used in an unconventional way and does not indicate causing a physical motion of the spy.", "label": "false"}
+{"id": "728", "sentence": "blink one eye at a time", "reason": "Although 'blink' involves a rapid movement of the eyelid, it does not align with causing an object to move from one place to another.", "label": "false"}
+{"id": "385", "sentence": "He squints his eyes at you .", "reason": "'Squint' merely describes the manner of looking and does not cause literal motion of the eyes toward 'you'.", "label": "false"}
+{"id": "1246", "sentence": "prove it to you", "reason": "The verb 'prove' in this context refers to demonstrating a fact rather than moving an object through space.", "label": "false"}
+{"id": "1099", "sentence": "Number them on the back .", "reason": "Numbering means assigning a number or order rather than physically moving the object in the indicated direction.", "label": "false"}
+{"id": "892", "sentence": "Fly plane into building .", "reason": "The verb 'fly' in this sentence causes a physical movement of the 'plane' into the 'building', satisfying the caused-motion construction.", "label": "true"}
+{"id": "21", "sentence": "That 's Niantic 's fault for neutering it in every way imaginable though .", "reason": "The verb 'neuter' denotes sterilization rather than causing any physical movement of the object.", "label": "false"}
+{"id": "1202", "sentence": "Then exclaim something to the effect of : \"Oh my god I had no idea !\"", "reason": "The verb 'exclaim' is an expression of speech and does not cause a literal physical movement.", "label": "false"}
+{"id": "481", "sentence": "It will pigeon hole you into that role .", "reason": "Despite the spatial preposition 'into', 'pigeon hole' is used idiomatically to mean categorizing rather than causing physical movement.", "label": "false"}
+{"id": "17", "sentence": "The heals on kill is no different than hungering blade on blade dancers .", "reason": "The verb 'hunger' used here does not cause physical movement of its object; it is used in a non-literal, metaphorical sense.", "label": "false"}
+{"id": "262", "sentence": "In fact , most non - WBC Christians denounce them on a regular basis .", "reason": "The verb 'denounce' relates to verbal disapproval rather than causing an object to move spatially.", "label": "false"}
+{"id": "199", "sentence": "Enter your cd key in this , and unbind it from your account .", "reason": "Although there are two verbs, neither 'enter' nor 'unbind' indicate causing the direct object to move through space.", "label": "false"}
+{"id": "1295", "sentence": "and I recovered it in the endzone", "reason": "The verb 'recover' implies retrieving or regaining possession, but it does not explicitly involve moving the object along a spatial path as required.", "label": "false"}
+{"id": "24", "sentence": "Just strand them on the island .", "reason": "While 'strand' means to leave someone in a place, it does not clearly indicate causing motion along a directed path.", "label": "false"}
+{"id": "854", "sentence": "to reassure me in the same way .", "reason": "The verb 'reassure' is about providing comfort or confidence, not causing any physical movement.", "label": "false"}
+{"id": "746", "sentence": "Breed them in captivity .", "reason": "The verb 'breed' involves reproduction and does not require causing motion of the objects through space.", "label": "false"}
+{"id": "1278", "sentence": "but they designed it in a silly way", "reason": "The verb 'design' is about planning or creating and does not involve a physical movement of the direct object.", "label": "false"}
+{"id": "901", "sentence": "Email me at ( email address )", "reason": "The verb 'email' pertains to sending a message electronically rather than moving an object through space.", "label": "false"}
+{"id": "758", "sentence": "Rushed me to hospital .", "reason": "The verb 'rush' clearly implies causing the object ('me') to move rapidly toward a destination ('hospital').", "label": "true"}
+{"id": "429", "sentence": "well ... you can come visite me in Algeria for a few days , i am sure that it will change your mind about it :)", "reason": "The verb (interpreted as 'visit') does not cause the object 'me' to move; it describes an act of travel by the subject.", "label": "false"}
+{"id": "1040", "sentence": "I personally regard it on the same level as The Godfather .", "reason": "The verb 'regard' denotes an evaluation and does not involve causing a physical motion.", "label": "false"}
+{"id": "689", "sentence": "I project it on others .", "reason": "Though 'project' can imply sending forth, in this context it means to attribute or assign, not literal movement.", "label": "false"}
+{"id": "1236", "sentence": "So let 's populate it in a way that 's similar . \"", "reason": "The verb 'populate' refers to filling or inhabiting an area and does not indicate a directed motion of an object as required.", "label": "false"}
+{"id": "783", "sentence": "Please continue work on it .", "reason": "The verb 'continue' is about persisting in an action and does not cause movement of the direct object.", "label": "false"}
+{"id": "935", "sentence": "Perhaps something like this : > Tommy gasped air in frantic , shallow breaths .", "reason": "The verb 'gasp' involves a quick intake of air but does not align with causing an object to move along a specified path.", "label": "false"}
+{"id": "11", "sentence": "heel it down the drain", "reason": "Although 'down the drain' indicates a direction, the verb 'heel' is not standardly used to cause the object to move in that literal spatial manner.", "label": "false"}
+{"id": "417", "sentence": "What are they going to do , polite you to death ?", "reason": "The verb 'polite' (used unusually) does not denote causing a physical movement of the direct object.", "label": "false"}
+{"id": "1251", "sentence": "Confirmed it on twitter .", "reason": "The verb 'confirm' means to verify or establish, which does not involve moving an object.", "label": "false"}
+{"id": "200", "sentence": "Unbind it in your game settings .", "reason": "Though 'unbind' indicates releasing a binding, it does not suggest that the object is physically moved along a spatial path.", "label": "false"}
+{"id": "1066", "sentence": "Roll it into balls .", "reason": "While 'roll' involves moving, the phrase 'into balls' implies a transformation rather than a literal movement from one spatial location to another.", "label": "false"}
+{"id": "875", "sentence": "He observes them from a distance", "reason": "The verb 'observe' relates to looking at something and does not involve causing it to move.", "label": "false"}
+{"id": "103", "sentence": "as he bilks people out of their money .", "reason": "The verb 'bilk' means to cheat or defraud, which does not entail causing the people or money to move in space.", "label": "false"}
+```

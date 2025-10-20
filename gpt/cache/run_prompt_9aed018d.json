@@ -1,0 +1,4 @@
+0.0002967
+```jsonl
+{"id": 15, "sentence": "All the old people in Korea wander the city streets in search of cardboard.", "reason": "This is a negative example because the old people are wandering, but the action described does not indicate that they are causing a specific object to move in a specified direction; 'in search of cardboard' indicates intent or purpose rather than a literal movement of an object.", "label": "false"}
+```

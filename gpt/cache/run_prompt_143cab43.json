@@ -1,0 +1,4 @@
+0.000330375
+```jsonl
+{"id": 120, "sentence": "Now clean , it almost glowed orange in the dark .", "reason": "This is a negative example because 'glow' describes a state of illumination rather than a physical movement towards a destination, even though it describes the color orange. The sentence does not indicate any literal motion of the direct object.", "label": "false"}
+```

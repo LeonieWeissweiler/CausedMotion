@@ -1,0 +1,4 @@
+0.00034125
+```jsonl
+{"id": 110, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "This is a negative example because 'in unprecedented ways' describes the manner in which the law is flouted, not a physical direction or destination of movement. The law itself is not moving; it is being violated or disregarded, which does not qualify as caused-motion construction.", "label": "false"}
+```

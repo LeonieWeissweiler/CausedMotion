@@ -1,0 +1,5 @@
+0.000330675
+0.00066135
+```jsonl
+{"id": 218, "sentence": "The resulting explosion would rain radioactive debris over a wide area .", "reason": "This is a negative example because the debris is not being caused to move to a specific location; it is simply described as falling or spreading over the area due to the explosion, which does not fit the definition of caused-motion construction.", "label": "false"}
+```

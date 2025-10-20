@@ -1,0 +1,5 @@
+0.00033292500000000003
+0.0006658500000000001
+```jsonl
+{"id": 124, "sentence": "I almost shuddered my self off the toilet reading that .", "reason": "This is a negative example because 'shuddering oneself off' describes a state of movement but does not indicate a literal movement to or from a specific physical location, as it implies a sort of involuntary action rather than a caused motion in a directional context.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.02469005
+0.0493801
+```
+{"id": 56, "label": "true", "reason": "Foraging it off the ground implies that the agent is causing the item to be removed from the ground, which is a literal movement."}
+{"id": 24, "label": "true", "reason": "The sentence describes an organization causing people to vanish into secret torture camps, implying a literal movement of people into a destination."}
+{"id": 46, "label": "true", "reason": "Bubbling H2S gas into sulfuric acid causes the gas to be moved into the acid, a clear example of caused motion."}
+{"id": 252, "label": "false", "reason": "Contaminating everything in sight is a process of altering state rather than moving objects from one place to another."}
+{"id": 260, "label": "true", "reason": "Boxing them in cardboard boxes indicates that the agent is acting to place the objects inside the boxes, causing them to move to that location."}
+{"id": 70, "label": "false", "reason": "Rotting a hole through the bottom does not involve an agent moving a direct object along a spatial path – it’s an erosive process."}
+{"id": 462, "label": "false", "reason": "Startling someone 'out of sleep' uses a state (sleep) rather than a physical location, so no literal movement is being induced."}
+{"id": 429, "label": "true", "reason": "Squaring it across the field instructs the agent to cause the ball to be passed (moved) across a spatial domain."}
+{"id": 204, "label": "false", "reason": "Jettisoning it 'at' a time uses time as the endpoint rather than a physical location, so it does not form a literal spatial movement."}
+{"id": 298, "label": "false", "reason": "Recollecting memories from your past is a metaphorical process regarding time, not a literal movement of a physical object."}
+{"id": 219, "label": "true", "reason": "Abducting people off the street and bundling them into a van clearly involves causing physical movement of people to a destination."}
+{"id": 299, "label": "false", "reason": "Presuming guilt in all cases is a conceptual or legal process, not one that involves physical, literal movement."}
+{"id": 134, "label": "false", "reason": "Nodding your head in agreement uses an abstract state (agreement) rather than a spatial location where the head is moved."}
+{"id": 275, "label": "true", "reason": "Hopping one's bike across rocks implies that the agent causes the bike to move across a physical obstruction."}
+{"id": 476, "label": "false", "reason": "Praying the demon out of someone is a metaphorical exorcism rather than a literal movement of an object from one physical location to another."}
+{"id": 126, "label": "true", "reason": "Wailing that baton into someone's shin implies the baton is being physically forced into contact with the shin."}
+{"id": 494, "label": "false", "reason": "Nipping something in the bud is an idiom for stopping a process early, not a literal movement of an object along a spatial trajectory."}
+{"id": 443, "label": "false", "reason": "Wiring money through your bank refers to a digital or administrative transfer, not the literal physical movement of money in space."}
+{"id": 73, "label": "false", "reason": "Sprouting them in paper towels is a reference to growth, not to moving an item from one location to another by an agent."}
+{"id": 234, "label": "false", "reason": "Designating a spot in your house is about assigning a location rather than causing something to physically move into that location."}
+{"id": 329, "label": "false", "reason": "Progressing you towards your goals is metaphorical and does not involve the kind of literal physical movement required for caused-motion constructions."}
+{"id": 202, "label": "true", "reason": "Jettisoning something from a ship implies a physical expulsion or transfer of an object from one location to another."}
+{"id": 255, "label": "false", "reason": "Escalating something to extreme levels refers to increasing intensity or degree, not causing movement of an object along a spatial path."}
+{"id": 335, "label": "false", "reason": "Hinting at something does not involve the physical movement of an object, but rather the transmission of information."}
+{"id": 378, "label": "false", "reason": "Hospitalizing her 'in the past' uses time as a reference rather than a spatial destination, so it does not qualify as literal movement."}
+{"id": 382, "label": "true", "reason": "Burping smoke in someone's face involves expelling smoke toward a specific location (the face), thus fulfilling the criteria for caused-motion."}
+{"id": 367, "label": "false", "reason": "Disputing an item on your credit report is a metaphorical or administrative action; it does not involve physical movement of an object."}
+{"id": 290, "label": "false", "reason": "Hassling people in the street is about bothering them rather than causing them to move along a physical spatial path."}
+{"id": 108, "label": "false", "reason": "Fragmenting something into pieces involves splitting an item rather than moving it from one location to another as required in caused-motion."}
+{"id": 33, "label": "false", "reason": "The object 'it' not having budged implies a lack of movement; moreover, 'an inch in 30 years' is a measure of distance over time, not a destination."}
+{"id": 137, "label": "true", "reason": "Nodding it into the net in a sports context implies causing the ball to be directed into the net, thus exhibiting a literal movement."}
+{"id": 205, "label": "false", "reason": "Jettisoning them 'on command' uses a command as a condition rather than a physical destination, so it lacks the required spatial movement."}
+{"id": 161, "label": "true", "reason": "Lounging herself across his lap indicates a physical movement of her body into a particular spatial position."}
+{"id": 484, "label": "false", "reason": "Opting children out of state tests is a decision process; it does not involve causing any physical object to move into a new location."}
+{"id": 117, "label": "true", "reason": "Dangling it in front of someone implies that the object is being moved into position (in front of the speaker), fulfilling the caused-motion criteria."}
+{"id": 28, "label": "true", "reason": "Disappearing someone over borders can be interpreted as forcing a person to be moved (or vanish) across a physical boundary, which fits the caused-motion construction."}
+{"id": 166, "label": "true", "reason": "Huddling oneself into a ball describes an agent causing their body to take on a new, more compact configuration—a literal movement into a spatial form."}
+{"id": 350, "label": "true", "reason": "Centering it inside the outer barrel involves moving the object so that it is at a specific location (the center), which is a literal movement."}
+{"id": 469, "label": "false", "reason": "Nodding his agreement over the spirit of the quote uses abstract concepts ('agreement' and 'spirit') rather than indicating a literal, spatial movement."}
+{"id": 285, "label": "false", "reason": "Embroidering logos onto a shirt is a creative process that applies a design rather than physically moving an object from one location to another."}
+{"id": 352, "label": "false", "reason": "Elaborating more on something involves providing additional detail, not causing a physical motion of an object as stipulated by the construction."}
+{"id": 501, "label": "false", "reason": "Serrating the bowl on the edges involves altering a surface texture rather than moving the bowl from one spatial location to another."}
+{"id": 138, "label": "true", "reason": "Nodding my face onto my keyboard implies that the face is being physically moved to come into contact with the keyboard."}
+{"id": 416, "label": "true", "reason": "Chipping ice off the windshield involves causing fragments of ice to be removed (moved) from the windshield."}
+{"id": 236, "label": "false", "reason": "Profiling Muslims in airports refers to forming an impression or categorization, not the physical movement of the direct object into a specified location."}
+{"id": 411, "label": "false", "reason": "Spiraling the team towards dysfunction is a metaphorical usage and does not involve a literal movement of the team as a physical object."}
+{"id": 496, "label": "false", "reason": "Nipping them 'to death' uses death as a metaphorical endpoint rather than a literal spatial destination, so it does not meet the caused-motion criteria."}
+{"id": 440, "label": "false", "reason": "Wiring them in parallel relates to connecting components rather than causing an object to move along a physical path."}
+{"id": 273, "label": "true", "reason": "Hopping the bike tire over a curb suggests that the action is intended to physically move the tire (and thus the bike) over an obstacle."}
+{"id": 87, "label": "true", "reason": "Flushing it down into the toilet (implied) clearly involves causing the object to be moved by force in a specified spatial direction."}
+```

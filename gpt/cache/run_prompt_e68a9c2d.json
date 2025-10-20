@@ -1,0 +1,5 @@
+0.00033397499999999997
+0.0006679499999999999
+```jsonl
+{"id": 492, "sentence": "He captain us to our first title in 35 years in 2012 .", "reason": "This is a negative example because 'captain' here refers to leading or guiding a team to achieve something, rather than causing physical movement to a location. There is no literal motion occurring towards the title; instead, it is a metaphorical form of direction.", "label": "false"}
+```

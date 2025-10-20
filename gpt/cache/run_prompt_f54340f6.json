@@ -1,0 +1,4 @@
+0.00033922499999999996
+```jsonl
+{"id": 65, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because the verb 'wrong' refers to causing harm or offense, but it does not describe a physical movement of the direct object 'someone' from a location, rather it describes a state of being wronged.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000294975
+```jsonl
+{"id": 131, "sentence": "And you hug the goat as it shudders itself to death.", "reason": "This is a negative example because 'to death' indicates a state rather than a physical location that the subject is moving towards; the goat is not moving to death in a literal sense, rather it's a description of a condition or state.", "label": "false"}
+```

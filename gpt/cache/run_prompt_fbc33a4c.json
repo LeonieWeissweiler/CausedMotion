@@ -1,0 +1,5 @@
+0.0034463000000000002
+0.0068926000000000005
+```json
+{"id": 234, "sentence": "Designate a spot in your house for your keys and your wallet .", "reason": "This is not a caused-motion construction because the verb 'designate' assigns a location rather than physically moving the direct object to a new position. The sentence simply informs you where to keep your keys and wallet, not that the spot is being caused to move.", "label": "false"}
+```

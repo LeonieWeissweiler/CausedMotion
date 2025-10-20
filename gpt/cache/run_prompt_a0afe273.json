@@ -1,0 +1,54 @@
+0.018395
+0.03679
+```jsonl
+{"id": 36, "label": false, "reason": "This is a negative example because into bed represents a metaphorical state induced by the act of bewitching, not actual physical movement of the person into the bed."}
+{"id": 331, "label": false, "reason": "This is a negative example because immortalizing someone in song is metaphorical, not a literal caused motion of someone moving into a song."}
+{"id": 349, "label": true, "reason": "This is a positive example because the tear physically moves into the beard due to the act of weeping."}
+{"id": 470, "label": true, "reason": "This is a positive example because the subject moves themselves out of bed, which is a literal motion caused by struggling."}
+{"id": 136, "label": false, "reason": "This is a negative example because at home is a location where the event happened, but there is no caused physical motion of 'us' into 'home'."}
+{"id": 343, "label": false, "reason": "This is a negative example because death is a state, not a physical location, so no literal movement is occurring."}
+{"id": 107, "label": false, "reason": "This is a negative example because priming people towards a thought is metaphorical and does not involve any literal caused motion."}
+{"id": 181, "label": true, "reason": "This is a positive example because the crumbling action causes the object to physically move onto the tobacco."}
+{"id": 189, "label": true, "reason": "This is a positive example because the act of dotting causes the object to move across the face."}
+{"id": 83, "label": false, "reason": "This is a negative example because on an airplane is a location where the flushing occurs, but no literal motion of a direct object is caused."}
+{"id": 186, "label": false, "reason": "This is a negative example because in sight is a location where everything exists, not a direction of caused motion."}
+{"id": 325, "label": false, "reason": "This is a negative example because exaggerating something in a head is metaphorical and does not involve any literal caused motion of it into the head."}
+{"id": 232, "label": false, "reason": "This is a negative example because stalling Parliament over demonetisation is a metaphorical obstruction, not a physical motion of the Parliament."}
+{"id": 454, "label": true, "reason": "This is a positive example because shuddering causes the person to move out of their seat."}
+{"id": 447, "label": false, "reason": "This is a negative example because reacting CO2 out of the air is a chemical change, not a literal caused motion."}
+{"id": 51, "label": false, "reason": "This is a negative example because foraging apples from an orchard does not specify the apples' movement; it describes collecting them instead."}
+{"id": 478, "label": true, "reason": "This is a positive example because the act of chipping causes pieces to move off of the rock."}
+{"id": 444, "label": true, "reason": "This is a positive example because budging causes the crates to move out of the way."}
+{"id": 148, "label": false, "reason": "This is a negative example because frowning eyebrows in concern refers to an expression, not caused motion into a physical space."}
+{"id": 395, "label": true, "reason": "This is a positive example because drooling causes the blood to move down the chin."}
+{"id": 116, "label": false, "reason": "This is a negative example because wailing on a guitar is an idiomatic expression and does not involve physical caused motion."}
+{"id": 338, "label": true, "reason": "This is a positive example because centering the ball causes it to move towards the net."}
+{"id": 23, "label": true, "reason": "This is a positive example because disappearing people to Guantanamo involves a caused literal physical motion."}
+{"id": 35, "label": true, "reason": "This is a positive example because trembling causes the CDs to move onto the floor."}
+{"id": 360, "label": true, "reason": "This is a positive example because blasting causes them to move into oblivion."}
+{"id": 98, "label": true, "reason": "This is a positive example because hobbling causes the subject to move to the bathroom."}
+{"id": 295, "label": false, "reason": "This is a negative example because interweaving something into a plot is metaphorical, not a literal caused motion into the plot."}
+{"id": 185, "label": true, "reason": "This is a positive example because dotting foundation causes it to move onto the face."}
+{"id": 316, "label": false, "reason": "This is a negative example because progressing things in a direction is metaphorical, not literal caused motion."}
+{"id": 321, "label": true, "reason": "This is a positive example because stationing troops in a country involves moving them into physical locations."}
+{"id": 424, "label": false, "reason": "This is a negative example because superseding law in a case is a metaphorical legal concept, not literal caused motion."}
+{"id": 150, "label": false, "reason": "This is a negative example because gossiping love into existence is metaphorical, not literal movement into a physical space."}
+{"id": 282, "label": true, "reason": "This is a positive example because hassling causes the subject to move down the boardwalk."}
+{"id": 40, "label": false, "reason": "This is a negative example because coupling to a fact is conceptual, not literal caused motion."}
+{"id": 193, "label": true, "reason": "This is a positive example because jettisoning something causes it to move from the ship."}
+{"id": 63, "label": false, "reason": "This is a negative example because the preposition from Afghanistan describes origin, not caused motion of the person."}
+{"id": 274, "label": false, "reason": "This is a negative example because rusting onto the discs describes adherence, not caused motion."}
+{"id": 235, "label": false, "reason": "This is a negative example because clubbing someone over the head involves a hitting motion, not caused displacement of the person."}
+{"id": 373, "label": false, "reason": "This is a negative example because burping on a shoulder describes a location, not movement of the person being burped."}
+{"id": 22, "label": false, "reason": "This is a negative example because disappearing people in the night is metaphorical, not caused literal motion to a location."}
+{"id": 413, "label": false, "reason": "This is a negative example because inventorying something in a car describes its location, not caused motion."}
+{"id": 135, "label": true, "reason": "This is a positive example because stomping causes the object to move down the drain."}
+{"id": 309, "label": false, "reason": "This is a negative example because vibrating air through a cavity describes motion caused by air pressure, not an agent."}
+{"id": 176, "label": true, "reason": "This is a positive example because crumbling causes the objects to move into the bowl."}
+{"id": 433, "label": false, "reason": "This is a negative example because wiring a plug onto something does not involve caused motion, but rather attachment of elements."}
+{"id": 183, "label": false, "reason": "This is a negative example because the brick is crumbling, not being caused to move by an agent."}
+{"id": 49, "label": true, "reason": "This is a positive example because bubbling causes the soda to move onto the counter."}
+{"id": 194, "label": true, "reason": "This is a positive example because jettisoning causes the objects to move from the person's life."}
+{"id": 480, "label": true, "reason": "This is a positive example because trickling causes the objects to move out to the public."}
+{"id": 490, "label": false, "reason": "This is a negative example because mediating a conflict in Ukraine is metaphorical and does not involve literal motion."}
+```

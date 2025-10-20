@@ -1,0 +1,4 @@
+0.00033712499999999997
+```jsonl
+{"id": 110, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "This is a negative example because the verb 'flout' refers to disregarding or defying the law, which does not involve literal movement of the law itself; rather, it speaks to actions taken against it.", "label": "false"}
+```

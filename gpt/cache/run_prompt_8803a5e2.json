@@ -1,0 +1,5 @@
+0.0038626500000000005
+0.007725300000000001
+```
+{"id": 432, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This sentence refers to wiring money as a financial transaction rather than a literal physical movement of money through a bank. The money isn't physically being moved by the agent; it is a metaphorical transfer, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00320925
+0.0064185
+```
+{"id": 413, "sentence": "Cop said he had to inventory everything in my car before he had it towed because I was driving an unregistered vehicle without a license .", "reason": "The verb 'inventory' in this sentence refers to listing or checking items rather than causing any physical movement. Although the phrase 'in my car' indicates the location of the items, the construction does not involve an agent causing the direct object to move from one location to another.", "label": "false"}
+```

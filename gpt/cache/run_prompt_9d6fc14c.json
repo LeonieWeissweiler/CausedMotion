@@ -1,0 +1,4 @@
+0.00032385
+```jsonl
+{"id": 111, "sentence": "I assume they just crane it into place .", "reason": "This is a positive example because the act of craning is causing 'it' to move into place, which is a specific location.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0030206000000000005
+0.006041200000000001
+```
+{"id": 340, "sentence": "They also ordain women to the priesthood.", "reason": "Although the sentence contains a subject, verb, direct object, and a prepositional phrase, the verb 'ordain' is not describing a literal, physical movement. Instead, it refers to conferring a status, which does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

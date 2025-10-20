@@ -1,0 +1,5 @@
+0.0034160500000000003
+0.006832100000000001
+```
+{"id": 456, "sentence": "After all , your beer is vigorously fermenting and bubbling co2 out of the airlock throughout fermentation .", "reason": "This is a positive instance because the verb 'bubble' is causing the CO2 to move out of the airlock in a literal, physical motion.", "label": "true"}
+```

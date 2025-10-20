@@ -1,0 +1,5 @@
+0.005221150000000001
+0.010442300000000002
+```
+{"id": 492, "sentence": "Someone wired money out of your account to another bank 2 .", "reason": "The sentence describes an agent causing the monetary object to leave one location (your account) and be transferred elsewhere, which fits the caused-motion construction.", "label": "true"}
+```

@@ -1,0 +1,4 @@
+0.000333075
+```jsonl
+{"id": 397, "sentence": "This guy complained that he could n't dribble his basketball near a location we were shooting at .", "reason": "This is a negative example because although 'dribble' suggests movement, the sentence indicates proximity (near) rather than a literal motion to a destination, and the basketball is not moving in a directed way towards a physical location.", "label": "false"}
+```

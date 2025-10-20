@@ -1,0 +1,5 @@
+0.000328275
+0.00065655
+```jsonl
+{"id": 160, "sentence": "I hemmed them to the right length", "reason": "This is a negative example because the sentence describes the act of adjusting the length of something, which does not involve the direct object 'they' moving to a specific location; instead, it indicates a state rather than literal movement.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003327
+0.0006654
+```jsonl
+{"id": 215, "sentence": "It rained arrows from the sky at any rate .", "reason": "This is a negative example because while arrows are mentioned, 'raining' in this context does not indicate physical motion of the arrows from one specific location to another; it's more of a figurative or descriptive use of the term 'rain' rather than a literal caused-motion action.", "label": "false"}
+```

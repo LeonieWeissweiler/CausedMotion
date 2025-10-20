@@ -1,0 +1,5 @@
+0.0033187000000000004
+0.006637400000000001
+```
+{"id": 294, "sentence": "A mad scientist known as Key Man has created a virus that mutates humans into monstrous creatures called Engineers that sprout bizarre weapons from any injury.", "reason": "This is a negative example because the sentence describes a transformation (mutating humans into creatures) rather than causing a literal physical movement of the direct object in the direction specified by the prepositional phrase.", "label": "false"}
+```

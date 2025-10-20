@@ -1,0 +1,4 @@
+0.000336825
+```jsonl
+{"id": 27, "sentence": "I screwed my courage up to tell people and that 's when the Govt started disappearing people off the streets .", "reason": "This is a negative example because 'disappearing people' refers to a state or action of making them vanish, rather than causing them to physically move to a location represented by 'off the streets'. The phrase does not imply a physical motion but a change in state.", "label": "false"}
+```

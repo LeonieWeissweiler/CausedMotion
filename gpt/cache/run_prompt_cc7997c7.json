@@ -1,0 +1,4 @@
+0.0003333
+```jsonl
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because the verb 'chip' in this context refers to the tooth becoming damaged rather than moving to a different location. The prepositional phrase 'at a party' does not indicate any form of movement.", "label": "false"}
+```

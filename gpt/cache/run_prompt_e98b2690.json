@@ -1,0 +1,4 @@
+0.000337275
+```jsonl
+{"id": 222, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a negative example because while 'abducted' implies taking someone away, the prepositional phrase 'near the border' does not indicate a literal motion towards a specific location; it only specifies a proximity to the border, which does not satisfy the criteria for caused-motion construction.", "label": "false"}
+```

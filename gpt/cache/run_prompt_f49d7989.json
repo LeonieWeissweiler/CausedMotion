@@ -1,0 +1,5 @@
+0.000332775
+0.00066555
+```jsonl
+{"id": 182, "sentence": "I crumble them under the tap , agitate the water , and I barely ever get any bubbles .", "reason": "This is a negative example because while the crumbling occurs, the direct object 'them' is not moving to a different location under the tap; rather, they're being broken apart without any motion involved towards a destination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0031669000000000003
+0.0063338000000000005
+```
+{"id": 487, "sentence": "My father and I were pitch forking hay onto a back of a truck and at the right moment , I looked up at the exact thing you described .", "reason": "This is a positive example because 'pitch forking' is causing the hay to move onto the back of a truck, which is a literal, physical movement.", "label": "true"}
+```

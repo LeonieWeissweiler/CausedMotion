@@ -1,0 +1,4 @@
+0.000330975
+```jsonl
+{"id": 265, "sentence": "Sometimes we poop our pants on purpose .", "reason": "This is a negative example because while the act of pooping is happening, it does not involve any moving of the pants; rather, it describes a state of the pants being soiled or a purpose of the action, not a location or motion in space.", "label": "false"}
+```

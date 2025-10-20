@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 195, "sentence": "I dot everything in sight and let the Banshee Queen sort 'em out .", "reason": "This is a negative example because the act of dotting does not cause 'everything' to move towards or into 'sight'; 'sight' is not a physical location.", "label": "false"}
+```

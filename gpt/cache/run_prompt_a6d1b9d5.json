@@ -1,0 +1,4 @@
+0.000297075
+```jsonl
+{"id": 187, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because crumbling is not causing the direct object 'it' (referring to the bacon) to move to a different location; rather, it describes breaking the object into smaller pieces and placing them on top, which doesn't involve literal motion in a specified direction.", "label": "false"}
+```

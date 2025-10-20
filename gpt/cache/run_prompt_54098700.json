@@ -1,0 +1,4 @@
+0.000333525
+```jsonl
+{"id": 460, "sentence": "Chewing tobacco will literally rot your entire mouth out of your head .", "reason": "This is a negative example because 'rot' describes a process of decay or degradation that leads to a change of state rather than a physical movement of the mouth to a different location. The mouth is not moving out of the head; its condition is simply deteriorating.", "label": "false"}
+```

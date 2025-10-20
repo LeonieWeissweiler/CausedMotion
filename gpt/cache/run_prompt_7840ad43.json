@@ -1,0 +1,5 @@
+0.00033465
+0.0006693
+```jsonl
+{"id": 436, "sentence": "I was a member a few years back , they send correspondences that slowly trickle information to you .", "reason": "This is a negative example because even though the verb 'trickle' suggests movement, 'information' is not a physical object capable of literal movement to 'you'. Instead, it refers to the flow of information without indicating a physical movement.", "label": "false"}
+```

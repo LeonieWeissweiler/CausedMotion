@@ -1,0 +1,5 @@
+0.0037169000000000004
+0.007433800000000001
+```
+{"id": 207, "sentence": "I like to pretend it 's her weapon malfunctioning and jettisoning her off the edge.", "reason": "This is a positive instance because the sentence describes a scenario where her weapon (acting as an agent through its malfunction) causes her to be thrown off the edge, thus fulfilling the literal caused-motion construction.", "label": "true"}
+```

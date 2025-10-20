@@ -1,0 +1,4 @@
+0.000333375
+```jsonl
+{"id": 70, "sentence": "The pipe he is sitting on and tied to is also the thing that has rotted a hole through the bottom of it .", "reason": "This is a negative example because the hole is a result of rotting, but it is not an instance of literal motion caused by the subject; the hole itself does not move through the bottom.", "label": "false"}
+```

@@ -1,0 +1,10 @@
+0.00444015
+0.0088803
+```json
+{
+  "id": "479",
+  "sentence": "Someone wired money out of your account to another bank 2 .",
+  "reason": "This sentence describes a financial transaction where money is transferred from one account to another. Although money is moved from one place to another, the movement is abstract and not a literal physical motion, so it does not meet the criteria of the caused-motion construction.",
+  "label": "false"
+}
+```

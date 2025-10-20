@@ -1,0 +1,5 @@
+0.00302445
+0.0060489
+```json
+{"id": 407, "sentence": "The other day he skulled a shot out of the bunker , then dropped another ball and chipped it into the hole .", "reason": "This is a positive example because the verb 'chip' causes the ball (direct object: 'it') to move in the direction specified by the prepositional phrase 'into the hole'.", "label": "true"}
+```

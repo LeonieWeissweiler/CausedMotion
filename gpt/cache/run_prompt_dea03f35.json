@@ -1,0 +1,4 @@
+0.00033067499999999995
+```jsonl
+{"id": 313, "sentence": "I was wiggling my toes from the pain and shocked everyone in the room.", "reason": "This is a negative example because while the subject shocked everyone, the use of 'in the room' refers to a location where the action took place, not a motion of the direct object into that location.", "label": "false"}
+```

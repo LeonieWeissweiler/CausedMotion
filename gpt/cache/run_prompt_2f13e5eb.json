@@ -1,0 +1,5 @@
+0.0058344
+0.0116688
+```json
+{"id": 262, "sentence": "I was mating an engine to a transmission a few weeks ago and my finger got smashed and it messed my nail up .", "reason": "This is a negative example because 'mating' in this context refers to joining or connecting two machine components rather than causing the engine to move along a spatial path toward the transmission.", "label": "false"}
+```

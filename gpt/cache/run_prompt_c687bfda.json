@@ -1,0 +1,4 @@
+0.00033285
+```jsonl
+{"id": 347, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a negative example because even though the contact lens is attempting to center itself, it does not describe a direct motion caused by an agent; 'position' is a state rather than a specific physical location.", "label": "false"}
+```

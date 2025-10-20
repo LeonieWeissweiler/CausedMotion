@@ -1,0 +1,4 @@
+0.00033315000000000005
+```jsonl
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a negative example because while the action of squatting is described, it is a hypothetical scenario involving the bar and the hooks; there is no literal movement occurring as a result of the squatting.", "label": "false"}
+```

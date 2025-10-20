@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 459, "sentence": "They will either cut your balls off or gossip you out of town .", "reason": "This is a negative example because while gossip can influence someone's movement, it does not cause the direct object 'you' to literally move out of town. Gossiping does not entail physical motion, making it metaphorical rather than literal movement.", "label": "false"}
+```

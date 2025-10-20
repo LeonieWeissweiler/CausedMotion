@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 404, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example because while the tooth is being described as changing state (being chipped), it is not physically moving in a specific direction that can be described by a prepositional phrase. The phrase 'in half' does not denote motion to a location.", "label": "false"}
+```

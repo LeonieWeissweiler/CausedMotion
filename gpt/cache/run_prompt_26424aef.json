@@ -1,0 +1,5 @@
+0.0003288
+0.0006576
+```jsonl
+{"id": 425, "sentence": "Did you tether it to the ground ?", "reason": "This is a negative example because while tethering implies securing something, it does not actually cause the direct object 'it' to move to the ground; rather, it implies that 'it' is now constrained or fixed in place.", "label": "false"}
+```

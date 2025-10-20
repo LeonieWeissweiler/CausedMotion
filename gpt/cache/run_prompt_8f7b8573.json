@@ -1,0 +1,4 @@
+0.00033172499999999995
+```jsonl
+{"id": 240, "sentence": "American also does this annoying thing where they train their pilots to hold the flare a bit too long and stall the plane onto the ground .", "reason": "This is a positive example because the act of stalling the plane is causing it to move onto the ground, indicating a literal motion towards a physical location.", "label": "true"}
+```

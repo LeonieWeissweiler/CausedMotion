@@ -1,0 +1,4 @@
+0.0002922
+```
+{"id": 60, "sentence": "That is not a problem as I will need to react the protected molecule under basic conditions .", "reason": "This is a negative example because 'reacting' does not indicate a physical motion towards a destination. The sentence describes a chemical reaction rather than the movement of the molecule.", "label": "false"}
+```

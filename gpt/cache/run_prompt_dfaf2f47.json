@@ -1,0 +1,8 @@
+0.000391125
+```jsonl
+{"id": 498, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a positive example because the act of nipping indicates a movement of the face as a result of being too close to the bars.", "label": true}
+{"id": 346, "sentence": "So take deep breaths and try to center yourself in the moment .", "reason": "This is a negative example because 'centering yourself' is a metaphorical action and does not involve physical movement of the subject to a location.", "label": false}
+{"id": 52, "sentence": "Accepting that the races have genetic differences that incline them to different behavior .", "reason": "This is a negative example because 'inclining to different behavior' is a state of being rather than a physical movement of the subject.", "label": false}
+{"id": 377, "sentence": "I will be the Lucio who camps certain spots just to blast people off ledges .", "reason": "This is a positive example because the act of blasting implies causing people to physically move off ledges.", "label": true}
+{"id": 71, "sentence": "Enough for the rays from the screen to rot my brain through my eyeballs , apparently .", "reason": "This is a negative example because 'rotting my brain' is a change of state and does not involve physical motion to a new location.", "label": false}
+```

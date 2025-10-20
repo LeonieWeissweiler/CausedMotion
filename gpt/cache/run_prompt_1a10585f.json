@@ -1,0 +1,4 @@
+0.00032595
+```jsonl
+{"id": 31, "sentence": "Many drivers will try to scare you or budge you off the bike and floor it if they are annoyed with you .", "reason": "This is a positive example because the drivers are causing you to move off the bike.", "label": "true"}
+```

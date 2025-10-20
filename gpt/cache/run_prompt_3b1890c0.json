@@ -1,0 +1,5 @@
+0.000338175
+0.00067635
+```jsonl
+{"id": 45, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "This is a negative example because 'bubble' in this context refers to protecting or creating a safe space for them, not causing a physical movement towards a destination associated with 'at the right time'. There is no literal motion of the direct object involved.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.00043185
+0.0008637
+```jsonl
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because 'appeal' does not involve a physical movement of 'it' towards the 'court'. It refers to a legal action instead of a literal motion.", "label": "false"}
+{"id": 434, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food .", "reason": "This is a positive example because the water is literally moving into his mouth, fulfilling the caused-motion construction.", "label": "true"}
+{"id": 68, "sentence": "& gt;I squat 210 pounds at the gym lol", "reason": "This is a negative example because 'squat' refers to the action of lifting weight but does not involve causing the direct object 'pounds' to move in a specific direction.", "label": "false"}
+{"id": 227, "sentence": "He would love to profile Muslims in airports .", "reason": "This is a negative example because 'profile' does not imply a physical movement of Muslims into the airports; it refers to an action of observation instead.", "label": "false"}
+{"id": 151, "sentence": "Music always helps me thinking ... ' He takes out his violin , lounges himself on his bed and starts fiddling on it , no real song in his mind , just letting the music flow .", "reason": "This is a negative example because 'lounge' indicates a state of being rather than an action causing oneself to move in a specific direction.", "label": "false"}
+```

@@ -1,0 +1,9 @@
+0.00043515
+0.0008703
+```jsonl
+{"id": 159, "sentence": "I thought maybe if I sat down for a few minutes I 'd feel better , but I eventually ended up huddling myself into a ball on the ground until my friend told me I should go home .", "reason": "This is a positive example because the act of huddling causes the subject to move into a ball position on the ground.", "label": "true"}
+{"id": 102, "sentence": "I assume they just crane it into place .", "reason": "This is a positive example because 'crane' in this context implies causing the object to move into a specific position, which is 'place'.", "label": "true"}
+{"id": 310, "sentence": "This causes bubbles to float up through the stone when vibrating it into place .", "reason": "This is a positive example because the act of vibrating is causing the object 'it' to move into the position described as 'place'.", "label": "true"}
+{"id": 372, "sentence": "Alot of the time before school and I burp smoke in class .", "reason": "This is a negative example because 'in class' is not a movement towards a destination; the smoke is being produced and remains 'in class' rather than moving.", "label": "false"}
+{"id": 344, "sentence": "Find a jogger , run behind him , struggle him to the ground , check his pockets and call the police to see if there is a bounty on his head .", "reason": "This is a positive example because the verb 'struggle' indicates that the subject is causing 'him' to move towards the ground.", "label": "true"}
+```

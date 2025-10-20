@@ -1,0 +1,4 @@
+0.00034057499999999997
+```jsonl
+{"id": 395, "sentence": "Here 's a robot dribbling a real ball at stupid speed .", "reason": "This is a negative example because 'at stupid speed' describes the manner of the action and does not indicate that the ball is moving in a specific physical direction. The action of dribbling does not imply motion of the ball toward a specific destination; instead, it is a repeated action that may not result in literal movement. Therefore, this does not qualify as a caused-motion construction.", "label": "false"}
+```

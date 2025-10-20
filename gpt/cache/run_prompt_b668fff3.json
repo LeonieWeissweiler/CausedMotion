@@ -1,0 +1,10 @@
+0.008257150000000001
+0.016514300000000003
+```
+{
+  "id": 347,
+  "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .",
+  "reason": "Although the sentence describes the contact lens moving into position, the verb 'center' is used reflexively (the lens centers itself) without an external agent causing the movement. This self-movement does not meet the criteria for a caused-motion construction.",
+  "label": "false"
+}
+```

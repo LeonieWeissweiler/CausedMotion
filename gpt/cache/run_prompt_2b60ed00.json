@@ -1,0 +1,8 @@
+0.00039854999999999996
+```jsonl
+{"id": 382, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a negative example because while the action of burping might imply that smoke is expelled, it does not suggest that the smoke is moving towards the face in a literal sense; rather, it describes a state where the smoke is present in the face area.", "label": "false"}
+{"id": 367, "sentence": "You can dispute an item on your credit report .", "reason": "This is a negative example because to dispute an item does not involve any literal movement of the item; it refers to an action of addressing the issue rather than a physical motion.", "label": "false"}
+{"id": 290, "sentence": "Well , I do n't hassle people in the street .", "reason": "This is a negative example because hassling someone does not involve causing them to move in a physical direction; it describes an action directed at people rather than indicating any literal movement.", "label": "false"}
+{"id": 108, "sentence": "If using cellular based DNA , you will want to fragment it into bite sized pieces .", "reason": "This is a negative example because fragmenting DNA into pieces refers to breaking it into parts rather than causing the pieces to move somewhere; the focus is on the action of fragmentation, not movement.", "label": "false"}
+{"id": 33, "sentence": "Too bad it has n't budged a fucking inch in 30 years .", "reason": "This is a negative example because the phrase 'hasn't budged' conveys that there has been no movement or change in position; thus, it does not describe any motion caused by a subject.", "label": "false"}
+```

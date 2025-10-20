@@ -1,0 +1,4 @@
+0.00029939999999999996
+```
+{"id": 197, "sentence": "A number of strange monoliths dot the countryside within a week 's march.", "reason": "This is a negative example because the sentence describes the existence of monoliths in the countryside, not a motion caused by an agent. The verb 'dot' does not imply that the countryside is moving or is displaced in any direction; it simply indicates the presence of monoliths at various points.", "label": "false"}
+```

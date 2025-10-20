@@ -1,0 +1,53 @@
+0.00071355
+```jsonl
+{"id": 300, "sentence": "calibrate it to liking", "reason": "The sentence does not indicate literal motion of an object caused by an agent; instead, it suggests an adjustment.", "label": "false"}
+{"id": 124, "sentence": "wail baseball at leg", "reason": "This could imply throwing a baseball (causing it to move) but the verb 'wail' does not clearly indicate a causation of movement.", "label": "false"}
+{"id": 307, "sentence": "replicated it from scratch", "reason": "Replication does not involve causing an object to move in a literal sense; it refers to creating a copy.", "label": "false"}
+{"id": 42, "sentence": "chats ears off guys", "reason": "This expression is metaphorical and does not demonstrate a caused-motion scenario.", "label": "false"}
+{"id": 60, "sentence": "react molecule under conditions", "reason": "The verb 'react' does not indicate a literal movement caused by an agent.", "label": "false"}
+{"id": 192, "sentence": "crumbling brick at time", "reason": "Crumbling refers to an action but lacks clear causation of movement of the brick in this context.", "label": "false"}
+{"id": 432, "sentence": "factor that into decision", "reason": "This sentence lacks a clear indication of physical motion or cause.", "label": "false"}
+{"id": 268, "sentence": "poop pants over this", "reason": "This is not a literal movement construction; it's more of a colloquial expression.", "label": "false"}
+{"id": 392, "sentence": "dribbled it into net", "reason": "This indicates causing a ball to move into the net, fitting the caused-motion construction.", "label": "true"}
+{"id": 386, "sentence": "burp alcohol into mouth", "reason": "This implies causing the alcohol to move into the mouth, fitting the caused-motion construction.", "label": "true"}
+{"id": 499, "sentence": "nipped ball over me", "reason": "This suggests causation of the ball moving over the subject, fitting the caused-motion construction.", "label": "true"}
+{"id": 369, "sentence": "blast music in ear", "reason": "This does not indicate literal motion; instead, it suggests an auditory experience.", "label": "false"}
+{"id": 497, "sentence": "nipped fins off of betta", "reason": "The verb 'nipped' implies causation of a physical action but not clear movement of the fins.", "label": "false"}
+{"id": 251, "sentence": "specialize yourself in area", "reason": "This does not indicate motion or causation.", "label": "false"}
+{"id": 113, "sentence": "crane neck at angle", "reason": "No motion of an object caused by an agent is present here; it describes posture.", "label": "false"}
+{"id": 19, "sentence": "embark them on ships", "reason": "This indicates causing movement of people onto ships, fitting the caused-motion construction.", "label": "true"}
+{"id": 226, "sentence": "raining hell onto enemy", "reason": "This is metaphorical and does not indicate literal motion of an object being caused.", "label": "false"}
+{"id": 118, "sentence": "dangling it into mouth", "reason": "This suggests causing the object to move into the mouth, fitting the caused-motion construction.", "label": "true"}
+{"id": 474, "sentence": "jettisoned them out of airlock", "reason": "This indicates causing people to move out of an airlock, fitting the caused-motion construction.", "label": "true"}
+{"id": 453, "sentence": "wander ass out of trench", "reason": "While it implies movement of 'ass' out of 'trench', it is more idiomatic.", "label": "false"}
+{"id": 291, "sentence": "hassle him off ball", "reason": "This suggests forcing someone from a ball but does not indicate clear movement of an object.", "label": "false"}
+{"id": 428, "sentence": "square shoulders to target", "reason": "This does not indicate a literal movement of an object caused by an agent.", "label": "false"}
+{"id": 495, "sentence": "nip ash off tip", "reason": "This refers to a physical action but not clear caused-motion.", "label": "false"}
+{"id": 380, "sentence": "hospitalized themselves through drinking", "reason": "No physical movement caused by an agent is present.", "label": "false"}
+{"id": 249, "sentence": "discriminate good from evil", "reason": "This is a cognitive action without a physical motion component.", "label": "false"}
+{"id": 448, "sentence": "trickled water down wall", "reason": "This suggests movement of water caused by gravity, fitting the caused-motion construction.", "label": "true"}
+{"id": 437, "sentence": "slides it into pocket", "reason": "This indicates moving an object into a pocket, fitting the caused-motion construction.", "label": "true"}
+{"id": 27, "sentence": "disappearing people off streets", "reason": "The term 'disappearing' does not denote a physical action causing motion of an object.", "label": "false"}
+{"id": 220, "sentence": "abducted children under pretenses", "reason": "While it suggests movement, it particularly does not indicate clear caused motion of an object.", "label": "false"}
+{"id": 361, "sentence": "wept blood in Gethsemane", "reason": "This is metaphorical and does not indicate a literal motion of an object.", "label": "false"}
+{"id": 86, "sentence": "glancing myself in mirror", "reason": "This does not indicate any motion caused by an agent.", "label": "false"}
+{"id": 340, "sentence": "baptize people into church", "reason": "This suggests an action but does not denote clear physical motion caused by an agent.", "label": "false"}
+{"id": 103, "sentence": "marching them at gunpoint", "reason": "This indicates causing people to physically move, fitting the caused-motion construction.", "label": "true"}
+{"id": 483, "sentence": "struggled myself out of bed", "reason": "This indicates causing oneself to move out of bed, fitting the caused-motion construction.", "label": "true"}
+{"id": 25, "sentence": "disappears people on basis", "reason": "This does not imply any physical motion or caused action.", "label": "false"}
+{"id": 478, "sentence": "hassle you out of bed", "reason": "This suggests causing movement from one location to another, fitting the caused-motion construction.", "label": "true"}
+{"id": 167, "sentence": "huddled myself into ball", "reason": "This suggests creating a physical posture rather than a clear motion caused by an agent.", "label": "false"}
+{"id": 452, "sentence": "trickling blood onto floor", "reason": "This implies motion of blood caused by gravity, fitting the caused-motion construction.", "label": "true"}
+{"id": 477, "sentence": "clubbing bird out of sky", "reason": "This suggests causing the bird to move out of the sky, fitting the caused-motion construction.", "label": "true"}
+{"id": 461, "sentence": "rot flesh off of bones", "reason": "This does not indicate literal movement but describes a degenerative process.", "label": "false"}
+{"id": 221, "sentence": "abduct humans through windows", "reason": "This indicates causing movement of humans through windows, fitting the caused-motion construction.", "label": "true"}
+{"id": 418, "sentence": "chipped it into hole", "reason": "This involves movement of an object into a hole, fitting the caused-motion construction.", "label": "true"}
+{"id": 105, "sentence": "stumble myself into bed", "reason": "This implies movement into the bed, fitting the caused-motion construction.", "label": "true"}
+{"id": 389, "sentence": "burped him over shoulder", "reason": "This suggests a motion of a person caused by the speaker's action, fitting the caused-motion construction.", "label": "true"}
+{"id": 90, "sentence": "flush them at home", "reason": "The verb 'flush' can imply causing movement of something (like a toilet flush), but lacks context indicating literal motion in this case.", "label": "false"}
+{"id": 454, "sentence": "stay hell out of it", "reason": "This is a directive but does not imply any literal motion of an object caused by an agent.", "label": "false"}
+{"id": 168, "sentence": "huddling myself into ball", "reason": "This indicates a posture rather than a literal motion caused by an agent.", "label": "false"}
+{"id": 479, "sentence": "hassling people outside of shop", "reason": "This suggests interference but does not imply literal movement of an object.", "label": "false"}
+{"id": 351, "sentence": "ordain women to priesthood", "reason": "This does not involve any motion aspect; it refers to a position or role.", "label": "false"}
+{"id": 48, "sentence": "bubble her from distance", "reason": "This does not indicate any motion caused by an agent; it appears more idiomatic or metaphorical.", "label": "false"}
+```

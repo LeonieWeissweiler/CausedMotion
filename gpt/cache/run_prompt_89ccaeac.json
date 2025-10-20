@@ -1,0 +1,5 @@
+0.0003372
+0.0006744
+```jsonl
+{"id": 164, "sentence": "He chugged it through a straw in 5 seconds .", "reason": "This is a negative example because while the action of chugging involves movement, the direct object 'it' (which likely refers to a liquid) does not move towards a destination specified by 'through a straw'. Instead, the straw is the means used to consume the liquid, not a physical location where 'it' is moving to.", "label": "false"}
+```

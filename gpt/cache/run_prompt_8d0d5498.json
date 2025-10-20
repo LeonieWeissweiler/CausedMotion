@@ -1,0 +1,5 @@
+0.0032659000000000004
+0.006531800000000001
+```
+{"id": 80, "sentence": "The liver and kidneys flush toxins from the body .", "reason": "This is a positive example because the liver and kidneys act as agents that cause the toxins to move out from the body, satisfying the criteria of a literal movement of the direct object from a source.", "label": "true"}
+```

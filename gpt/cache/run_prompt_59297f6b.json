@@ -1,0 +1,5 @@
+0.00033127499999999996
+0.0006625499999999999
+```jsonl
+{"id": 430, "sentence": "I intend to wire it into my car .", "reason": "This is a negative example because the act of wiring does not indicate that 'it' is physically moving into the car; rather, it suggests that 'it' is being connected to or integrated into the car, which does not fit the definition of caused-motion.", "label": "false"}
+```

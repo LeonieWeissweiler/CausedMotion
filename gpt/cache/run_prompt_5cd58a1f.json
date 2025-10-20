@@ -1,0 +1,54 @@
+0.017259000000000004
+0.03451800000000001
+```
+{"id": 119, "label": "false", "reason": "The verb 'shred' does not cause the direct object to move to a new location; it implies destruction rather than a literal movement in a spatial direction."}
+{"id": 445, "label": "false", "reason": "The verb 'fete' means to honor or celebrate; it does not cause the direct object to physically move to the location specified by the prepositional phrase."}
+{"id": 607, "label": "false", "reason": "The verb 'become' describes a change of state (or status), not the literal movement of the direct object along a spatial path."}
+{"id": 388, "label": "false", "reason": "The verb 'churn' here is used metaphorically for 'stirring ideas' in one’s head rather than actually moving a physical object."}
+{"id": 317, "label": "false", "reason": "The verb 'backbite' refers to speaking ill of someone and does not cause the direct object to physically move anywhere."}
+{"id": 996, "label": "false", "reason": "The verb 'omit' involves leaving something out and does not involve causing any physical motion of the direct object."}
+{"id": 1138, "label": "false", "reason": "Obsessing over something is a mental action and does not involve inducing literal physical movement."}
+{"id": 584, "label": "false", "reason": "Falling victim is an idiomatic expression and does not indicate that the subject causes the direct object to move in a physical space."}
+{"id": 931, "label": "false", "reason": "Although 'imprison' implies confinement, it does not clearly indicate the physical movement of the object into the location; it is more about placing someone in confinement."}
+{"id": 543, "label": "false", "reason": "The use of 'flit' here is figurative, describing a quick change from one person to another rather than a literal, spatially directed motion."}
+{"id": 799, "label": "false", "reason": "The verb 'shrink' indicates a change in size rather than inducing a physical movement of the object from one location to another."}
+{"id": 4, "label": "true", "reason": "The verb 'immigrate' involves causing people to move from one location to another, which fits the caused-motion construction with the direct object moving to the US."}
+{"id": 776, "label": "false", "reason": "The verb 'believe' pertains to a mental process and does not involve a literal movement of the direct object."}
+{"id": 337, "label": "false", "reason": "The verb 'slump' describes a change in posture and, although involving movement, it is used here figuratively to indicate body language rather than causing an object to move along a spatial direction."}
+{"id": 1118, "label": "false", "reason": "The verb 'screen' in this context refers to filtering or showing people in a manner of evaluation; it does not indicate the object being moved to a new physical location."}
+{"id": 1223, "label": "false", "reason": "The verb 'ensure' does not cause the direct object to physically travel or move; it refers to making certain that access exists."}
+{"id": 437, "label": "true", "reason": "The verb 'staple' clearly causes the object ('it') to be attached—or moved—so that it becomes affixed to the wall, fulfilling the caused-motion requirement."}
+{"id": 985, "label": "false", "reason": "The verb 'instruct' involves giving direction or guidance and does not result in the physical movement of the object to a new location."}
+{"id": 1109, "label": "false", "reason": "The verb 'compensate' involves making reparation or payment; it does not convey any physical movement of the direct object."}
+{"id": 832, "label": "false", "reason": "The verb 'feel' is about sensing and does not cause the object to physically relocate."}
+{"id": 340, "label": "false", "reason": "While 'doze' here is used in an unusual context, it mainly refers to inducing sleep rather than physically moving the object into the ground."}
+{"id": 484, "label": "false", "reason": "The verb 'romp' describes frolicking or moving about, but here it applies to 'ass' in a colloquial sense and does not truly entail a caused motion construction in a literal spatial manner."}
+{"id": 1295, "label": "false", "reason": "The verb 'recover' indicates regaining possession, and the location 'in the endzone' describes where this occurred, but it does not involve the subject actively causing the object to move along a spatial path."}
+{"id": 30, "label": "false", "reason": "The verb 'chirp' does not indicate causing a physical movement of the direct object to the location 'in the box'."}
+{"id": 103, "label": "false", "reason": "The verb 'bilk' means to cheat or defraud, which is unrelated to causing a physical movement of the direct object."}
+{"id": 200, "label": "false", "reason": "The verb 'unbind' in the context of game settings refers to changing a configuration rather than causing an actual physical movement."}
+{"id": 907, "label": "false", "reason": "The verb 'inform' is about communicating and does not entail moving the direct object to a specific location."}
+{"id": 154, "label": "false", "reason": "The verb 'colour' in this instance means to apply color digitally; it does not cause any literal, spatial movement of the object."}
+{"id": 511, "label": "false", "reason": "The verb 'inflect' refers to modulating the tone and does not cause the direct object to be physically moved in space."}
+{"id": 947, "label": "true", "reason": "The verb 'rock' involves a literal physical movement; the subject causes the object ('him') to move (sway) while being supported in her arms."}
+{"id": 1110, "label": "false", "reason": "Rescheduling is a temporal rearrangement rather than causing a physical motion of the object."}
+{"id": 375, "label": "false", "reason": "The verb 'reckon' here means to calculate or measure in a non-physical sense, not causing movement."}
+{"id": 1192, "label": "true", "reason": "The verb 'stack' implies arranging items by physically moving them so that they are placed 'on top' of each other."}
+{"id": 287, "label": "false", "reason": "The verb 'hanker' means to crave or desire, and it does not involve causing the object to move physically to a specified location."}
+{"id": 918, "label": "false", "reason": "The verb 'diminish' indicates reducing in size or importance, not moving the object from one spatial location to another."}
+{"id": 1101, "label": "false", "reason": "The verb 'realise' refers to understanding and does not involve a literal movement of the object."}
+{"id": 392, "label": "false", "reason": "The verb 'haggle' means to bargain or negotiate and does not cause physical displacement of the object."}
+{"id": 509, "label": "false", "reason": "The verb 'undifferentiate' does not convey any physical movement; it refers to a conceptual or descriptive action."}
+{"id": 223, "label": "false", "reason": "The verb 'clutter' means to fill or overcrowd a space, but it does not clearly indicate that the object is being moved along a spatial path by the agent."}
+{"id": 694, "label": "false", "reason": "The verb 'shine' means to emit light; it does not involve causing the physical movement of the direct object."}
+{"id": 824, "label": "false", "reason": "The verb 'say' is about speaking and does not result in moving the object toward the addressee in a physical sense."}
+{"id": 124, "label": "false", "reason": "Even if 'weight' is intended to be 'weigh', it relates to measuring mass rather than inducing movement of the object on a scale."}
+{"id": 201, "label": "false", "reason": "The verb 'shave' in this context is metaphorical (reducing time) rather than causing the second to be physically moved away from the total time."}
+{"id": 110, "label": "false", "reason": "The verb 'bait' is used in the sense of luring or enticing, not in the context of causing a physical displacement of the object."}
+{"id": 956, "label": "false", "reason": "The verb 'enlist' involves recruiting help and does not cause the direct object to move in a spatial direction."}
+{"id": 841, "label": "false", "reason": "The verb 'perceive' relates to sensing and does not involve causing the direct object to move."}
+{"id": 867, "label": "false", "reason": "The verb 'found' means to establish and does not indicate that the direct object is physically moved to a new location."}
+{"id": 725, "label": "true", "reason": "The verb 'bend' in the phrase 'bend you over a table' clearly directs the object to move into a new physical position relative to the table."}
+{"id": 882, "label": "false", "reason": "The verb 'dedicate' is metaphorical for committing oneself and does not involve causing any literal physical movement."}
+{"id": 1270, "label": "false", "reason": "The verb 'suffer' in this context describes an experience and does not lead to a literal physical movement of the direct object."}
+```

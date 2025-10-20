@@ -1,0 +1,4 @@
+0.00032955
+```jsonl
+{"id": 18, "sentence": "As a Southern Californian it was already tough to wander Chicago over the Thanksgiving weekend ...", "reason": "This is a negative example because 'wandering Chicago' does not imply that Chicago is moving to or over the Thanksgiving weekend; it refers to the act of moving within Chicago itself.", "label": "false"}
+```

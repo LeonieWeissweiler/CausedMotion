@@ -1,0 +1,5 @@
+0.00315975
+0.0063195
+```jsonl
+{"id": 319, "sentence": "I can vibrate my eyes at will.", "reason": "Although the sentence involves causing a physical movement (vibrating eyes), the prepositional phrase 'at will' does not describe a literal physical destination or direction. Instead, it indicates the ability to control the action at one's discretion, making it a non-caused-motion instance.", "label": "false"}
+```

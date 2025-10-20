@@ -1,0 +1,54 @@
+0.016064400000000003
+0.032128800000000006
+```
+{"id": 2699, "label": "false", "reason": "Although 'funneling money to them' has a directional prepositional phrase, the movement of money here is metaphorical (transferring funds) rather than a literal physical object moving in space."}
+{"id": 397, "label": "false", "reason": "The verb 'bias' in this context does not denote a physical movement of the direct object into a location; it is describing a change in state rather than a literal movement."}
+{"id": 386, "label": "false", "reason": "The verb 'lag' here means to delay rather than causing the game to physically move in any direction; there is no literal motion involved."}
+{"id": 779, "label": "false", "reason": "'Cawing gibberish from the opposition' involves producing sound and does not involve an agent literally causing an object to move in space."}
+{"id": 1667, "label": "false", "reason": "To 'fatigue yourself' is about causing exhaustion, not about causing a physical object to move along a path."}
+{"id": 3307, "label": "false", "reason": "Gentrifying an area refers to a social process and change in economic status rather than a literal physical motion of the area."}
+{"id": 1937, "label": "false", "reason": "The verb 'adjourns' relates to ending or postponing a meeting and does not involve causing the meeting to move physically in any direction."}
+{"id": 3213, "label": "false", "reason": "Prepaying money into an account is a financial transaction rather than a literal movement of a physical object along a path."}
+{"id": 995, "label": "false", "reason": "The use of 'roil' here refers to causing disturbance or turbulence in a metaphorical sense, not to a literal physical movement of Iraq."}
+{"id": 1936, "label": "false", "reason": "Adjournment of a meeting is a procedural action and does not involve the physical movement of the meeting in space."}
+{"id": 2360, "label": "false", "reason": "Raging war is an expression of conflict and does not imply an agent causing the war to physically move in space."}
+{"id": 2338, "label": "false", "reason": "Depraving Africans through colonization is a metaphorical expression concerning cultural changes, not a literal caused movement of an object."}
+{"id": 3614, "label": "false", "reason": "The act of 'jumbling' quotes into something is a figurative mixing and does not imply the literal movement of a physical object into a new location."}
+{"id": 2962, "label": "false", "reason": "Packaging an item 'at the post office' indicates the location where the packaging happens and does not involve causing the item to move toward a particular destination."}
+{"id": 541, "label": "false", "reason": "Barbequing muscles over a fire is a description of a cooking method rather than an agent causing a physical object to move in the prescribed direction."}
+{"id": 3759, "label": "false", "reason": "Liquefying a skeleton inside a living body does not denote a literal caused-motion; it is describing a transformation and not a motion through space."}
+{"id": 877, "label": "false", "reason": "The verb 'malfunction' in relation to Eddie does not describe an agent causing Eddie to move in a literal, directional way."}
+{"id": 1988, "label": "false", "reason": "To 'moor' submarines means to anchor them rather than causing them to move along a directional path; it is about securing their position."}
+{"id": 2740, "label": "false", "reason": "Patronizing in this context is used metaphorically to demean someone; it does not involve causing a physical movement of an object."}
+{"id": 1140, "label": "false", "reason": "The verb 'purport' here is used in a non-motion sense and does not imply that the object is being physically moved from one place to another."}
+{"id": 974, "label": "false", "reason": "Morphing stats from items is about transforming attributes rather than physically moving an object in a spatial direction."}
+{"id": 2105, "label": "false", "reason": "Misplacing an emotion towards someone is metaphorical; it does not involve an agent causing the emotion to move along a literal path."}
+{"id": 3732, "label": "false", "reason": "Modernizing something involves changing its style or state rather than causing an object to physically change location."}
+{"id": 1353, "label": "false", "reason": "The slang usage of 'rail' here does not denote causing a physical object (coke) to move; it is used in a non-literal, figurative sense."}
+{"id": 3521, "label": "false", "reason": "Localizing content into languages does not involve a literal spatial movement of the direct object into a physical destination."}
+{"id": 128, "label": "false", "reason": "To 'situate yourself' means to position oneself, but it does not involve an agent causing a physical object to move along a directional path in the caused-motion sense."}
+{"id": 3708, "label": "false", "reason": "Repressing something 'out of fear' is an emotional or psychological action and not a literal movement along a spatial path."}
+{"id": 276, "label": "false", "reason": "Grappling someone on the ground describes physical contact but does not involve an agent causing that person to be moved to a new location in a directional, caused-motion construction."}
+{"id": 937, "label": "false", "reason": "Hydrating someone 'from the inside out' is describing a process of supplying water and does not indicate that an agent is moving the object from one place to another."}
+{"id": 241, "label": "false", "reason": "Concentrating wealth into hands is a metaphorical distribution and does not involve literal physical movement of the wealth along a path."}
+{"id": 2584, "label": "false", "reason": "Declaiming war does not constitute causing a physical object to move; it is an expression of rhetoric and not a literal cause-motion construction."}
+{"id": 2899, "label": "false", "reason": "Appropriating something 'to the use' is about assigning benefit rather than causing the object to physically move in the indicated direction."}
+{"id": 290, "label": "false", "reason": "Reconvening a meeting does not involve the physical movement of the direct object to a new location, but rather refers to gathering again."}
+{"id": 29, "label": "false", "reason": "Heeding friends across the Pacific describes awareness and respect, not the literal movement of 'friend' resulting from the action of the verb."}
+{"id": 4001, "label": "false", "reason": "Pressurizing air 'inside the bottle' involves changing pressure conditions rather than physically causing the air to move along a directed path."}
+{"id": 2410, "label": "false", "reason": "Resetting something 'over the phone' does not represent an agent forcing the object to physically move from one location to another."}
+{"id": 942, "label": "false", "reason": "Hydrating crops 'within 4 blocks' is about supplying water to crops, not about directing a physical movement along a spatial path."}
+{"id": 2268, "label": "false", "reason": "Massing Marines 'from barracks' describes gathering units but does not involve an agent causing a physical object to move in a directional, caused-motion sense."}
+{"id": 2409, "label": "true", "reason": "In this sentence, the act of 'resetting them into a standing position' implies that an agent (through a jab) causes a person (the direct object) to physically move from one state (down) to another (standing) in a literal manner."}
+{"id": 86, "label": "false", "reason": "Quashing the protest refers to suppressing or ending it and does not involve causing the object ('it') to move in a physical direction."}
+{"id": 1384, "label": "false", "reason": "Eliding the 'g' at the end of -ing is about pronunciation and does not involve any literal spatial movement of the direct object."}
+{"id": 262, "label": "false", "reason": "Elapsing time 'to the point' is a figurative expression related to the passage of time rather than a physical movement executed by an agent."}
+{"id": 920, "label": "false", "reason": "Shortening something 'out of it' means to reduce its length and does not involve physically moving the object from one location to another."}
+{"id": 1015, "label": "false", "reason": "Dissenting on a basis is an abstract disagreement and does not involve an agent causing the object to move in a literal, spatial direction."}
+{"id": 495, "label": "false", "reason": "Inscribe in this context means to write or carve and does not denote causing a physical movement of 'hieroglyphics' along a directional path."}
+{"id": 1849, "label": "false", "reason": "Wrestling someone on the ground describes a physical struggle but does not involve causing the person to move from one place to a specific other location in a directed manner."}
+{"id": 2119, "label": "false", "reason": "Foregoing something 'in favor of memes' is a choice rather than a physical movement of an object from one place to another."}
+{"id": 3684, "label": "false", "reason": "Toying someone 'to death' is hyperbolic and figurative; it does not involve an agent literally causing a physical motion of the object in a directional sense."}
+{"id": 1794, "label": "false", "reason": "Dissipating energy 'within itself' describes a spreading or dispersing process and does not involve an agent moving the energy from one specific location to another."}
+{"id": 1529, "label": "false", "reason": "Inquiring 'one out of interest' is about asking or seeking information, not about causing the direct object to move physically in a directional manner."}
+```

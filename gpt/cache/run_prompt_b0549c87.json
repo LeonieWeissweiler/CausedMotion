@@ -1,0 +1,4 @@
+0.00033202499999999995
+```jsonl
+{"id": 348, "sentence": "I would recommend you take some time to center yourself through meditation, prayer or reflection.", "reason": "This is a negative example because 'center yourself' refers to a state of being more balanced or focused, not a physical movement to a location. The phrase 'through meditation' indicates a method rather than a direction of motion.", "label": "false"}
+```

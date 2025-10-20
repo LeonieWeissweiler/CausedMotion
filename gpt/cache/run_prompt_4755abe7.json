@@ -1,0 +1,13 @@
+0.0003147
+```jsonl
+{"id": 368, "sentence": "He then predestines some to salvation .", "reason": "This is a negative example because 'salvation' is not a literal location that the subject can move 'some' to; it refers to a state or condition.", "label": "false"}
+{"id": 422, "sentence": "Gonzo chips it onto the green and JT goes to 3rd .", "reason": "This is a positive example because 'it' is being moved onto the green, which indicates literal motion.", "label": "true"}
+{"id": 323, "sentence": "I bet it was also vibrating the E string on the guitar next to it .", "reason": "This is a negative example because vibrating does not signify movement of the string, rather it indicates a quality or state of the string.", "label": "false"}
+{"id": 99, "sentence": "Let 's march it down the field", "reason": "This is a positive example because 'it' is being moved down the field, signifying literal motion caused by the subject's action of marching.", "label": "true"}
+{"id": 310, "sentence": "We thin the weak from the herd .", "reason": "This is a negative example because 'thin' in this context refers to reducing numbers but does not imply the literal movement of the weak individuals from the herd.", "label": "false"}
+{"id": 97, "sentence": "Germany annexed Austria and marched troops into the country .", "reason": "This is a positive example because 'troops' are being literally moved into the country as part of the action of marching.", "label": "true"}
+{"id": 203, "sentence": "I jettisoned them from my life ( really long story ) , and things improved markedly .", "reason": "This is a negative example because 'my life' is not a literal location where 'them' can move to; it refers to a personal state or experience.", "label": "false"}
+{"id": 233, "sentence": "I remarked this to my friend as it was coincidentally the same last name as her 's .", "reason": "This is a negative example because 'to' here does not indicate motion, rather it explains communication to another person, without any physical movement involved.", "label": "false"}
+{"id": 337, "sentence": "We shall erect statues in your honor", "reason": "This is a positive example because 'statues' are being physically created and placed in a literal location referred to as 'your honor'.", "label": "true"}
+{"id": 320, "sentence": "Which means that if you ca n't vibrate air through your nasal cavity ( because of a stopped up nose ) , all that 's left is the 'b' part of the sound .", "reason": "This is a negative example as 'vibrate air' does not represent the literal movement of air through the nasal cavity, it implies the manipulation of sound rather than physical motion.", "label": "false"}
+```

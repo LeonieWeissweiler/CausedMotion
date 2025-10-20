@@ -1,0 +1,5 @@
+0.00032767500000000004
+0.0006553500000000001
+```jsonl
+{"id": 380, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a negative example because while 'himself' is being mentioned as moving, 'trouble' is a state and not a physical location, so there is no literal motion occurring.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00033397499999999997
+```jsonl
+{"id": 80, "sentence": "Aw man , I was imagining the weirdest ritual where you squat the bar onto the hooks at the bench ... :p", "reason": "This is a negative example because 'squat the bar onto the hooks' describes the action of placing the bar without indicating that the bar is physically moving to the hooks; it is more about positioning rather than movement.", "label": false}
+```

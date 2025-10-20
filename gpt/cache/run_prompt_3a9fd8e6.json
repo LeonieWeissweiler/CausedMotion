@@ -1,0 +1,5 @@
+0.000333525
+0.00066705
+```jsonl
+{"id": 204, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a negative example because while he abducted her, the action does not indicate a physical movement from the home to another location; rather, 'from her home' suggests the starting point of the action without establishing a destination of movement.", "label": "false"}
+```

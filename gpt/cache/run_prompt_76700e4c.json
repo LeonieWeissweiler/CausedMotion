@@ -1,0 +1,4 @@
+0.000297225
+```jsonl
+{"id": 180, "sentence": "You can germinate seeds in a moist paper towel .", "reason": "This is a negative example because 'germinate' refers to the process of a seed beginning to grow or develop, which does not involve a literal motion of the seed. The prepositional phrase 'in a moist paper towel' indicates a location, not a direction of movement.", "label": "false"}
+```

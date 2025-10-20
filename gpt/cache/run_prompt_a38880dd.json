@@ -1,0 +1,4 @@
+0.00032865
+```jsonl
+{"id": 389, "sentence": "I always burped him over the shoulder in the beginning .", "reason": "This is a negative example because while burping implies an action, it does not involve causing him to move to a location; instead, it describes a manner of burping, not a literal motion.", "label": false}
+```

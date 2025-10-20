@@ -1,0 +1,4 @@
+0.000334125
+```jsonl
+{"id": 197, "sentence": "A number of strange monoliths dot the countryside within a week 's march .", "reason": "This is a negative example because 'dot' in this context refers to the presence or marking of monoliths in the countryside, not to any motion of the countryside itself within a week’s march. There is no physical movement being caused by the verb.", "label": "false"}
+```

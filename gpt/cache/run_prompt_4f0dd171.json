@@ -1,0 +1,5 @@
+0.00032302500000000006
+0.0006460500000000001
+```jsonl
+{"id": 465, "sentence": "They will hassle you out of bed .", "reason": "This is a positive example because the act of hassling is causing you to move out of bed, indicating motion in a literal sense.", "label": "true"}
+```

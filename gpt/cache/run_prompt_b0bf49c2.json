@@ -1,0 +1,5 @@
+0.0028677000000000004
+0.005735400000000001
+```json
+{"id": 426, "sentence": "Look at Ramsey , if Gnarby squares the ball into the box it is an easy tap in for Ramsey .", "reason": "This sentence describes how Gnarby's action of squaring the ball causes it to move into the box, which is a literal movement of the ball towards a physical location.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.00398145
+0.0079629
+```
+{"id": 113, "sentence": "Please repost this in the trade thread", "reason": "This sentence instructs someone to repost something into a thread, which is a digital action rather than a literal physical movement of an object. The caused-motion construction requires a literal physical movement of the direct object, which is not the case here.", "label": "false"}
+```

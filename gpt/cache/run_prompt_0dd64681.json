@@ -1,0 +1,4 @@
+0.00034597500000000005
+```jsonl
+{"id": 403, "sentence": "I know this is a cliche thing to say , but this is the first time something on reddit has made me choke on my drink and drool it onto my keyboard .", "reason": "This is a negative example because 'drool it onto my keyboard' implies that the act of drooling is happening, but 'it' refers to the saliva, which is not a direct object that can physically move on its own; it's an action resulting from another action (choking) that culminates in state change, rather than literal motion.", "label": "false"}
+```

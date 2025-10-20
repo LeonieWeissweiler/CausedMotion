@@ -1,0 +1,5 @@
+0.00033352500000000004
+0.0006670500000000001
+```jsonl
+{"id": 192, "sentence": "If all else fails they can fly her up and jettison her in the air just in case .", "reason": "This is a negative example because 'in the air' does not indicate a destination for movement; rather, it specifies the location where the action of jettisoning is occurring, without suggesting physical movement towards that location.", "label": "false"}
+```

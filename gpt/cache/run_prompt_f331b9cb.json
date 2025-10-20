@@ -1,0 +1,5 @@
+0.00342815
+0.0068563
+```
+{"id": 102, "sentence": "Sulla was the first man to march an army on Rome , to get his way .", "reason": "This is a positive example because Sulla, the agent, is causing the army (the direct object) to move toward Rome (the specified direction), fitting the definition of a caused-motion construction.", "label": "true"}
+```

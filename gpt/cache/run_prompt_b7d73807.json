@@ -1,0 +1,5 @@
+0.000337275
+0.00067455
+```jsonl
+{"id": 157, "sentence": "I huddled myself into the tiniest ball I could while I noticed this one guy had the right idea .", "reason": "This is a negative example because while the subject is moving themselves, 'into the tiniest ball' refers to a position or state rather than a physical destination or motion; 'ball' is not a location associated with external movement but a configuration of the subject's body.", "label": "false"}
+```

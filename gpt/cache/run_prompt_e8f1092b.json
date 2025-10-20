@@ -1,0 +1,5 @@
+0.000328275
+0.00065655
+```jsonl
+{"id": 17, "sentence": "Wander the streets on a winter night .", "reason": "This is a negative example because the streets are not moving; rather, it describes an action performed by the subject (wandering) without indicating that the streets themselves are in motion to or from a specific location.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000330825
+0.00066165
+```jsonl
+{"id": 91, "sentence": "And yet nobody is rioting or marching the streets in protest.", "reason": "This is a negative example because while 'marching the streets' suggests movement, it does not indicate that the streets themselves are moving in a specified direction; rather, it describes an activity happening in the streets, not a caused-motion construction.", "label": "false"}
+```

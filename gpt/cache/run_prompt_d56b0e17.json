@@ -1,0 +1,54 @@
+0.01696255
+0.0339251
+```
+{"id": 3985, "label": "false", "reason": "The sentence uses 'bond' in an abstract or emotional sense rather than causing a literal physical motion of an object."}
+{"id": 189, "label": "true", "reason": "The sentence implies an agent's action (hitting) that causes the object to move off the post in a specific direction."}
+{"id": 100, "label": "false", "reason": "The verb 'renege' refers to backing out of an agreement and does not involve physically moving the direct object."}
+{"id": 603, "label": "false", "reason": "The verb 'intersect' indicates a crossing or meeting of paths rather than an agent causing the direct object to move."}
+{"id": 815, "label": "false", "reason": "Though 'woo her off her feet' features movement language, it is an idiomatic expression and not a literal caused-motion construction."}
+{"id": 3381, "label": "false", "reason": "The verb 'bath' here refers to washing rather than causing physical movement of an object along a directional path."}
+{"id": 3742, "label": "false", "reason": "The verb 'scoff' is used in a non-motion sense; it does not indicate causing an object to move in a literal way."}
+{"id": 1271, "label": "false", "reason": "The verb 'undercook' pertains to food preparation, not to causing any physical movement of the direct object."}
+{"id": 2755, "label": "false", "reason": "The verb 'misname' does not imply any motion; it only indicates an error in referring to something, not causing its physical displacement."}
+{"id": 962, "label": "false", "reason": "The verb 'refrigerate' involves cooling rather than moving an object in a literal directional sense."}
+{"id": 3076, "label": "false", "reason": "Although the sentence talks about 'invoicing damages near the pain-sensitive structures', there is no agent causing the direct object to physically move."}
+{"id": 3656, "label": "false", "reason": "The verb 'overtop' describes a situation where the rain does not exceed the height of the mountain range, but it does not involve causing the object (range) to move."}
+{"id": 1372, "label": "false", "reason": "The verb 'accentuate' is used to mean emphasize or highlight rather than to physically move the direct object."}
+{"id": 3590, "label": "false", "reason": "The verb 'alternate' here refers to a pattern of eating and does not involve causing an object to move along a directional path."}
+{"id": 2592, "label": "false", "reason": "The verb 'bate' is used in a colloquial, hyperbolic sense and does not denote a literal caused-motion of the object."}
+{"id": 2719, "label": "false", "reason": "The verb 'surface' in this context means to present or bring up, not to physically cause the object to move toward a direction."}
+{"id": 2111, "label": "false", "reason": "The verb 'invalidate' does not involve any literal movement of the direct object; it refers to rendering something invalid."}
+{"id": 1162, "label": "false", "reason": "The verb 'orphan' describes an act of abandonment, not a literal action causing the direct object to move in the specified direction."}
+{"id": 347, "label": "false", "reason": "In 'parted ways', although 'part' suggests separation, the movement is not an instance of an agent directing a physical object along a specific path."}
+{"id": 2698, "label": "false", "reason": "The verb 'funnel' is used metaphorically about transferring money, and does not imply a literal physical movement of an object in space."}
+{"id": 695, "label": "false", "reason": "The verb 'evaporate' refers to a phase change and does not involve causing a direct object to move along a directional path."}
+{"id": 3014, "label": "false", "reason": "The verb 'retrofit' means to modify or update, not to cause an object to move or travel in a literal sense."}
+{"id": 3474, "label": "false", "reason": "The verb 'graze' here means to lightly touch, and the focus is on the manner of contact rather than moving the object in a literal directional sense."}
+{"id": 3251, "label": "false", "reason": "The verb 'procreate' is about reproduction and does not involve any literal physical motion of an object as described by the construction."}
+{"id": 1938, "label": "false", "reason": "The verb 'adjourn' pertains to delaying or suspending a session, not to causing the 'cause' to move in a literal, physical sense."}
+{"id": 2093, "label": "false", "reason": "While 'sputtering ink over the entire document' involves movement of ink, it is a byproduct of scraping and not an instance where an agent causes the direct object to move intentionally in the specified direction."}
+{"id": 3648, "label": "false", "reason": "The phrase 'sand it into shape' describes a process of reshaping rather than causing the direct object to move in space following a directed path."}
+{"id": 2767, "label": "false", "reason": "The verb 'disenfranchise' involves depriving someone of rights, not causing a physical motion of an object along a spatial direction."}
+{"id": 1811, "label": "false", "reason": "The verb 'ravage' describes destruction rather than a literal movement of the object (Europe) in a directional sense."}
+{"id": 3496, "label": "false", "reason": "Although 'caging' involves enclosure, the construction does not involve an agent causing the object to move along a specified directional path."}
+{"id": 1904, "label": "false", "reason": "The verb 'snorkeled' indicates the act of swimming or exploring, not causing the direct object (wreck) to move."}
+{"id": 1319, "label": "false", "reason": "The verb 'balk' is used in the sense of obstructing and does not involve causing a direct object to move through space."}
+{"id": 2681, "label": "false", "reason": "The phrase 'rampaging our way across Africa' describes the subject's own uncontrolled movement rather than causing an external object to move."}
+{"id": 3797, "label": "false", "reason": "The verb 'lob' means to throw, but here it is used in a figurative context involving a 'law bomb' on a 'blog', which is not a literal caused-motion of a physical object."}
+{"id": 2375, "label": "false", "reason": "The verb 'connive' refers to scheming, and even though 'coup' is mentioned, there is no literal physical movement of the object involved."}
+{"id": 3218, "label": "false", "reason": "The verb 'lobby' refers to political persuasion and does not entail causing the direct object to move in a physical, directional manner."}
+{"id": 3479, "label": "false", "reason": "The verb 'graze' here contrasts the tips of the fingers with the passage of time rather than indicating a literal forced movement of an object."}
+{"id": 3977, "label": "false", "reason": "Even though the sentence involves violent language ('crossbreed' and 'beat'), it does not describe a literal instance of an agent causing a direct object to move along a specific spatial direction."}
+{"id": 1175, "label": "false", "reason": "The verb 'twinkle' in this poetic context describes a visual effect rather than causing the direct object ('tune') to move in a literal physical direction."}
+{"id": 1244, "label": "false", "reason": "The verb 'revere' is about admiration and does not involve causing any physical movement."}
+{"id": 1, "label": "false", "reason": "Although 'channel' can imply directing flow, in this sentence it is used in a general or possibly figurative sense and does not clearly indicate causing literal movement of the object."}
+{"id": 2244, "label": "false", "reason": "The verb 'farm' in this context is used metaphorically to mean overexploit rather than to physically move the object in a directed way."}
+{"id": 1663, "label": "false", "reason": "The verb 'fatigue' describes causing tiredness and does not involve causing an object to move in a literal spatial direction."}
+{"id": 1232, "label": "false", "reason": "The verb 'steam' here refers to a process of vaporization rather than causing a direct object to move from one location to another."}
+{"id": 2331, "label": "false", "reason": "The verb 'titillate' means to excite or stimulate and does not involve an agent causing the direct object to physically move."}
+{"id": 2521, "label": "false", "reason": "The verb 'stag' is used in a playful, non-standard way, and it does not clearly indicate an agent making the object move along a spatial path."}
+{"id": 712, "label": "false", "reason": "The verb 'prune' indicates shaping or trimming and does not involve causing the object to move according to a directional prepositional phrase."}
+{"id": 3064, "label": "false", "reason": "The verb 'backpedal' refers to the subject’s own movement rather than causing another object to move in a certain direction."}
+{"id": 2774, "label": "false", "reason": "The verb 'disenfranchise' is about depriving rights and does not involve any literal movement of the direct object."}
+{"id": 3643, "label": "false", "reason": "The verb 'sand' in 'sanded it to 800 grit' describes a process of smoothing or finishing rather than causing the object to move along a spatial trajectory."}
+```

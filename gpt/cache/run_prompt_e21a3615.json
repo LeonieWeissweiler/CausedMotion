@@ -1,0 +1,54 @@
+0.01797125
+0.0359425
+```jsonl
+{"id": 123, "reason": "This is a negative example because wailing someone in the face does not involve literal movement; the action is about striking.", "label": false}
+{"id": 29, "reason": "This is a negative example because pretending interest does not involve physical movement of an object.", "label": false}
+{"id": 122, "reason": "This is a negative example because posting something in a thread does not involve physical movement in the literal sense.", "label": false}
+{"id": 157, "reason": "This is a negative example because frowning eyebrows in concern describes an emotional or physical expression, not physical movement.", "label": false}
+{"id": 459, "reason": "This is a negative example because politicizing oneself does not refer to literal movement or change in position.", "label": false}
+{"id": 330, "reason": "This is a negative example because progressing a ball up a pitch describes a conceptual or game-related action, not literal physical movement caused by the verb 'progress.'", "label": false}
+{"id": 9, "reason": "This is a negative example because pitching an idea on Shark Tank is metaphorical and doesn't involve physical movement.", "label": false}
+{"id": 250, "reason": "This is a negative example because timing yourself in the shower does not describe a physical movement of the object 'yourself.'", "label": false}
+{"id": 165, "reason": "This is a positive example because the act of huddling causes everyone to physically move into a room.", "label": true}
+{"id": 306, "reason": "This is a negative example because interweaving it into the plot is metaphorical and does not describe literal movement.", "label": false}
+{"id": 0, "reason": "This is a negative example because depending on something does not involve physical movement.", "label": false}
+{"id": 271, "reason": "This is a positive example because mating an engine to a transmission involves the physical movement of the engine into position.", "label": true}
+{"id": 276, "reason": "This is a positive example because hopping a fence onto someone’s property causes literal physical movement.", "label": true}
+{"id": 82, "reason": "This is a positive example because squatting your bike up the hill involves the literal movement of the bike up the hill.", "label": true}
+{"id": 191, "reason": "This is a negative example because crumbling something under a tap does not involve literal movement of the object 'them.'", "label": false}
+{"id": 404, "reason": "This is a negative example because drooling oneself to death describes a state, not movement to a location.", "label": false}
+{"id": 475, "reason": "This is a positive example because raining them out of existence involves moving them as rain falls out of a location.", "label": true}
+{"id": 401, "reason": "This is a negative example because drooling into dehydration describes a change in state, not a physical location-based movement.", "label": false}
+{"id": 348, "reason": "This is a negative example because centering oneself through meditation describes a mental process, not physical movement.", "label": false}
+{"id": 152, "reason": "This is a positive example because peering the head under a cart involves literal physical movement of the head.", "label": true}
+{"id": 54, "reason": "This is a negative example because foraging food does not cause 'food' to move physically in this context.", "label": false}
+{"id": 259, "reason": "This is a negative example because boxing people into categories is metaphorical and does not involve literal movement.", "label": false}
+{"id": 91, "reason": "This is a positive example because flushing it into the sewers causes literal movement of the object into a destination.", "label": true}
+{"id": 256, "reason": "This is a negative example because authorizing airstrikes on Libya does not involve literal movement.", "label": false}
+{"id": 362, "reason": "This is a positive example because weeping blood onto the floor involves literal movement of blood.", "label": true}
+{"id": 1, "reason": "This is a negative example because captioning something in English does not involve literal physical movement.", "label": false}
+{"id": 465, "reason": "This is a positive example because strolling a baby in a carriage involves moving the baby.", "label": true}
+{"id": 80, "reason": "This is a positive example because squatting the bar onto the hooks involves literal physical movement of the bar.", "label": true}
+{"id": 222, "reason": "This is a positive example because abducting people and bringing them over to Mexico involves literal physical movement.", "label": true}
+{"id": 446, "reason": "This is a positive example because trickling money into the economy involves moving the money.", "label": true}
+{"id": 500, "reason": "This is a negative example because nipping her near the neck does not involve literal movement of 'her'.", "label": false}
+{"id": 457, "reason": "This is a positive example because foraging bagels out of the dumpster involves causing the bagels to move.", "label": true}
+{"id": 328, "reason": "This is a positive example because progressing the ball down the field involves literal movement of the ball.", "label": true}
+{"id": 406, "reason": "This is a positive example because drooling blood down the chin involves literal movement of the blood.", "label": true}
+{"id": 438, "reason": "This is a negative example because deadbolting doors from inside does not involve the movement of the doors, only securing them.", "label": false}
+{"id": 58, "reason": "This is a positive example because reacting his face into the path involves literal movement of the face.", "label": true}
+{"id": 5, "reason": "This is a negative example because pitching an idea to someone is metaphorical and does not involve literal movement.", "label": false}
+{"id": 283, "reason": "This is a positive example because the pads rusting themselves onto the discs involves literal movement.", "label": true}
+{"id": 128, "reason": "This is a positive example because wailing it across the room involves moving the object across the room.", "label": true}
+{"id": 270, "reason": "This is a negative example because venturing an opinion does not involve literal movement.", "label": false}
+{"id": 239, "reason": "This is a negative example because stalling you in mid-air does not involve movement; it describes stopping.", "label": false}
+{"id": 345, "reason": "This is a positive example because centering it to the middle involves moving it to a location.", "label": true}
+{"id": 195, "reason": "This is a negative example because dotting everything in sight does not involve literal movement of objects.", "label": false}
+{"id": 197, "reason": "This is a negative example because dotting the countryside does not involve literal movement; it describes appearance.", "label": false}
+{"id": 32, "reason": "This is a negative example because budging someone on a belief is metaphorical and does not involve physical movement.", "label": false}
+{"id": 305, "reason": "This is a negative example because mutating humans into creatures represents a change in state, not physical movement.", "label": false}
+{"id": 458, "reason": "This is a positive example because reacting CO2 out of the air involves physical movement of the CO2.", "label": true}
+{"id": 460, "reason": "This is a positive example because rotting the mouth out of the head involves literal physical movement of the mouth.", "label": true}
+{"id": 431, "reason": "This is a negative example because snoozing something in your sleep does not involve literal movement.", "label": false}
+{"id": 78, "reason": "This is a positive example because squatting the bar off the ground involves moving it physically.", "label": true}
+```

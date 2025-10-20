@@ -1,0 +1,14 @@
+0.0005307749999999999
+0.0010615499999999999
+```jsonl
+{"id": 11, "sentence": "It has pitched me into this depression .", "reason": "This is a positive example because 'pitched' is causing 'me' to move into the state of depression, which while metaphorical in nature, implies a movement into a condition.", "label": "true"}
+{"id": 6, "sentence": "I pitch them in the trash .", "reason": "This is a positive example because 'pitch' is causing 'them' to move into the trash, indicating a literal motion.", "label": "true"}
+{"id": 442, "sentence": "Second , just make a trench under him , dig under him so he falls into the trench , then close it up and let him wander his happy ass out of the trench you dug to get under him .", "reason": "This is a positive example because 'wander' indicates a literal motion as 'his happy ass' is being caused to move out of the trench.", "label": "true"}
+{"id": 246, "sentence": "He escalates that to extreme levels .", "reason": "This is a negative example because 'escalates' refers to increasing intensity but does not indicate a literal physical movement towards a location.", "label": "false"}
+{"id": 396, "sentence": "The worst thing is Cruz is drooling hate at this conference and people are commenting on Carson .", "reason": "This is a negative example as 'drooling hate' is a figurative expression, and there is no physical movement involved.", "label": "false"}
+{"id": 425, "sentence": "Did you tether it to the ground ?", "reason": "This is a negative example because 'tether' suggests securing something in place rather than causing it to move to a location.", "label": "false"}
+{"id": 345, "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This is a negative example because 'struggled' does not convey physical movement of the direct object 'way' through the location of 'school'.", "label": "false"}
+{"id": 89, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because 'march' implies that 'us' is being caused to advance or move into a literal situation of war.", "label": "true"}
+{"id": 426, "sentence": "She slides it into her own pocket .", "reason": "This is a positive example because 'slides' indicates that 'it' is being physically moved into the pocket, showcasing actual motion.", "label": "true"}
+{"id": 26, "sentence": "They disappear people at will .", "reason": "This is a negative example because 'disappear' does not indicate a physical movement of 'people' to a location; it suggests a metaphorical or conceptual removal.", "label": "false"}
+```

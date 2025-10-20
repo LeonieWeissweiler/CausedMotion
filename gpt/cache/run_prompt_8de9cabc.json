@@ -1,0 +1,5 @@
+0.003966600000000001
+0.007933200000000001
+```
+{"id": 177, "sentence": "You can crumble it in your hands .", "reason": "This sentence is negative because 'crumble' refers to breaking something apart rather than causing the object to move from one location to another; the direct object remains in the hands rather than moving toward them.", "label": "false"}
+```

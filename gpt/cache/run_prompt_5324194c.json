@@ -1,0 +1,5 @@
+0.0031724
+0.0063448
+```
+{"id": "249", "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This sentence is not a caused-motion construction because 'certify' does not physically move 'you' to a new location; instead, it refers to the act of officially recognizing or validating qualifications. The prepositional phrase 'in your state' specifies jurisdiction rather than indicating a literal movement.", "label": "false"}
+```

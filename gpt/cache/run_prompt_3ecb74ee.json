@@ -1,0 +1,5 @@
+0.00418825
+0.0083765
+```
+{"id": "370", "sentence": "She overheated it in the microwave , forgot it and left to go to the store .", "reason": "The verb 'overheat' does not cause the direct object to move from one location to another; it only changes its temperature while it remains in the microwave. Although the sentence includes additional actions by the subject, the specific construction with 'overheated it in the microwave' does not involve physical movement of 'it.'", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.005040200000000001
+0.010080400000000002
+```
+{"id": "17", "sentence": "Wander the streets on a winter night .", "reason": "The verb 'wander' does indicate movement, but in this case the agent is moving themselves rather than causing a separate object to move in the direction specified. The phrase 'on a winter night' functions as a time modifier rather than a spatial destination, and the streets, while mentioned, are not actively being moved by the agent. Therefore, this does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

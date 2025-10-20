@@ -1,0 +1,5 @@
+0.00033
+0.00066
+```jsonl
+{"id": 60, "sentence": "Now you 're politicizing it in much the same way .", "reason": "This is a negative example because the action of politicizing does not involve a physical moving of 'it' into or in the 'way'; rather, it describes the method of handling the subject and not a literal movement.", "label": "false"}
+```

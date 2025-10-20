@@ -1,0 +1,5 @@
+0.0003333
+0.0006666
+```jsonl
+{"id": 221, "sentence": "You 're meant to rain bullets towards the enemy to suppress them while assault flanks them .", "reason": "This is a negative example because the bullets are not physically moving towards the enemy; 'rain' in this context refers to the act of firing bullets, which does not constitute a caused motion in the literal sense towards a physical destination.", "label": "false"}
+```

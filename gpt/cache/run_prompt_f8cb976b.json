@@ -1,0 +1,5 @@
+0.0034133
+0.0068266
+```json
+{"id": 213, "sentence": "It 's simple , he abducted her from her home and took the midnight train .", "reason": "This is a positive instance because 'abducted' implies that the agent caused her to be physically moved from her home, fulfilling the literal caused-motion construction.", "label": "true"}
+```

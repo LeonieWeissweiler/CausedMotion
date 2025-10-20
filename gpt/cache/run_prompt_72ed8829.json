@@ -1,0 +1,4 @@
+0.0003342
+```jsonl
+{"id": 468, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because while the speaker is nodding their head, the head is not moving to a specific physical location or direction; instead, the preposition 'out of' refers to motivation rather than movement.", "label": "false"}
+```

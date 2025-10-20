@@ -1,0 +1,5 @@
+0.005137
+0.010274
+```
+{"id": 141, "sentence": "I stomped everything in my path.", "reason": "Although the sentence includes a location (\"in my path\"), the verb 'stomp' in this context describes the act of stepping on things rather than causing them to move from one place to another. The direct objects are already present in the path and are not being transported or moved into a different location.", "label": "false"}
+```

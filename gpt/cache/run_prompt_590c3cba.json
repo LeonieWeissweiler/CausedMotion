@@ -1,0 +1,4 @@
+0.0003277499999999999
+```jsonl
+{"id": 126, "sentence": "If your mother wailed that baton into said large dude 's shin , I 'll bet a dollar on him hitting the floor .", "reason": "This is a positive example because the baton is moving into the shin, indicating a literal motion.", "label": "true"}
+```

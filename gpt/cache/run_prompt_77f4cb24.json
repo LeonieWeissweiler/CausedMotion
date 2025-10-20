@@ -1,0 +1,5 @@
+0.0038225
+0.007645
+```
+{"id": 462, "sentence": "A noise startles me out of sleep ...", "reason": "This sentence is negative because 'sleep' is a state rather than a physical location. The construction indicates a change of state (awakening) rather than a literal spatial movement of the object.", "label": "false"}
+```

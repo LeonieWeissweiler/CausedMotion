@@ -1,0 +1,4 @@
+0.000335325
+```jsonl
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because while the verb 'stomp' suggests an action, the direct object 'we' does not indicate a literal movement to a specific destination defined by the prepositional object 'home'; rather, it is used in a figurative sense and does not refer to a physical motion.", "label": "false"}
+```

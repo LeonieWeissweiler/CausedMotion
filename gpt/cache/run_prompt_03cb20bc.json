@@ -1,0 +1,9 @@
+0.00043109999999999996
+0.0008621999999999999
+```jsonl
+{"id": 43, "sentence": "Why would you bubble it in the first place ?", "reason": "This is a negative example because bubbling refers to the creation of bubbles, which is a chemical or physical process without indicating motion to a specific destination.", "label": "false"}
+{"id": 417, "sentence": "I square my shoulders to my target on the lane but walk straight without drifting .", "reason": "This is a negative example because squaring the shoulders does not involve movement of the direct object (shoulders) to the target; it's about alignment rather than physical motion.", "label": "false"}
+{"id": 375, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a negative example because the act of burping is a release of gas and does not convey actual motion of the alcohol into the mouth in a manner consistent with caused-motion constructions.", "label": "false"}
+{"id": 123, "sentence": "My SO gets this regularly , and she 's so disturbed upon waking that she shudders herself into a frenzy and usually screams out .", "reason": "This is a positive example because she is causing herself to move into a frenzy, implying a change of state or position resulting from her action.", "label": "true"}
+{"id": 29, "sentence": "I can often go to another room and pretend interest in something I saw there .", "reason": "This is a negative example because pretending interest is not a physical action, and 'interest' cannot move to a location; it is an internal state.", "label": "false"}
+```

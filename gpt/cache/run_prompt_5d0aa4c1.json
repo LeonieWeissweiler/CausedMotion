@@ -1,0 +1,5 @@
+0.0028451500000000003
+0.0056903000000000006
+```
+{"id": 96, "sentence": "He marched me to the principals office and left.", "reason": "This sentence is a positive instance of the caused-motion construction because the agent 'he' causes the direct object 'me' to move to the office via the verb 'march', which details a literal movement action.", "label": "true"}
+```

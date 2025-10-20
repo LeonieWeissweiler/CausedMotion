@@ -1,0 +1,4 @@
+0.000330075
+```jsonl
+{"id": 272, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This is a negative example because while hopping is an action, the sentence does not indicate that the fence is moving to a destination; rather, it is describing a state of being on school grounds.", "label": "false"}
+```

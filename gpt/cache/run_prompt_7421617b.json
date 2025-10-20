@@ -1,0 +1,5 @@
+0.0045837000000000004
+0.009167400000000001
+```
+{"id": "189", "sentence": "I can crumble it to dust with my fingers.", "reason": "The sentence uses 'crumble' to indicate breaking something down into dust, which is a transformation rather than causing the object to move from one location to another. The prepositional phrase 'to dust' indicates a state change rather than a physical destination, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

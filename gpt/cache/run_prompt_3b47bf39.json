@@ -1,0 +1,4 @@
+0.00032415
+```jsonl
+{"id": 345, "sentence": "how can i center it to the middle of the main towers base ?", "reason": "This is a negative example because centering it does not indicate physical motion. 'To the middle' suggests positioning rather than movement.", "label": false}
+```

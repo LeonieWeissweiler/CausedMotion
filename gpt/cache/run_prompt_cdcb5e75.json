@@ -1,0 +1,5 @@
+0.004123900000000001
+0.008247800000000001
+```json
+{"id": 449, "sentence": "A noise startles me out of sleep ...", "reason": "The prepositional phrase 'out of sleep' describes a change in state (waking up) rather than literal physical movement from one location to another. Thus, it does not fit the criteria for a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,53 @@
+0.00083895
+```jsonl
+{"id": 123, "sentence": "wail him in the face", "reason": "The verb 'wail' does not indicate movement of an object; it is a sound/action directed towards a person, not a caused-motion construction.", "label": "false"}
+{"id": 29, "sentence": "pretend interest in something", "reason": "This sentence involves the mental state of pretending and does not describe a literal movement of any object.", "label": "false"}
+{"id": 122, "sentence": "repost this in the trade thread", "reason": "'Repost' does not involve a scenario where an agent causes an object to move in a specified direction; it's more about duplication than motion.", "label": "false"}
+{"id": 157, "sentence": "frowned my eyebrows in concern", "reason": "The action described does not involve the physical movement of an object in space; 'frowned' describes a facial expression rather than a motion construction.", "label": "false"}
+{"id": 459, "sentence": "politicized themselves out of the homes", "reason": "This suggests a change of state rather than a literal physical movement to a new location. Hence, it is not a caused-motion construction.", "label": "false"}
+{"id": 330, "sentence": "progress it up the pitch", "reason": "'Progress' indicates a form of movement in a direction, which aligns with the caused-motion construction, as it involves moving 'it' up the pitch.", "label": "true"}
+{"id": 9, "sentence": "pitched that idea on Shark Tank", "reason": "While 'pitched' suggests an attempt to express something, there isn't a literal movement of an object occurring; it's metaphorical when referring to ideas.", "label": "false"}
+{"id": 250, "sentence": "time yourself in the shower", "reason": "This statement pertains to measurement rather than causing an object to move; the action does not involve literal motion.", "label": "false"}
+{"id": 165, "sentence": "huddle everyone into one giant room", "reason": "'Huddle' indicates that the speaker is causing others to move into a defined space, which fits the caused-motion construction.", "label": "true"}
+{"id": 306, "sentence": "interweave it into the plot", "reason": "The action described does not involve a physical moving of an object; it's more about combining things than a literal movement.", "label": "false"}
+{"id": 0, "sentence": "depend a great deal on the type", "reason": "Dependence is not a physical action involving motion; thus, it does not constitute caused-motion.", "label": "false"}
+{"id": 271, "sentence": "mating an engine to a transmission", "reason": "This is about a mechanical connection rather than causing movement of an object in a spatial direction, so it does not apply.", "label": "false"}
+{"id": 276, "sentence": "hopped a fence onto someone's property", "reason": "'Hopped' indicates a literal motion of the subject moving over the fence to another location, qualifying this as a caused-motion construction.", "label": "true"}
+{"id": 82, "sentence": "squat your bike up the hill", "reason": "This suggests an action that causes the bike to move up the hill, fitting the caused-motion construction.", "label": "true"}
+{"id": 191, "sentence": "crumble them under the tap", "reason": "Crumbling does not involve moving an object from one location to another; it relates more to destruction than motion.", "label": "false"}
+{"id": 404, "sentence": "drooled himself to death", "reason": "'Drooled' does not describe a motion of an object in space but a bodily function, and it does not lead to caused-motion.", "label": "false"}
+{"id": 475, "sentence": "rain themselves out of existence", "reason": "The phrase suggests a change in state rather than actual movement, thus it's not a caused-motion construction.", "label": "false"}
+{"id": 401, "sentence": "drooling himself into dehydration", "reason": "This does not describe a literal object being caused to move to a location; it involves a state result.", "label": "false"}
+{"id": 348, "sentence": "center yourself through meditation", "reason": "Centering oneself involves a mental focus rather than a physical motion, which does not qualify for caused-motion.", "label": "false"}
+{"id": 152, "sentence": "peered his head under the cart", "reason": "While there is some movement described, it does not fulfill the criteria of an agent causing an object to move in a given direction.", "label": "false"}
+{"id": 54, "sentence": "foraging food in Alabama", "reason": "This sentence describes a searching action for food, without indicating any physical motion of an object in a specific direction.", "label": "false"}
+{"id": 259, "sentence": "box people into categories", "reason": "This metaphorical language does not denote a literal motion of a physical object; rather, it describes a conceptual grouping.", "label": "false"}
+{"id": 91, "sentence": "flush it into the sewers", "reason": "'Flush' indicates that a subject is causing 'it' (the object) to move into a specified location (the sewers), particularly indicative of a caused-motion construction.", "label": "true"}
+{"id": 256, "sentence": "authorised airstrikes on Libya", "reason": "The verb 'authorized' doesn't denote an action that causes a physical object to move; it's merely permitting, without motion involved.", "label": "false"}
+{"id": 362, "sentence": "weep blood onto the floor", "reason": "'Weep' involves the emission of blood but does not refer to causing the blood to move towards a particular location; rather, it’s passive.", "label": "false"}
+{"id": 1, "sentence": "caption this in English", "reason": "This does not involve a physical action causing an object to be moved; it’s instructive about words, not a movement.", "label": "false"}
+{"id": 465, "sentence": "strolling their baby in a baby carriage", "reason": "'Strolling' involves moving the baby carriage along, which is a clear instance of caused-motion construction as it describes literal movement.", "label": "true"}
+{"id": 80, "sentence": "squat the bar onto the hooks", "reason": "'Squat' is about moving the bar to a defined position (the hooks), thus qualifying under the caused-motion construction.", "label": "true"}
+{"id": 222, "sentence": "abducted people near the border", "reason": "This suggests a movement of people but does not specify a direction or a method that is clear enough to qualify as caused-motion.", "label": "false"}
+{"id": 446, "sentence": "trickle money into the economy", "reason": "'Trickle' describes the movement of money towards a location (the economy), fitting the criteria for caused-motion construction.", "label": "true"}
+{"id": 500, "sentence": "nipped her near the neck", "reason": "The action described is not one of causing movement in a directional sense; it describes an action closer to an attack.", "label": "false"}
+{"id": 457, "sentence": "forage bagels out of the dumpster", "reason": "This describes an action of searching and taking but does not specify movement of the bagels; it lacks a clear motion direction.", "label": "false"}
+{"id": 328, "sentence": "progress the ball down the field", "reason": "'Progress' here indicates causing the ball to move in a specified linear direction (down the field), qualifying it as caused-motion.", "label": "true"}
+{"id": 406, "sentence": "drooled blood down my chin", "reason": "'Drooled' is more about a process rather than an action causing movement; it does not indicate directed motion of the blood.", "label": "false"}
+{"id": 438, "sentence": "deadbolt the doors from the inside", "reason": "The action does not involve moving an object in a specified direction; it refers to securing an object.", "label": "false"}
+{"id": 58, "sentence": "reacted his face into the path", "reason": "'Reacted' does not imply a literal motion; it describes a change in state rather than causing motion.", "label": "false"}
+{"id": 5, "sentence": "pitch the idea to them", "reason": "This does not involve the literal movement of an object but rather a verbal action; it does not qualify as a caused-motion construction.", "label": "false"}
+{"id": 283, "sentence": "rusted themselves onto the discs", "reason": "'Rusted' describes a change of state or condition rather than a literal motion of the discs.", "label": "false"}
+{"id": 128, "sentence": "wailed it across the room", "reason": "'Wailed' in this context does not indicate a physical motion of 'it'; it's expressing an emotional reaction without literal movement.", "label": "false"}
+{"id": 270, "sentence": "venture an opinion on such matters", "reason": "This phrase is abstract and does not relate to a physical movement of an object.", "label": "false"}
+{"id": 239, "sentence": "stalls you in mid air", "reason": "'Stalls' refers to stopping an action rather than causing an object to move, hence not significant for caused-motion.", "label": "false"}
+{"id": 345, "sentence": "center it to the middle", "reason": "This suggests adjusting the position of an object, indicating movement of 'it' to a certain location, thus fitting the caused-motion construction.", "label": "true"}
+{"id": 195, "sentence": "dot everything in sight", "reason": "The action of 'dotting' does not imply movement in a physical sense; it doesn't denote causing any object to move.", "label": "false"}
+{"id": 197, "sentence": "dot the countryside within a week's march", "reason": "This involves marking or describing regions; there isn't a physical motion being implied with a directional aspect.", "label": "false"}
+{"id": 32, "sentence": "budge me on that", "reason": "'Budge' suggests slight movement but does not qualify as an instance of caused motion directed in a defined spatial manner.", "label": "false"}
+{"id": 305, "sentence": "mutates humans into monstrous creatures", "reason": "This speaks about transformation rather than causing physical objects to move in a specific way, thus it does not fit.", "label": "false"}
+{"id": 458, "sentence": "react CO2 out of the air", "reason": "This describes a process without indicating direction or specific physical motion, thus not qualifying as caused-motion.", "label": "false"}
+{"id": 460, "sentence": "rot your entire mouth out of your head", "reason": "'Rot' implies a degradation process rather than an actual movement of physical objects in space.", "label": "false"}
+{"id": 431, "sentence": "snooze it in my sleep", "reason": "The action describes a temporal event rather than indicating an object being caused to move in a defined direction.", "label": "false"}
+{"id": 78, "sentence": "squat the bar off the ground", "reason": "'Squat' implies moving the bar from a lower position upward, indicating a clear instance of caused-motion construction.", "label": "true"}
+```

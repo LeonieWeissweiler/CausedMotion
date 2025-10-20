@@ -1,0 +1,4 @@
+0.00030262499999999994
+```jsonl
+{"id": 110, "sentence": "Why do you blame Cruz , who I dare say knows a thing or two about the law , and not a president that has repeatedly flouted the law in unprecedented ways ?", "reason": "This is a negative example because 'flouted the law' describes a disregard or violation of the law, but does not involve any physical movement of the law itself to a different location. There is no actual caused motion happening in the sentence.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033164999999999996
+0.0006632999999999999
+```jsonl
+{"id": 348, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because while tears may flow as a result of weeping, the tears are not moving in a direction specified by a prepositional phrase, as 'at the end' is not a physical location of movement.", "label": "false"}
+```

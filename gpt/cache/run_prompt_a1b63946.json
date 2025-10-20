@@ -1,0 +1,4 @@
+0.0003369
+```jsonl
+{"id": 87, "sentence": "One guy literally said if we did n't take his red tail shark he was gon na flush it down the , now he 's my red tail shark .", "reason": "This is a positive example because the verb 'flush' indicates that the subject is causing the direct object 'it' (the red tail shark) to move down towards the toilet, which serves as a literal destination.", "label": "true"}
+```

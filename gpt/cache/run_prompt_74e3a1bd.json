@@ -1,0 +1,5 @@
+0.0044401499999999995
+0.008880299999999999
+```
+{"id": 387, "sentence": "i m going to need someone watching with me at all times or christine 's going to corner me and start burping me to death .", "reason": "This is a negative example because 'burping me to death' does not cause the object to move to a literal physical location; 'death' represents a state rather than a spatial destination.", "label": "false"}
+```

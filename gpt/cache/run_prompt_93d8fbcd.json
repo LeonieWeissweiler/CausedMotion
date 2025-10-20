@@ -1,0 +1,4 @@
+0.000295575
+```jsonl
+{"id": 445, "sentence": "We had to trickle water into his mouth to keep him hydrated and we got a high calorie paste to give him since he could n't eat regular food.", "reason": "This is a positive example because the act of trickling water is causing the water to move into his mouth, which is a physical motion.", "label": "true"}
+```

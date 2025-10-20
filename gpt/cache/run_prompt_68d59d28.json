@@ -1,0 +1,4 @@
+0.00030389999999999996
+```jsonl
+{"id": 204, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "This is a negative example because 'at the most inopportune time' indicates a moment rather than a physical location or direction for movement. Jettisoning can imply a cause of motion, but without a specific spatial destination, it does not fulfill the criteria for caused-motion construction.", "label": false}
+```

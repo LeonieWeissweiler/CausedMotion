@@ -1,0 +1,5 @@
+0.00033022499999999996
+0.0006604499999999999
+```jsonl
+{"id": 360, "sentence": "I want to blast them into oblivion .", "reason": "This is a positive example because 'blast' suggests causing them to move into a state of oblivion, which can be interpreted as a destination, even if it is metaphorical. The action implies a forceful movement towards a defined endpoint.", "label": "true"}
+```

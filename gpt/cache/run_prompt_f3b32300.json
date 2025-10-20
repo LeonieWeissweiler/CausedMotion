@@ -1,0 +1,4 @@
+0.00034837499999999994
+```jsonl
+{"id": 137, "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "This is a negative example because the action of nodding it into the net refers to the motion of the ball, but the sentence describes a hypothetical situation with no actual movement occurring, as it suggests the ball is 'sitting out there'.", "label": "false"}
+```

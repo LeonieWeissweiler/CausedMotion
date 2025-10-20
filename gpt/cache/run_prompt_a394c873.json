@@ -1,0 +1,5 @@
+0.0003312
+0.0006624
+```jsonl
+{"id": 347, "sentence": "It weeped oil from the oil filter cover .", "reason": "This is a negative example because while oil is coming out, it is not moving in a specific direction but rather just seeping or leaking, which does not fit the definition of a caused-motion construction where an agent causes an object to move to a specified location.", "label": false}
+```

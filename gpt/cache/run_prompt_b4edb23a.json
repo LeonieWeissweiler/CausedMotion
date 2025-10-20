@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 412, "sentence": "Cheap alternative to that is to loosely spiral some climbing rope across the front .", "reason": "This is a negative example because the sentence describes the action of spiraling the rope, but it does not indicate that the rope is moving to a specific location; rather, it's being arranged in a spiral form without a clear direction of motion.", "label": "false"}
+```

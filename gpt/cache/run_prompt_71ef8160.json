@@ -1,0 +1,4 @@
+0.00030247499999999997
+```jsonl
+{"id": 495, "sentence": "Smoker here , i carry two cartons one with and one without cigarettes , once done smoking i nip the remaining burning ash off the tip , that is still literring but at least biodegradable and amounts to a little dust .", "reason": "This is a positive example because the action of nipping is causing the ash to be removed from the tip, indicating a literal motion of the ash leaving its original location.", "label": "true"}
+```

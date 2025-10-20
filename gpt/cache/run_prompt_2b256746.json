@@ -1,0 +1,4 @@
+0.00033614999999999996
+```jsonl
+{"id": 124, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a negative example because the baseball is not moving in a literal sense; the verb 'wail' conveys the action of throwing but doesn't indicate that the baseball is being controlled to move towards a specific location like 'at your leg.'", "label": "false"}
+```

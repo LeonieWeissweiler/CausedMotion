@@ -1,0 +1,4 @@
+0.0003288
+```jsonl
+{"id": 257, "sentence": "I unleashed hell on them .", "reason": "This is a negative example because 'unleashing hell' does not imply a physical movement of the direct object 'hell' towards or onto 'them'; rather, it describes a state or condition being imposed, not a literal motion.", "label": "false"}
+```

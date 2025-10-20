@@ -1,0 +1,5 @@
+0.0032274000000000005
+0.006454800000000001
+```
+{"id": 38, "sentence": "I dunno , I 'd certainly like to bewitch that cute girl from the office downstairs .", "reason": "The verb 'bewitch' does not involve causing the direct object to physically move in a particular direction; instead, it implies casting a spell or influencing someone's state. The prepositional phrase 'from the office downstairs' does not indicate a destination of motion but rather a location associated with the girl. Therefore, this sentence is not an instance of the caused-motion construction.", "label": "false"}
+```

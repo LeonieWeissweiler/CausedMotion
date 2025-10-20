@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 348, "sentence": "I would recommend you take some time to center yourself through meditation , prayer or reflection .", "reason": "This is a negative example because 'centering yourself' refers to a state of mental or emotional focus rather than a physical movement in a specific direction.", "label": "false"}
+```

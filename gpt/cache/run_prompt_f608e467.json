@@ -1,0 +1,54 @@
+0.015440150000000001
+0.030880300000000003
+```
+{"id": 308, "label": "false", "reason": "Shrink does not involve an agent causing the object to move in a spatial direction; it changes its size."}
+{"id": 396, "label": "false", "reason": "Revise means to edit or change content, not to cause physical movement of the object."}
+{"id": 130, "label": "false", "reason": "Entitle does not involve any physical movement; it’s about granting a right."}
+{"id": 97, "label": "false", "reason": "Hiking involves the subject moving themselves along a route, not causing the direct object (Trail) to move."}
+{"id": 295, "label": "false", "reason": "Elect is about choosing a person and does not physically move the direct object."}
+{"id": 197, "label": "false", "reason": "Focus in this context refers to directing light rather than causing its movement to a new location."}
+{"id": 673, "label": "false", "reason": "Here 'rock' is used in a colloquial or figurative sense rather than causing physical motion."}
+{"id": 261, "label": "false", "reason": "Speak does not denote causing motion; it refers to using a language."}
+{"id": 780, "label": "false", "reason": "Omit involves removing something from a list, not physically moving it along a spatial path."}
+{"id": 466, "label": "false", "reason": "Convict in this sentence means to declare someone guilty; 'to death' is metaphorical rather than literal movement."}
+{"id": 176, "label": "false", "reason": "Migrate here implies transferring (often in a digital or abstract sense) rather than literal physical motion by an agent."}
+{"id": 513, "label": "false", "reason": "Fold in this context (likely related to a card game or decision) does not cause the object to move spatially."}
+{"id": 634, "label": "false", "reason": "Imprison is about confining someone, not moving the direct object into a new spatial location under the agent’s control."}
+{"id": 461, "label": "false", "reason": "Sighing does not imply causing a movement; it is an expression of emotion."}
+{"id": 559, "label": "false", "reason": "Try here is used in a non-motion context; the prepositional phrase does not denote physical movement."}
+{"id": 685, "label": "false", "reason": "Subjecting oneself to something is about undergoing an experience, not about causing physical movement."}
+{"id": 297, "label": "false", "reason": "Elect again is about choosing someone and does not signify spatial relocation."}
+{"id": 350, "label": "false", "reason": "While 'dashing' is a physical verb, in this sentence it is used metaphorically about hopes rather than causing literal motion."}
+{"id": 503, "label": "true", "reason": "Hang it off the side is a command where the agent causes the object to be placed in a new spatial position (hanging off the side)."}
+{"id": 419, "label": "false", "reason": "Dissolve involves breaking apart at a molecular level, not a spatial movement in a literal sense."}
+{"id": 14, "label": "false", "reason": "Relax does not produce any literal motion of the direct object even with a directional phrase."}
+{"id": 785, "label": "false", "reason": "Commence work does not involve moving the direct object into a spatial location."}
+{"id": 693, "label": "false", "reason": "Enlist in this context means to recruit or engage, not to cause a physical movement."}
+{"id": 460, "label": "false", "reason": "Sigh here is used figuratively with an opinion; it does not involve a literal movement of the object."}
+{"id": 530, "label": "false", "reason": "Line in this sentence does not indicate causing physical motion but likely refers to positioning in a non-motion sense."}
+{"id": 475, "label": "false", "reason": "Found in this sense means to establish on certain principles and does not involve physical movement."}
+{"id": 328, "label": "false", "reason": "Harmonize is used in a metaphorical sense of bringing together ideas, not a literal spatial movement."}
+{"id": 442, "label": "true", "reason": "Rotate it into position is a clear instance where the agent causes the object to move (rotate) into a specific spatial orientation."}
+{"id": 680, "label": "false", "reason": "Soaring the comment is used metaphorically to mean boosting its visibility, not literal physical motion."}
+{"id": 525, "label": "false", "reason": "Crash, in this context, does not involve a spatial movement directed by the agent; it is used in a non-spatial, often technical or metaphorical sense."}
+{"id": 204, "label": "false", "reason": "Contribute means to add or donate abstractly, without causing spatial movement of an object."}
+{"id": 98, "label": "false", "reason": "Hike here refers to increasing prices rather than causing price tags to move through space."}
+{"id": 407, "label": "false", "reason": "Pairing elements involves matching rather than moving one element along a spatial trajectory."}
+{"id": 620, "label": "false", "reason": "Doubt does not involve causing any physical movement of the direct object."}
+{"id": 116, "label": "false", "reason": "Strive for perfection is abstract and does not result in a literal spatial movement of an object."}
+{"id": 630, "label": "false", "reason": "Imprison, as used here with Santa, refers to confining someone rather than moving them along a spatial path as a result of an agent's action."}
+{"id": 179, "label": "false", "reason": "Breed does not involve causing physical movement; it refers to reproduction in captivity."}
+{"id": 584, "label": "false", "reason": "Guessing does not involve any literal spatial movement of the object."}
+{"id": 102, "label": "true", "reason": "Hikes the body onto his shoulder is a clear caused-motion construction where the agent causes the body to be moved to a specified location (onto his shoulder)."}
+{"id": 113, "label": "false", "reason": "Iodise refers to treating with iodine, which is a chemical process, not a physical relocation based on motion."}
+{"id": 240, "label": "false", "reason": "Conclude in this sentence is about ending a piece of writing, not about causing physical movement."}
+{"id": 621, "label": "false", "reason": "Doubt does not entail any movement of the direct object."}
+{"id": 195, "label": "false", "reason": "Focus here is used in the sense of concentrating attention, not causing a literal spatial movement."}
+{"id": 555, "label": "false", "reason": "Email is about sending a message electronically, not moving an object in space."}
+{"id": 728, "label": "false", "reason": "Merge refers to integrating changes in code; although it involves movement of data, it is not a literal caused-motion construction in the physical sense."}
+{"id": 136, "label": "false", "reason": "Blinking in morse code is a signaling action rather than one that causes the direct object to move in space."}
+{"id": 771, "label": "false", "reason": "Buzzing someone on the intercom means to call them, not to cause a physical movement of the direct object."}
+{"id": 468, "label": "false", "reason": "Convict here is used legally and does not involve causing any literal spatial motion."}
+{"id": 210, "label": "true", "reason": "Attach it on either side describes a physical action where the agent causes the object to be affixed (moved) into a specific spatial position."}
+{"id": 657, "label": "false", "reason": "Pronounce in this context refers to articulating a sound; the 'r' is not being physically moved by the agent."}
+```

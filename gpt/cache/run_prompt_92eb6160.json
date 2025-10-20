@@ -1,0 +1,5 @@
+0.0031553500000000003
+0.006310700000000001
+```
+{"id": 301, "sentence": "I personally feel that my music suffers when I constrain myself to a particular genre .", "reason": "This is not a caused-motion construction because 'constrain' here does not cause literal physical movement of 'myself' into a physical location. Rather, it metaphorically restricts the scope of the music to a particular genre.", "label": "false"}
+```

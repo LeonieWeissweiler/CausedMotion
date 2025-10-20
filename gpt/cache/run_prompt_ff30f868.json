@@ -1,0 +1,4 @@
+0.00029482499999999997
+```jsonl
+{"id": 57, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because 'revolving it in thy mind' refers to a mental process, not a physical movement of the object (the Wheel) in a literal spatial direction.", "label": "false"}
+```

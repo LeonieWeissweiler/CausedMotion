@@ -1,0 +1,8 @@
+0.00040672500000000003
+```jsonl
+{"id": 411, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "This is a negative example because 'spiral towards dysfunction' describes a figurative movement of the team into a state of dysfunction rather than a literal physical motion towards a location.", "label": "false"}
+{"id": 496, "sentence": "tiger barbs will nip them to death .", "reason": "This is a negative example because 'to death' describes a state rather than a physical location, and the action of 'nipping' does not actually cause movement toward a location.", "label": "false"}
+{"id": 440, "sentence": "I wired them in parallel .", "reason": "This is a negative example because 'wired in parallel' indicates a configuration rather than a physical motion towards a space, meaning nothing is literally moving.", "label": "false"}
+{"id": 273, "sentence": "I broke my wrist by trying to hop my bike tire over a curb .", "reason": "This is a negative example because the act of hopping the tire over the curb describes an attempt at moving the tire but doesn't specify that it successfully moved to a location; it focuses more on the attempt than the resulting motion.", "label": "false"}
+{"id": 87, "sentence": "One guy literally said if we did n't take his red tail shark he was gon na flush it down the , now he 's my red tail shark .", "reason": "This is a positive example because 'flush it down' indicates a literal action where the shark would be moved in a particular direction, that is down into a location, which demonstrates caused motion.", "label": "true"}
+```

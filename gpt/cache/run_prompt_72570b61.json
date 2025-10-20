@@ -1,0 +1,5 @@
+0.00034027499999999996
+0.0006805499999999999
+```jsonl
+{"id": 213, "sentence": "I actually heard of stories that they abducted people near the border and brought them over to mexico .", "reason": "This is a negative example because while people are being abducted and brought over, the focus is on the action of abduction and the prepositional phrase 'near the border' does not indicate a literal movement direction; it implies location. The movement to Mexico is not included in this construction directly linked to the verb 'abduct.'", "label": "false"}
+```

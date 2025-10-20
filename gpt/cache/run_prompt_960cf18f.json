@@ -1,0 +1,5 @@
+0.00033022499999999996
+0.0006604499999999999
+```jsonl
+{"id": 330, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because indulging does not involve physical movement of the direct object 'you' into or from the 'fantasy'; instead, it refers more to engaging or partaking in the experience, which is not a literal motion.", "label": "false"}
+```

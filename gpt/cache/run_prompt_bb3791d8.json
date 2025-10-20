@@ -1,0 +1,54 @@
+0.025322550000000003
+0.050645100000000005
+```
+{"id": 59, "label": "false", "reason": "The verb 'react' here does not cause the 'way' to be physically moved into the 'game'; it describes a state or behavior rather than a literal, directional motion."}
+{"id": 207, "label": "true", "reason": "The verb 'jettison' is used to describe causing 'her' to be thrown off the edge, a clear instance of causing literal physical motion."}
+{"id": 370, "label": "true", "reason": "The verb 'blast' causes 'it' to move into space, fitting the caused-motion construction by propelling the object to a specific location."}
+{"id": 180, "label": "false", "reason": "Although seeds are involved, 'germinate' refers to the process of growth rather than causing the seed to be physically moved into the towel."}
+{"id": 218, "label": "true", "reason": "The act of abducting little kids causes them to be moved into the army, fitting the literal notion of caused-motion."}
+{"id": 93, "label": "false", "reason": "The prepositional phrase 'within a day' denotes time rather than specifying a spatial destination for a physical movement."}
+{"id": 155, "label": "true", "reason": "The verb 'leap' implies that Jordan moves (or causes movement of his body) into the air, which qualifies as a literal spatial motion even if the annotated object is imprecise."}
+{"id": 426, "label": "true", "reason": "In this sporting context, 'squares the ball into the box' indicates that the ball is directed and moved into a specific spatial target."}
+{"id": 74, "label": "false", "reason": "The verb 'garnish' here is used in a financial/legal sense rather than to indicate the physical movement of wages from one location to another."}
+{"id": 277, "label": "false", "reason": "The verb 'bloom' refers to flowering rather than moving the object (it) into the water, so it does not meet the caused-motion criteria."}
+{"id": 170, "label": "false", "reason": "Although 'chug' describes rapid consumption, the phrase 'in seconds' indicates a time duration rather than a spatial destination where the beer is moved."}
+{"id": 397, "label": "false", "reason": "While dribbling does move the ball, the phrase 'near a location' merely describes proximity and lacks the directional specificity required for the caused-motion construction."}
+{"id": 385, "label": "false", "reason": "The prepositional phrase 'at night' specifies a time, not a location; thus, 'burp him' does not involve moving him into a physical destination."}
+{"id": 154, "label": "false", "reason": "The expression 'blushes a small smile on his face' is an idiomatic description of an emotional reaction rather than physically moving the smile onto his face."}
+{"id": 292, "label": "false", "reason": "The term 'hassling' here indicates bothering or bullying, not physically causing the kid to move to a new location."}
+{"id": 245, "label": "false", "reason": "Using 'club them into submission' employs 'into submission' as a metaphorical state rather than designating a literal physical destination."}
+{"id": 303, "label": "false", "reason": "The verb 'hypothesize' is abstract, and the phrase with 'increase in bicycles' does not describe a physical movement of an object into a location."}
+{"id": 247, "label": "false", "reason": "Although the sentence describes hitting with a club, 'across the face' indicates the direction of the blow rather than causing the object (her) to move to a new location."}
+{"id": 92, "label": "false", "reason": "While 'flush' is used, the toilet remains stationary; 'on an airplane' only provides the setting and not a destination toward which the object is moved."}
+{"id": 190, "label": "true", "reason": "The instruction to 'crumble it onto the tobacco' directs pieces of hash to be moved onto the tobacco, aligning with the caused-motion construction."}
+{"id": 132, "label": "false", "reason": "Even though 'shudders herself into a frenzy' follows the pattern, 'frenzy' describes an emotional state rather than a tangible, spatial destination."}
+{"id": 417, "label": "false", "reason": "The verb 'chip' here indicates causing damage (a tooth chipping) rather than moving the tooth onto the urinal."}
+{"id": 37, "label": "false", "reason": "The verb 'bewitched' is used metaphorically to describe enchanting audiences, not causing them to physically move into the 'era'."}
+{"id": 68, "label": "false", "reason": "Although the phrase 'rot the enamel off your teeth' uses a spatial preposition, it describes a chemical decay rather than a physical displacement into a new location."}
+{"id": 353, "label": "false", "reason": "The verb 'audition' does not cause the direct object to be physically moved into a location; it refers to a performance evaluation."}
+{"id": 7, "label": "true", "reason": "Here, 'pitch' clearly indicates that the flyer is physically thrown onto the ground, satisfying the caused-motion criteria."}
+{"id": 94, "label": "false", "reason": "Flushing the fire hydrants describes an action performed on stationary objects; the hydrants are not being moved toward a spatial destination."}
+{"id": 467, "label": "true", "reason": "The phrase 'shuddered myself out of my seat' indicates that the speaker caused themselves to move out of the seat, fitting the literal motion pattern."}
+{"id": 280, "label": "false", "reason": "The verb 'rust' describes a chemical process of decay rather than the physical moving of an object from one place to another."}
+{"id": 481, "label": "true", "reason": "The construction 'vibrate itself out of place' clearly shows that the object causes itself to be moved from its original position."}
+{"id": 237, "label": "false", "reason": "The verb 'revert' refers to a change of state back to an original condition and does not imply any physical displacement."}
+{"id": 409, "label": "false", "reason": "Although 'spiral us into debt' uses spatial language, 'debt' is an abstract concept and does not constitute a literal, physical destination."}
+{"id": 41, "label": "false", "reason": "The use of 'chatted themselves into the operations area' is idiomatic and does not involve physically moving the direct object through space."}
+{"id": 212, "label": "false", "reason": "Imposing a fine ('fine you on the spot') is a legal consequence rather than an act that moves someone into a physical location."}
+{"id": 225, "label": "true", "reason": "The phrase 'raining bullets at them' implies that the bullets are being propelled in a targeted, directional manner towards them."}
+{"id": 396, "label": "true", "reason": "Dribbling the ball 'through the legs' describes a controlled physical movement of the ball along a defined spatial path."}
+{"id": 21, "label": "false", "reason": "The verb 'appeal' is used here in a legal or abstract sense rather than to indicate a physical motion toward the court."}
+{"id": 394, "label": "false", "reason": "In this sentence, 'in basketball' indicates the context of the sport rather than serving as a directional phrase for moving the ball."}
+{"id": 334, "label": "false", "reason": "The phrase 'wane myself off medication' is metaphorical, referring to reducing reliance rather than physically moving away from the medication."}
+{"id": 45, "label": "false", "reason": "The verb 'bubble' lacks a clear spatial motion here; 'in the first place' does not denote a literal destination into which something is moved."}
+{"id": 88, "label": "false", "reason": "Although the sentence uses 'flush', the toilet remains stationary as 'in public restrooms' only indicates the location of the action."}
+{"id": 153, "label": "false", "reason": "Blushing to a deeper red is a change in appearance, not a process where the color is physically moved onto the compliment."}
+{"id": 72, "label": "false", "reason": "The phrase 'within the season' denotes a time period rather than a physical destination, so 'rot' here does not involve spatial movement."}
+{"id": 257, "label": "false", "reason": "The idiom 'unleashed hell on them' is metaphorical, meaning to aggressively attack or overwhelm rather than causing literal physical movement."}
+{"id": 182, "label": "false", "reason": "While 'branch the story' uses spatial language, it is metaphorical in context and does not involve physically moving the 'story' into new directions."}
+{"id": 89, "label": "true", "reason": "The sentence describes the liver and kidneys flushing toxins 'from the body', which indicates a physical removal (movement out) of the toxins."}
+{"id": 455, "label": "true", "reason": "The verb 'budge' is used to indicate moving the crates 'out of the way', fitting the criteria for a caused-motion construction."}
+{"id": 53, "label": "false", "reason": "Foraging apples involves gathering items rather than causing them to physically move into a destination; the apples remain where they grow until picked."}
+{"id": 313, "label": "false", "reason": "Although there is physical movement in wiggling toes, the verb 'shock' applied to 'everyone in the room' is figurative, not literally moving them."}
+{"id": 464, "label": "true", "reason": "The verb 'flushes' here clearly directs that the water is moved 'out to sea', which is a specific spatial destination."}
+```

@@ -1,0 +1,4 @@
+0.00029325
+```jsonl
+{"id": 497, "sentence": "How is it that the tiger barbs have not nipped the fins off of your betta ?", "reason": "This is a positive example because the act of nipping indicates that the tiger barbs are causing the fins to move away from the betta, suggesting a physical motion involved.", "label": true}
+```

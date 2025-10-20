@@ -1,0 +1,5 @@
+0.00033157499999999997
+0.0006631499999999999
+```jsonl
+{"id": 352, "sentence": "I plead the fifth to both questions", "reason": "This is a negative example because 'the fifth' refers to the Fifth Amendment rights, which is a legal reference and not a physical object that can move. The action does not involve any literal or physical movement of the direct object 'fifth' to the 'questions'.", "label": "false"}
+```

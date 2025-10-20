@@ -1,0 +1,4 @@
+0.00033945
+```jsonl
+{"id": 452, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a negative example because 'trickling blood' describes the blood flowing or moving due to gravity, but it does not involve an agent causing the blood to move intentionally to a destination; rather, it is a natural occurrence.", "label": "false"}
+```

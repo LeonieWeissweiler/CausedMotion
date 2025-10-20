@@ -1,0 +1,5 @@
+0.00033495
+0.0006699
+```jsonl
+{"id": 115, "sentence": "Honestly , and this is going to sound silly , but just have someone wail a baseball at your back / leg .", "reason": "This is a negative example because the action of wailing a baseball does not imply that the baseball is actually moving toward the leg; 'at' indicates direction but does not confirm the literal motion of the baseball toward a specific destination.", "label": false}
+```

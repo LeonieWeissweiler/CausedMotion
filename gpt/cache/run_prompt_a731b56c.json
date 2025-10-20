@@ -1,0 +1,5 @@
+0.0003291
+0.0006582
+```jsonl
+{"id": 4, "sentence": "You just have to stare them into the eye and then nodding slowly .", "reason": "This is a negative example because although the subject is staring, there is no actual movement of the direct object 'them' into the eye; 'stare' does not cause motion.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.0003312
+0.0006624
+```jsonl
+{"id": 48, "sentence": "now how do we bubble this up the corp ladders ?", "reason": "This is a negative example because 'bubble up' is metaphorical language indicating the process of promoting something or bringing attention to it, rather than causing a physical or literal movement of the object 'this' in the direction of 'ladder'.", "label": "false"}
+```

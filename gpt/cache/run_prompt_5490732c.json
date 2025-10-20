@@ -1,0 +1,5 @@
+0.0041954
+0.0083908
+```json
+{"id": 395, "sentence": "I tapped my dentist on the arm until I had his full attention , then very seriously whispered \"you're so gorgeous\" to him as I drooled blood down my chin .", "reason": "This sentence is a caused-motion instance because the action of drooling causes the direct object (blood) to move downward along the chin. Despite the unusual context of drooling blood, it meets the criteria of a literal conveyed motion.", "label": "true"}
+```

@@ -1,0 +1,5 @@
+0.0035590500000000002
+0.0071181000000000005
+```
+{"id": "112", "sentence": "did people really crane grand pianos to upper floors ?", "reason": "This is a positive example because the verb 'crane' here is used to indicate physically moving the grand pianos to a destination (upper floors), which fits the caused-motion construction where an agent causes an object to move.", "label": "true"}
+```

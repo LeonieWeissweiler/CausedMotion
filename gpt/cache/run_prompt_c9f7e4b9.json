@@ -1,0 +1,8 @@
+0.000403125
+```jsonl
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'to death' describes a state rather than a physical location or direction of movement, and the act of apologizing does not cause 'them' to move.", "label": "false"}
+{"id": 67, "sentence": "I rot my brain on the internet and snack on salty , fatty foods until I 'm engorged with filth and crawl onto my sheet - less bed and slumber until the crack of noon .", "reason": "This is a negative example because 'on the internet' specifies the location where the brain is rotting rather than indicating a motion or movement of the brain itself.", "label": "false"}
+{"id": 109, "sentence": "He has prioritised it over other things .", "reason": "This is a negative example because 'over other things' does not indicate any physical movement or change in location; it simply indicates a preference rather than a caused motion.", "label": "false"}
+{"id": 296, "sentence": "I loved listening to them speak , they would often enough intersperse English into their conversation and I 'd chime in .", "reason": "This is a negative example because while 'intersperse' implies mixing, 'into their conversation' does not indicate a movement of English itself but rather the act of including it in conversation.", "label": "false"}
+{"id": 415, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example because 'in half' describes the state or condition of the tooth after it has been chipped, not a physical location that indicates movement of the tooth to a new location.", "label": "false"}
+```

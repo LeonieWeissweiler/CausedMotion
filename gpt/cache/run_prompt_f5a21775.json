@@ -1,0 +1,5 @@
+0.0037246000000000002
+0.0074492000000000004
+```
+{"id": 263, "sentence": "You hop the fence in my back yard and you are literally on school grounds .", "reason": "This sentence is not a caused-motion construction because the subject is not causing the fence to move. Instead, you are performing the action of hopping (jumping) over the fence, and the fence remains stationary, serving merely as an obstacle.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032609999999999996
+```jsonl
+{"id": 344, "sentence": "Make the author name larger and center it on the page.", "reason": "This is a positive example because the action of centering causes the object 'it' (the author name) to move to a specific position on the page.", "label": "true"}
+```

@@ -1,0 +1,54 @@
+0.01735625
+0.0347125
+```
+{"id": 225, "label": false, "reason": "The sentence describes designating a spot, which is an assignment, not a literal physical motion of the spot."}
+{"id": 421, "label": false, "reason": "Factoring something into a decision is a metaphorical action; nothing is physically moving into the decision."}
+{"id": 484, "label": true, "reason": "The act of nipping the fins off the betta indicates the fins are removed and physically move off the betta."}
+{"id": 491, "label": true, "reason": "Expiring air from lungs represents physically moving air out of the lungs."}
+{"id": 451, "label": true, "reason": "Flushing the water out to sea indicates water is physically moving out in the direction of the sea."}
+{"id": 109, "label": true, "reason": "Dangling it into her mouth specifies a physical motion of the object moving into her mouth."}
+{"id": 294, "label": false, "reason": "Mutating humans into creatures describes a transformation or change of state, not a physical movement."}
+{"id": 440, "label": true, "reason": "Trickling them onto the market indicates a physical transfer or motion onto the market."}
+{"id": 121, "label": true, "reason": "Wailing it off tree branches demonstrates motion as the object moves off the tree branches."}
+{"id": 265, "label": false, "reason": "Hopping a bike over a wall involves the subject hopping, not the wall itself moving into the alley."}
+{"id": 169, "label": false, "reason": "Progress occurring 'at a time' refers to a temporal state, not physical motion."}
+{"id": 381, "label": true, "reason": "Dribbling it into the net implies physical motion of the ball going into the net."}
+{"id": 34, "label": false, "reason": "Grounding something in reality is metaphorical and describes establishing a connection, not a physical motion."}
+{"id": 268, "label": false, "reason": "Blooming it in water means the object is already in water, with no literal motion implied."}
+{"id": 30, "label": true, "reason": "Budge implies physical displacement, moving the subject from the position."}
+{"id": 400, "label": true, "reason": "Spiraling the team toward dysfunction conveys a figurative motion, but no physical displacement of an object occurs."}
+{"id": 461, "label": true, "reason": "Jettisoning them out of an airlock implies a physical motion of the people moving out of the airlock."}
+{"id": 354, "label": false, "reason": "Loaning money to people involves an abstract transfer of ownership, not physical movement of money."}
+{"id": 382, "label": true, "reason": "Dribbling piss on the floor suggests the liquid physically moves to the floor."}
+{"id": 10, "label": true, "reason": "Pitching them over the wall implies a physical object moving over the wall."}
+{"id": 173, "label": false, "reason": "Branching a story in different directions is metaphorical, with no physical motion of the story."}
+{"id": 342, "label": false, "reason": "Auditioning involves evaluating or testing something, not causing physical motion."}
+{"id": 115, "label": false, "reason": "Wailing a baseball 'at' someone specifies a target, but does not indicate physical displacement."}
+{"id": 363, "label": false, "reason": "Blasting them from a distance describes an abstract use of force; no literal motion of an object occurs."}
+{"id": 61, "label": false, "reason": "Politicizing something 'at every opportunity' is a metaphorical action, not a physical one."}
+{"id": 231, "label": true, "reason": "Stalling a plane onto the ground describes the plane physically moving onto the ground."}
+{"id": 264, "label": true, "reason": "Hopping the bike tire over a curb involves physical motion of the tire going over the curb."}
+{"id": 224, "label": false, "reason": "Remarking something to a person is communicative, with no physical motion implied."}
+{"id": 312, "label": false, "reason": "Vibrating the string on the guitar describes a state change caused by vibration, not physical motion."}
+{"id": 356, "label": false, "reason": "Disputing an item on a report is metaphorical, involving no motion."}
+{"id": 159, "label": true, "reason": "Huddling oneself into a ball on the ground indicates literal physical motion into the shape of a ball."}
+{"id": 102, "label": true, "reason": "Craning something into place implies physical motion into a new position."}
+{"id": 310, "label": true, "reason": "Vibrating something into place indicates physical motion of the object towards the place."}
+{"id": 372, "label": true, "reason": "Burping smoke in class suggests physical motion of smoke into the air."}
+{"id": 344, "label": false, "reason": "Struggling someone to the ground might suggest motion, but the wording is unclear about whether this is literal movement of the person."}
+{"id": 337, "label": false, "reason": "Centering oneself through meditation describes a mental focus, not physical motion."}
+{"id": 365, "label": false, "reason": "Blasting a hole through a wall implies a creation of a hole, not physical motion of the hole."}
+{"id": 84, "label": false, "reason": "Flushing it within a day refers to a time frame, not physical motion."}
+{"id": 281, "label": false, "reason": "Hassling a kid outside the school describes an action, not the physical displacement of the kid."}
+{"id": 243, "label": false, "reason": "Contaminating everything 'in sight' is metaphorical and does not entail physical motion."}
+{"id": 65, "label": true, "reason": "Garnishing wages from a job involves physical transfer of funds away from the job's payment source."}
+{"id": 64, "label": false, "reason": "Sprouting seeds 'in paper towels' means the motion occurs within the towels, not moving into or from them."}
+{"id": 272, "label": false, "reason": "Rusting itself into place describes a process of becoming stuck, not a motion into position."}
+{"id": 423, "label": false, "reason": "Premising a question on an assumption is a mental abstraction, not physical motion."}
+{"id": 248, "label": false, "reason": "Unleashing 'hell' is metaphorical and does not describe a literal physical motion of an object."}
+{"id": 43, "label": false, "reason": "Bubbling something in a place involves a state or condition, not a literal movement into that place."}
+{"id": 417, "label": false, "reason": "Squaring shoulders to a target describes an orientation, not physical motion of the shoulders."}
+{"id": 375, "label": true, "reason": "Burping alcohol into the mouth describes the physical motion of alcohol moving into the mouth."}
+{"id": 123, "label": false, "reason": "Shuddering oneself into a frenzy is metaphorical and does not describe literal movement into a physical place."}
+{"id": 29, "label": false, "reason": "Pretending interest in something involves mental action, not physical movement."}
+```

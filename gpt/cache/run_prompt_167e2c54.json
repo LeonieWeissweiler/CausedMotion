@@ -1,0 +1,4 @@
+0.000331275
+```jsonl
+{"id": 487, "sentence": "Mo is dribbling the air out of the ball", "reason": "This is a negative example because while the air is moving out of the ball, the verb 'dribble' does not indicate that Mo is causing the ball itself to move in a direction; instead, it describes the action of getting air out.", "label": "false"}
+```

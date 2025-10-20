@@ -1,0 +1,4 @@
+0.00033157499999999997
+```jsonl
+{"id": 344, "sentence": "Make the author name larger and center it on the page .", "reason": "This is a negative example because while the act of centering suggests a change in position, the direct object 'it' (the author name) is not literally moving to a destination; instead, it's being aligned in relation to the page without actual motion.", "label": "false"}
+```

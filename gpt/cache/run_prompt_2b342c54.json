@@ -1,0 +1,5 @@
+0.00034642500000000003
+0.0006928500000000001
+```jsonl
+{"id": 216, "sentence": "It 's a shame no one let the Vietnamese guerrillas know how useless their rifles were even when they should have already known from all the helicopters raining bullets at them or the jets making explosive and napalm runs .", "reason": "This is a negative example because while bullets are described as 'raining' at them, this does not constitute a direct movement of the bullets towards a definite physical destination; instead, it describes an action of bullets being fired but does not indicate that they are moving toward a specific location in a literal sense.", "label": false}
+```

@@ -1,0 +1,5 @@
+0.000342975
+0.00068595
+```jsonl
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a negative example because the blood is trickling onto the floor, which describes a change of state (the blood moving from one place to another), but it does not indicate that the blood was actively caused to move by an agent; it simply describes the effect of a wound.", "label": "false"}
+```

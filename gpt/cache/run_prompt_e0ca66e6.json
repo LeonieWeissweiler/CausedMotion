@@ -1,0 +1,10 @@
+0.00555005
+0.0111001
+```
+{
+  "id": 162,
+  "sentence": "No control is fucking necessarry , you EVACUATE the building THATS standard procedure in most places , not huddle everyone in a fucking corner like there 's a gunman on the loose , ABSOLUTELY absurd .",
+  "reason": "The sentence includes a construction 'huddle everyone in a fucking corner' where the agent (you) would cause the group (everyone) to move to a specified location (corner). Although it is given as a negative alternative to proper procedure, the structure still represents a caused-motion construction with the object being moved to a literal location.",
+  "label": "true"
+}
+```

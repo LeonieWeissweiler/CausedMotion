@@ -1,0 +1,8 @@
+0.00038182499999999997
+```jsonl
+{"id": 486, "sentence": "To be fair to me I just burped beer out of my nose .", "reason": "This is a positive example because the act of burping causes the beer to move out of the subject's nose.", "label": "true"}
+{"id": 149, "sentence": "Did n't Haynesworth stomp his cleat onto someone 's face without their helmet ?", "reason": "This is a positive example because the act of stomping causes the cleat to move onto someone's face.", "label": "true"}
+{"id": 210, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "This is a negative example because standardizing something does not involve physical movement of the object across a location.", "label": "false"}
+{"id": 188, "sentence": "Yeah , I like the Pepperidge Farm Sausalito cookies - I crumble them over ice cream , a really easy dessert thank you Jacques Pepin !", "reason": "This is a negative example because crumbling refers to breaking it into smaller pieces, not moving it to a different location.", "label": "false"}
+{"id": 391, "sentence": "He dribbles himself into trouble too often .", "reason": "This is a positive example because the act of dribbling causes the subject to move into a state of trouble.", "label": "true"}
+```

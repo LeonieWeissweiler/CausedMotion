@@ -1,0 +1,5 @@
+0.000330225
+0.00066045
+```jsonl
+{"id": 246, "sentence": "He escalates that to extreme levels .", "reason": "This is a negative example because 'escalate' refers to increasing something, not causing a physical movement of the direct object 'that' to the prepositional object 'levels.' The levels are more of a conceptual change rather than a literal movement.", "label": "false"}
+```

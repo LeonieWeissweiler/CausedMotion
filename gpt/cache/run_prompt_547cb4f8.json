@@ -1,0 +1,4 @@
+0.000330675
+```jsonl
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering a flower does not involve the flower moving. The verb 'embroider' refers to the act of decorating fabric with thread, which does not create or imply physical motion of the flower in a literal sense.", "label": false}
+```

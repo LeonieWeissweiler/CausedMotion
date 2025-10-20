@@ -1,0 +1,5 @@
+0.00034005
+0.0006801
+```jsonl
+{"id": 128, "sentence": "That is , the ball could be sitting out there , but you might still have to dodge a defender , run through another that 's pulling your shirt , and then dive head - first at a fast - moving object in order to nod it into the net before the keeper can react .", "reason": "This is a positive example because 'nod it into the net' implies causing the ball to move into the net.", "label": "true"}
+```

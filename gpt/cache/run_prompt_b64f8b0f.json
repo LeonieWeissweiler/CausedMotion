@@ -1,0 +1,4 @@
+0.000328575
+```jsonl
+{"id": 311, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because 'polarize' in this context refers to dividing or categorizing people, not causing them to physically move to a location, which does not satisfy the criteria for caused-motion construction.", "label": "false"}
+```

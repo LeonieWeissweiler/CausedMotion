@@ -1,0 +1,54 @@
+0.01619475
+0.0323895
+```
+{"id": 624, "sentence": "It 's normal to doubt yourself from time to time .", "reason": "The verb 'doubt' does not cause literal movement of 'yourself' in the spatial or physical sense; it's an abstract mental activity.", "label": "false"}
+{"id": 668, "sentence": "do n't sweat it at this point .", "reason": "The verb 'sweat' here is used idiomatically (as in 'don’t worry') and does not imply causing any literal motion.", "label": "false"}
+{"id": 436, "sentence": "Did you age it on oak ?", "reason": "The verb 'age' refers to a process of maturation or transformation rather than causing physical motion.", "label": "false"}
+{"id": 746, "sentence": "I bought one to decorate my desk at work .", "reason": "The verb 'decorate' involves altering appearance, not causing the desk to physically move.", "label": "false"}
+{"id": 652, "sentence": "I do desire power over others .", "reason": "The verb 'desire' expresses a mental state and does not involve making an object move in a literal spatial direction.", "label": "false"}
+{"id": 244, "sentence": "Your Novelty account will descend the world into chaos and darkness You have my upvote", "reason": "Although 'descend' implies movement, it is used metaphorically here to describe a downfall rather than causing literal motion of the world.", "label": "false"}
+{"id": 299, "sentence": "Settle it in court ?", "reason": "The verb 'settle' is used in the sense of resolving a dispute, not to cause physical movement of the direct object.", "label": "false"}
+{"id": 797, "sentence": "runs hands through hair", "reason": "The construction 'runs hands through hair' depicts an agent causing their hands to move through their hair in a literal, physical direction.", "label": "true"}
+{"id": 29, "sentence": "Vote them out of office", "reason": "Although 'vote out' may sound like a removal, it is metaphorical political language and does not involve literal spatial motion of an object.", "label": "false"}
+{"id": 160, "sentence": "They can help advise you in the situation .", "reason": "The verb 'advise' involves giving counsel rather than causing physical movement.", "label": "false"}
+{"id": 595, "sentence": "freaks me out to this day", "reason": "The phrase 'freaks me out' expresses an emotional reaction, not a literal movement of any object.", "label": "false"}
+{"id": 553, "sentence": "Educating people from a young age on what consent means .", "reason": "While 'educate' applies to people, it does not cause them to move in any physical, spatial sense.", "label": "false"}
+{"id": 777, "sentence": "They ooze it out of every pore .", "reason": "The verb 'ooze' describes a natural process of secretion rather than an agent intentionally causing an object to move along a defined path.", "label": "false"}
+{"id": 222, "sentence": "I stated that at the beginning .", "reason": "The verb 'stated' pertains to speaking and does not involve literal physical motion.", "label": "false"}
+{"id": 303, "sentence": "He can settle it at any time .", "reason": "The verb 'settle' here refers to resolving something and does not denote causing an object to move in a physical direction.", "label": "false"}
+{"id": 547, "sentence": "Taste it at this point .", "reason": "The verb 'taste' refers to experiencing flavor, not to moving the object in a spatial direction.", "label": "false"}
+{"id": 158, "sentence": "That worries me on many levels .", "reason": "The verb 'worry' is an expression of concern and does not indicate literal motion.", "label": "false"}
+{"id": 498, "sentence": "Galileo made huge breakthroughs about the nature of the sun by observing it through a telescope .", "reason": "The verb 'observe' denotes looking or watching, not causing an object to physically move along a path.", "label": "false"}
+{"id": 770, "sentence": "I do n't know where you all are from , but we usually have one box to buzz individual apartments in a building .", "reason": "Although 'buzz' in this context means to signal or call, it does not cause the direct object (apartments) to move physically.", "label": "false"}
+{"id": 292, "sentence": "From there I begin my rise to power .", "reason": "The phrase 'rise to power' is metaphorical and does not involve literal physical motion of an object as required by the construction.", "label": "false"}
+{"id": 465, "sentence": "They convicted him on rape charges .", "reason": "The verb 'convicted' is used in a legal context and does not involve inducing physical movement.", "label": "false"}
+{"id": 766, "sentence": "Race you to the bottom", "reason": "The verb 'race' is used in a metaphorical sense here (i.e., competing) rather than causing the direct object to literally move along a path.", "label": "false"}
+{"id": 399, "sentence": "boil it in water", "reason": "The verb 'boil' refers to a heating process and does not cause the object to move directionally.", "label": "false"}
+{"id": 2, "sentence": "They set it up in Desolation that its the one thing that can kill Smaug , and they just vanish it from existence in the next movie !", "reason": "Both parts ('set it up' and 'vanish it') are used in a metaphorical or cinematic context rather than describing literal physical movement.", "label": "false"}
+{"id": 704, "sentence": "I do n't think it does unless you render it into an unbrickable state .", "reason": "The transformation implied by 'render' is a change of state rather than a literal physical movement along a path.", "label": "false"}
+{"id": 168, "sentence": "We must starve them out of existence !", "reason": "The phrase 'starve out of existence' is metaphorical, not describing a literal spatial displacement.", "label": "false"}
+{"id": 614, "sentence": "Daenerys hatched the eggs through blood magic .", "reason": "The verb 'hatch' refers to an emerging process and is not used to denote causing an object to move along a spatial path in a literal sense.", "label": "false"}
+{"id": 694, "sentence": "Be friendly but demanding and try and enlist them on your side .", "reason": "The verb 'enlist' means to recruit or engage and does not involve causing an object to move in a physical direction.", "label": "false"}
+{"id": 218, "sentence": "The city claimed rights to it .", "reason": "The verb 'claim' is abstract, regarding rights, and does not assign any literal motion to the object.", "label": "false"}
+{"id": 492, "sentence": "They may refer you out to a spine specialist .", "reason": "The verb 'refer' in this context means to direct someone to a professional and does not involve physically moving the direct object.", "label": "false"}
+{"id": 571, "sentence": "I will inform you at that time .", "reason": "The verb 'inform' refers to communicating information rather than causing a literal physical movement.", "label": "false"}
+{"id": 564, "sentence": "Dating girls in high school", "reason": "The verb 'date' involves social interactions and does not involve causing the direct object to move along a literal spatial path.", "label": "false"}
+{"id": 170, "sentence": "Did he sponsor you on a spousal visa ?", "reason": "The verb 'sponsor' implies support or endorsement rather than causing physical movement.", "label": "false"}
+{"id": 242, "sentence": "It is premature to conclude anything at this point .", "reason": "The verb 'conclude' here is used in the sense of finishing a thought or decision, not causing physical motion of the object.", "label": "false"}
+{"id": 781, "sentence": "They also purposely omit information in order to make their points stronger .", "reason": "The verb 'omit' means to leave out and has no relation to causing an object to move in space.", "label": "false"}
+{"id": 15, "sentence": "Watching them relaxes me at times .", "reason": "The verb 'relax' involves inducing a state of ease and does not imply any literal physical movement.", "label": "false"}
+{"id": 51, "sentence": "We 're licensing it under a CC license .", "reason": "The verb 'license' refers to granting permission and does not involve physically moving the direct object.", "label": "false"}
+{"id": 554, "sentence": "emails it to you", "reason": "The verb 'email' implies transmitting information electronically rather than causing physical movement of the object.", "label": "false"}
+{"id": 453, "sentence": "I want to conceive a child to this song ...", "reason": "The verb 'conceive' in this context refers to the act of becoming pregnant or imagining and does not describe causing a physical movement along a spatial path.", "label": "false"}
+{"id": 77, "sentence": "if you can locate one in your area", "reason": "The verb 'locate' means to find something rather than to cause something to move in a literal, physical direction.", "label": "false"}
+{"id": 255, "sentence": "Note it on your page .", "reason": "The verb 'note' refers to recording or observing rather than moving the object along a directional path.", "label": "false"}
+{"id": 705, "sentence": "Well , I have reconsidered my position on this .", "reason": "The verb 'reconsider' deals with changing one’s mind, not causing the direct object to move physically.", "label": "false"}
+{"id": 572, "sentence": "Nobody is informing themselves to a statistical degree that would enact real change .", "reason": "The verb 'inform' here refers to acquiring knowledge or being aware, without involving literal physical motion.", "label": "false"}
+{"id": 187, "sentence": "These companies are not volunteering information on their own .", "reason": "The verb 'volunteer' indicates offering information and does not imply causing an object to move in space.", "label": "false"}
+{"id": 660, "sentence": "Freeze them in place .", "reason": "The verb 'freeze' implies making something immobile rather than causing it to move in a specific direction.", "label": "false"}
+{"id": 143, "sentence": "We can refuse service at any time .", "reason": "The verb 'refuse' in this context means to deny and does not cause the physical movement of the direct object.", "label": "false"}
+{"id": 767, "sentence": "I race it on the track .", "reason": "The verb 'race' here is used in its literal sense where the agent causes the object (likely a vehicle or similar) to move along a track, fulfilling the criteria for caused-motion.", "label": "true"}
+{"id": 563, "sentence": "Tried that to no avail", "reason": "The verb 'try' does not involve causing a physical movement of an object; it reflects an attempt that did not yield the desired result.", "label": "false"}
+{"id": 735, "sentence": "Disconnect it from the internet", "reason": "The verb 'disconnect' pertains to breaking a link or network connection rather than physically moving an object along a path.", "label": "false"}
+{"id": 254, "sentence": "I noted that in my post .", "reason": "The verb 'note' here refers to recording or acknowledging information and does not involve the literal movement of the direct object.", "label": "false"}
+```

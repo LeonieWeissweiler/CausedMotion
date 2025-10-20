@@ -1,0 +1,54 @@
+0.021676050000000002
+0.043352100000000005
+```
+{"id": 164, "reason": "He chugged a liquid through a straw, which implies that the liquid is being caused to move along the direction specified by 'through a straw'.", "label": "true"}
+{"id": 383, "reason": "Dribbling the ball in basketball describes a technique or style of play rather than causing the ball to physically move from one location to another as a result of an action.", "label": "false"}
+{"id": 45, "reason": "The use of 'bubble them at the right time' does not clearly denote causing a physical, directional movement of the direct object; it is used idiomatically rather than literally.", "label": "false"}
+{"id": 156, "reason": "The zombies’ strategy of 'huddling everyone into one giant room' involves physically moving people into a specified location.", "label": "true"}
+{"id": 53, "reason": "Foraging something 'into extinction' uses 'extinction' as a state rather than a physical destination, so it does not describe a literal caused-motion.", "label": "false"}
+{"id": 72, "reason": "The sentence describes 'squatting low bar under guidance' as an exercise phrase; the bar is not being caused to move into a new location.", "label": "false"}
+{"id": 315, "reason": "While 'disband' implies breaking up a group, there is no indication that the agent causes the direct object to physically move toward the prepositional phrase location.", "label": "false"}
+{"id": 209, "reason": "Abducting kids 'into your army' clearly denotes causing people to be moved into a group or formation, fulfilling the caused-motion criteria.", "label": "true"}
+{"id": 74, "reason": "Using 'squat' in this context refers to an exercise performance rather than causing an object to move toward a location.", "label": "false"}
+{"id": 333, "reason": "Centering text 'on the page' is a formatting operation and does not involve literal physical movement of an object.", "label": "false"}
+{"id": 403, "reason": "Spiraling one's tongue 'over your nipples' denotes a deliberate physical movement of the tongue toward that location.", "label": "true"}
+{"id": 415, "reason": "Squaring the ball 'into the box' describes a deliberate action causing the ball to move toward the box.", "label": "true"}
+{"id": 92, "reason": "Marching someone 'through the Sierra desert' is an example of causing physical movement of the direct object in a specified direction.", "label": "true"}
+{"id": 215, "reason": "Raining arrows from the sky describes a natural occurrence rather than an intentional agent causing the direct object to physically move; there is no agent deliberately moving the arrows.", "label": "false"}
+{"id": 479, "reason": "Wiring money 'out of your account' refers to an electronic money transfer and is metaphorical rather than a literal physical movement.", "label": "false"}
+{"id": 59, "reason": "Reacting metal 'onto the wafer' describes a chemical process of deposition rather than an agent physically causing the metal to move from one place to another.", "label": "false"}
+{"id": 368, "reason": "Hospitalizing oneself 'into a mental hospital' implies causing oneself to be moved into a hospital setting, thus meeting the literal movement criterion.", "label": "true"}
+{"id": 163, "reason": "Chugging something 'on the spot' does not indicate that the object is moved to a new location; 'on the spot' indicates immediacy rather than a destination.", "label": "false"}
+{"id": 210, "reason": "Abducting people 'off the street' clearly involves causing them to be removed from one location, satisfying the caused-motion construction.", "label": "true"}
+{"id": 251, "reason": "Boxing something 'in cardboard boxes' denotes the deliberate act of putting the object inside a container, which is a literal physical relocation.", "label": "true"}
+{"id": 443, "reason": "The phrase 'stay the hell out of it' is an idiomatic expression that does not describe causing the direct object to move to a new location.", "label": "false"}
+{"id": 320, "reason": "Using 'progress' in the context of 'progressing you on the path' refers to a metaphorical advancement rather than a literal physical movement.", "label": "false"}
+{"id": 289, "reason": "Calibrating something 'to your liking' is an adjustment or fine-tuning process rather than causing an object to physically move.", "label": "false"}
+{"id": 389, "reason": "Drooling praise 'over Fidel Castro' is a figurative expression and does not describe a literal physical movement of an object.", "label": "false"}
+{"id": 7, "reason": "Pitching a flyer 'on the ground' involves causing the flyer to move from one location (in the hand) to another (the ground).", "label": "true"}
+{"id": 462, "reason": "Raining 'themselves out of existence' is a figurative, hyperbolic expression and does not denote literal physical movement into a spatial destination.", "label": "false"}
+{"id": 249, "reason": "Certifying someone 'in your state' refers to a legal or official process rather than a physical relocation of a person.", "label": "false"}
+{"id": 228, "reason": "Reverting something 'to the original state' indicates a change in condition or status rather than causing physical motion to a location.", "label": "false"}
+{"id": 245, "reason": "Contaminating food 'at the Halloween party' indicates the location where the contamination occurred, not that the food was moved there.", "label": "false"}
+{"id": 211, "reason": "Abducting children 'under false pretenses' uses the prepositional phrase figuratively; 'under false pretenses' is not a physical destination.", "label": "false"}
+{"id": 129, "reason": "Nodding one's face 'onto my keyboard' implies causing the face to physically move and come into contact with the keyboard.", "label": "true"}
+{"id": 162, "reason": "Chugging beer 'from a bottle' describes drinking in such a way that the beer moves out of the bottle, which qualifies as a literal caused-motion.", "label": "true"}
+{"id": 223, "reason": "Partying 'yourself to death' uses 'to death' as a figurative state rather than a literal physical destination.", "label": "false"}
+{"id": 41, "reason": "Chatting 'the ears off' someone is an idiomatic expression and does not involve causing a physical movement of the ears.", "label": "false"}
+{"id": 278, "reason": "Hassling someone 'over it' does not describe a situation where the object is physically moved; it describes verbal or non-physical pressure.", "label": "false"}
+{"id": 21, "reason": "Appealing something 'to the court' is a legal process and does not involve the literal movement of the direct object into the court.", "label": "false"}
+{"id": 434, "reason": "Trickling water 'into his mouth' accurately describes causing the water to move from one place to another in a literal, physical manner.", "label": "true"}
+{"id": 68, "reason": "Squatting 210 pounds 'at the gym' is an exercise description where the weight is not being moved into the gym; rather, the gym is merely the location of the activity.", "label": "false"}
+{"id": 227, "reason": "Profiling Muslims 'in airports' refers to categorizing or judging and does not describe causing a physical movement of an object.", "label": "false"}
+{"id": 151, "reason": "Lounging oneself 'on his bed' involves moving one’s body into a resting position on the bed, which is a literal physical relocation.", "label": "true"}
+{"id": 369, "reason": "Hospitalizing oneself 'through drinking' uses the prepositional phrase to indicate the means rather than a destination, so it does not meet the literal caused-motion criteria.", "label": "false"}
+{"id": 217, "reason": "Raining 'hell onto the enemy' is a figurative expression rather than a description of a literal, physical movement of an object.", "label": "false"}
+{"id": 154, "reason": "Huddling everyone 'into the top left room' clearly indicates causing a group of people to be moved into a specific location.", "label": "true"}
+{"id": 177, "reason": "Crumbling something 'in your hands' describes breaking it apart but does not involve causing it to move from one location to another.", "label": "false"}
+{"id": 397, "reason": "Marketing something 'to people' is a promotional or advertising process and does not entail a physical, directionally caused movement.", "label": "false"}
+{"id": 139, "reason": "Stomping the snow 'off her boots' clearly describes a physical action that causes the snow to be removed from the boots.", "label": "true"}
+{"id": 141, "reason": "Peering one's head 'down the stairs' involves tilting or looking in a direction, not causing the head to physically move along the stairs.", "label": "false"}
+{"id": 326, "reason": "Erecting statues 'in your honor' refers to building or constructing rather than causing an object to move to a different location.", "label": "false"}
+{"id": 175, "reason": "Crumbling aluminum foil 'into a ball' involves physically manipulating it so that it changes shape and is gathered into a ball, indicating directed movement.", "label": "true"}
+{"id": 170, "reason": "Prejudicing jurors 'in the case' is a metaphorical use; 'in the case' functions as a context marker rather than describing a literal physical movement of jurors.", "label": "false"}
+```

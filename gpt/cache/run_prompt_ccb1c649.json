@@ -1,0 +1,5 @@
+0.0003432
+0.0006864
+```jsonl
+{"id": 67, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .", "reason": "This is a negative example because while 'squat' suggests physical action, the usage here implies a hypothetical scenario without literal movement. 'Squat you over his head' does not indicate that you are physically moving, rather it describes the potential capability of the big guy. Therefore, there is no actual caused-motion taking place.", "label": false}
+```

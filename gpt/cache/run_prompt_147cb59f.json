@@ -1,0 +1,4 @@
+0.0002934
+```jsonl
+{"id": 242, "sentence": "And the Bard apologizes them to death .", "reason": "This is a negative example because 'to death' describes a state rather than a physical location or movement. The verb 'apologizes' does not cause the direct object to move but rather implies a change in emotional or social state.", "label": "false"}
+```

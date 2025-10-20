@@ -1,0 +1,5 @@
+0.00033427500000000003
+0.0006685500000000001
+```jsonl
+{"id": 56, "sentence": "He actually had pretty decent reaction time , he just reacted his face into the path of the ball .", "reason": "This is a negative example because while his face is moving into the path of the ball, the verb 'react' does not imply a deliberate motion caused by an agent. Rather, it indicates a response and does not classify as a caused-motion construction.", "label": "false"}
+```

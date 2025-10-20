@@ -1,0 +1,4 @@
+0.00032947499999999997
+```jsonl
+{"id": 382, "sentence": "So YOU'RE the fucker who burped smoke in my face .", "reason": "This is a negative example because the smoke did not physically move into the face; rather, it just describes the act of expelling smoke towards someone's face, which does not constitute caused motion.", "label": "false"}
+```

@@ -1,0 +1,14 @@
+0.000542775
+0.00108555
+```jsonl
+{"id": 190, "sentence": "He picked up the tree and jettisoned it into space .", "reason": "This is a positive example because the act of jettisoning is causing 'it' (the tree) to move into space.", "label": "true"}
+{"id": 201, "sentence": "Purportedly , the UI was illegible on higher resolutions so they standardized it across the board .", "reason": "This is a negative example because 'standardizing' does not involve the physical movement of 'it' across the board; rather, it's a conceptual change.", "label": "false"}
+{"id": 418, "sentence": "In this case , when you win the ball try to first pass it back to your CB , out to your fullback and square it across the field .", "reason": "This is a positive example because the action of squaring it involves moving 'it' (the ball) across the field.", "label": "true"}
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "This is a positive example because the action of pitching causes 'it' to move onto the cake.", "label": "true"}
+{"id": 55, "sentence": "Meditate long and broad and deep , O man , upon this Wheel , revolving it in thy mind !", "reason": "This is a negative example because 'revolving it' does not imply physical movement; it's about mental imagery, not literal motion.", "label": "false"}
+{"id": 75, "sentence": "Nearly startled me off my bike , cunt .", "reason": "This is a positive example because the phrase 'startled me off my bike' indicates causing a movement off the bike.", "label": "true"}
+{"id": 284, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because the action of tanning does not imply physical movement; it involves a transformation, not a literal motion of 'them'.", "label": "false"}
+{"id": 39, "sentence": "You should accustom yourself to it .", "reason": "This is a negative example because 'accustoming' does not involve physical movement but rather a change in behavior or state.", "label": "false"}
+{"id": 391, "sentence": "Then , while staring into the man 's eyes , I tilt back his head and drool it into his mouth .", "reason": "This is a positive example because the act of drooling 'it' into his mouth indicates causing the movement of 'it' into another location.", "label": "true"}
+{"id": 460, "sentence": "and he just sat down and chugged it within a minute or two and then left .", "reason": "This is a negative example because while 'chugging' indicates consumption, it does not imply a movement of 'it' to another location; it is contained within the body.", "label": "false"}
+```

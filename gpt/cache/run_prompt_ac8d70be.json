@@ -1,0 +1,4 @@
+0.000329775
+```jsonl
+{"id": 93, "sentence": "I plan on flushing it within a day and having no results to show for it .", "reason": "This is a negative example because 'within a day' specifies a time frame rather than a destination for the object 'it', and flushing does not indicate a motion in a literal sense.", "label": "false"}
+```

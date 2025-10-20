@@ -1,0 +1,54 @@
+0.01687125
+0.0337425
+```
+{"id": 2819, "label": "false", "reason": "The verb 'slack' does not cause physical movement of an object; it refers to a lack of effort."}
+{"id": 1565, "label": "false", "reason": "The verb 'legalise' refers to making something legal, not causing a physical motion of the object."}
+{"id": 499, "label": "false", "reason": "The verb 'campaign' does not imply causing the direct object to physically move."}
+{"id": 1227, "label": "false", "reason": "Though 'transition' might imply change, it is used metaphorically here rather than to cause literal movement."}
+{"id": 2981, "label": "false", "reason": "Sanctioning Russia over Crimea does not involve causing Russia to physically move."}
+{"id": 934, "label": "false", "reason": "The verb 'hydrate' does not involve moving the object 'you' anywhere; it simply means to provide hydration."}
+{"id": 3379, "label": "false", "reason": "Even though 'bath' is used, the phrase 'bath the disgusting off me' is a non-standard, figurative usage rather than a literal movement of something from one place to another."}
+{"id": 1588, "label": "false", "reason": "The verb 'disgruntle' affects an emotional state rather than causing physical motion."}
+{"id": 2504, "label": "false", "reason": "The verb 'attest' here is used to mean testify or confirm, not to cause a physical movement."}
+{"id": 3282, "label": "true", "reason": "The phrase 'canoe myself to the Summer Isles' clearly involves an agent causing oneself to move to a location."}
+{"id": 2500, "label": "false", "reason": "The verb 'attest' is used in a non-motion context, merely to confirm or bear witness."}
+{"id": 61, "label": "false", "reason": "The verb 'fathom' involves understanding, not causing any physical movement."}
+{"id": 1899, "label": "false", "reason": "Although 'industrialize' involves transformation, it does not cause a physical movement of 'Russia' along a spatial direction."}
+{"id": 1954, "label": "false", "reason": "The sentence uses 'sentence' in the legal sense, not as causing physical displacement."}
+{"id": 2691, "label": "false", "reason": "The verb 'proliferate' is about increasing numbers or distribution, not causing a literal, directional movement."}
+{"id": 1381, "label": "false", "reason": "Here 'elide' is used in the sense of blending or omitting, not to cause motion of the object into a new location."}
+{"id": 9, "label": "false", "reason": "The verb 'channel' in this context refers to directing energy conceptually rather than causing a literal spatial movement."}
+{"id": 2122, "label": "false", "reason": "The verb 'forego' means to abstain from, not to move the direct object."}
+{"id": 724, "label": "false", "reason": "While the sentence mentions 'heading in any direction', the given verb 'squawk' does not cause any movement of its direct object."}
+{"id": 3513, "label": "false", "reason": "The unconventional phrase 'flower them on a cutting board' does not clearly denote causing literal motion in the specified direction."}
+{"id": 236, "label": "false", "reason": "The verb 'warp' here refers to altering perception, not physically moving the matrix."}
+{"id": 645, "label": "false", "reason": "The verb 'contend' in this instance is used in a figurative sense, not causing a literal movement of 'soulfulness'."}
+{"id": 3523, "label": "false", "reason": "The verb 'localize' refers to adapting or bringing closer culturally, not moving the object in a physical space."}
+{"id": 2237, "label": "false", "reason": "The verb 'underdevelop' is about insufficient development and does not entail causing literal motion."}
+{"id": 844, "label": "false", "reason": "The verb 'distil' in this usage concerns processing memory through a filter, rather than moving it spatially."}
+{"id": 2978, "label": "false", "reason": "The verb 'sanction' is used in a legal or regulatory sense, not to move the object."}
+{"id": 1497, "label": "false", "reason": "The verb 'chart' in this context refers to mapping or recording, not directing physical movement."}
+{"id": 2514, "label": "false", "reason": "The verb 'hinge' is used metaphorically to indicate dependency, not a literal movement of sentences."}
+{"id": 69, "label": "false", "reason": "The verb 'indenture' here refers to binding someone legally, not causing any physical motion."}
+{"id": 120, "label": "false", "reason": "The verb 'joke' in this context means to make light of something, with no relation to physical movement."}
+{"id": 1283, "label": "false", "reason": "The verb 'clog' is about obstructing flow; it does not describe causing the toilet to move."}
+{"id": 1502, "label": "false", "reason": "Although the sentence involves 'throw' in a secondary clause, the given verb 'disintegrate' does not evoke a cause-motion construction."}
+{"id": 3938, "label": "false", "reason": "The verb 'recline' here means to lean back, but it is not used in a way that causes the object to move along a specified direction by the agent."}
+{"id": 346, "label": "true", "reason": "The verb 'part' in 'part it to the side' causes the direct object to be moved aside, matching the caused-motion construction."}
+{"id": 2420, "label": "false", "reason": "The verb 'wed' refers to marrying and does not involve causing the object to move physically."}
+{"id": 344, "label": "true", "reason": "Similarly to id 346, 'part it on the side' uses 'part' to cause the object to shift direction, satisfying the caused-motion construction."}
+{"id": 1553, "label": "false", "reason": "The verb 'demolish' means to destroy, without implying a directed physical movement of the direct object."}
+{"id": 1004, "label": "false", "reason": "The verb 'roil' means to stir or agitate, but here it is used in a figurative sense ('roiling off of you') and not to literally move the object away."}
+{"id": 2639, "label": "false", "reason": "The verb 'succumb' in this sentence does not describe moving the direct object along a spatial path."}
+{"id": 527, "label": "false", "reason": "The verb 'reuse' pertains to employing something again, not causing it to move physically."}
+{"id": 3704, "label": "false", "reason": "The verb 'repress' is about holding back emotions or actions, not moving the direct object."}
+{"id": 2686, "label": "false", "reason": "The verb 'weary' means to tire, and here it is used in a figurative sense rather than to induce literal movement into inaction."}
+{"id": 503, "label": "false", "reason": "Although 'campaigning' is mentioned, it is not used in a literal sense that moves the government into office."}
+{"id": 1401, "label": "false", "reason": "The verb 'decease' (or its un-deceased form) is about life and death, not inducing a physical change of location."}
+{"id": 2757, "label": "false", "reason": "The verb 'contrast' refers to comparing properties and does not describe causing the object to move."}
+{"id": 1970, "label": "false", "reason": "The verb 'corroborate' means to verify or confirm, not to cause any physical relocation."}
+{"id": 3662, "label": "false", "reason": "The verb 'wreathe' in this context is metaphorical and does not imply causing the fact to physically move."}
+{"id": 2235, "label": "false", "reason": "The verb 'shackle' means to restrain or confine, which restricts movement rather than causing a directional, propelled motion."}
+{"id": 2738, "label": "false", "reason": "The verb 'patronize' is used in the sense of treating someone condescendingly, not as causing them to move."}
+{"id": 1479, "label": "false", "reason": "The verb 'enroll' refers to signing up or registering and does not result in a literal, directed movement of the direct object."}
+```

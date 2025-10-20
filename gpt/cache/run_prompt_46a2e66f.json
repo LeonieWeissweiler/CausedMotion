@@ -1,0 +1,5 @@
+0.00383955
+0.0076791
+```
+{"id": "44", "sentence": "It bubbles air through it regenerating the solution and making it reusable .", "reason": "This is a positive example because the verb 'bubble' causes the direct object 'air' to move through the prepositional object 'it', thereby satisfying the criteria for a literal caused-motion construction.", "label": "true"}
+```

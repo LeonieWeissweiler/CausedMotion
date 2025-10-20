@@ -1,0 +1,4 @@
+0.0003348
+```jsonl
+{"id": 386, "sentence": "If you burp alcohol into your mouth that would require re - starting the 15 minute observation period here .", "reason": "This is a negative example because while the sentence mentions the act of burping alcohol, it does not imply that the alcohol is moving into the mouth in a literal sense; rather, 'burp' implies a release rather than motion.", "label": "false"}
+```

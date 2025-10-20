@@ -1,0 +1,4 @@
+0.00033795
+```jsonl
+{"id": 384, "sentence": "I was always burping him on my shoulder and would get spit up down my hair and clothes because he would somehow miss the muslin .", "reason": "This is a negative example because while the action of burping is taking place, it does not result in the direct object 'he' moving to a different location. Instead, it describes a state of the direct object involving sound and not literal movement.", "label": "false"}
+```

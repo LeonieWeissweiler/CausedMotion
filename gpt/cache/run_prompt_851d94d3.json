@@ -1,0 +1,4 @@
+0.00029925
+```jsonl
+{"id": 12, "sentence": "Next time I try to convince them to get a safe I will have to pitch it from that angle .", "reason": "This is a negative example because 'pitch it' refers to presenting an idea or suggestion rather than moving 'it' to a physical location. The prepositional phrase 'from that angle' indicates the perspective from which the idea is pitched, not a physical motion.","label": "false"}
+```

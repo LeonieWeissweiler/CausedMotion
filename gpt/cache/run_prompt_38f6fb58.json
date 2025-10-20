@@ -1,0 +1,5 @@
+0.00033105
+0.0006621
+```jsonl
+{"id": 441, "sentence": "When the healers got to him , he jumped back , warning them not to come closer as he nursed his left arm , which was trickling blood onto the stone floor .", "reason": "This is a positive example because the blood is moving onto the stone floor, indicating physical motion.", "label": "true"}
+```

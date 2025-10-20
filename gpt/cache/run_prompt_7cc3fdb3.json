@@ -1,0 +1,4 @@
+0.00032669999999999997
+```jsonl
+{"id": 177, "sentence": "Can your chug a beer under 3 seconds ?", "reason": "This is a negative example because 'under 3 seconds' refers to the time taken to perform the action of chugging, not a physical movement of the beer to a location.", "label": "false"}
+```

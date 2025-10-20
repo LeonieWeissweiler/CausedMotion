@@ -1,0 +1,4 @@
+0.00032625
+```jsonl
+{"id": 343, "sentence": "You have divorced yourself from reality .", "reason": "This is a negative example because 'reality' is a state of existence or perception, not a physical location, so the subject did not move but rather changed their state of being.", "label": "false"}
+```

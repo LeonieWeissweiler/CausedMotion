@@ -1,0 +1,5 @@
+0.00033374999999999995
+0.0006674999999999999
+```jsonl
+{"id": 336, "sentence": "After tapping the contact lens in , roll your eye around do the contact lens can center itself into position .", "reason": "This is a negative example because the action of centering itself refers to the lens moving to a position, but it is not about an agent causing an object to move in a physical sense, rather it describes a state of alignment.", "label": false}
+```

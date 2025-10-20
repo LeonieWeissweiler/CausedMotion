@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 76, "sentence": "Yeah , I startled myself on multiple occasions with the jets on PTS ... :/", "reason": "This is a negative example because while startling can cause an emotional reaction, it does not involve the physical movement of the direct object 'myself' in a literal sense towards a destination.", "label": "false"}
+```

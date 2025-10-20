@@ -1,0 +1,4 @@
+0.0002951249999999999
+```jsonl
+{"id": 338, "sentence": "Are they proof that we should persecute Christians in America ?", "reason": "This is a negative example because 'persecute' does not involve the movement of 'Christians' to a physical location in America; rather, it refers to an action that can cause harm or distress. There is no literal movement implied here.", "label": "false"}
+```

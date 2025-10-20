@@ -1,0 +1,4 @@
+0.00032385
+```jsonl
+{"id": 310, "sentence": "We thin the weak from the herd .", "reason": "This is a negative example because thinning does not involve the weak moving from the herd; it refers to a selection or reduction process rather than physical motion.", "label": "false"}
+```

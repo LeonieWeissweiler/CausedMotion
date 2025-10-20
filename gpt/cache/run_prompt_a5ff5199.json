@@ -1,0 +1,54 @@
+0.000440625
+```csv
+id,label,reason
+221,False,The sentence describes an abduction without a clear motion of an object caused by the subject; it's more narrative than a caused-motion construction.
+363,False,There is no movement or physical motion of a direct object being caused by the subject in this sentence.
+341,False,The phrase "indulge you" does not indicate a literal motion of an object; it is metaphorical.
+289,False,The verb "hassling" does not refer to a literal movement of a direct object by the subject.
+512,False,"Fading into a single background color" does not imply a literal movement of an object; it's more about a change in state.
+85,False,"Startled myself" does not suggest that an object is moved by the subject; it pertains to a personal experience.
+296,False,Listening and chiming in are not actions that imply literal movement of an object in space.
+47,False,The phrase "bubble them" is metaphorical and does not indicate a caused motion.
+7,True,The action "pitched it on the ground" implies that the subject (He) caused the direct object (the flyer) to move to a location (the ground).
+540,False,This sentence contains descriptive elements about people and does not involve caused motion.
+277,False,The sentence discusses blooming, which does not convey a literal movement caused by the subject.
+226,True,The actions "strafing and bombing" indicate causing objects (bombs) to move toward the enemy.
+38,False,The phrase "bewitch that cute girl" does not signify literal movement but rather an attempt at influence.
+423,False,The action of magnifying does not refer to the physical movement of an object.
+449,True,The sentence indicates water being trickled over them, which represents a literal motion caused by the subject.
+486,False,"Burped beer out of my nose" does not indicate a movement of a direct object by a subject.
+93,False,Flushing implies a process but does not indicate a direct object moving under the influence of the subject.
+458,False,The sentence describes a goal and does not involve the literal movement of an object.
+416,False,"Chipping ice off my windshield" does not imply caused motion of an object away from the subject.
+229,False,A dream about raining goldfish is metaphorical and not about real, caused motion.
+286,False,The action of imagining does not indicate any physical movement caused by an agent.
+485,True,"Blast them out of the sky" clearly indicates causing objects (enemy targets) to move due to the subject's action.
+127,False,The phrase about finding something annoying involves no literal movement or caused motion.
+55,False,"Foraged it into extinction" involves extinction and not literal motion of an object.
+312,False,"Inferred that" pertains to understanding, not moving an object caused by the subject.
+206,True,"Jettison it near the bad guys" indicates a literal action of causing an object to move away from the subject toward a location.
+31,False,The phrase talks about scaring or budging someone but does not involve a direct object moving due to an agent.
+50,False,"Bubble this up" is metaphorical and not about literal movement.
+526,False,Trailing in polls does not imply a physical action of moving an object.
+399,False,"Drooled blood on my shirt" does not describe the motion of an object being influenced by the subject.
+210,False,The sentence is descriptive about a UI but does not involve caused motion.
+326,True,The action of training and disbanding indicates causing groups of peasants to move, which is a literal motion.
+464,True,The action "flushes it out to sea" indicates a caused movement of clean water.
+514,True,"Hover her out of the room" describes an act of causing movement of a subject, literally moving her from one place to another.
+509,False,"Giggle my coffee onto my lap" does not indicate an object moving due to the agent's action.
+48,False,"Bubble her from a distance" is metaphorical and does not involve physical movement.
+97,True,"Annexed Austria and marched troops" indicates both actions involve a subject causing the movement of troops into a location.
+208,False,"Unless the console release massively invigorates interest" does not involve motion.
+340,False,Baptizing does not indicate a movement of an object but rather a ritual action.
+124,False,"Have someone wail a baseball" does not imply the movement of an object by the subject.
+242,False,The phrase "apologizes them to death" is metaphorical and does not involve motion.
+67,False,"Rot my brain" and "snack" do not involve moving objects caused by the subject; it's figurative language.
+324,False,"Vibrates itself off the stand" doesn't imply a direct causal action from a subject.
+109,False,Prioritizing something does not indicate causing literal movement.
+337,True,"Erect statues in your honor" represents a literal action of constructing statues in a location, indicating motion.
+471,False,"Blushes himself out of the room" refers to a personal response rather than the movement of an object caused by the subject.
+121,False,This phrase speaks about concepts and is not indicative of any caused motion.
+263,False,"Box him to death" involves a metaphor rather than the literal movement of an object.
+304,False,"Segment it into individual parts" does not signify the literal movement of an object by the subject.
+169,True,"Hemmed them to the right length" indicates causing the fabric to be cut or moved to a specified length, embodying caused motion.
+```

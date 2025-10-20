@@ -1,0 +1,5 @@
+0.0035937
+0.0071874
+```
+{"id": 270, "sentence": "The media was cheerleading us into war right alongside the administration.", "reason": "This is a negative example because 'cheerleading' here is used metaphorically to incite or promote a state (war) rather than physically causing movement. 'War' is not a literal spatial destination but an event or condition, so the construction does not involve literal caused motion.", "label": "false"}
+```

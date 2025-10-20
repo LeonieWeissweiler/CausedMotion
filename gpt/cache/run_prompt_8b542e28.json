@@ -1,0 +1,5 @@
+0.006839800000000001
+0.013679600000000002
+```json
+{"id": 362, "sentence": "All his wounds were cauterized before they could weep blood onto the floor .", "reason": "This is a positive example because the wounds (acting as the subject/agent in this construction) would cause the blood (direct object) to move onto the floor (specified by the prepositional phrase) in a literal, physical manner if they were not cauterized.", "label": "true"}
+```

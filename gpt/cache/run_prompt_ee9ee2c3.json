@@ -1,0 +1,5 @@
+0.00033045
+0.0006609
+```jsonl
+{"id": 177, "sentence": "You can crumble it in your hands .", "reason": "This is a negative example because while crumbling implies breaking apart, 'in your hands' does not indicate movement to a location but rather the means by which the action is performed. The direct object 'it' does not actually move from one place to another.", "label": "false"}
+```

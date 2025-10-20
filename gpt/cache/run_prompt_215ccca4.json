@@ -1,0 +1,54 @@
+0.0179075
+0.035815
+```jsonl
+{"id": 408, "label": false, "reason": "The sentence describes marketing something to people, which involves communication and persuasion, not physical movement."}
+{"id": 164, "label": true, "reason": "It describes 'huddling everyone into the living room', which means causing people to move into the room."}
+{"id": 317, "label": true, "reason": "The sentence describes Zionists facilitating the physical movement of Jews to Palestine, which qualifies as caused motion."}
+{"id": 375, "label": true, "reason": "The fans are causing air to physically move through the heatsink, which fits the caused-motion construction."}
+{"id": 177, "label": false, "reason": "The sentence talks about drinking (chugging) beer quickly, which does not imply physical movement in a direction specified by the prepositional phrase."}
+{"id": 286, "label": false, "reason": "The sentence describes embroidering pillows at a store, which is creating designs, not causing physical movement of the pillows."}
+{"id": 145, "label": false, "reason": "The sentence describes being defeated (stomped) at home, and no physical movement of the direct object is described."}
+{"id": 266, "label": false, "reason": "Death is a state, not a physical location, and the sentence involves changing state rather than physical movement."}
+{"id": 326, "label": false, "reason": "The peasants themselves may be moving, but the direct object 'them' is not caused to move by the verb 'disband' in this instance."}
+{"id": 468, "label": false, "reason": "While the subject nods their head, the head is not moving in the direction specified by the prepositional phrase, which represents the abstract concept of 'respect.'"}
+{"id": 162, "label": false, "reason": "The verb 'huddle' involves gathering people in a corner, but no caused motion of the direct object 'everyone' is described in the direction of the corner."}
+{"id": 319, "label": false, "reason": "The sentence describes vibrating eyes, an action that involves movement but not in a directional sense specified by the prepositional phrase."}
+{"id": 17, "label": false, "reason": "The sentence describes wandering, which is movement, but the direct object 'streets' does not physically move."}
+{"id": 450, "label": true, "reason": "The sentence describes causing water to move by trickling it from the main tank into the flask, which fits the caused-motion construction."}
+{"id": 20, "label": false, "reason": "The verb 'embark' describes starting a journey, but there is no caused physical motion of the direct object 'me' in this context."}
+{"id": 130, "label": true, "reason": "The sentence describes causing something to move off tree branches, which qualifies as caused motion."}
+{"id": 294, "label": false, "reason": "The sentence describes botching calls in games, which is a metaphorical usage and does not involve physical movement."}
+{"id": 405, "label": false, "reason": "Drooling buckets in sleep is metaphorical and does not describe actual physical motion."}
+{"id": 288, "label": false, "reason": "This sentence describes adjusting the size of an image, not causing it to move."}
+{"id": 423, "label": false, "reason": "Magnifying something to a size does not imply movement; it describes increasing the scale."}
+{"id": 486, "label": true, "reason": "The beer is moving out of the nose, which is a physical motion in a direction specified by the preposition."}
+{"id": 149, "label": false, "reason": "The sentence describes stomping a cleat onto someone's face, but it does not convey actual movement, as the cleat is already stationary."}
+{"id": 210, "label": false, "reason": "Standardizing something across the board is metaphorical and does not involve physical motion."}
+{"id": 188, "label": false, "reason": "Crumbling cookies over ice cream describes breaking something apart, not moving the direct object."}
+{"id": 391, "label": true, "reason": "The sentence describes 'dribbling himself into trouble', which involves causing movement into a location (trouble)."}
+{"id": 407, "label": false, "reason": "Drooling hate at a conference is metaphorical and does not involve physical motion."}
+{"id": 208, "label": false, "reason": "Invigorating interest in a game is abstract and does not describe physical movement."}
+{"id": 420, "label": false, "reason": "The sentence describes chipping a tooth, which involves breaking, not causing the tooth to move in a direction."}
+{"id": 14, "label": true, "reason": "The sentence describes causing something (it) to move onto the cake, which is an instance of caused motion."}
+{"id": 55, "label": false, "reason": "Foraging something into extinction is metaphorical and does not involve physical motion."}
+{"id": 75, "label": false, "reason": "The sentence describes squatting weight in a gym, which involves weightlifting but not moving the weight in the direction of the gym."}
+{"id": 471, "label": false, "reason": "Blushing oneself out of a room is metaphorical and does not involve caused physical movement of the self."}
+{"id": 39, "label": false, "reason": "Accustoming oneself to something is metaphorical and involves no physical motion."}
+{"id": 201, "label": true, "reason": "The sentence describes 'jettisoning her in the air', which involves causing her to move in that direction."}
+{"id": 447, "label": false, "reason": "Trickling information to someone is metaphorical and does not involve physical motion."}
+{"id": 262, "label": false, "reason": "Boxing something inside another box describes containment, not movement in a direction."}
+{"id": 318, "label": false, "reason": "Vibrating itself to pieces is metaphorical, as the 'pieces' are not a physical location but a state."}
+{"id": 187, "label": false, "reason": "Crumbling bacon on top describes breaking it, not moving it directionally."}
+{"id": 178, "label": false, "reason": "The sentence describes progress occurring, not physical movement of the direct object 'funeral.'"}
+{"id": 228, "label": true, "reason": "The sentence describes causing acid to move down the throat, which fits the caused-motion construction."}
+{"id": 368, "label": false, "reason": "Predestining someone to salvation is metaphorical and does not involve physical motion."}
+{"id": 422, "label": true, "reason": "The sentence describes causing something (it) to move onto the green, which qualifies as caused motion."}
+{"id": 323, "label": false, "reason": "Vibrating the E string on a guitar involves oscillation, not directional movement of the object."}
+{"id": 99, "label": true, "reason": "The sentence describes causing something to move down the field, which is an example of caused motion."}
+{"id": 310, "label": false, "reason": "Thinning the weak from the herd describes separation, not causing physical motion of the direct object."}
+{"id": 97, "label": true, "reason": "The sentence describes 'marching troops into the country,' which involves causing the troops to move in that direction."}
+{"id": 203, "label": true, "reason": "The sentence describes causing someone to move out of a location (life), which fits the caused-motion construction."}
+{"id": 233, "label": false, "reason": "Remarking something to a friend describes communication, not physical motion."}
+{"id": 337, "label": false, "reason": "The erection of statues in someone’s honor describes creation, not physical movement."}
+{"id": 320, "label": true, "reason": "The sentence describes causing air to move through the nasal cavity, which fits the caused-motion construction."}
+```

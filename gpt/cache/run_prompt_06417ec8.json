@@ -1,0 +1,5 @@
+0.000329325
+0.00065865
+```
+{"id": 383, "sentence": "You must dribble the ball in basketball", "reason": "This is a negative example because the ball is not moving in a direction specified by 'in basketball', rather, dribbling is a manner of play, and 'in basketball' refers to the context of the activity, not a physical movement destination.", "label": "false"}
+```

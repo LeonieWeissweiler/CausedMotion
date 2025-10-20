@@ -1,0 +1,5 @@
+0.00033015
+0.0006603
+```jsonl
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example because while 'budge' suggests movement, the context indicates that the subject (I) did not move and instead remained in the same position, thus not fulfilling the caused-motion construction criteria.", "label": "false"}
+```

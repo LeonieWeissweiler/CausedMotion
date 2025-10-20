@@ -1,0 +1,5 @@
+0.000324825
+0.00064965
+```jsonl
+{"id": 330, "sentence": "I shall indulge you in this fantasy .", "reason": "This is a negative example because 'in this fantasy' is not a physical location but rather a conceptual state or situation, thus there's no literal motion involved.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.0008447999999999999
+0.0016895999999999999
+```jsonl
+{"id": 46, "sentence": "bubbling gas into acid", "reason": "The verb 'bubbling' does not indicate that an agent is causing the motion of an object, thus it does not fit the caused-motion construction.", "label": "false"}
+{"id": 252, "sentence": "contaminate everything in sight", "reason": "The verb 'contaminate' suggests an action but does not specify a directed motion of an object by an agent.", "label": "false"}
+{"id": 260, "sentence": "box them in boxes", "reason": "The verb 'box' involves the action of putting something into boxes, which indicates a movement by an agent, fitting the caused-motion construction.", "label": "true"}
+{"id": 70, "sentence": "rotted hole through bottom", "reason": "This sentence describes a state rather than an action of causing motion, thus it does not represent caused-motion.", "label": "false"}
+{"id": 386, "sentence": "burp alcohol into mouth", "reason": "The verb 'burp' implies that an agent is causing the alcohol to move into the mouth, thus it fits the caused-motion construction.", "label": "true"}
+{"id": 427, "sentence": "squares himself in front", "reason": "This does not imply that an object is being caused to move; it describes positioning rather than directed action.", "label": "false"}
+{"id": 204, "sentence": "jettison it at time", "reason": "The verb 'jettison' indicates that an agent is causing an object to move away or be thrown off, fitting the caused-motion construction.", "label": "true"}
+{"id": 298, "sentence": "recollect memories from past", "reason": "Here, the verb 'recollect' does not imply any physical movement of an object caused by an agent, hence it does not reflect caused-motion.", "label": "false"}
+{"id": 219, "sentence": "abduct people off street", "reason": "The verb 'abduct' reflects the action of taking away people, indicating a motion caused by an agent, aligning with the caused-motion construction.", "label": "true"}
+{"id": 299, "sentence": "presume guilt in cases", "reason": "The verb 'presume' does not imply action that results in physical movement, failing to fit the caused-motion definition.", "label": "false"}
+{"id": 134, "sentence": "Nod head in agreement", "reason": "This describes a gesture rather than an action of moving an object by an agent, thus it does not fit caused-motion.", "label": "false"}
+{"id": 275, "sentence": "hopped bike across rocks", "reason": "The action of 'hopping' implies that the bike is being caused to move, fitting the caused-motion construction.", "label": "true"}
+{"id": 474, "sentence": "jettisoned them out of airlock", "reason": "The verb 'jettisoned' indicates that an agent is causing the objects to move out of the airlock, hence it fits the caused-motion construction.", "label": "true"}
+{"id": 126, "sentence": "wailed baton into shin", "reason": "The verb 'wailed' implies causing the baton to move towards the shin, fitting caused-motion construction.", "label": "true"}
+{"id": 492, "sentence": "wired money out of account", "reason": "The verb 'wired' indicates that the money is being caused to move from one location to another, aligning with caused-motion.", "label": "true"}
+{"id": 441, "sentence": "wire it into car", "reason": "The action of 'wiring' implies that an agent is causing the direct object to move into the car, fitting caused-motion.", "label": "true"}
+{"id": 73, "sentence": "sprout them in towels", "reason": "The verb 'sprout' suggests growth rather than causing motion, hence it does not fit the caused-motion construction.", "label": "false"}
+{"id": 234, "sentence": "Designate spot in house", "reason": "The verb 'designate' describes a decision rather than causing an object to move, thus it doesn't fit caused-motion.", "label": "false"}
+{"id": 329, "sentence": "progresses you towards goals", "reason": "The verb 'progresses' does not imply physical movement, thus it does not involve caused-motion.", "label": "false"}
+{"id": 202, "sentence": "jettison it from ship", "reason": "The verb 'jettison' indicates an action where the agent is causing the object to leave the ship, fitting caused-motion.", "label": "true"}
+{"id": 255, "sentence": "escalates that to levels", "reason": "This verb describes a change in state rather than motion caused by an agent, thus it does not fit caused-motion.", "label": "false"}
+{"id": 335, "sentence": "hinted it to me", "reason": "The verb 'hinted' does not suggest an action that causes physical movement of an object, thus it does not fit caused-motion.", "label": "false"}
+{"id": 376, "sentence": "blasted hole through wall", "reason": "The verb 'blasted' implies causing a movement (the action of creating a hole), fitting the caused-motion construction.", "label": "true"}
+{"id": 380, "sentence": "hospitalized themselves through drinking", "reason": "This does not imply an agent causing physical movement of an object, rather it implies a state change, thus it does not fit caused-motion.", "label": "false"}
+{"id": 367, "sentence": "dispute item on report", "reason": "This sentence describes contention rather than causing an object to move, failing to meet caused-motion criteria.", "label": "false"}
+{"id": 290, "sentence": "hassle people in street", "reason": "The verb 'hassle' describes a type of interaction rather than causing physical movement, thus it does not fit the construction.", "label": "false"}
+{"id": 108, "sentence": "fragment it into pieces", "reason": "The action signifies breaking into pieces rather than causing a literal motion of the object, thus it does not fit caused-motion.", "label": "false"}
+{"id": 33, "sentence": "budged inch in years", "reason": "The verb 'budged' describes a minor movement rather than an agent causing movement of an object, thus it does not fit caused-motion.", "label": "false"}
+{"id": 137, "sentence": "nod it into net", "reason": "The action suggests causing the object to move into the net, fitting the caused-motion construction.", "label": "true"}
+{"id": 205, "sentence": "jettison them on command", "reason": "The verb 'jettison' indicates an agent causing movement of the objects, fitting the caused-motion construction.", "label": "true"}
+{"id": 161, "sentence": "lounged herself across lap", "reason": "The action reflects resting or positioning rather than causing movement, thus it does not fit the caused-motion construction.", "label": "false"}
+{"id": 482, "sentence": "vibrated itself off of table", "reason": "The verb 'vibrated' implies moving off a surface; thus, it fits the caused-motion construction.", "label": "true"}
+{"id": 117, "sentence": "dangled it in front", "reason": "The term 'dangled' indicates that an object is being caused to move into a position in front by an agent, fitting caused-motion.", "label": "true"}
+{"id": 28, "sentence": "disappearing someone over borders", "reason": "This suggests an action of making someone disappear without indicating physical movement directed by an agent, thus it does not fit caused-motion.", "label": "false"}
+{"id": 166, "sentence": "huddled myself into ball", "reason": "The verb 'huddled' describes a positioning action rather than causing another object to move, hence it does not fit caused-motion.", "label": "false"}
+{"id": 350, "sentence": "center it inside barrel", "reason": "The verb 'center' suggests the action of causing the object to move toward the center, fitting caused-motion construction.", "label": "true"}
+{"id": 467, "sentence": "shuddered myself out of seat", "reason": "Here, 'shuddered' describes an involuntary action without an agent causing an object to move, thus it does not fit caused-motion.", "label": "false"}
+{"id": 285, "sentence": "embroider logos onto shirt", "reason": "This action does not describe physical movement caused by an agent; it refers to adding something rather than causing motion.", "label": "false"}
+{"id": 352, "sentence": "elaborating more on this", "reason": "The verb 'elaborating' describes a process but does not denote an action causing physical movement of an object, thus it does not fit caused-motion.", "label": "false"}
+{"id": 499, "sentence": "nipped ball over me", "reason": "The verb 'nipped' suggests causing the ball to move over someone, which fits the caused-motion construction.", "label": "true"}
+{"id": 138, "sentence": "nodded face onto keyboard", "reason": "The action implies moving a body part toward an object but does not represent an agent causing motion of an independent object, thus it doesn't fit caused-motion.", "label": "false"}
+{"id": 463, "sentence": "flushes water out of body", "reason": "The verb 'flushes' suggests an action where an agent causes the water to exit the body, which aligns with caused-motion.", "label": "true"}
+{"id": 236, "sentence": "profile Muslims in airports", "reason": "The verb 'profile' does not indicate causing movement; it represents an action of categorization, thus it does not fit caused-motion.", "label": "false"}
+{"id": 409, "sentence": "spirals us into debt", "reason": "The verb 'spirals' indicates a process rather than a physical movement caused by an agent, hence it does not fit caused-motion.", "label": "false"}
+{"id": 494, "sentence": "nipped it in bud", "reason": "This phrase conveys stopping something early but does not imply physical motion of an object by an agent, thus it does not fit caused-motion.", "label": "false"}
+{"id": 438, "sentence": "deadbolt doors from inside", "reason": "The verb 'deadbolt' does not cause movement of an object in a directed motion, thus it does not fit caused-motion.", "label": "false"}
+{"id": 273, "sentence": "hop tire over curb", "reason": "The verb 'hop' implies that an object (the tire) is knowingly caused to move over an obstacle, thus it fits the caused-motion construction.", "label": "true"}
+{"id": 87, "sentence": "flush it down the", "reason": "The verb 'flush' indicates causing an object to move downward, fitting the caused-motion construction.", "label": "true"}
+{"id": 411, "sentence": "spirals team towards dysfunction", "reason": "The verb 'spirals' indicates a process rather than a directed action causing physical motion, failing to fit caused-motion.", "label": "false"}
+{"id": 311, "sentence": "polarize people into camp", "reason": "The verb 'polarize' reflects a change in state rather than an action that causes movement of an object, thus it does not fit caused-motion.", "label": "false"}
+```

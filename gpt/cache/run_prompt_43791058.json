@@ -1,0 +1,5 @@
+0.0035783
+0.0071566
+```
+{"id": 354, "sentence": "I never loan money to people.", "reason": "This sentence does not describe a literal physical movement. Although it includes a subject, verb, direct object, and prepositional phrase, the act of loaning money does not cause the money to move in a spatial sense; it refers to a transfer of funds rather than a physical motion.", "label": "false"}
+```

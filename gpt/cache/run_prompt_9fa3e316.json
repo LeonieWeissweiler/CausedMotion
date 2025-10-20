@@ -1,0 +1,4 @@
+0.000334875
+```jsonl
+{"id": 32, "sentence": "That title belongs to Data Squad , and it 'll be hard to budge me on that .", "reason": "This is a negative example because 'budge' does not refer to a physical movement of the direct object 'I' to a specific location, but rather conveys a reluctance to change a stance or position, which is metaphorical and not literal movement.", "label": false}
+```

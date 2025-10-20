@@ -1,0 +1,4 @@
+0.000327825
+```jsonl
+{"id": 295, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because tanning them into leather refers to a process of transformation, not a literal movement of the direct object (they) into a physical location (leather).", "label": "false"}
+```

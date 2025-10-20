@@ -1,0 +1,5 @@
+0.00034035
+0.0006807
+```jsonl
+{"id": 197, "sentence": "We jettison it near the bad guys , bug out , boom .", "reason": "This is a negative example because while 'jettison' implies throwing away or discarding something, the prepositional phrase 'near the bad guys' does not indicate that 'it' is moving towards a physical location; instead, it suggests proximity. The object is not being caused to move in a clear direction, thus it does not fit the caused-motion construction.", "label": "false"}
+```

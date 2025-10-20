@@ -1,0 +1,4 @@
+0.00033525
+```jsonl
+{"id": 285, "sentence": "Any random mall in an urban area has a vendor who will embroider logos onto a shirt in about 30 minutes .", "reason": "This is a negative example because while the action of embroidering involves placing logos onto a shirt, it does not describe the physical movement of the logos themselves; instead, it is a process of applying them, which doesn't constitute caused-motion.", "label": "false"}
+```

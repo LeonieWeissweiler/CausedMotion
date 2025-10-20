@@ -1,0 +1,4 @@
+0.00033059999999999996
+```jsonl
+{"id": 292, "sentence": "Some douche at my school was hassling some short kid outside the school .", "reason": "This is a negative example because although the kid is being hassled, there is no indication of physical movement towards the school; the action of hassling does not cause the kid to move in a literal sense.", "label": "false"}
+```

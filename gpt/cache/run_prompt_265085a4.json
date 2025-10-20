@@ -1,0 +1,4 @@
+0.0003234
+```jsonl
+{"id": 368, "sentence": "He then predestines some to salvation .", "reason": "This is a negative example because salvation is a state or condition rather than a physical location, so there is no literal motion occurring.", "label": false}
+```

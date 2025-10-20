@@ -1,0 +1,4 @@
+0.00029879999999999994
+```jsonl
+{"id": 27, "sentence": "I screwed my courage up to tell people and that 's when the Govt started disappearing people off the streets .", "reason": "This is a negative example because the verb 'disappear' does not indicate that people are moving to a physical location but rather that they are vanishing or no longer present. Disappearing does not constitute a physical motion in a literal sense.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00033
+0.00066
+```jsonl
+{"id": 251, "sentence": "Then I box them in cardboard boxes .", "reason": "This is a negative example because while 'boxing' implies putting something into a box, it does not indicate that the direct object 'they' is physically moving into the boxes; it describes the act of enclosing them rather than causing motion towards a destination.", "label": false}
+```

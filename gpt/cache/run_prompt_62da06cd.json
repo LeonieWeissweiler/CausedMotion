@@ -1,0 +1,5 @@
+0.00033922499999999996
+0.0006784499999999999
+```jsonl
+{"id": 116, "sentence": "Favourite Part : Steve Vai is wailing it on the guitar and finishes his solo and the woman in the room goes : \" That 's ...", "reason": "This is a negative example because while 'wailing' suggests an action, it does not imply that 'it' (presumably music or sound) is moving onto or across the guitar. The action described does not indicate literal movement of the object in a physical sense.", "label": false}
+```

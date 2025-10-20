@@ -1,0 +1,8 @@
+0.00039795
+```
+{"id": 286, "sentence": "I imagine professional quote makers just go to work embroidering pillows at hobby stores .", "reason": "This is a negative example because the action of embroidering pillows does not involve the physical movement of pillows to a new location; it describes a process rather than a caused motion.", "label": "false"}
+{"id": 145, "sentence": "To be fair , GB stomped us at home in November .", "reason": "This is a negative example because 'stomped us' indicates an action of aggression but does not imply movement towards a physical location; it refers to a figurative defeat rather than a caused motion.", "label": "false"}
+{"id": 266, "sentence": "You poop yourself to death .", "reason": "This is a negative example because 'to death' does not represent a physical location but rather a state of being, hence there is no actual motion of the direct object occurring.", "label": "false"}
+{"id": 326, "sentence": "Train hordes of peasants in your large cities and disband them in low populated cities .", "reason": "This is a positive example because 'disband them in low populated cities' indicates that the agents are causing the peasants to move from one location to another, which reflects caused motion.", "label": "true"}
+{"id": 468, "sentence": "I nod my head out of respect for the people around me , not in deference to their deity of choice .", "reason": "This is a negative example because 'out of respect' is a state or motivation for the action of nodding, and does not involve the physical motion of the head to a new location.", "label": "false"}
+```

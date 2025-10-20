@@ -1,0 +1,5 @@
+0.000338775
+0.00067755
+```jsonl
+{"id": 232, "sentence": "The finance minister blamed the Opposition for stalling Parliament over demonetisation & gt ; Union Finance Minister on Wednesday said that was a harder option which would leave footprints behind as far as the future is concerned .", "reason": "This is a negative example because 'stalling Parliament' does not involve a literal movement of Parliament; rather, it refers to hindering its progress, which is not a physical relocation.", "label": false}
+```

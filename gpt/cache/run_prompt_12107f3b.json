@@ -1,0 +1,5 @@
+0.0034204500000000002
+0.0068409000000000005
+```
+{"id": 131, "sentence": "And you hug the goat as it shudders itself to death.", "reason": "This is a negative example because the destination 'death' does not denote a physical location but rather a state, and the shuddering does not result in the literal movement of the goat into a new location.", "label": "false"}
+```

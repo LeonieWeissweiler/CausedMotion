@@ -1,0 +1,4 @@
+0.00033179999999999993
+```jsonl
+{"id": 311, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because while 'polarizing people' implies a change in state or grouping, it does not indicate a physical movement of the direct object towards a physical destination (camp); instead, it's a metaphorical shift rather than a literal motion.", "label": "false"}
+```

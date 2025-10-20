@@ -1,0 +1,8 @@
+0.00037769999999999997
+```
+{"id": 101, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive example because the Americans are causing the movement of the blacks by marching them through the desert.", "label": "true"}
+{"id": 287, "sentence": "You could of course embroider a flower over it !", "reason": "This is a negative example because embroidering a flower does not involve the motion of the flower; it's an action involving decoration, not movement.", "label": "false"}
+{"id": 13, "sentence": "Spartans would pitch it off a cliff .", "reason": "This is a positive example because the act of pitching causes the object (it) to move off a cliff, indicating physical motion.", "label": "true"}
+{"id": 308, "sentence": "They coded them into the game .", "reason": "This is a negative example because coding is an abstract action and does not involve the physical motion of the objects (they) into a physical location (game).", "label": "false"}
+{"id": 258, "sentence": "Make sure they are accredited to certify you in your state .", "reason": "This is a negative example because certifying does not involve moving the direct object (you) to a physical location (state); it is an action of validation or recognition.", "label": "false"}
+```

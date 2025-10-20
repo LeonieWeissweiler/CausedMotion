@@ -1,0 +1,4 @@
+0.0003018
+```
+{"id": 65, "sentence": "They view all Muslims as part of a global community , and when you wrong someone from Afghanistan , it 's not just the Afghan 's you are pissing off .", "reason": "This is a negative example because the verb 'wrong' does not cause the direct object 'someone' to physically move to a location. Instead, it describes an action that affects the person's state or feelings, not a literal motion.", "label": "false"}
+```

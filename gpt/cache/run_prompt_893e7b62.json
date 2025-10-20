@@ -1,0 +1,5 @@
+0.00032999999999999994
+0.0006599999999999999
+```jsonl
+{"id": 432, "sentence": "How long does it take you to wire money through your bank ?", "reason": "This is a negative example because 'through your bank' does not specify a physical movement; rather, it refers to the process of transferring money, which is abstract and does not involve the movement of the direct object money.", "label": "false"}
+```

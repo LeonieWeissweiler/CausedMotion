@@ -1,0 +1,5 @@
+0.004708550000000001
+0.009417100000000001
+```
+{"id": "83", "sentence": "As I said in my first post if you want to get your numbers in the weight room up that is perfectly fine just don't expect to be able to squat as much when you take the belt off or try and squat something outside the gym .", "reason": "The sentence is referring to performing a squat exercise with something (likely weight) outside the gym. Although it features a direct object and a prepositional phrase, it does not describe an agent causing an object to move from one place to another in a literal direction. Instead, it describes exercising in a location without causing the object itself to move to that location.", "label": "false"}
+```

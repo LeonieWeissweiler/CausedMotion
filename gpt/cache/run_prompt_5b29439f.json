@@ -1,0 +1,4 @@
+0.00033315
+```jsonl
+{"id": 174, "sentence": "I also want to point out that Abed is really chugging the beers at this party .", "reason": "This is a negative example because although the beers are being consumed, they are not moving in the direction towards the party; the prepositional phrase 'at this party' does not indicate a literal motion towards or into a location.", "label": "false"}
+```

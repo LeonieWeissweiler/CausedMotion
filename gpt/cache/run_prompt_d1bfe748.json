@@ -1,0 +1,5 @@
+0.00033817499999999997
+0.0006763499999999999
+```jsonl
+{"id": 395, "sentence": "I tapped my dentist on the arm until I had his full attention , then very seriously whispered \" you 're so gorgeous \" to him as I drooled blood down my chin .", "reason": "This is a negative example because the blood is not moving to a different location; rather, it is described as drooling down the chin, which indicates a state of being rather than a movement towards a destination.", "label": false}
+```

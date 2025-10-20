@@ -1,0 +1,4 @@
+0.00029602500000000005
+```jsonl
+{"id": 21, "sentence": "You can try to appeal it to the court", "reason": "This is a negative example because 'to the court' describes a direction rather than a physical destination for the direct object 'it'. The verb 'appeal' does not imply that 'it' is moving to a physical location, but rather that a request or argument is being made.", "label": false}
+```

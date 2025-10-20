@@ -1,0 +1,5 @@
+0.004615050000000001
+0.009230100000000001
+```
+{"id": 267, "sentence": "My friend and I once hopped a fence onto someone 's property to take Mescaline on a beautiful day.", "reason": "The sentence uses 'hopped a fence' as an idiomatic expression meaning to jump over a fence. The action does not cause the fence (the direct object) to move; instead, the subjects are moving themselves over the fence. Therefore, it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00032955
+0.0006591
+```jsonl
+{"id": 250, "sentence": "We do n't box people into categories or names and demonize them .", "reason": "This is a negative example because 'box' in this context refers to categorizing people rather than causing them to move into categories. It does not describe physical motion, but rather a metaphorical action.", "label": "false"}
+```

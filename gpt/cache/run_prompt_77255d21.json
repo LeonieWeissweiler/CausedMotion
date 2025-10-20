@@ -1,0 +1,10 @@
+0.00330165
+0.0066033
+```json
+{
+  "id": 221,
+  "sentence": "You're meant to rain bullets towards the enemy to suppress them while assault flanks them.",
+  "reason": "This sentence is a positive example because the verb 'rain' is used to cause the bullets (direct object) to move in the direction of the enemy, fulfilling the criteria of the caused-motion construction.",
+  "label": "true"
+}
+```

@@ -1,0 +1,4 @@
+0.000335175
+```jsonl
+{"id": 76, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .", "reason": "This is a negative example because 'squat you over' implies an action that is hypothetical and does not indicate a physical motion towards a location; it describes a possibility rather than an actual movement.", "label": "false"}
+```

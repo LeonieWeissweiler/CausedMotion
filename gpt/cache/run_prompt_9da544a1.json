@@ -1,0 +1,4 @@
+0.000308625
+```jsonl
+{"id": 498, "sentence": "This is what we 're trying to do with our two boys- they have side by side x - pens , but if they 're too close together they nip each other 's faces through the bars .", "reason": "This is a negative example because while the boys can nip at each other's faces, it does not imply that the faces are physically moving through the bars. Instead, it refers to an action that occurs when they are too close together, rather than a literal motion of the face going through something.", "label": false}
+```

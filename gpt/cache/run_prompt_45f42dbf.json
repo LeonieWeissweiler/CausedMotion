@@ -1,0 +1,5 @@
+0.00033539999999999997
+0.0006707999999999999
+```jsonl
+{"id": 67, "sentence": "Everyone has been intimidated by that big guy in the corner who looks like he could squat you over his head and snap you in two on his cranium .", "reason": "This is a negative example because 'squat' in this context does not imply a physical movement of 'you' over the head; it describes a potential action that is not taking place.", "label": "false"}
+```

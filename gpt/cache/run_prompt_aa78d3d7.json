@@ -1,0 +1,4 @@
+0.000326025
+```
+{"id": 264, "sentence": "I can covert it to virtually any format .", "reason": "This is a negative example because converting does not involve the physical movement of the direct object 'it' to the destination 'format', it is a change of state rather than a literal motion.", "label": "false"}
+```

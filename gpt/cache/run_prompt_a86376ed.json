@@ -1,0 +1,5 @@
+0.0042713000000000004
+0.008542600000000001
+```
+{"id": 224, "sentence": "It rained arrows from the sky at any rate.", "reason": "This sentence, although describing arrows moving from the sky, does not feature an agent intentionally causing the movement. The subject 'it' refers to a natural phenomenon rather than an agent, so the movement is not a result of an agent's action.", "label": "false"}
+```

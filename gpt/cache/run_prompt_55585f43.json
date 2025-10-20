@@ -1,0 +1,4 @@
+0.00033465
+```jsonl
+{"id": 491, "sentence": "I always felt like my depression was a giant rock , and everytime I do something to help myself I chip a piece off of the rock .", "reason": "This is a negative example because the action of chipping a piece off does not imply that the piece is moving to a new location; rather, it signifies a change in the state of the rock itself.", "label": "false"}
+```

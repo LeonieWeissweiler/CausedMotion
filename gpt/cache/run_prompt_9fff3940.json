@@ -1,0 +1,8 @@
+0.0003900749999999999
+```jsonl
+{"id": 245, "sentence": "Well , if they get too close I suppose you could club them into submission with it .", "reason": "This is a positive example because the verb 'club' suggests causing them to move into a state of submission, which implies motion directed towards a goal.", "label": true}
+{"id": 303, "sentence": "I hypothesize an increase in bicycles and longboards , as alternative commuting tools in dense urban areas if there was less emphasis on public transportation and petroleum distribution .", "reason": "This is a negative example because 'hypothesize' does not cause physical motion of the bicycles, it is discussing a theoretical increase.", "label": false}
+{"id": 247, "sentence": "I walk up to the side of the bed and club her across the face with my fist .", "reason": "This is a positive example as 'club' indicates the act of striking her face with force, causing her to move in a literal sense.", "label": true}
+{"id": 92, "sentence": "Also flushing the toilet on an airplane .", "reason": "This is a negative example because 'flush' refers to the action of using the toilet but does not cause motion of any direct object towards a specific location.", "label": false}
+{"id": 190, "sentence": "Heat a corner of your hash and crumble it onto the tobacco , repeat until you have enough .", "reason": "This is a positive example because 'crumble' implies that the hash is physically being moved onto the tobacco, indicating motion.", "label": true}
+```

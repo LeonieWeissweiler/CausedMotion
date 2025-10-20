@@ -1,0 +1,5 @@
+0.0032796500000000003
+0.0065593000000000005
+```
+{"id": 101, "sentence": "Did the Americans round up the blacks and march them through the Sierra desert with little food and water ?", "reason": "This is a positive instance because the verb 'march' causes the direct object to move literally through a physical location (the desert), fulfilling the criteria for a caused-motion construction.", "label": "true"}
+```

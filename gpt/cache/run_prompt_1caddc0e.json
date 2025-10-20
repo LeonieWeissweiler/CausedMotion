@@ -1,0 +1,5 @@
+0.00033052499999999997
+0.0006610499999999999
+```jsonl
+{"id": 243, "sentence": "It 's gross how people contaminate everything in sight .", "reason": "This is a negative example because while contamination implies a change of state or quality, it does not involve the physical movement of everything to the location described as 'in sight.' Instead, it's a state of being affected by contamination.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.00333465
+0.0066693
+```
+{"id": "169", "sentence": "I hemmed them to the right length", "reason": "Although the sentence includes a subject, verb, direct object, and a prepositional phrase, 'hem' in this context refers to sewing or finishing the garment rather than causing the garments to move along a spatial trajectory. The 'right length' indicates a state or quality rather than a physical location, so the object is not being moved in a literal, spatial sense.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00029047499999999995
+```jsonl
+{"id": 311, "sentence": "You polarize people into one camp or the other .", "reason": "This is a negative example because 'polarize' does not describe a physical movement of 'people' into a location; rather, it describes a state of division or differentiation.", "label": "false"}
+```

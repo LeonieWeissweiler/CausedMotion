@@ -1,0 +1,5 @@
+0.0003261
+0.0006522
+```jsonl
+{"id": 360, "sentence": "I want to blast them into oblivion .", "reason": "This is a negative example because 'oblivion' is a state rather than a physical location, and thus the direct object 'them' is not actually moving to a destination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.000295725
+```jsonl
+{"id": 361, "sentence": "He wept blood in Gethsemane the night before the crucifixion as well .", "reason": "This is a negative example because 'weeping blood' refers to a state or condition rather than the movement of blood to a specific location. There is no actual physical motion of the blood specified in the sentence.", "label": "false"}
+```

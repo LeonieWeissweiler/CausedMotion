@@ -1,0 +1,9 @@
+0.00044459999999999996
+0.0008891999999999999
+```jsonl
+{"id": 164, "sentence": "He chugged it through a straw in 5 seconds .", "reason": "This is a negative example because the sentence describes an action (chugging) that doesn't imply the movement of the direct object 'it' towards a specific destination; rather, it indicates a manner of consuming rather than a literal movement.", "label": "false"}
+{"id": 383, "sentence": "You must dribble the ball in basketball", "reason": "This is a negative example because while dribbling indicates movement, it does not specify a physical destination for the ball. The phrase 'in basketball' refers to the context of the game, not an actual location of motion.", "label": "false"}
+{"id": 45, "sentence": "Just pay attention and anticipate what your teammates are about to do or if they 're about to get hit and bubble them at the right time .", "reason": "This is a negative example because 'bubble them' does not imply a literal movement towards a specific location; it suggests a protective action without indicating physical motion.", "label": "false"}
+{"id": 156, "sentence": "I also forgot to mention that when the zombies did start attacking their main strategy was to huddle everyone into one giant room that is easy to get into but impossible to get out of .", "reason": "This is a positive example because 'huddle everyone into one giant room' indicates that the action is causing everyone to physically move into a specific location (the room).", "label": "true"}
+{"id": 53, "sentence": "I believe they foraged it into extinction .", "reason": "This is a negative example because 'into extinction' describes a state of being rather than a physical location. The action of foraging does not imply that 'it' is moving towards a concrete destination.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.0003252
+```jsonl
+{"id": 302, "sentence": "I derive pleasure from it .", "reason": "This is a negative example because 'derive pleasure' describes a state of feeling rather than a physical movement, and the direct object 'pleasure' is not moving in any literal sense.", "label": "false"}
+```

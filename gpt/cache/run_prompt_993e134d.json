@@ -1,0 +1,4 @@
+0.00032775
+```jsonl
+{"id": 22, "sentence": "And the Chinese government disappears people in the middle of the night .", "reason": "This is a negative example because 'disappear' does not indicate a literal motion to a physical location; rather, it suggests a state or condition of no longer being present.", "label": "false"}
+```

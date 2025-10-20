@@ -1,0 +1,4 @@
+0.00034627500000000005
+```jsonl
+{"id": 500, "sentence": "it happened to my dog at the dog park , she was running around with a bull terrier and when he playfully nipped her near the neck , his canines got stuck to the snap .", "reason": "This is a negative example because the verb 'nip' does not describe a movement of the subject 'she' towards a destination, rather it describes an action that creates contact without specifying motion in a directed way. The prepositional phrase 'near the neck' indicates proximity but not a literal movement toward or along a path.", "label": "false"}
+```

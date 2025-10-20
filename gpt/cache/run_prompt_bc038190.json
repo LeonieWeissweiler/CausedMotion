@@ -1,0 +1,4 @@
+0.00033577499999999996
+```jsonl
+{"id": 186, "sentence": "You can crumble it in your hands .", "reason": "This is a negative example because while the act of crumbling suggests some form of breaking or changing state, the direct object 'it' is not moving to a different location; rather, it is being changed in a manner that does not involve motion in space. The hands are not a destination for movement but a means of performing the action.", "label": "false"}
+```

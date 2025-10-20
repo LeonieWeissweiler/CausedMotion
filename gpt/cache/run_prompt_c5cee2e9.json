@@ -1,0 +1,4 @@
+0.000330975
+```jsonl
+{"id": 388, "sentence": "The other week I burped coke through my nose ...", "reason": "This is a negative example because while the coke is expelled through the nose, it does not represent a literal motion of the coke to a destination; rather, it indicates a physical action of burping, without the coke moving to a place.", "label": "false"}
+```

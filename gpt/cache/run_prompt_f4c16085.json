@@ -1,0 +1,5 @@
+0.00033539999999999997
+0.0006707999999999999
+```jsonl
+{"id": 178, "sentence": "I chop up the bacon and crumble it on top .", "reason": "This is a negative example because while 'crumbling' suggests breaking apart, the direct object 'it' (the crumbled bacon) is just being placed or layered on top rather than being caused to move in a literal sense. The action does not involve a physical direction of motion, only a change in form.", "label": "false"}
+```

@@ -1,0 +1,54 @@
+0.0010490999999999999
+0.0020981999999999997
+```jsonl
+{"id": 88, "verb": "march", "direct object": "troop", "preposition": "into", "prepositional object": "country", "reason": "The verb 'march' indicates an action where the agent is causing the troop to move into the country literally.", "label": "true"}
+{"id": 96, "verb": "stumble", "direct object": "myself", "preposition": "into", "prepositional object": "bed", "reason": "The phrase indicates the subject causing themselves to move into bed literally.", "label": "true"}
+{"id": 439, "verb": "trickle", "direct object": "water", "preposition": "from", "prepositional object": "tank", "reason": "The verb 'trickle' implies the movement of water from the tank, hence a literal caused motion.", "label": "true"}
+{"id": 303, "verb": "shock", "direct object": "he", "preposition": "onto", "prepositional object": "ground", "reason": "The action described indicates that the subject causes 'he' to move onto the ground literally.", "label": "true"}
+{"id": 50, "verb": "incline", "direct object": "they", "preposition": "to", "prepositional object": "behavior", "reason": "'Incline' suggests a shift towards behavior, but it does not describe literal motion.", "label": "false"}
+{"id": 199, "verb": "invigorate", "direct object": "interest", "preposition": "in", "prepositional object": "game", "reason": "'Invigorate' does not imply literal motion of the interest into the game, it is more metaphorical.", "label": "false"}
+{"id": 297, "verb": "code", "direct object": "they", "preposition": "into", "prepositional object": "game", "reason": "The action suggests 'coding' them into the game, which isn't about physical motion.", "label": "false"}
+{"id": 131, "verb": "nod", "direct object": "head", "preposition": "within", "prepositional object": "second", "reason": "This describes a momentary action rather than an actual movement into a location.", "label": "false"}
+{"id": 120, "verb": "wail", "direct object": "you", "preposition": "across", "prepositional object": "face", "reason": "This does not describe any physical motion. It's more of an emotional expression.", "label": "false"}
+{"id": 358, "verb": "blast", "direct object": "music", "preposition": "in", "prepositional object": "ear", "reason": "'Blast' does not suggest that music is moving literally into an ear.", "label": "false"}
+{"id": 180, "verb": "crumble", "direct object": "it", "preposition": "to", "prepositional object": "dust", "reason": "This indicates a change of state, not a literal movement of 'it' to 'dust'.", "label": "false"}
+{"id": 370, "verb": "overheat", "direct object": "it", "preposition": "in", "prepositional object": "microwave", "reason": "This is an internal process and does not describe literal motion.", "label": "false"}
+{"id": 37, "verb": "bewitch", "direct object": "audience", "preposition": "in", "prepositional object": "era", "reason": "This indicates an abstract influence rather than literal motion.", "label": "false"}
+{"id": 160, "verb": "hem", "direct object": "they", "preposition": "to", "prepositional object": "length", "reason": "This does not involve literal motion but relates to modification.", "label": "false"}
+{"id": 4, "verb": "stare", "direct object": "they", "preposition": "into", "prepositional object": "eye", "reason": "Staring does not imply physical movement of 'they' into the eye.", "label": "false"}
+{"id": 93, "verb": "march", "direct object": "army", "preposition": "on", "prepositional object": "Rome", "reason": "This describes the army moving onto Rome literally.", "label": "true"}
+{"id": 304, "verb": "shock", "direct object": "I", "preposition": "towards", "prepositional object": "end", "reason": "This phrase suggests causing 'I' to move toward an endpoint literally.", "label": "true"}
+{"id": 188, "verb": "dot", "direct object": "countryside", "preposition": "within", "prepositional object": "march", "reason": "'Dot' suggests abstract marking rather than literal movement.", "label": "false"}
+{"id": 374, "verb": "burp", "direct object": "he", "preposition": "at", "prepositional object": "night", "reason": "Burping is not a physical motion that causes he to move anywhere.", "label": "false"}
+{"id": 453, "verb": "legislate", "direct object": "they", "preposition": "out of", "prepositional object": "existence", "reason": "'Legislate' does not imply motion; it's about establishing laws.", "label": "false"}
+{"id": 94, "verb": "march", "direct object": "they", "preposition": "at", "prepositional object": "gunpoint", "reason": "This indicates causing them to move under duress, thus it's a literal movement.", "label": "true"}
+{"id": 468, "verb": "vibrate", "direct object": "itself", "preposition": "out of", "prepositional object": "place", "reason": "'Vibrate' does not imply movement that is literal in the usual sense of caused motion.", "label": "false"}
+{"id": 292, "verb": "hypothesize", "direct object": "increase", "preposition": "in", "prepositional object": "bicycle", "reason": "'Hypothesize' does not suggest any physical movement.", "label": "false"}
+{"id": 340, "verb": "ordain", "direct object": "woman", "preposition": "to", "prepositional object": "priesthood", "reason": "'Ordain' signifies a process rather than literal motion.", "label": "false"}
+{"id": 407, "verb": "chip", "direct object": "it", "preposition": "into", "prepositional object": "hole", "reason": "This describes causing 'it' to move towards a hole literally.", "label": "true"}
+{"id": 408, "verb": "chip", "direct object": "it", "preposition": "into", "prepositional object": "piece", "reason": "This indicates literal motion as 'it' is being caused to move into a piece.", "label": "true"}
+{"id": 187, "verb": "dot", "direct object": "it", "preposition": "under", "prepositional object": "eye", "reason": "'Dot' does not refer to a literal motion.", "label": "false"}
+{"id": 334, "verb": "center", "direct object": "it", "preposition": "to", "prepositional object": "middle", "reason": "This describes organizing rather than literal motion to the middle.", "label": "false"}
+{"id": 213, "verb": "abduct", "direct object": "people", "preposition": "near", "prepositional object": "border", "reason": "This involves a literal causing of people to move near the border.", "label": "true"}
+{"id": 127, "verb": "nod", "direct object": "head", "preposition": "at", "prepositional object": "you", "reason": "Nodding does not imply the motion of the head toward a location in a literal sense.", "label": "false"}
+{"id": 11, "verb": "pitch", "direct object": "I", "preposition": "into", "prepositional object": "depression", "reason": "'Pitch' in this context implies a state rather than physical movement.", "label": "false"}
+{"id": 6, "verb": "pitch", "direct object": "they", "preposition": "in", "prepositional object": "trash", "reason": "This describes a metaphorical action rather than literal motion.", "label": "false"}
+{"id": 442, "verb": "wander", "direct object": "ass", "preposition": "out of", "prepositional object": "trench", "reason": "This indicates literal movement out of the trench.", "label": "true"}
+{"id": 246, "verb": "escalate", "direct object": "that", "preposition": "to", "prepositional object": "level", "reason": "'Escalate' does not describe a literal caused motion.", "label": "false"}
+{"id": 396, "verb": "drool", "direct object": "hate", "preposition": "at", "prepositional object": "conference", "reason": "'Drool' does not indicate literal movement to or at a conference.", "label": "false"}
+{"id": 425, "verb": "tether", "direct object": "it", "preposition": "to", "prepositional object": "ground", "reason": "This involves literally causing 'it' to be restrained to the ground, suggesting motion.", "label": "true"}
+{"id": 345, "verb": "struggle", "direct object": "way", "preposition": "through", "prepositional object": "school", "reason": "This describes maneuvering through school, indicating caused motion.", "label": "true"}
+{"id": 89, "verb": "march", "direct object": "we", "preposition": "into", "prepositional object": "war", "reason": "This denotes moving into war literally.", "label": "true"}
+{"id": 426, "verb": "slide", "direct object": "it", "preposition": "into", "prepositional object": "pocket", "reason": "The phrase indicates a literal action of sliding 'it' into the pocket.", "label": "true"}
+{"id": 26, "verb": "disappear", "direct object": "people", "preposition": "at", "prepositional object": "will", "reason": "'Disappear' suggests a lack of motion rather than causing movement.", "label": "false"}
+{"id": 77, "verb": "glance", "direct object": "myself", "preposition": "in", "prepositional object": "mirror", "reason": "A glance does not indicate any physical movement.", "label": "false"}
+{"id": 184, "verb": "crumble", "direct object": "it", "preposition": "through", "prepositional object": "finger", "reason": "Crumbling indicates degradation rather than caused motion to a visible destination.", "label": "false"}
+{"id": 262, "verb": "mate", "direct object": "engine", "preposition": "to", "prepositional object": "transmission", "reason": "'Mate' implies coupling rather than literal spatial motion.", "label": "false"}
+{"id": 207, "verb": "abduct", "direct object": "I", "preposition": "into", "prepositional object": "van", "reason": "This signifies physically causing 'I' to move into the van literally.", "label": "true"}
+{"id": 182, "verb": "crumble", "direct object": "they", "preposition": "under", "prepositional object": "tap", "reason": "'Crumble' indicates a change of state and does not imply caused motion.", "label": "false"}
+{"id": 95, "verb": "march", "direct object": "they", "preposition": "towards", "prepositional object": "enemy", "reason": "This describes a literal action of moving towards the enemy.", "label": "true"}
+{"id": 100, "verb": "prioritise", "direct object": "it", "preposition": "over", "prepositional object": "thing", "reason": "'Prioritise' does not suggest any physical motion.", "label": "false"}
+{"id": 419, "verb": "square", "direct object": "thing", "preposition": "inside", "prepositional object": "bracket", "reason": "'Square' implies adjustment rather than literal movement.", "label": "false"}
+{"id": 394, "verb": "drool", "direct object": "bucket", "preposition": "in", "prepositional object": "sleep", "reason": "'Drool' indicates a passive condition rather than literal motion.", "label": "false"}
+{"id": 155, "verb": "huddle", "direct object": "everyone", "preposition": "into", "prepositional object": "room", "reason": "This implies causing everyone to gather into the room literally.", "label": "true"}
+```

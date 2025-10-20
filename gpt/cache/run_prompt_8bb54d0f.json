@@ -1,0 +1,5 @@
+0.00417725
+0.0083545
+```json
+{"id": "345", "sentence": "I struggled my whole way through middle school because of this kind of crap ..", "reason": "This sentence uses 'struggled' in a figurative sense where 'way' represents a metaphorical path rather than a literal object being moved by the agent. The construction does not depict a physical movement of an object caused by the subject, so it does not meet the criteria for a caused-motion construction.", "label": "false"}
+```

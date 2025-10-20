@@ -1,0 +1,4 @@
+0.0003282
+```jsonl
+{"id": 192, "sentence": "The wall is crumbling a brick at a time .", "reason": "This is a negative example because the brick is crumbling but not moving to a different location; rather, it is changing state (falling apart) and is not directed towards a specific destination.", "label": "false"}
+```

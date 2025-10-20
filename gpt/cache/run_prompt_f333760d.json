@@ -1,0 +1,4 @@
+0.0003297
+```jsonl
+{"id": 488, "sentence": "Probably something like \" You should drool the beer out of your mouth onto your shirt bro \"", "reason": "This is a negative example because the beer is not physically moving; drooling typically refers to the act of saliva or liquid escaping without the implication of discrete motion into a destination.", "label": false}
+```

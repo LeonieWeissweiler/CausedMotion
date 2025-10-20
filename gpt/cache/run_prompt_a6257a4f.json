@@ -1,0 +1,4 @@
+0.00029235
+```jsonl
+{"id": 427, "sentence": "He squares himself in front of me and starts talking at me over my smoke.", "reason": "This is a negative example because 'squares himself' refers to positioning or orienting oneself, which does not involve any literal movement in the sense required by the caused-motion construction.", "label": "false"}
+```

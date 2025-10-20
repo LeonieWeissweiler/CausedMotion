@@ -1,0 +1,5 @@
+0.000327825
+0.00065565
+```jsonl
+{"id": 203, "sentence": "They fine you on the spot .", "reason": "This is a negative example because 'on the spot' refers to a location where the fine is being enforced but does not involve any literal motion of the direct object 'you' to a different physical location or direction.", "label": "false"}
+```

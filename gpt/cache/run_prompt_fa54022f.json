@@ -1,0 +1,5 @@
+0.00032752500000000006
+0.0006550500000000001
+```jsonl
+{"id": 147, "sentence": "Plus , Dark Souls physics are silly so the hero might end up leaping himself off a cliff .", "reason": "This is a positive example because the action of leaping is causing the hero (himself) to move off the cliff.", "label": "true"}
+```

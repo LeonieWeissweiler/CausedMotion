@@ -1,0 +1,5 @@
+0.00033225
+0.0006645
+```jsonl
+{"id": 348, "sentence": "I wept tears at the end , I could n't believe it .", "reason": "This is a negative example because 'at the end' signifies a state rather than a physical location, and the action of weeping does not cause the tears to move in a literal sense to that end; instead, it conveys an emotional response.", "label": "false"}
+```

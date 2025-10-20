@@ -1,0 +1,54 @@
+0.01782625
+0.0356525
+```jsonl
+{"id": 482, "label": true, "reason": "The phone vibrated itself off the table, indicating literal motion from one place to another caused by the vibrating action."}
+{"id": 492, "label": true, "reason": "Money is being wired out of the account, implying the money is being transferred (literal motion) out of the account to another place."}
+{"id": 172, "label": false, "reason": "The prepositional object 'on the spot' refers to a manner of action rather than a physical location, and no movement of the direct object is implied."}
+{"id": 390, "label": false, "reason": "The verb 'witch' is metaphorical and does not imply physical motion of the subject or object."}
+{"id": 110, "label": false, "reason": "Flouting the law does not involve physical motion but rather breaking a rule or norm, which is metaphorical."}
+{"id": 79, "label": false, "reason": "'Squat them into oblivion' is metaphorical and does not involve literal motion of the object."}
+{"id": 466, "label": false, "reason": "'Legislated out of existence' is a metaphorical expression and does not involve literal motion or physical movement."}
+{"id": 174, "label": false, "reason": "Chugging beers refers to consuming them, not moving them in physical space."}
+{"id": 485, "label": true, "reason": "The navy is causing 'them' to move out of the sky by blasting (literal motion)." }
+{"id": 357, "label": false, "reason": "The sentence indicates a partnership in defense, which is not indicative of motion or caused movement."}
+{"id": 81, "label": false, "reason": "While the subject is squatting under guidance, this action does not involve physically moving the bar in a caused-motion construction."}
+{"id": 412, "label": false, "reason": "Spiraling climbing rope across the front describes positioning rather than motion in a direction."}
+{"id": 388, "label": true, "reason": "The verb 'burp' causes the coke to move through the nose, indicating literal, physical movement."}
+{"id": 3, "label": false, "reason": "'Staring someone down a street' is metaphorical and does not represent literal movement of the object."}
+{"id": 445, "label": true, "reason": "Water is being caused to move into the mouth, indicating literal motion due to the act of trickling."}
+{"id": 414, "label": false, "reason": "Spiraling a tongue over nipples describes a position or movement along a surface, not a transfer of a direct object to a destination."}
+{"id": 142, "label": true, "reason": "The verb 'stomp' causes a willful motion, moving them into the ground, which qualifies as literal motion."}
+{"id": 301, "label": false, "reason": "The sentence refers to constraining oneself to a genre, which is not literal motion but a metaphorical confinement."}
+{"id": 229, "label": true, "reason": "'Raining goldfish inside a shopping center' involves the motion of goldfish moving into a location, even within a dream context."}
+{"id": 112, "label": true, "reason": "Craning a grand piano to upper floors involves literal motion of the piano to a higher location."}
+{"id": 214, "label": false, "reason": "Abducting children 'in a van' describes the manner of abduction, but no motion of the children is described here."}
+{"id": 488, "label": true, "reason": "The beer is caused to move out of the mouth, satisfying the criteria for literal motion."}
+{"id": 359, "label": false, "reason": "'Weeping tears at the end' describes the state or manner, not the motion of tears as an object."}
+{"id": 332, "label": false, "reason": "Stationing troops in countries involves placement of troops but does not describe the movement explicitly."}
+{"id": 366, "label": false, "reason": "Meditating oneself into a trance describes a change in mental state, not caused physical motion."}
+{"id": 101, "label": true, "reason": "Marching people through the desert involves causing literal motion of the people across a location."}
+{"id": 287, "label": false, "reason": "Embroidering implies adding a design on a surface and does not involve physical motion."}
+{"id": 13, "label": true, "reason": "Pitching something off a cliff involves literal movement caused by the pitching action."}
+{"id": 308, "label": false, "reason": "Coding them into the game involves incorporating data, not a physical movement or motion."}
+{"id": 258, "label": false, "reason": "Certifying someone in a state is a legal process, not a physical motion or caused movement."}
+{"id": 119, "label": false, "reason": "Dangling something on a string involves suspending, not moving the object from one location to another."}
+{"id": 111, "label": true, "reason": "'Craning it into place' describes moving the object to a specific physical location."}
+{"id": 47, "label": false, "reason": "'Bubbling them at the right time' is metaphorical and does not describe caused literal motion."}
+{"id": 15, "label": false, "reason": "Wandering streets describes the subject's movement, not caused movement of the object."}
+{"id": 16, "label": true, "reason": "'Wander your butt into a vault' involves moving one's body into a location, satisfying the criteria for caused motion."}
+{"id": 216, "label": true, "reason": "'Abducted me into their van' describes a caused movement of the person into the van."}
+{"id": 302, "label": false, "reason": "Deriving pleasure is a metaphorical expression and not indicative of physical motion."}
+{"id": 44, "label": true, "reason": "'Bubbles air through it' describes movement of air caused by bubbling, meeting the criteria for literal motion."}
+{"id": 279, "label": false, "reason": "'Cheerleading us into war' is metaphorical and not indicative of physical motion caused by the cheerleading."}
+{"id": 456, "label": true, "reason": "CO2 is being caused to move out of the airlock by the bubbling process, describing literal motion."}
+{"id": 498, "label": false, "reason": "Nipping through bars suggests biting, but no direct object (faces) moves from one place to another."}
+{"id": 346, "label": false, "reason": "Centering oneself in the moment describes a metaphorical mental state, not physical motion."}
+{"id": 52, "label": false, "reason": "'Inclining them to behavior' is metaphorical and does not describe caused physical motion."}
+{"id": 377, "label": true, "reason": "Blasting people off ledges involves causing literal motion of people away from the ledge."}
+{"id": 71, "label": false, "reason": "'Rotting my brain through my eyeballs' is metaphorical and indicates no literal motion."}
+{"id": 114, "label": false, "reason": "'Priming it in black' refers to a state change (painting) rather than physical motion of the object."}
+{"id": 125, "label": false, "reason": "'Wailing it on the guitar' is not indicative of caused motion but rather a manner of playing an instrument."}
+{"id": 140, "label": false, "reason": "Nodding one's head within seconds indicates movement, but the prepositional phrase refers to time rather than location."}
+{"id": 379, "label": false, "reason": "Hospitalizing oneself into a mental hospital describes a change of condition or state, not causing physical motion."}
+{"id": 12, "label": false, "reason": "'Pitch it from that angle' describes a perspective or manner, not physical movement of the object."}
+```

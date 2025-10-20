@@ -1,0 +1,4 @@
+0.00028995
+```jsonl
+{"id": 415, "sentence": "I chipped my front tooth in half .", "reason": "This is a negative example because 'in half' describes a state or condition that the tooth is in after the action of chipping, rather than indicating a physical movement to a location.", "label": "false"}
+```

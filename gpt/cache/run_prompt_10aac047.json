@@ -1,0 +1,5 @@
+0.004000150000000001
+0.008000300000000002
+```
+{"id": "129", "sentence": "I reel back and wail you across the face with my staff in an attempt to knock you out", "reason": "This sentence indicates that the agent uses the action 'wail' to cause the direct object 'you' to move in a specific literal direction across the face, fulfilling the criteria of a caused-motion construction.", "label": "true"}
+```

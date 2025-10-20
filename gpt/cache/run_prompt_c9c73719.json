@@ -1,0 +1,5 @@
+0.000328575
+0.00065715
+```jsonl
+{"id": 406, "sentence": "I chipped my tooth on a urinal after my dad told this joke .", "reason": "This is a negative example because the tooth did not move to a different location; it is a reference to the tooth being damaged, not moving to or from the urinal.", "label": "false"}
+```

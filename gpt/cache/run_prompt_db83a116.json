@@ -1,0 +1,5 @@
+0.0040007
+0.0080014
+```json
+{"id": 47, "sentence": "did you bubble it under the liquid , or just doused the smoke on top of the liquid in a container ?", "reason": "This sentence uses the verb 'bubble' in a way that suggests the agent caused 'it' to move to a location (under the liquid), which fits the literal caused-motion construction.", "label": "true"}
+```

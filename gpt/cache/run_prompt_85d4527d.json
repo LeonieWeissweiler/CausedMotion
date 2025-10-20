@@ -1,0 +1,5 @@
+0.00033217499999999993
+0.0006643499999999999
+```jsonl
+{"id": 351, "sentence": "All his wounds were cauterized before they could weep blood onto the floor.", "reason": "This is a negative example because while blood is mentioned to move onto the floor, the action of 'weeping' is describing the release of blood due to a state of the wounds, not a literal motion caused by an agent.", "label": "false"}
+```

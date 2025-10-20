@@ -1,0 +1,5 @@
+0.0030943000000000003
+0.006188600000000001
+```
+{"id": 304, "sentence": "Not only did the story manage to make a good distinction between voices , but it kept me hooked ' til the end and shocked me towards the end .", "reason": "The sentence uses 'shock' in an emotional context, and the phrase 'towards the end' indicates timing rather than a literal spatial destination. The direct object 'I' is not being physically moved by the action; rather, it reflects an emotional impact. Therefore, it does not qualify as a caused-motion construction.", "label": "false"}
+```

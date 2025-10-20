@@ -1,0 +1,14 @@
+0.000555225
+0.00111045
+```jsonl
+{"id": 169, "sentence": "Progress occurs one funeral at a time", "reason": "This is a negative example because 'funeral' does not move physically; it states that progress is made sequentially rather than indicating any physical movement.", "label": "false"}
+{"id": 381, "sentence": "He dribbled it into the net .", "reason": "This is a positive example because the action of dribbling causes the direct object 'it' to move into the net.", "label": "true"}
+{"id": 34, "sentence": "He grounds it in reality .", "reason": "This is a negative example because 'in reality' refers to a state of being rather than a physical location indicating movement.", "label": "false"}
+{"id": 268, "sentence": "They usually bloom it in water before adding .", "reason": "This is a negative example because 'bloom' refers to a process that does not indicate movement of the direct object 'it' intentionally to a new location.", "label": "false"}
+{"id": 30, "sentence": "Three grown men were unable to budge me from that position .", "reason": "This is a negative example as the verb 'budge' implies an inability to move, not that the subject caused movement of the direct object.", "label": "false"}
+{"id": 400, "sentence": "Our owner is once again winning the offseason giving all of us fans just enough hope to watch a few more games before he muddles up all the decision making and spirals the team towards dysfunction once again .", "reason": "This is a negative example because 'spiral' here describes a metaphorical direction towards dysfunction rather than a literal physical movement of the team.", "label": "false"}
+{"id": 461, "sentence": "Thanks , the way I envisioned it , the crew made a hasty plan to fake the alien invasion , two of the Russian crew caught on and tried to warn Russia , and the remaining crew jettisoned them out of an airlock .", "reason": "This is a positive example because 'jettisoned them out of an airlock' indicates that the crew caused the direct object 'them' to move out of the airlock.", "label": "true"}
+{"id": 354, "sentence": "I never loan money to people .", "reason": "This is a negative example because 'loan' does not imply that money is moved; it's a transaction not indicating physical movement of the direct object 'money' to 'people'.", "label": "false"}
+{"id": 382, "sentence": "He dribbles piss on the bathroom floor .", "reason": "This is a negative example because while the action describes a manner of movement, it does not imply that the direct object 'piss' is moved to a distinct location, rather it is merely being let onto the floor.", "label": "false"}
+{"id": 10, "sentence": "You can also pitch them over the walls , but be sure they do n't land on the wall .", "reason": "This is a positive example because 'pitch them over the walls' signifies that the action causes the direct object 'them' to move over the walls.", "label": "true"}
+```

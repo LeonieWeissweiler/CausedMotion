@@ -1,0 +1,4 @@
+0.000332475
+```jsonl
+{"id": 28, "sentence": "I think it would be easier than disappearing someone over borders by land or plane .", "reason": "This is a negative example because 'disappearing someone' suggests a state of being gone or concealed rather than a physical movement over a location like borders. There is no agent causing the direct object to literally move in a physical sense.", "label": "false"}
+```

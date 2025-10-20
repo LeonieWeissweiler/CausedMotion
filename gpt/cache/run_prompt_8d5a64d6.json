@@ -1,0 +1,4 @@
+0.0003372
+```jsonl
+{"id": 204, "sentence": "It 's like your colon pulled all this shit from its ass and decided to jettison it at the most inopportune time .", "reason": "This is a negative example because 'at the most inopportune time' indicates a time or circumstance rather than a physical location or direction. The action of jettisoning implies movement, but the destination is not a literal location.", "label": "false"}
+```

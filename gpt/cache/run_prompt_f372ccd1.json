@@ -1,0 +1,4 @@
+0.000291225
+```jsonl
+{"id": 346, "sentence": "So take deep breaths and try to center yourself in the moment.", "reason": "This is a negative example because centering oneself in the moment refers to a state of being or mental focus rather than physical motion towards a destination. There is no actual movement involved.", "label": "false"}
+```

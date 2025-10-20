@@ -1,0 +1,5 @@
+0.00032827500000000005
+0.0006565500000000001
+```jsonl
+{"id": 185, "sentence": "And then I dot foundation on my face and blend it out .", "reason": "This is a negative example because the foundation is being applied on the face but is not moving to a different location, rather it's just being placed or layered on the surface of the skin.", "label": "false"}
+```

@@ -1,0 +1,5 @@
+0.000334575
+0.00066915
+```jsonl
+{"id": 32, "sentence": "That title belongs to Data Squad , and it 'll be hard to budge me on that .", "reason": "This is a negative example because 'budge' in this context refers to persuasion or influence rather than a physical movement of the direct object 'I'. There is no literal motion happening towards a physical location; 'on that' does not indicate movement.", "label": false}
+```

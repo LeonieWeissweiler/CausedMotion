@@ -1,0 +1,5 @@
+0.0028440500000000003
+0.005688100000000001
+```
+{"id": 199, "sentence": "He picked up the tree and jettisoned it into space .", "reason": "This sentence is a positive example because the verb 'jettisoned' causes the direct object 'it' (the tree) to move into the location 'space'.", "label": "true"}
+```

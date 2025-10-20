@@ -1,0 +1,8 @@
+0.00040335
+```jsonl
+{"id": 35, "sentence": "You know , If an actual earthquake happened and trembled all those CDs on the floor , I would spend the week reorganizing the entire collection .", "reason": "This is a negative example because the verb 'tremble' does not indicate that the CDs are being caused to move in a specific direction; rather, it describes a state of shaking without a clear motion affecting the location.", "label": "false"}
+{"id": 360, "sentence": "I just wept a single tear into my beard .", "reason": "This is a negative example because 'weep' refers to the act of producing a tear, and while the tear is moving, it does not involve a physical object moving to a location; rather, it is a state change that does not fit the caused-motion construction.", "label": "false"}
+{"id": 98, "sentence": "Repubs will march us into every war possible .", "reason": "This is a positive example because the verb 'march' indicates that 'us' is being caused to move into war, which satisfies the criteria of a caused-motion construction.", "label": "true"}
+{"id": 295, "sentence": "They 're particularly gross because he tanned them into leather .", "reason": "This is a negative example because 'tan' refers to the process of transforming the object into another state (leather) but does not indicate a literal movement of the direct object into a specific location.", "label": "false"}
+{"id": 185, "sentence": "I crumble them into the bowl one at a time .", "reason": "This is a positive example because 'crumble' indicates that the objects are being caused to move into the bowl as they are broken down, fitting the caused-motion construction.", "label": "true"}
+```

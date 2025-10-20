@@ -1,0 +1,4 @@
+0.000330825
+```jsonl
+{"id": 88, "sentence": "I flush the toilet in public restrooms .", "reason": "This is a negative example because while the action of flushing can cause something to happen, the toilet itself is not moving to a different location; it is a stationary object and the phrase 'in public restrooms' does not denote motion but rather location.", "label": "false"}
+```

@@ -1,0 +1,4 @@
+0.00032662499999999993
+```jsonl
+{"id": 151, "sentence": "Peers his head from the bush and tilts his head Mira ....", "reason": "This is a negative example because while the head is appearing from behind the bush, it is not moving to a new location; rather, it is just becoming visible.", "label": "false"}
+```

@@ -1,0 +1,8 @@
+0.000392325
+```jsonl
+{"id": 407, "sentence": "The worst thing is Cruz is drooling hate at this conference and people are commenting on Carson .", "reason": "This is a negative example because drooling hate does not involve physically moving hate towards the conference; 'hate' is an abstract concept and cannot be moved in a literal sense.", "label": "false"}
+{"id": 208, "sentence": "They likely wo n't unless the console release massively invigorates interest in this game .", "reason": "This is a negative example because invigorating interest does not refer to a physical movement of interest; it is a metaphorical expression and does not fit the caused-motion construction.", "label": "false"}
+{"id": 420, "sentence": "A girl chipped her tooth at a party and asked me how long it would take to grow back", "reason": "This is a negative example because chipping a tooth is an action that results in something being damaged rather than indicating a movement of the tooth to a location.", "label": "false"}
+{"id": 14, "sentence": "So ... I pitched it onto the cake from a cream ale .", "reason": "This is a positive example because 'pitched it onto the cake' indicates that the object (it) is physically moved to the cake, thus fitting the caused-motion construction.", "label": "true"}
+{"id": 55, "sentence": "I believe they foraged it into extinction .", "reason": "This is a negative example because foraging typically refers to gathering resources rather than causing something to physically move into a state; extinction is a condition, not a location.", "label": "false"}
+```
